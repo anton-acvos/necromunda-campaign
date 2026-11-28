@@ -818,7 +818,7 @@ const gangs = [
   { id: 'chymist-cult',        name: "'Sola Dosis' Chymist Cult",         short: 'Sola Dosis',    house: 'House Escher',       color: '#9d7ad4', logo: 'assets/gangs/chymist-cult.webp', player: 'AmaraTheSilent', rating: 1250, roster: 'data/rosters/chymist-cult.json' },
   { id: 'archeo-3',            name: 'Archeo-Acquisitions Team 3',        short: 'Archeo-3',      house: 'House Van Saar',     color: '#35a9c0', player: 'Gawarges', rating: 1035, roster: 'data/rosters/archeo-3.json' },
   { id: 'mycelium',            name: 'Mycelium Section',                  short: 'Mycelium',      house: 'House Delaque',      color: '#7d9683', player: 'Anton', rating: 1425, logo: 'assets/gangs/mycelium.svg', roster: 'data/rosters/mycelium.json' },
-  { id: 'precinct-22',         name: 'Precinct 22',                       short: 'Precinct 22',   house: 'Palanite Enforcers', color: '#e8c23a', rating: 1115, roster: 'data/rosters/precinct-22.json' },
+  { id: 'precinct-22',         name: 'Precinct 22',                       short: 'Precinct 22',   house: 'Palanite Enforcers', color: '#e8c23a', rating: 1360, roster: 'data/rosters/precinct-22.json' },
   { id: 'bjorn-prospectors',   name: 'Bjorn "H.C.L.F" Prospectors Group', short: 'Bjorn H.C.L.F', house: 'Ironhead Squats',    color: '#e8822c', player: 'Maxgame107', rating: 1110, roster: 'data/rosters/bjorn-prospectors.json' },
   { id: 'resource-extraction', name: 'Resource Extraction LLC',           short: 'Resource Ext.', house: 'Ironhead Squats',    color: '#6f9c33', player: 'Almindor', rating: 1100, roster: 'data/rosters/resource-extraction.json' }
 ].map((g) => ({ rating: 1100, motto: '', ...g }));
@@ -1030,6 +1030,26 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       gear: [{ item: 'Heavy flamer', qty: -1, value: 95 }],
       what: 'A heavy flamer for Galerina, and the last credit the Section had \u2014 the web gun it replaces went across to Reishi rather than back into the lockup' },
 
+    { id: 'l1-income-precinct', cycle: 1, gang: 'precinct-22', amount: 85,
+      what: 'Cycle one income \u2014 20 off Rustfall Row, 20 off Precinct House 22 and 25 off the Pit Market, each of them 5 up for sitting in one unbroken run of Palanite ground, and 20 for two reputation' },
+    { id: 'l1-precinct-ironwood', cycle: 1, gang: 'precinct-22', amount: -90,
+      what: 'Patrolman Sergeant Ironwood sworn in \u2014 ninety credits for a Champion who turns up Connected, with a medkit on the belt and the Captain\u2019s own boltgun handed down to him' },
+    { id: 'l1-precinct-combi', cycle: 1, gang: 'precinct-22', amount: -60,
+      gear: [{ item: 'Combi-boltgun/grenade launcher', qty: -1, value: 60 }],
+      what: 'A Palanite combi-boltgun with a grenade launcher under it, straight onto the Captain' },
+    { id: 'l1-precinct-hand-flamer', cycle: 1, gang: 'precinct-22', amount: -45,
+      gear: [{ item: 'Hand flamer', qty: -1, value: 45 }],
+      what: 'A hand flamer, and the Precinct gave it to the Wyrd \u2014 Azazel goes into cycle two with a laspistol in one hand and fire in the other' },
+    { id: 'l1-precinct-shotgun', cycle: 1, gang: 'precinct-22', amount: -35,
+      gear: [{ item: 'Combat shotgun', qty: -1, value: 35 }],
+      what: 'A combat shotgun for daniel, who has still not been fielded and is now the best armed Rookie in the Reach' },
+    { id: 'l1-precinct-autopistol', cycle: 1, gang: 'precinct-22', amount: -10,
+      gear: [{ item: 'Autopistol', qty: -1, value: 10 }],
+      what: 'Ten credits of sidearm to go with Ironwood\u2019s inherited boltgun' },
+
+    { id: 'l1-precinct-territory-work', cycle: 1, gang: 'precinct-22', amount: 75,
+      what: 'Worked out of the Precinct’s three holdings at the end of the cycle — Jones, Cave Johnson, Azazel, Jamie Burton and daniel at fifteen credits a head, which is five officers across Rustfall Row, Precinct House 22 and the Pit Market' },
+
     { id: 'l1-chymist-territory-work', cycle: 1, gang: 'chymist-cult', amount: 45,
       what: 'Worked out of the Cult\u2019s ground at the end of the cycle \u2014 Curie, Kizzmekia and Claire at fifteen credits a head. Jean would have been the fourth and spent the downtime doing surgery instead' },
 
@@ -1179,6 +1199,33 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       action: 'Died, and raised as a Death Maiden',
       notes: 'Carried out of the Last Round with a critical injury and nobody got them to a doctor in time. House Escher does not always let that be the end of it: what the Cult brought back out of the downtime is a Death Maiden, and the sheet is not the one they had. Jean did the work.' },
 
+    { id: 'e1-precinct-hazard', cycle: 1, gang: 'precinct-22', fighter: 'Specialist Hazard',
+      action: 'Training', xp: 2,
+      notes: 'Sixteen experience to eighteen, which is one point short of a level. The other Specialist trained beside them and got one.' },
+    { id: 'e1-precinct-ian', cycle: 1, gang: 'precinct-22', fighter: 'Specialist Ian',
+      action: 'Training', xp: 2,
+      notes: 'Seventeen to nineteen, and nineteen is level six. The extra point Ian took out of Rustfall Row is the whole difference between the two Patrol Officers.' },
+    { id: 'e1-precinct-jones', cycle: 1, gang: 'precinct-22', fighter: 'Sergeant Daniel "Backbreaker" Jones',
+      action: 'Working a territory',
+      notes: 'On the roster at Rustfall Row and in nobody’s report of it. The downtime went on the ground instead, which is the first thing the Sergeant has on the sheet.' },
+    { id: 'e1-precinct-johnson', cycle: 1, gang: 'precinct-22', fighter: 'Cave Johnson',
+      action: 'Working a territory',
+      notes: 'Gassed at Rustfall Row, up again with nothing lasting, and straight back out onto Palanite ground.' },
+    { id: 'e1-precinct-azazel', cycle: 1, gang: 'precinct-22', fighter: 'Azazel the Unbroken',
+      action: 'Working a territory',
+      notes: 'A Sanctioned Wyrd put to work collecting. Fifteen credits, and the advance was paid for out of the Writ Room rather than out of this.' },
+    { id: 'e1-precinct-jamie', cycle: 1, gang: 'precinct-22', fighter: 'Jamie Burton',
+      action: 'Working a territory' },
+    { id: 'e1-precinct-daniel', cycle: 1, gang: 'precinct-22', fighter: 'daniel',
+      action: 'Working a territory',
+      notes: 'The other Rookie, who has not been fielded yet and spent the cycle earning anyway.' },
+    { id: 'e1-precinct-uriel', cycle: 1, gang: 'precinct-22', fighter: 'Precinct Captain Uriel',
+      action: 'Trading post',
+      notes: 'One of the Precinct\u2019s two slots at the post, and the Captain spent it on a Palanite combi-boltgun with a grenade launcher under it. Sixty credits. The boltgun it replaces went down the line to the new Sergeant rather than into the lockup.' },
+    { id: 'e1-precinct-heemeyer', cycle: 1, gang: 'precinct-22', fighter: 'Sergeant Marvin Heemeyer',
+      action: 'Trading post',
+      notes: 'The other slot, and three things came back up it: a combat shotgun, a hand flamer and an autopistol, ninety credits the lot. None of them spent a night in the lockup.' },
+
     /* Rolled, not yet spent. A nine, a ten, a six and a four each open
        more than one door, and none of these four players has picked one. */
     { id: 'e1-chymist-marie-roll', cycle: 1, gang: 'chymist-cult', fighter: 'Marie',
@@ -1201,7 +1248,13 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       notes: 'The four bought a primary skill, and the first thing on an otherwise empty sheet is the one that makes the shot. Ten credits on the cost: forty-five to fifty-five.' },
     { id: 'e1-precinct-azazel-advance', cycle: 1, gang: 'precinct-22', fighter: 'Azazel the Unbroken',
       action: 'Advance: Willpower +1',
-      notes: 'Willpower 7 to 8, which for a Sanctioned Wyrd is the characteristic the whole sheet runs on. Five credits on the cost: fifty-five to sixty.' }
+      notes: 'Willpower 7 to 8, which for a Sanctioned Wyrd is the characteristic the whole sheet runs on. Five credits on the cost: fifty-five to sixty.' },
+    { id: 'e1-precinct-ian-roll', cycle: 1, gang: 'precinct-22', fighter: 'Specialist Ian',
+      action: 'Advancement roll: 2',
+      notes: 'The lowest number on the table, and the only one that takes the choice away: a primary skill drawn at random rather than picked.' },
+    { id: 'e1-precinct-ian-advance', cycle: 1, gang: 'precinct-22', fighter: 'Specialist Ian',
+      action: 'Advance: Hip Shooting (random)',
+      notes: 'Out of the hat came Hip Shooting, which on a Gunner with a concussive carbine means moving and firing in the same breath. Five credits rather than ten, because nobody chose it: sixty-five to seventy.' }
   ],
 
   /* The log. Each battle carries one reward entry per gang that turned up,

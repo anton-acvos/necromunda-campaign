@@ -1,6 +1,6 @@
 {
   "gang": "precinct-22",
-  "updated": "2026-11-27",
+  "updated": "2026-11-28",
   "note": "Hand-kept, off the player's own sheet. The generator does not touch this file.",
   "fighters": [
     {
@@ -10,7 +10,7 @@
       "keywords": [
         "Leader"
       ],
-      "rating": 285,
+      "rating": 290,
       "xp": 81,
       "stats": [
         "5\"",
@@ -29,7 +29,7 @@
       ],
       "weapons": [
         {
-          "name": "Boltgun",
+          "name": "Combi-boltgun/grenade launcher (Palanite Enforcers) — boltgun",
           "sr": "12\"",
           "lr": "24\"",
           "str": "4",
@@ -37,7 +37,51 @@
           "l": "2",
           "traits": [
             "Ammo (3+)",
+            "Combi",
             "Rapid Fire (1)"
+          ]
+        },
+        {
+          "name": "Combi-boltgun/grenade launcher (Palanite Enforcers) — frag grenade",
+          "sr": "6\"",
+          "lr": "24\"",
+          "str": "3",
+          "ap": "-",
+          "l": "1",
+          "traits": [
+            "Ammo (4+)",
+            "Blast (3\")",
+            "Combi",
+            "Knockback (5+)"
+          ]
+        },
+        {
+          "name": "Combi-boltgun/grenade launcher (Palanite Enforcers) — stun grenade",
+          "sr": "6\"",
+          "lr": "24\"",
+          "str": "2",
+          "ap": "-1",
+          "l": "1",
+          "traits": [
+            "Ammo (3+)",
+            "Combi",
+            "Concussive (5+)",
+            "Knockback (5+)"
+          ]
+        },
+        {
+          "name": "Combi-boltgun/grenade launcher (Palanite Enforcers) — choke gas grenades",
+          "sr": "6\"",
+          "lr": "24\"",
+          "str": "-",
+          "ap": "-",
+          "l": "1",
+          "traits": [
+            "Ammo (5+)",
+            "Blast (3\")",
+            "Combi",
+            "Gas",
+            "Toxin (3+)"
           ]
         },
         {
@@ -59,7 +103,7 @@
         "Marksman"
       ],
       "rules": [
-        "Call for Backup"
+        "Well Drilled"
       ],
       "wargear": [
         "Photo-goggles",
@@ -154,7 +198,7 @@
         "Inspiring"
       ],
       "rules": [
-        "Call for Backup"
+        "Well Drilled"
       ],
       "wargear": [
         "Infra-sight"
@@ -216,7 +260,7 @@
         "Inspiring"
       ],
       "rules": [
-        "Call for Backup"
+        "Well Drilled"
       ],
       "wargear": [
         "Respirator"
@@ -342,7 +386,7 @@
         "Specialist",
         "Gunner"
       ],
-      "rating": 65,
+      "rating": 70,
       "xp": 13,
       "stats": [
         "5\"",
@@ -387,7 +431,8 @@
         }
       ],
       "skills": [
-        "Fast Shot"
+        "Fast Shot",
+        "Hip Shooting"
       ],
       "rules": [],
       "wargear": [],
@@ -402,7 +447,7 @@
         "Wyrd",
         "Psyrender"
       ],
-      "rating": 60,
+      "rating": 105,
       "xp": 4,
       "stats": [
         "6\"",
@@ -429,6 +474,20 @@
           "l": "1",
           "traits": [
             "Light"
+          ]
+        },
+        {
+          "name": "Hand flamer",
+          "sr": "T",
+          "lr": "-",
+          "str": "3",
+          "ap": "-",
+          "l": "1",
+          "traits": [
+            "Ammo (6+)",
+            "Blaze (5+)",
+            "Light",
+            "Template"
           ]
         }
       ],
@@ -495,7 +554,7 @@
       "keywords": [
         "Prospect"
       ],
-      "rating": 40,
+      "rating": 75,
       "xp": 1,
       "stats": [
         "6\"",
@@ -523,6 +582,31 @@
           "traits": [
             "Light"
           ]
+        },
+        {
+          "name": "Combat shotgun — salvo ammo",
+          "sr": "4\"",
+          "lr": "12\"",
+          "str": "4",
+          "ap": "-",
+          "l": "1",
+          "traits": [
+            "Knockback (6+)"
+          ]
+        },
+        {
+          "name": "Combat shotgun — shredder ammo",
+          "sr": "T",
+          "lr": "-",
+          "str": "3",
+          "ap": "-",
+          "l": "1",
+          "traits": [
+            "Ammo (6+)",
+            "Rapid Fire (1)",
+            "Shred (6+)",
+            "Template"
+          ]
         }
       ],
       "skills": [],
@@ -531,6 +615,67 @@
         "Photo-lumens"
       ],
       "status": null
+    },
+    {
+      "id": 10,
+      "name": "Patrolman Sergeant Ironwood",
+      "archetype": "Patrolman Sergeant",
+      "keywords": [
+        "Champion"
+      ],
+      "rating": 155,
+      "xp": 37,
+      "stats": [
+        "5\"",
+        "3+",
+        "3+",
+        "3",
+        "3",
+        "2",
+        "4",
+        "2",
+        "5+",
+        "7",
+        "7",
+        "7",
+        "7"
+      ],
+      "weapons": [
+        {
+          "name": "Boltgun",
+          "sr": "12\"",
+          "lr": "24\"",
+          "str": "4",
+          "ap": "-1",
+          "l": "2",
+          "traits": [
+            "Ammo (3+)",
+            "Rapid Fire (1)"
+          ]
+        },
+        {
+          "name": "Autopistol",
+          "sr": "4\"",
+          "lr": "12\"",
+          "str": "3",
+          "ap": "-",
+          "l": "1",
+          "traits": [
+            "Light",
+            "Rapid Fire (1)"
+          ]
+        }
+      ],
+      "skills": [
+        "Connected"
+      ],
+      "rules": [
+        "Well Drilled"
+      ],
+      "wargear": [
+        "Medkit"
+      ],
+      "status": "Recruited at the end of cycle one for ninety credits. The statline below is the Palanite Patrol Sergeant profile and has not been checked against the card."
     }
   ]
 }
