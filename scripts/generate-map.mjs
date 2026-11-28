@@ -818,7 +818,7 @@ const gangs = [
   { id: 'chymist-cult',        name: "'Sola Dosis' Chymist Cult",         short: 'Sola Dosis',    house: 'House Escher',       color: '#9d7ad4', logo: 'assets/gangs/chymist-cult.webp', player: 'AmaraTheSilent', rating: 1250, roster: 'data/rosters/chymist-cult.json' },
   { id: 'archeo-3',            name: 'Archeo-Acquisitions Team 3',        short: 'Archeo-3',      house: 'House Van Saar',     color: '#35a9c0', player: 'Gawarges', rating: 1035, roster: 'data/rosters/archeo-3.json' },
   { id: 'mycelium',            name: 'Mycelium Section',                  short: 'Mycelium',      house: 'House Delaque',      color: '#7d9683', player: 'Anton', rating: 1425, logo: 'assets/gangs/mycelium.svg', roster: 'data/rosters/mycelium.json' },
-  { id: 'precinct-22',         name: 'Precinct 22',                       short: 'Precinct 22',   house: 'Palanite Enforcers', color: '#e8c23a', rating: 1360, roster: 'data/rosters/precinct-22.json' },
+  { id: 'precinct-22',         name: 'Precinct 22',                       short: 'Precinct 22',   house: 'Palanite Enforcers', color: '#e8c23a', rating: 1365, roster: 'data/rosters/precinct-22.json' },
   { id: 'bjorn-prospectors',   name: 'Bjorn "H.C.L.F" Prospectors Group', short: 'Bjorn H.C.L.F', house: 'Ironhead Squats',    color: '#e8822c', player: 'Maxgame107', rating: 1110, roster: 'data/rosters/bjorn-prospectors.json' },
   { id: 'resource-extraction', name: 'Resource Extraction LLC',           short: 'Resource Ext.', house: 'Ironhead Squats',    color: '#6f9c33', player: 'Almindor', rating: 1100, roster: 'data/rosters/resource-extraction.json' }
 ].map((g) => ({ rating: 1100, motto: '', ...g }));
@@ -1201,10 +1201,10 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
 
     { id: 'e1-precinct-hazard', cycle: 1, gang: 'precinct-22', fighter: 'Specialist Hazard',
       action: 'Training', xp: 2,
-      notes: 'Sixteen experience to eighteen, which is one point short of a level. The other Specialist trained beside them and got one.' },
+      notes: 'Seventeen experience to nineteen, and nineteen is level six. Both Specialists trained, and both of them came out of it a level up on the same number.' },
     { id: 'e1-precinct-ian', cycle: 1, gang: 'precinct-22', fighter: 'Specialist Ian',
       action: 'Training', xp: 2,
-      notes: 'Seventeen to nineteen, and nineteen is level six. The extra point Ian took out of Rustfall Row is the whole difference between the two Patrol Officers.' },
+      notes: 'Seventeen to nineteen, the same as Hazard off the same downtime. Two Patrol Officers who went into the cycle level with each other and came out of it level again.' },
     { id: 'e1-precinct-jones', cycle: 1, gang: 'precinct-22', fighter: 'Sergeant Daniel "Backbreaker" Jones',
       action: 'Working a territory',
       notes: 'On the roster at Rustfall Row and in nobody’s report of it. The downtime went on the ground instead, which is the first thing the Sergeant has on the sheet.' },
@@ -1254,7 +1254,13 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       notes: 'The lowest number on the table, and the only one that takes the choice away: a primary skill drawn at random rather than picked.' },
     { id: 'e1-precinct-ian-advance', cycle: 1, gang: 'precinct-22', fighter: 'Specialist Ian',
       action: 'Advance: Hip Shooting (random)',
-      notes: 'Out of the hat came Hip Shooting, which on a Gunner with a concussive carbine means moving and firing in the same breath. Five credits rather than ten, because nobody chose it: sixty-five to seventy.' }
+      notes: 'Out of the hat came Hip Shooting, which on a Gunner with a concussive carbine means moving and firing in the same breath. Five credits rather than ten, because nobody chose it: sixty-five to seventy.' },
+    { id: 'e1-precinct-hazard-roll', cycle: 1, gang: 'precinct-22', fighter: 'Specialist Hazard',
+      action: 'Advancement roll: 7',
+      notes: 'The commonest number on the table, and like Ian\u2019s two it hands the choice to the dice rather than to the player.' },
+    { id: 'e1-precinct-hazard-advance', cycle: 1, gang: 'precinct-22', fighter: 'Specialist Hazard',
+      action: 'Advance: Marksman (random)',
+      notes: 'Drawn at random and it came up Marksman, which is the second one in the Precinct \u2014 the Captain has had it all along. Five credits: a hundred and fifteen to a hundred and twenty.' }
   ],
 
   /* The log. Each battle carries one reward entry per gang that turned up,
@@ -1402,12 +1408,13 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
         /* Precinct 22's own report, one officer at a time. Jones and daniel
            were on the roster and are not in it: no experience was credited
            to either, so neither has a line. */
-        { gang: 'precinct-22', primary: 20, sidejob: 20, rep: 1, xp: 22, outOfAction: 1,
+        { gang: 'precinct-22', primary: 20, sidejob: 20, rep: 1, xp: 23, takedowns: 1, outOfAction: 1,
           notes: 'The side job was a frame, and Jamie Burton did the planting \u2014 a Rookie, one game into the service. The illicit substance sits on Sumptown ground where the Palanites can find it whenever they choose to, which gives them a reason to come back legally.',
           fighters: [
             { fighter: 'Precinct Captain Uriel',     xp: 6 },
             { fighter: 'Sergeant Marvin Heemeyer',   xp: 4 },
-            { fighter: 'Specialist Hazard',          xp: 3 },
+            { fighter: 'Specialist Hazard',          xp: 4, takedowns: 1,
+              xpFor: 'Turning up, a serious injury and a Sumptown fighter put down' },
             { fighter: 'Specialist Ian',             xp: 4 },
             { fighter: 'Cave Johnson',               xp: 1, outOfAction: true,
               note: 'Gassed and went down, and came up with nothing lasting. Under observation for the foreseeable future.' },

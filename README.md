@@ -18,6 +18,12 @@ build step, no framework: a static page that reads one JSON file.
   somebody already holds is rolled again, so the table never has a hole in it
 - **Gangs tab** — one card per gang: rating, stash, reputation, income a cycle,
   and every holding it owns with that holding's type and boon
+- **Triumphs tab** — the victory table: five titles awarded once, when the
+  last cycle closes. Dominator (most territories held), Slaughterer (most
+  enemies taken out of action), Creditor (highest wealth), Warmonger (most
+  battles fought), Powerbroker (highest reputation). Every one is derived,
+  nothing is stored, and a tie goes to the richer gang — stash plus gang
+  rating plus the lockup
 - **Discord** — a GitHub Action announces every change to the campaign channel
 
 ## The sector

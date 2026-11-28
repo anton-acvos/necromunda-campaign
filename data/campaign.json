@@ -274,7 +274,7 @@
       "roster": "data/rosters/mycelium.json"
     },
     {
-      "rating": 1360,
+      "rating": 1365,
       "motto": "",
       "id": "precinct-22",
       "name": "Precinct 22",
@@ -3183,7 +3183,7 @@
       "fighter": "Specialist Hazard",
       "action": "Training",
       "xp": 2,
-      "notes": "Sixteen experience to eighteen, which is one point short of a level. The other Specialist trained beside them and got one."
+      "notes": "Seventeen experience to nineteen, and nineteen is level six. Both Specialists trained, and both of them came out of it a level up on the same number."
     },
     {
       "id": "e1-precinct-ian",
@@ -3192,7 +3192,7 @@
       "fighter": "Specialist Ian",
       "action": "Training",
       "xp": 2,
-      "notes": "Seventeen to nineteen, and nineteen is level six. The extra point Ian took out of Rustfall Row is the whole difference between the two Patrol Officers."
+      "notes": "Seventeen to nineteen, the same as Hazard off the same downtime. Two Patrol Officers who went into the cycle level with each other and came out of it level again."
     },
     {
       "id": "e1-precinct-jones",
@@ -3320,6 +3320,22 @@
       "fighter": "Specialist Ian",
       "action": "Advance: Hip Shooting (random)",
       "notes": "Out of the hat came Hip Shooting, which on a Gunner with a concussive carbine means moving and firing in the same breath. Five credits rather than ten, because nobody chose it: sixty-five to seventy."
+    },
+    {
+      "id": "e1-precinct-hazard-roll",
+      "cycle": 1,
+      "gang": "precinct-22",
+      "fighter": "Specialist Hazard",
+      "action": "Advancement roll: 7",
+      "notes": "The commonest number on the table, and like Ian’s two it hands the choice to the dice rather than to the player."
+    },
+    {
+      "id": "e1-precinct-hazard-advance",
+      "cycle": 1,
+      "gang": "precinct-22",
+      "fighter": "Specialist Hazard",
+      "action": "Advance: Marksman (random)",
+      "notes": "Drawn at random and it came up Marksman, which is the second one in the Precinct — the Captain has had it all along. Five credits: a hundred and fifteen to a hundred and twenty."
     }
   ],
   "battles": [
@@ -3524,7 +3540,8 @@
           "primary": 20,
           "sidejob": 20,
           "rep": 1,
-          "xp": 22,
+          "xp": 23,
+          "takedowns": 1,
           "outOfAction": 1,
           "notes": "The side job was a frame, and Jamie Burton did the planting — a Rookie, one game into the service. The illicit substance sits on Sumptown ground where the Palanites can find it whenever they choose to, which gives them a reason to come back legally.",
           "fighters": [
@@ -3538,7 +3555,9 @@
             },
             {
               "fighter": "Specialist Hazard",
-              "xp": 3
+              "xp": 4,
+              "takedowns": 1,
+              "xpFor": "Turning up, a serious injury and a Sumptown fighter put down"
             },
             {
               "fighter": "Specialist Ian",

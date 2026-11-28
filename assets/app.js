@@ -414,7 +414,8 @@
   /* ---------- selection ---------- */
 
   function select(id, updateHash) {
-    if (id === 'campaign' || id === 'gangs' || id === 'heroes' || id === 'archeotech') {
+    if (id === 'campaign' || id === 'gangs' || id === 'heroes' ||
+        id === 'archeotech' || id === 'triumphs') {
       showTab(id);
       if (id === 'heroes') drawHeroes();
       if (updateHash && window.location.hash !== '#' + id) history.replaceState(null, '', '#' + id);
@@ -1869,6 +1870,136 @@
     });
   }
 
+  /* ---------- the triumphs ----------
+
+     Five things the Reach will remember a gang for when the last
+     cycle closes. Not one of them is a number anybody writes down:
+     each is read off the record the same way the standings are, so
+     the table cannot drift away from the history underneath it.
+
+     A tie goes to the richer gang, and wealth here is everything a
+     gang owns \u2014 the credits in hand, the credit value of every
+     model on the sheet, and whatever is still in the lockup. */
+
+  function lockupWorthOf(g) {
+    return lockupOf(g).reduce(function (n, r) {
+      return n + (r.value || 0) * r.qty;
+    }, 0);
+  }
+
+  function wealthOf(g) {
+    return stashOf(g) + (g.rating || 0) + lockupWorthOf(g);
+  }
+
+  /* Ground is ground. A deep holding counts the same as a charted
+     block, because holding it is the same job. */
+  function groundHeldOf(g) {
+    return holdingsOf(g).length + deepHoldingsOf(g).length;
+  }
+
+  function gamesOf(g) {
+    return (state.data.battles || []).filter(function (b) {
+      return b.played !== false && (b.participants || []).indexOf(g.id) >= 0;
+    }).length;
+  }
+
+  var TRIUMPHS = [
+    { id: 'dominator', name: 'Dominator', what: 'Most territories held',
+      score: groundHeldOf,
+      blurb: 'Every piece of ground a gang owns at the end, charted block and deep holding alike.' },
+    { id: 'slaughterer', name: 'Slaughterer', what: 'Most enemies taken out of action',
+      score: takedownsOf,
+      blurb: 'Read straight off the battle records, so it counts what the other side lost and not what it cost to put them there.' },
+    { id: 'creditor', name: 'Creditor', what: 'Highest wealth',
+      score: wealthOf,
+      blurb: 'Credits in the stash, the credit value of every model on the sheet, and whatever is still sitting in the lockup. Spending it on fighters does not make a gang poorer.' },
+    { id: 'warmonger', name: 'Warmonger', what: 'Most battles fought',
+      score: gamesOf,
+      blurb: 'Games played, won or lost. Turning up is the whole of it.' },
+    { id: 'powerbroker', name: 'Powerbroker', what: 'Highest reputation',
+      score: repOf,
+      blurb: 'What the Reach thinks of a gang, which moves with the ground held as much as with the games won.' }
+  ];
+
+  function triumphRows(t) {
+    return visibleGangs().map(function (g) {
+      return { gang: g, score: t.score(g), wealth: wealthOf(g) };
+    }).sort(function (a, b) {
+      return (b.score - a.score) ||
+             (b.wealth - a.wealth) ||
+             (a.gang.name || '').localeCompare(b.gang.name || '');
+    });
+  }
+
+  function triumphCard(t) {
+    var rows = triumphRows(t);
+    var top = rows.length ? rows[0].score : 0;
+    var card = h('article', 'card triumph');
+    card.appendChild(h('h2', null, t.name));
+    card.appendChild(h('p', 'triumph-what', t.what));
+
+    var table = h('table', 'tally-table');
+    var body = h('tbody');
+    rows.forEach(function (r, n) {
+      var lead = n === 0 && top > 0;
+      var tr = h('tr', 'tally-row' + (lead ? ' is-lead' : '') +
+                       (r.score ? '' : ' is-idle'));
+
+      var who = h('td', 'tally-gang');
+      var sw = h('span', 'swatch');
+      sw.style.background = r.gang.color;
+      who.appendChild(sw);
+      who.appendChild(h('span', null, r.gang.short || r.gang.name));
+      tr.appendChild(who);
+
+      var track = h('td', 'triumph-track');
+      var rail = h('div', 'triumph-rail');
+      var fill = h('div', 'triumph-fill');
+      fill.style.width = (top > 0 ? Math.round((r.score / top) * 100) : 0) + '%';
+      fill.style.background = r.gang.color;
+      rail.appendChild(fill);
+      track.appendChild(rail);
+      tr.appendChild(track);
+
+      tr.appendChild(h('td', 'tally-num' + (lead ? ' is-complete' : ''),
+                       String(r.score)));
+      body.appendChild(tr);
+    });
+    table.appendChild(body);
+    card.appendChild(table);
+
+    var foot = t.blurb;
+    if (rows.length > 1 && top > 0 && rows[1].score === top) {
+      foot += ' Level on ' + top + ' tonight, and the triumph sits with ' +
+              (rows[0].gang.short || rows[0].gang.name) +
+              ' on the tie-break: the richer gang takes it.';
+    }
+    card.appendChild(h('p', 'tally-foot', foot));
+    return card;
+  }
+
+  function drawTriumphs() {
+    var host = document.getElementById('panel-triumphs');
+    host.textContent = '';
+
+    var c = state.data.campaign || {};
+    var head = h('div', 'plan-head');
+    head.appendChild(h('h2', null, 'Triumphs of the Reach'));
+    head.appendChild(h('p', 'plan-where',
+      'Five titles, awarded once, when the last cycle closes \u2014 and ' +
+      'the Reach is on cycle ' + (c.cycle != null ? c.cycle : '?') + ' of ' +
+      totalCycles() + '. Nothing below is won yet; it is where every gang ' +
+      'stands tonight, read off the same record as everything else on ' +
+      'this site. Two gangs level on a title means the richer of them ' +
+      'takes it, counting credits in hand, models on the table and the ' +
+      'lockup together.'));
+    host.appendChild(head);
+
+    var grid = h('div', 'relic-grid triumph-grid');
+    TRIUMPHS.forEach(function (t) { grid.appendChild(triumphCard(t)); });
+    host.appendChild(grid);
+  }
+
   /* ---------- rosters ----------
 
      A roster is its own file under data/rosters/, hand-kept, one per gang,
@@ -2583,9 +2714,11 @@
 
   function showTab(name) {
     var panels = { map: 'panel-map', campaign: 'panel-campaign', gangs: 'panel-gangs',
-                   heroes: 'panel-heroes', archeotech: 'panel-archeotech' };
+                   heroes: 'panel-heroes', triumphs: 'panel-triumphs',
+                   archeotech: 'panel-archeotech' };
     var tabs = { map: 'tab-map', campaign: 'tab-campaign', gangs: 'tab-gangs',
-                 heroes: 'tab-heroes', archeotech: 'tab-archeotech' };
+                 heroes: 'tab-heroes', triumphs: 'tab-triumphs',
+                 archeotech: 'tab-archeotech' };
     Object.keys(panels).forEach(function (key) {
       var on = key === name;
       document.getElementById(panels[key]).hidden = !on;
@@ -2635,17 +2768,19 @@
     drawStandings();
     drawTimeline();
     drawGangs();
+    drawTriumphs();
     drawRelics();
 
     document.getElementById('tab-map').addEventListener('click', function () {
       showTab('map');
-      if (['#campaign', '#gangs', '#heroes', '#archeotech'].indexOf(window.location.hash) >= 0) {
+      if (['#campaign', '#gangs', '#heroes', '#triumphs', '#archeotech'].indexOf(window.location.hash) >= 0) {
         history.replaceState(null, '', state.selected ? '#' + state.selected : window.location.pathname);
       }
     });
     document.getElementById('tab-campaign').addEventListener('click', function () { select('campaign', true); });
     document.getElementById('tab-gangs').addEventListener('click', function () { select('gangs', true); });
     document.getElementById('tab-heroes').addEventListener('click', function () { select('heroes', true); });
+    document.getElementById('tab-triumphs').addEventListener('click', function () { select('triumphs', true); });
     document.getElementById('tab-archeotech').addEventListener('click', function () { select('archeotech', true); });
 
     var fromHash = window.location.hash.replace(/^#/, '');

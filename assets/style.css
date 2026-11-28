@@ -1686,3 +1686,44 @@ body {
   border-bottom: none;
   border-top: 1px solid var(--line-bright);
 }
+
+/* ---------- triumphs ----------
+
+   Five cards, each the same tally table as the cycle slate with a rail
+   behind the number, so the gap between first and last can be read
+   without doing the arithmetic. The bar is the gang’s own colour: the
+   leader is the one that reaches the end of its rail. */
+.triumph-what {
+  margin: -4px 0 10px;
+  font-size: 0.82rem;
+  line-height: 1.4;
+  color: var(--ink-faint);
+}
+
+.triumph-grid { margin-top: 16px; }
+
+.triumph-track { width: 34%; }
+
+/* A gang name that wraps makes a row taller than the one above it and
+   the column stops being skimmable, so it does not wrap. */
+.triumph .tally-gang span:not(.swatch) { white-space: nowrap; }
+
+.triumph-rail {
+  height: 6px;
+  border-radius: 3px;
+  background: var(--line);
+  overflow: hidden;
+}
+
+.triumph-fill {
+  height: 100%;
+  border-radius: 3px;
+  opacity: 0.85;
+  min-width: 0;
+}
+
+.tally-row.is-lead .tally-gang { font-weight: 600; }
+
+.triumph .tally-num { width: 58px; }
+
+.triumph .tally-foot { max-width: none; }

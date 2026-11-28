@@ -276,7 +276,7 @@
         "Specialist",
         "Sniper"
       ],
-      "rating": 115,
+      "rating": 120,
       "xp": 13,
       "stats": [
         "5\"",
@@ -307,7 +307,8 @@
         }
       ],
       "skills": [
-        "Precision Shot"
+        "Precision Shot",
+        "Marksman"
       ],
       "rules": [],
       "wargear": [
