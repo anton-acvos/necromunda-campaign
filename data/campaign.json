@@ -251,7 +251,7 @@
       "roster": "data/rosters/chymist-cult.json"
     },
     {
-      "rating": 1400,
+      "rating": 1480,
       "motto": "",
       "id": "archeo-3",
       "name": "Archeo-Acquisitions Team 3",
@@ -2816,11 +2816,18 @@
       "what": "A heavy flamer for Galerina, and the last credit the Section had — the web gun it replaces went across to Reishi rather than back into the lockup"
     },
     {
+      "id": "l1-archeo-cache",
+      "cycle": 1,
+      "gang": "archeo-3",
+      "amount": 5,
+      "what": "Starting cache left over — five credits the Team were founded with and never spent"
+    },
+    {
       "id": "l1-income-archeo",
       "cycle": 1,
       "gang": "archeo-3",
-      "amount": 90,
-      "what": "Cycle one income — 20 off Reclaimers’ Breach and 20 off the Generatorium, both of them 5 up for sitting next to each other, and 50 for five reputation"
+      "amount": 70,
+      "what": "Cycle one income — 20 off the Generatorium, which is 15 on the card and 5 for sitting next to the Breach, and 50 for five reputation. Reclaimers’ Breach paid nothing: the Team took its hiring terms instead and put a Munitioneer on the books for five credits"
     },
     {
       "id": "l1-archeo-territory-work",
@@ -2848,7 +2855,7 @@
           "value": 45
         }
       ],
-      "what": "A grav-cutter under the Archeotek, who now flies. The servo-arc claw bolted on with it came out of the stash and cost nothing"
+      "what": "A grav-cutter under the Archeotek, who now flies. The servo-arc claw bolted on with it came out of the stash and cost nothing in credits, though it puts eighty onto what Krell is worth"
     },
     {
       "id": "l1-archeo-krum",

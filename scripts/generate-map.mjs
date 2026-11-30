@@ -816,7 +816,7 @@ const gateways = [
 const gangs = [
   { id: 'sumptown',            name: 'Sumptown Industries',               short: 'Sumptown',      house: 'House Goliath',      color: '#e03131', player: 'C0dy', rating: 1075, roster: 'data/rosters/sumptown.json' },
   { id: 'chymist-cult',        name: "'Sola Dosis' Chymist Cult",         short: 'Sola Dosis',    house: 'House Escher',       color: '#9d7ad4', logo: 'assets/gangs/chymist-cult.webp', player: 'AmaraTheSilent', rating: 1250, roster: 'data/rosters/chymist-cult.json' },
-  { id: 'archeo-3',            name: 'Archeo-Acquisitions Team 3',        short: 'Archeo-3',      house: 'House Van Saar',     color: '#35a9c0', player: 'Gawarges', rating: 1400, roster: 'data/rosters/archeo-3.json' },
+  { id: 'archeo-3',            name: 'Archeo-Acquisitions Team 3',        short: 'Archeo-3',      house: 'House Van Saar',     color: '#35a9c0', player: 'Gawarges', rating: 1480, roster: 'data/rosters/archeo-3.json' },
   { id: 'mycelium',            name: 'Mycelium Section',                  short: 'Mycelium',      house: 'House Delaque',      color: '#7d9683', player: 'Anton', rating: 1425, logo: 'assets/gangs/mycelium.svg', roster: 'data/rosters/mycelium.json' },
   { id: 'precinct-22',         name: 'Precinct 22',                       short: 'Precinct 22',   house: 'Palanite Enforcers', color: '#e8c23a', rating: 1365, roster: 'data/rosters/precinct-22.json' },
   { id: 'bjorn-prospectors',   name: 'Bjorn "H.C.L.F" Prospectors Group', short: 'Bjorn H.C.L.F', house: 'Ironhead Squats',    color: '#e8822c', player: 'Maxgame107', rating: 1110, roster: 'data/rosters/bjorn-prospectors.json' },
@@ -1030,15 +1030,22 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       gear: [{ item: 'Heavy flamer', qty: -1, value: 95 }],
       what: 'A heavy flamer for Galerina, and the last credit the Section had \u2014 the web gun it replaces went across to Reishi rather than back into the lockup' },
 
-    { id: 'l1-income-archeo', cycle: 1, gang: 'archeo-3', amount: 90,
-      what: 'Cycle one income \u2014 20 off Reclaimers\u2019 Breach and 20 off the Generatorium, both of them 5 up for sitting next to each other, and 50 for five reputation' },
+    { id: 'l1-archeo-cache', cycle: 1, gang: 'archeo-3', amount: 5,
+      what: 'Starting cache left over \u2014 five credits the Team were founded with and never spent' },
+
+    /* The Breach is a settlement, and a settlement pays either in
+       credits or in the thing it can do. Archeo-3 took the hiring
+       terms instead, which is where Gristel came from, so the
+       cycle's income is 70 against a rate of 90. */
+    { id: 'l1-income-archeo', cycle: 1, gang: 'archeo-3', amount: 70,
+      what: 'Cycle one income \u2014 20 off the Generatorium, which is 15 on the card and 5 for sitting next to the Breach, and 50 for five reputation. Reclaimers\u2019 Breach paid nothing: the Team took its hiring terms instead and put a Munitioneer on the books for five credits' },
     { id: 'l1-archeo-territory-work', cycle: 1, gang: 'archeo-3', amount: 60,
       what: 'Worked out of the Team\u2019s own ground at the end of the cycle \u2014 Skorgen, Krell, Olro and Kirsche at fifteen credits a head' },
     { id: 'l1-archeo-gristel', cycle: 1, gang: 'archeo-3', amount: -5,
       what: 'Gristel \u201cSkarper II\u201d Kabel hired on as a Munitioneer \u2014 thirty credits of Tek less the twenty-five Reclaimers\u2019 Breach knocks off its own hiring, which is five' },
     { id: 'l1-archeo-grav-cutter', cycle: 1, gang: 'archeo-3', amount: -45,
       gear: [{ item: 'Grav-cutter', qty: -1, value: 45 }],
-      what: 'A grav-cutter under the Archeotek, who now flies. The servo-arc claw bolted on with it came out of the stash and cost nothing' },
+      what: 'A grav-cutter under the Archeotek, who now flies. The servo-arc claw bolted on with it came out of the stash and cost nothing in credits, though it puts eighty onto what Krell is worth' },
     { id: 'l1-archeo-krum', cycle: 1, gang: 'archeo-3', amount: -120,
       what: 'Krum \u201cPlinks\u201d Worstel recruited as a Sniper and kitted out of the same purchase \u2014 long las, infra-sight and a refract cloak' },
     { id: 'l1-archeo-yurgen', cycle: 1, gang: 'archeo-3', amount: -115,
