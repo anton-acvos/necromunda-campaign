@@ -3724,7 +3724,56 @@
           ]
         },
         {
-          "gang": "sumptown"
+          "gang": "sumptown",
+          "primary": 20,
+          "xp": 12,
+          "takedowns": 1,
+          "outOfAction": 3,
+          "notes": "Twenty credits for turning up and losing it, and the side job went unfinished. Both of the big names went down with the kitchen: the Forge Tyrant and the Forge Boss both spent the rest of the cycle getting over it, and Billy went to a doc.",
+          "fighters": [
+            {
+              "fighter": "Drak",
+              "xp": 1,
+              "xpFor": "Turning up",
+              "outOfAction": true,
+              "note": "The Forge Tyrant went down on his own ground and spent the downtime recovering from it."
+            },
+            {
+              "fighter": "Chain-tooth Dax",
+              "xp": 2,
+              "outOfAction": true,
+              "xpFor": "Turning up, and one for getting somebody back on their feet",
+              "note": "Got a Goliath back up and then went down himself."
+            },
+            {
+              "fighter": "Dunny Smokestack",
+              "xp": 4,
+              "takedowns": 1,
+              "xpFor": "Turning up, an objective held, and an Enforcer put out of action"
+            },
+            {
+              "fighter": "Grub Knuckle",
+              "xp": 2,
+              "xpFor": "Turning up, and an objective held"
+            },
+            {
+              "fighter": "Runt-biter",
+              "xp": 1,
+              "xpFor": "Turning up"
+            },
+            {
+              "fighter": "Stubs Johnson",
+              "xp": 1,
+              "xpFor": "Turning up"
+            },
+            {
+              "fighter": "Billy-fo-finger",
+              "xp": 1,
+              "xpFor": "Turning up",
+              "outOfAction": true,
+              "note": "Carried off the stacks and taken to a doctor."
+            }
+          ]
         }
       ],
       "summary": "The call the arbitrator let stand, and the Enforcers made it pay. Precinct 22 cleared the stacks off Sumptown Industries and the kitchen at the bottom now serves whoever the Palanites say it serves."
@@ -4197,6 +4246,45 @@
               "fighter": "Claire",
               "xp": 1,
               "xpFor": "Turning up"
+            }
+          ]
+        },
+        {
+          "gang": "sumptown",
+          "primary": 40,
+          "sidejob": 20,
+          "xp": 12,
+          "takedowns": 3,
+          "outOfAction": 2,
+          "notes": "Sixty credits out of a game they lost, which is more than the Cult took off the mission itself, and the side job came in. Sumptown called for this ground and walked away from it four-handed, short a Forge Tyrant, a Forge Boss and a Bruiser before the first shot.",
+          "fighters": [
+            {
+              "fighter": "Dunny Smokestack",
+              "xp": 1,
+              "xpFor": "Turning up",
+              "outOfAction": true,
+              "injury": "Hand Injury (-1 Weapon Skill)",
+              "note": "Went down and came up with a hand that does not grip what it used to."
+            },
+            {
+              "fighter": "Grub Knuckle",
+              "xp": 7,
+              "takedowns": 2,
+              "xpFor": "Turning up, one apiece for two serious injuries, and two apiece for two Escher out of action",
+              "note": "Did everything Sumptown did down there. Four Escher on the floor in one game, one of them the Clan Chymist, and the Goliaths still lost the ground."
+            },
+            {
+              "fighter": "Runt-biter",
+              "xp": 3,
+              "takedowns": 1,
+              "xpFor": "Turning up, and two for putting an Escher out of action"
+            },
+            {
+              "fighter": "Stubs Johnson",
+              "xp": 1,
+              "xpFor": "Turning up",
+              "outOfAction": true,
+              "note": "Carried out of the Rendering and sent to a doc."
             }
           ]
         }

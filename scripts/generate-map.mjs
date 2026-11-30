@@ -1468,9 +1468,24 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
             { fighter: 'Azazel the Unbroken',        xp: 2 },
             { fighter: 'Jamie Burton',               xp: 2, xpFor: 'Turning up, and the side job' }
           ] },
-        /* Sumptown have not reported yet, so their side of this game is
-           still blank: no experience, no casualties, nothing claimed. */
-        { gang: 'sumptown' }
+        /* Sumptown\u2019s side, filed two cycles late. Three of the seven
+           did not walk out of it under their own power. */
+        { gang: 'sumptown', primary: 20, xp: 12, takedowns: 1, outOfAction: 3,
+          notes: 'Twenty credits for turning up and losing it, and the side job went unfinished. Both of the big names went down with the kitchen: the Forge Tyrant and the Forge Boss both spent the rest of the cycle getting over it, and Billy went to a doc.',
+          fighters: [
+            { fighter: 'Drak', xp: 1, xpFor: 'Turning up', outOfAction: true,
+              note: 'The Forge Tyrant went down on his own ground and spent the downtime recovering from it.' },
+            { fighter: 'Chain-tooth Dax', xp: 2, outOfAction: true,
+              xpFor: 'Turning up, and one for getting somebody back on their feet',
+              note: 'Got a Goliath back up and then went down himself.' },
+            { fighter: 'Dunny Smokestack', xp: 4, takedowns: 1,
+              xpFor: 'Turning up, an objective held, and an Enforcer put out of action' },
+            { fighter: 'Grub Knuckle', xp: 2, xpFor: 'Turning up, and an objective held' },
+            { fighter: 'Runt-biter', xp: 1, xpFor: 'Turning up' },
+            { fighter: 'Stubs Johnson', xp: 1, xpFor: 'Turning up' },
+            { fighter: 'Billy-fo-finger', xp: 1, xpFor: 'Turning up', outOfAction: true,
+              note: 'Carried off the stacks and taken to a doctor.' }
+          ] }
       ],
       summary: 'The call the arbitrator let stand, and the Enforcers made it pay. Precinct 22 cleared the stacks off Sumptown Industries and the kitchen at the bottom now serves whoever the Palanites say it serves.' },
 
@@ -1659,10 +1674,25 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
               xpFor: 'Turning up, and two apiece for putting two of Sumptown out of action',
               note: 'Took a charge from a Goliath, was not wounded by it, and answered with a serious wound on the counter. Two out of action by the end of it, and a level with them.' },
             { fighter: 'Claire', xp: 1, xpFor: 'Turning up' }
+          ] },
+
+        /* Four Goliaths went down the tunnel, because Drak and Dax were
+           still in recovery from Rustfall Row and Billy was still at the
+           doc. Two of the four did not come back up standing. */
+        { gang: 'sumptown', primary: 40, sidejob: 20, xp: 12, takedowns: 3, outOfAction: 2,
+          notes: 'Sixty credits out of a game they lost, which is more than the Cult took off the mission itself, and the side job came in. Sumptown called for this ground and walked away from it four-handed, short a Forge Tyrant, a Forge Boss and a Bruiser before the first shot.',
+          fighters: [
+            { fighter: 'Dunny Smokestack', xp: 1, xpFor: 'Turning up',
+              outOfAction: true, injury: 'Hand Injury (-1 Weapon Skill)',
+              note: 'Went down and came up with a hand that does not grip what it used to.' },
+            { fighter: 'Grub Knuckle', xp: 7, takedowns: 2,
+              xpFor: 'Turning up, one apiece for two serious injuries, and two apiece for two Escher out of action',
+              note: 'Did everything Sumptown did down there. Four Escher on the floor in one game, one of them the Clan Chymist, and the Goliaths still lost the ground.' },
+            { fighter: 'Runt-biter', xp: 3, takedowns: 1,
+              xpFor: 'Turning up, and two for putting an Escher out of action' },
+            { fighter: 'Stubs Johnson', xp: 1, xpFor: 'Turning up', outOfAction: true,
+              note: 'Carried out of the Rendering and sent to a doc.' }
           ] }
-        /* Sumptown Industries have not sent their side of this one in yet:
-           no credits, no crew list and no injuries, so they carry no record
-           here rather than a record of zeroes. */
       ],
       summary: 'Sumptown Industries called for ground they do not touch and the Chymist Cult walked down to hold it. What was down there was a corpse farm, still running. The Cult went in without Carmine, who was in recovery, and without Rosalyn, who was waiting on a doctor, and still only lost one fighter: Jean went out of action and came up with a hand that no longer closes properly. Kizzmekia did most of the work \u2014 took a Goliath charge without taking a wound, answered it with a serious one, and put two of Sumptown out of action before the end. Twenty for the mission, twenty for the side job, twenty off the farm, and a point of reputation. The ground stays unheld.' }
   ]
