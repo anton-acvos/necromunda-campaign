@@ -816,7 +816,7 @@ const gateways = [
 const gangs = [
   { id: 'sumptown',            name: 'Sumptown Industries',               short: 'Sumptown',      house: 'House Goliath',      color: '#e03131', player: 'C0dy', rating: 1075, roster: 'data/rosters/sumptown.json' },
   { id: 'chymist-cult',        name: "'Sola Dosis' Chymist Cult",         short: 'Sola Dosis',    house: 'House Escher',       color: '#9d7ad4', logo: 'assets/gangs/chymist-cult.webp', player: 'AmaraTheSilent', rating: 1250, roster: 'data/rosters/chymist-cult.json' },
-  { id: 'archeo-3',            name: 'Archeo-Acquisitions Team 3',        short: 'Archeo-3',      house: 'House Van Saar',     color: '#35a9c0', player: 'Gawarges', rating: 1035, roster: 'data/rosters/archeo-3.json' },
+  { id: 'archeo-3',            name: 'Archeo-Acquisitions Team 3',        short: 'Archeo-3',      house: 'House Van Saar',     color: '#35a9c0', player: 'Gawarges', rating: 1400, roster: 'data/rosters/archeo-3.json' },
   { id: 'mycelium',            name: 'Mycelium Section',                  short: 'Mycelium',      house: 'House Delaque',      color: '#7d9683', player: 'Anton', rating: 1425, logo: 'assets/gangs/mycelium.svg', roster: 'data/rosters/mycelium.json' },
   { id: 'precinct-22',         name: 'Precinct 22',                       short: 'Precinct 22',   house: 'Palanite Enforcers', color: '#e8c23a', rating: 1365, roster: 'data/rosters/precinct-22.json' },
   { id: 'bjorn-prospectors',   name: 'Bjorn "H.C.L.F" Prospectors Group', short: 'Bjorn H.C.L.F', house: 'Ironhead Squats',    color: '#e8822c', player: 'Maxgame107', rating: 1110, roster: 'data/rosters/bjorn-prospectors.json' },
@@ -1030,6 +1030,20 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       gear: [{ item: 'Heavy flamer', qty: -1, value: 95 }],
       what: 'A heavy flamer for Galerina, and the last credit the Section had \u2014 the web gun it replaces went across to Reishi rather than back into the lockup' },
 
+    { id: 'l1-income-archeo', cycle: 1, gang: 'archeo-3', amount: 90,
+      what: 'Cycle one income \u2014 20 off Reclaimers\u2019 Breach and 20 off the Generatorium, both of them 5 up for sitting next to each other, and 50 for five reputation' },
+    { id: 'l1-archeo-territory-work', cycle: 1, gang: 'archeo-3', amount: 60,
+      what: 'Worked out of the Team\u2019s own ground at the end of the cycle \u2014 Skorgen, Krell, Olro and Kirsche at fifteen credits a head' },
+    { id: 'l1-archeo-gristel', cycle: 1, gang: 'archeo-3', amount: -5,
+      what: 'Gristel \u201cSkarper II\u201d Kabel hired on as a Munitioneer \u2014 thirty credits of Tek less the twenty-five Reclaimers\u2019 Breach knocks off its own hiring, which is five' },
+    { id: 'l1-archeo-grav-cutter', cycle: 1, gang: 'archeo-3', amount: -45,
+      gear: [{ item: 'Grav-cutter', qty: -1, value: 45 }],
+      what: 'A grav-cutter under the Archeotek, who now flies. The servo-arc claw bolted on with it came out of the stash and cost nothing' },
+    { id: 'l1-archeo-krum', cycle: 1, gang: 'archeo-3', amount: -120,
+      what: 'Krum \u201cPlinks\u201d Worstel recruited as a Sniper and kitted out of the same purchase \u2014 long las, infra-sight and a refract cloak' },
+    { id: 'l1-archeo-yurgen', cycle: 1, gang: 'archeo-3', amount: -115,
+      what: 'Yurgen \u201cClamps\u201d Holstien recruited as a Gunner, carrying a combi-flamer with a man-catcher on the other end of it' },
+
     { id: 'l1-income-precinct', cycle: 1, gang: 'precinct-22', amount: 85,
       what: 'Cycle one income \u2014 20 off Rustfall Row, 20 off Precinct House 22 and 25 off the Pit Market, each of them 5 up for sitting in one unbroken run of Palanite ground, and 20 for two reputation' },
     { id: 'l1-precinct-ironwood', cycle: 1, gang: 'precinct-22', amount: -90,
@@ -1226,8 +1240,32 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       action: 'Trading post',
       notes: 'The other slot, and three things came back up it: a combat shotgun, a hand flamer and an autopistol, ninety credits the lot. None of them spent a night in the lockup.' },
 
-    /* Rolled, not yet spent. A nine, a ten, a six and a four each open
-       more than one door, and none of these four players has picked one. */
+    { id: 'e1-archeo-skorgen', cycle: 1, gang: 'archeo-3', fighter: 'Skorgen "Fixer" Plasen',
+      action: 'Working a territory',
+      notes: 'The Prime out on the Breach with the rest of them. Fifteen credits, and no experience in it.' },
+    { id: 'e1-archeo-krell', cycle: 1, gang: 'archeo-3', fighter: 'Krell "Crackles" Rache',
+      action: 'Working a territory' },
+    { id: 'e1-archeo-olro', cycle: 1, gang: 'archeo-3', fighter: 'Olro "Needles" Reval (aka HELP ME)',
+      action: 'Working a territory' },
+    { id: 'e1-archeo-kirsche', cycle: 1, gang: 'archeo-3', fighter: 'Kirsche "Deathwish" Pashkel',
+      action: 'Working a territory',
+      notes: 'Four Teks and a Prime on the ground, sixty credits between them, which is what paid for the Sniper.' },
+    { id: 'e1-archeo-spydr', cycle: 1, gang: 'archeo-3', fighter: 'Spydr 17',
+      action: 'Training', xp: 2,
+      notes: 'Thirty-two experience to thirty-four. The level came out of the Writ Room rather than out of this, and the two points go on top of it.' },
+    { id: 'e1-archeo-reil', cycle: 1, gang: 'archeo-3', fighter: '0 (Reil Volen)',
+      action: 'Training', xp: 2,
+      notes: 'Three to five, and five is level two for the Subtek.' },
+    { id: 'e1-archeo-gristel', cycle: 1, gang: 'archeo-3', fighter: 'Gristel "Skarper II" Kabel',
+      action: 'Fresh recruit',
+      notes: 'Sworn in this cycle, so there was no downtime for him to spend.' },
+    { id: 'e1-archeo-yurgen', cycle: 1, gang: 'archeo-3', fighter: 'Yurgen "Clamps" Holstien',
+      action: 'Fresh recruit' },
+    { id: 'e1-archeo-krum', cycle: 1, gang: 'archeo-3', fighter: 'Krum "Plinks" Worstel',
+      action: 'Fresh recruit' },
+
+    /* Rolled, not yet spent. Two nines off the same table on the same
+       night, and neither Escher has said what they are taking. */
     { id: 'e1-chymist-marie-roll', cycle: 1, gang: 'chymist-cult', fighter: 'Marie',
       action: 'Advancement roll: 9',
       notes: 'The level the training bought, and a nine on the table for it. The Cult have not said what the Chem Wytch is taking.' },
@@ -1260,7 +1298,16 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       notes: 'The commonest number on the table, and like Ian\u2019s two it hands the choice to the dice rather than to the player.' },
     { id: 'e1-precinct-hazard-advance', cycle: 1, gang: 'precinct-22', fighter: 'Specialist Hazard',
       action: 'Advance: Marksman (random)',
-      notes: 'Drawn at random and it came up Marksman, which is the second one in the Precinct \u2014 the Captain has had it all along. Five credits: a hundred and fifteen to a hundred and twenty.' }
+      notes: 'Drawn at random and it came up Marksman, which is the second one in the Precinct \u2014 the Captain has had it all along. Five credits: a hundred and fifteen to a hundred and twenty.' },
+    { id: 'e1-archeo-spydr-advance', cycle: 1, gang: 'archeo-3', fighter: 'Spydr 17',
+      action: 'Advance: Initiative +1',
+      notes: 'The six off the Writ Room spent on reflexes. Initiative 3 to 4 on a rig that weighs what this one weighs, and ten credits on the cost: three hundred and fifty to three hundred and sixty.' },
+    { id: 'e1-archeo-reil-roll', cycle: 1, gang: 'archeo-3', fighter: '0 (Reil Volen)',
+      action: 'Advancement roll: 9',
+      notes: 'Level two for the Subtek, bought with two points of training, and a nine on the table for it.' },
+    { id: 'e1-archeo-reil-advance', cycle: 1, gang: 'archeo-3', fighter: '0 (Reil Volen)',
+      action: 'Advance: Ballistic Skill +1',
+      notes: 'The nine went on the eye. 5+ to 4+, and fifteen credits on the cost.' }
   ],
 
   /* The log. Each battle carries one reward entry per gang that turned up,

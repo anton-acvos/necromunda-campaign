@@ -1,6 +1,6 @@
 {
   "gang": "archeo-3",
-  "updated": "2026-11-27",
+  "updated": "2026-11-30",
   "note": "Hand-kept, off the player's own sheet. The generator does not touch this file.",
   "fighters": [
     {
@@ -85,9 +85,12 @@
       "archetype": "Archeotek",
       "keywords": [
         "Champion",
-        "Loner"
+        "Loner",
+        "Mounted",
+        "Agile",
+        "Flying"
       ],
-      "rating": 270,
+      "rating": 315,
       "xp": 49,
       "stats": [
         "4\"",
@@ -120,6 +123,19 @@
           ]
         },
         {
+          "name": "Servo-arc Claw (Unwieldy)",
+          "sr": "E",
+          "lr": "-",
+          "str": "S+2",
+          "ap": "-1",
+          "l": "2",
+          "traits": [
+            "Shock (5+)",
+            "Rending (5+)",
+            "Damage (2)"
+          ]
+        },
+        {
           "name": "Combi-laspistol (Infra-sight) — laspistol",
           "sr": "8\"",
           "lr": "12\"",
@@ -147,11 +163,14 @@
       ],
       "skills": [
         "Hip-shooting",
-        "Inspiring"
+        "Inspiring",
+        "Nerves of Steel",
+        "Hit and Run"
       ],
       "rules": [],
       "wargear": [
-        "Infra-sight"
+        "Infra-sight",
+        "Grav-cutter"
       ],
       "status": null
     },
@@ -260,7 +279,7 @@
         "Skimmer",
         "Walker"
       ],
-      "rating": 350,
+      "rating": 360,
       "xp": 25,
       "stats": [
         "5\"",
@@ -269,7 +288,7 @@
         "5",
         "4",
         "4",
-        "3",
+        "4",
         "3",
         "4+",
         "7",
@@ -331,12 +350,12 @@
       "keywords": [
         "Prospect"
       ],
-      "rating": 30,
+      "rating": 45,
       "xp": 1,
       "stats": [
         "5\"",
         "5+",
-        "5+",
+        "4+",
         "3",
         "3",
         "1",
@@ -365,6 +384,162 @@
       "skills": [],
       "rules": [],
       "wargear": [],
+      "status": null
+    },
+    {
+      "id": 8,
+      "name": "Gristel \"Skarper II\" Kabel",
+      "archetype": "Tek",
+      "keywords": [
+        "Ganger",
+        "Specialist",
+        "Tech"
+      ],
+      "rating": 60,
+      "xp": 13,
+      "stats": [
+        "4\"",
+        "4+",
+        "4+",
+        "3",
+        "3",
+        "1",
+        "2",
+        "1",
+        "6+",
+        "6",
+        "6",
+        "5",
+        "7"
+      ],
+      "weapons": [
+        {
+          "name": "Las carbine",
+          "sr": "10\"",
+          "lr": "24\"",
+          "str": "3",
+          "ap": "-1",
+          "l": "1",
+          "traits": [
+            "Rapid Fire (1)"
+          ]
+        }
+      ],
+      "skills": [
+        "Munitioneer"
+      ],
+      "rules": [],
+      "wargear": [
+        "Infra-sight"
+      ],
+      "status": "Recruited at the end of cycle one, under the Breach’s own hiring terms, and named for the Tek who did not come back out of the Writ Room. Carries Skarper’s las carbine."
+    },
+    {
+      "id": 9,
+      "name": "Yurgen \"Clamps\" Holstien",
+      "archetype": "Tek",
+      "keywords": [
+        "Ganger",
+        "Specialist",
+        "Gunner"
+      ],
+      "rating": 115,
+      "xp": 13,
+      "stats": [
+        "4\"",
+        "4+",
+        "4+",
+        "3",
+        "3",
+        "1",
+        "2",
+        "1",
+        "6+",
+        "6",
+        "6",
+        "5",
+        "7"
+      ],
+      "weapons": [
+        {
+          "name": "Combi-flamer/man-catcher — man-catcher",
+          "sr": "E",
+          "lr": "-",
+          "str": "S",
+          "ap": "-1",
+          "l": "1",
+          "traits": [
+            "Melee",
+            "Shock (6+)"
+          ]
+        },
+        {
+          "name": "Combi-flamer/man-catcher — flamer",
+          "sr": "T",
+          "lr": "-",
+          "str": "4",
+          "ap": "-1",
+          "l": "1",
+          "traits": [
+            "Additional Attacks (1)",
+            "Ammo (6+)",
+            "Blaze (5+)",
+            "Light"
+          ]
+        }
+      ],
+      "skills": [
+        "Hip-shooting"
+      ],
+      "rules": [],
+      "wargear": [],
+      "status": null
+    },
+    {
+      "id": 10,
+      "name": "Krum \"Plinks\" Worstel",
+      "archetype": "Tek",
+      "keywords": [
+        "Ganger",
+        "Specialist",
+        "Sniper"
+      ],
+      "rating": 120,
+      "xp": 13,
+      "stats": [
+        "4\"",
+        "4+",
+        "4+",
+        "3",
+        "3",
+        "1",
+        "2",
+        "1",
+        "6+",
+        "6",
+        "6",
+        "5",
+        "7"
+      ],
+      "weapons": [
+        {
+          "name": "Long las",
+          "sr": "18\"",
+          "lr": "36\"",
+          "str": "4",
+          "ap": "-1",
+          "l": "1",
+          "traits": []
+        }
+      ],
+      "skills": [
+        "Precision Shot"
+      ],
+      "rules": [],
+      "wargear": [
+        "Infra-sight",
+        "Refract cloak"
+      ],
       "status": null
     }
   ]

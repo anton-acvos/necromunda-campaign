@@ -251,7 +251,7 @@
       "roster": "data/rosters/chymist-cult.json"
     },
     {
-      "rating": 1035,
+      "rating": 1400,
       "motto": "",
       "id": "archeo-3",
       "name": "Archeo-Acquisitions Team 3",
@@ -2816,6 +2816,55 @@
       "what": "A heavy flamer for Galerina, and the last credit the Section had — the web gun it replaces went across to Reishi rather than back into the lockup"
     },
     {
+      "id": "l1-income-archeo",
+      "cycle": 1,
+      "gang": "archeo-3",
+      "amount": 90,
+      "what": "Cycle one income — 20 off Reclaimers’ Breach and 20 off the Generatorium, both of them 5 up for sitting next to each other, and 50 for five reputation"
+    },
+    {
+      "id": "l1-archeo-territory-work",
+      "cycle": 1,
+      "gang": "archeo-3",
+      "amount": 60,
+      "what": "Worked out of the Team’s own ground at the end of the cycle — Skorgen, Krell, Olro and Kirsche at fifteen credits a head"
+    },
+    {
+      "id": "l1-archeo-gristel",
+      "cycle": 1,
+      "gang": "archeo-3",
+      "amount": -5,
+      "what": "Gristel “Skarper II” Kabel hired on as a Munitioneer — thirty credits of Tek less the twenty-five Reclaimers’ Breach knocks off its own hiring, which is five"
+    },
+    {
+      "id": "l1-archeo-grav-cutter",
+      "cycle": 1,
+      "gang": "archeo-3",
+      "amount": -45,
+      "gear": [
+        {
+          "item": "Grav-cutter",
+          "qty": -1,
+          "value": 45
+        }
+      ],
+      "what": "A grav-cutter under the Archeotek, who now flies. The servo-arc claw bolted on with it came out of the stash and cost nothing"
+    },
+    {
+      "id": "l1-archeo-krum",
+      "cycle": 1,
+      "gang": "archeo-3",
+      "amount": -120,
+      "what": "Krum “Plinks” Worstel recruited as a Sniper and kitted out of the same purchase — long las, infra-sight and a refract cloak"
+    },
+    {
+      "id": "l1-archeo-yurgen",
+      "cycle": 1,
+      "gang": "archeo-3",
+      "amount": -115,
+      "what": "Yurgen “Clamps” Holstien recruited as a Gunner, carrying a combi-flamer with a man-catcher on the other end of it"
+    },
+    {
       "id": "l1-income-precinct",
       "cycle": 1,
       "gang": "precinct-22",
@@ -3250,6 +3299,76 @@
       "notes": "The other slot, and three things came back up it: a combat shotgun, a hand flamer and an autopistol, ninety credits the lot. None of them spent a night in the lockup."
     },
     {
+      "id": "e1-archeo-skorgen",
+      "cycle": 1,
+      "gang": "archeo-3",
+      "fighter": "Skorgen \"Fixer\" Plasen",
+      "action": "Working a territory",
+      "notes": "The Prime out on the Breach with the rest of them. Fifteen credits, and no experience in it."
+    },
+    {
+      "id": "e1-archeo-krell",
+      "cycle": 1,
+      "gang": "archeo-3",
+      "fighter": "Krell \"Crackles\" Rache",
+      "action": "Working a territory"
+    },
+    {
+      "id": "e1-archeo-olro",
+      "cycle": 1,
+      "gang": "archeo-3",
+      "fighter": "Olro \"Needles\" Reval (aka HELP ME)",
+      "action": "Working a territory"
+    },
+    {
+      "id": "e1-archeo-kirsche",
+      "cycle": 1,
+      "gang": "archeo-3",
+      "fighter": "Kirsche \"Deathwish\" Pashkel",
+      "action": "Working a territory",
+      "notes": "Four Teks and a Prime on the ground, sixty credits between them, which is what paid for the Sniper."
+    },
+    {
+      "id": "e1-archeo-spydr",
+      "cycle": 1,
+      "gang": "archeo-3",
+      "fighter": "Spydr 17",
+      "action": "Training",
+      "xp": 2,
+      "notes": "Thirty-two experience to thirty-four. The level came out of the Writ Room rather than out of this, and the two points go on top of it."
+    },
+    {
+      "id": "e1-archeo-reil",
+      "cycle": 1,
+      "gang": "archeo-3",
+      "fighter": "0 (Reil Volen)",
+      "action": "Training",
+      "xp": 2,
+      "notes": "Three to five, and five is level two for the Subtek."
+    },
+    {
+      "id": "e1-archeo-gristel",
+      "cycle": 1,
+      "gang": "archeo-3",
+      "fighter": "Gristel \"Skarper II\" Kabel",
+      "action": "Fresh recruit",
+      "notes": "Sworn in this cycle, so there was no downtime for him to spend."
+    },
+    {
+      "id": "e1-archeo-yurgen",
+      "cycle": 1,
+      "gang": "archeo-3",
+      "fighter": "Yurgen \"Clamps\" Holstien",
+      "action": "Fresh recruit"
+    },
+    {
+      "id": "e1-archeo-krum",
+      "cycle": 1,
+      "gang": "archeo-3",
+      "fighter": "Krum \"Plinks\" Worstel",
+      "action": "Fresh recruit"
+    },
+    {
       "id": "e1-chymist-marie-roll",
       "cycle": 1,
       "gang": "chymist-cult",
@@ -3336,6 +3455,30 @@
       "fighter": "Specialist Hazard",
       "action": "Advance: Marksman (random)",
       "notes": "Drawn at random and it came up Marksman, which is the second one in the Precinct — the Captain has had it all along. Five credits: a hundred and fifteen to a hundred and twenty."
+    },
+    {
+      "id": "e1-archeo-spydr-advance",
+      "cycle": 1,
+      "gang": "archeo-3",
+      "fighter": "Spydr 17",
+      "action": "Advance: Initiative +1",
+      "notes": "The six off the Writ Room spent on reflexes. Initiative 3 to 4 on a rig that weighs what this one weighs, and ten credits on the cost: three hundred and fifty to three hundred and sixty."
+    },
+    {
+      "id": "e1-archeo-reil-roll",
+      "cycle": 1,
+      "gang": "archeo-3",
+      "fighter": "0 (Reil Volen)",
+      "action": "Advancement roll: 9",
+      "notes": "Level two for the Subtek, bought with two points of training, and a nine on the table for it."
+    },
+    {
+      "id": "e1-archeo-reil-advance",
+      "cycle": 1,
+      "gang": "archeo-3",
+      "fighter": "0 (Reil Volen)",
+      "action": "Advance: Ballistic Skill +1",
+      "notes": "The nine went on the eye. 5+ to 4+, and fifteen credits on the cost."
     }
   ],
   "battles": [
