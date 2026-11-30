@@ -1112,7 +1112,11 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
 
     { id: 'h1-carmine-brink', gang: 'chymist-cult', fighter: 'Carmine',
       title: 'Unkillable', cycle: 1, battle: 'b8-last-round',
-      what: 'The Chem Mother went down in the drinking hole and got back up. Went down again, and got back up again. It took a third time of asking to finish the job, and by then four of the crew were out of action and the expedition was lost. The Chymist Cult did not win this one. Their leader is the reason it was not quicker.' }
+      what: 'The Chem Mother went down in the drinking hole and got back up. Went down again, and got back up again. It took a third time of asking to finish the job, and by then four of the crew were out of action and the expedition was lost. The Chymist Cult did not win this one. Their leader is the reason it was not quicker.' },
+
+    { id: 'h1-rosalyn-raised', gang: 'chymist-cult', fighter: 'Rosalyn',
+      title: 'Did Not Stay Dead', cycle: 1, battle: 'b8-last-round',
+      what: 'Carried out of the Last Round with a critical injury and nobody reached a doc in time. The Cult spent the downtime and sixty credits putting her back on her feet anyway, and what stood up at the end of it was a Death Maiden. Everything in the Reach that has seen her since knows what she is. That is worth something nobody earned with a gun.' }
   ],
 
   /* End-of-cycle actions. Between games a gang spends its fighters on
