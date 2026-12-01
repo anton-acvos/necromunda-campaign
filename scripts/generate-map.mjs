@@ -815,7 +815,7 @@ const gateways = [
 
 const gangs = [
   { id: 'sumptown',            name: 'Sumptown Industries',               short: 'Sumptown',      house: 'House Goliath',      color: '#e03131', player: 'C0dy', rating: 1075, roster: 'data/rosters/sumptown.json' },
-  { id: 'chymist-cult',        name: "'Sola Dosis' Chymist Cult",         short: 'Sola Dosis',    house: 'House Escher',       color: '#9d7ad4', logo: 'assets/gangs/chymist-cult.webp', player: 'AmaraTheSilent', rating: 1250, roster: 'data/rosters/chymist-cult.json' },
+  { id: 'chymist-cult',        name: "'Sola Dosis' Chymist Cult",         short: 'Sola Dosis',    house: 'House Escher',       color: '#9d7ad4', logo: 'assets/gangs/chymist-cult.webp', player: 'AmaraTheSilent', rating: 1270, roster: 'data/rosters/chymist-cult.json' },
   { id: 'archeo-3',            name: 'Archeo-Acquisitions Team 3',        short: 'Archeo-3',      house: 'House Van Saar',     color: '#35a9c0', player: 'Gawarges', rating: 1480, roster: 'data/rosters/archeo-3.json' },
   { id: 'mycelium',            name: 'Mycelium Section',                  short: 'Mycelium',      house: 'House Delaque',      color: '#7d9683', player: 'Anton', rating: 1425, logo: 'assets/gangs/mycelium.svg', roster: 'data/rosters/mycelium.json' },
   { id: 'precinct-22',         name: 'Precinct 22',                       short: 'Precinct 22',   house: 'Palanite Enforcers', color: '#e8c23a', rating: 1365, roster: 'data/rosters/precinct-22.json' },
@@ -995,8 +995,8 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
     { id: 'l1-magazine-restitution-taken', cycle: 1, gang: 'bjorn-prospectors', amount: 20,
       what: 'Taken from Resource Extraction LLC after the Blind Magazine \u2014 restitution for a fight neither company meant to start' },
 
-    { id: 'l1-bjorn-sven-doc', cycle: 1, gang: 'bjorn-prospectors', amount: -30,
-      what: 'Paid to a doc at the end of the cycle for Sven Silverhorn, who came out of the Hollowbore critically injured and would not have seen the next cycle without it' },
+    { id: 'l1-bjorn-sven-doc', cycle: 1, gang: 'bjorn-prospectors', amount: -50,
+      what: 'Paid to a doc at the end of the cycle for Sven Silverhorn, who came out of the Hollowbore critically injured and would not have seen the next cycle without it. Fifty credits, which is what the Reach charges for taking a Squat off a slab' },
     { id: 'l1-bjorn-territory-work', cycle: 1, gang: 'bjorn-prospectors', amount: 30,
       what: 'Worked out of the company ground at the end of the cycle \u2014 Kadri Cromson and Alaric Drenger at fifteen credits a head' },
 
@@ -1013,9 +1013,8 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
 
     /* One hire, written down five times, because the Drill-Kyn and the
        things he carries are bought separately and the company paid for
-       each of them. A hundred and thirty against a hundred and fifteen
-       banked: Bjorn H.C.L.F are fifteen credits over and the shortfall
-       is with the player. */
+       each of them. A hundred and thirty out of a hundred and thirty-five,
+       which leaves Bjorn H.C.L.F five credits and a sniper. */
     { id: 'l1-bjorn-dorin', cycle: 1, gang: 'bjorn-prospectors', amount: -45,
       what: 'Dorin Fyrskyr signed on as a Drill-Kyn Specialist \u2014 the Sniper the company has wanted since the Hollowbore, and the body on its own before anything was hung off it' },
     { id: 'l1-bjorn-dorin-rifle', cycle: 1, gang: 'bjorn-prospectors', amount: -55,
@@ -1104,6 +1103,17 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       what: 'Two lasguns out of the Still Rows, which is what a Rogue Las Factoria pays an Escher gang that would rather have guns than twenty credits' },
     { id: 'l1-chymist-bonepipe', cycle: 1, gang: 'chymist-cult', amount: -60,
       what: 'Dr. The Bonepipe recruited \u2014 ninety credits of Rogue Doc less the thirty the Bonepipe itself knocks off, which is the whole reason the Cult took the discount over the money' },
+    { id: 'l1-chymist-paracelsis', cycle: 1, gang: 'chymist-cult', amount: -50,
+      what: 'Paracelsis recruited as a Shivver \u2014 the first new name in the Cult since the campaign opened, and bought out of the same purse that paid for raising Rosalyn' },
+    { id: 'l1-chymist-caterina', cycle: 1, gang: 'chymist-cult', amount: -35,
+      what: 'Caterina taken on as an Apprentice Chem Wytch, which is the cheapest body on the Escher list and the one the Cult have the most use for' },
+    { id: 'l1-chymist-throwing-knives', cycle: 1, gang: 'chymist-cult', amount: -50,
+      gear: [{ item: 'Throwing knife', qty: 5, value: 10 }],
+      what: 'Five throwing knives, ten credits apiece. The Cult have not said who is carrying them' },
+    { id: 'l1-chymist-stiletto', cycle: 1, gang: 'chymist-cult', amount: -25,
+      gear: [{ item: 'Stiletto knife', qty: 1, value: 25 }],
+      what: 'A stiletto knife, which is what every Escher in this gang who is worth anything already carries. Not yet handed to anybody' },
+
     { id: 'l1-chymist-rosalyn', cycle: 1, gang: 'chymist-cult', amount: -60,
       what: 'Totally Legal Zombification \u2014 sixty credits spent turning Rosalyn, who died of the Last Round, into a Death Maiden' }
   ],
@@ -1207,7 +1217,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
 
     { id: 'e1-bjorn-okri-escort', cycle: 1, gang: 'bjorn-prospectors', fighter: 'Okri Goldhands',
       action: 'Medical escort: Sven Silverhorn',
-      notes: 'The company champion spent the whole of the downtime carrying the medic to somebody who could do for them what they do for everybody else. Thirty credits out of the stash, and the Hollowbore finally stops costing Bjorn H.C.L.F anything.' },
+      notes: 'The company champion spent the whole of the downtime carrying the medic to somebody who could do for them what they do for everybody else. Fifty credits out of the stash, and the Hollowbore finally stops costing Bjorn H.C.L.F anything.' },
     { id: 'e1-bjorn-sven-recovery', cycle: 1, gang: 'bjorn-prospectors', fighter: 'Sven Silverhorn',
       action: 'Full recovery',
       notes: 'Carried out of the Hollowbore critically injured and carried to a doc by Okri Goldhands. Came back off the slab with nothing lasting on the sheet at all.' },
@@ -1234,9 +1244,9 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       action: 'In recovery \u2014 no action',
       notes: 'Hobbled at the Hollowbore and still in recovery when the downtime came round. Nothing to spend it on.' },
 
-    /* Carmine has no entry. The Chem Mother went down three times in the
-       Last Round and spent the whole downtime in recovery, which is not
-       something they did. */
+    { id: 'e1-chymist-carmine', cycle: 1, gang: 'chymist-cult', fighter: 'Carmine',
+      action: 'In recovery \u2014 no action',
+      notes: 'The Chem Mother went down three times in the Last Round. A fighter in recovery spends the downtime recovering and nothing else, so the Cult ran their whole post-cycle without the one who runs it.' },
     { id: 'e1-chymist-jean', cycle: 1, gang: 'chymist-cult', fighter: 'Jean',
       action: 'Totally Legal Zombification: Rosalyn',
       notes: 'The Clan Chymist is the only one in the Cult who could do it, so the whole downtime went on the table rather than on the ground \u2014 with a hand that no longer closes properly, out of the Rendering. Fifteen credits the Cult did not earn, and a Death Maiden they did.' },
@@ -1305,14 +1315,18 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
     { id: 'e1-archeo-krum', cycle: 1, gang: 'archeo-3', fighter: 'Krum "Plinks" Worstel',
       action: 'Fresh recruit' },
 
-    /* Rolled, not yet spent. Two nines off the same table on the same
-       night, and neither Escher has said what they are taking. */
     { id: 'e1-chymist-marie-roll', cycle: 1, gang: 'chymist-cult', fighter: 'Marie',
       action: 'Advancement roll: 9',
-      notes: 'The level the training bought, and a nine on the table for it. The Cult have not said what the Chem Wytch is taking.' },
+      notes: 'The level the training bought, and a nine on the table for it.' },
+    { id: 'e1-chymist-marie-advance', cycle: 1, gang: 'chymist-cult', fighter: 'Marie',
+      action: 'Advance: Mentor (Savant)',
+      notes: 'Taken off the Savant set, and it is the third Mentor in the Cult \u2014 Carmine and Jean have both had it since the start. The Chem Wytch who has spent the cycle keeping people alive can now hand what she knows to somebody else. Ten credits: a hundred and twenty-five to a hundred and thirty-five.' },
     { id: 'e1-chymist-kizzmekia-roll', cycle: 1, gang: 'chymist-cult', fighter: 'Kizzmekia',
       action: 'Advancement roll: 9',
-      notes: 'The same number as Marie off the same table, for the level earned the hard way in the Rendering. Also unspent.' },
+      notes: 'The same number as Marie off the same table, for the level earned the hard way in the Rendering.' },
+    { id: 'e1-chymist-kizzmekia-advance', cycle: 1, gang: 'chymist-cult', fighter: 'Kizzmekia',
+      action: 'Advance: Fearsome (Brawn)',
+      notes: 'Two Goliaths on the floor in the Rendering, one of them off a counter-charge she was not supposed to survive, and the Reach has drawn its own conclusion. Ten credits: a hundred and fifty to a hundred and sixty.' },
     { id: 'e1-archeo-spydr-roll', cycle: 1, gang: 'archeo-3', fighter: 'Spydr 17',
       action: 'Advancement roll: 6',
       notes: 'Twenty-nine experience to thirty-two in the Writ Room, which is level eight for the Arachni-Rig, and a six to spend on it.' },
@@ -1468,7 +1482,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
             { fighter: 'Galerina',         xp: 1, xpFor: 'Turning up' },
             { fighter: 'Puffball',         xp: 1, xpFor: 'Turning up' }
           ] },
-        { gang: 'bjorn-prospectors', xp: 6, takedowns: 0, outOfAction: 4,
+        { gang: 'bjorn-prospectors', primary: 40, xp: 6, takedowns: 0, outOfAction: 4,
           fighters: [
             { fighter: 'Bjorn Ironbeard',       xp: 1, xpFor: 'Turning up',
               outOfAction: true, injury: 'Enfeebled (-1 Toughness)', note: 'Into recovery.' },

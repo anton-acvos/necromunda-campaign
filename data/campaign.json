@@ -239,7 +239,7 @@
       "roster": "data/rosters/sumptown.json"
     },
     {
-      "rating": 1250,
+      "rating": 1270,
       "motto": "",
       "id": "chymist-cult",
       "name": "'Sola Dosis' Chymist Cult",
@@ -2722,8 +2722,8 @@
       "id": "l1-bjorn-sven-doc",
       "cycle": 1,
       "gang": "bjorn-prospectors",
-      "amount": -30,
-      "what": "Paid to a doc at the end of the cycle for Sven Silverhorn, who came out of the Hollowbore critically injured and would not have seen the next cycle without it"
+      "amount": -50,
+      "what": "Paid to a doc at the end of the cycle for Sven Silverhorn, who came out of the Hollowbore critically injured and would not have seen the next cycle without it. Fifty credits, which is what the Reach charges for taking a Squat off a slab"
     },
     {
       "id": "l1-bjorn-territory-work",
@@ -3045,6 +3045,48 @@
       "what": "Dr. The Bonepipe recruited — ninety credits of Rogue Doc less the thirty the Bonepipe itself knocks off, which is the whole reason the Cult took the discount over the money"
     },
     {
+      "id": "l1-chymist-paracelsis",
+      "cycle": 1,
+      "gang": "chymist-cult",
+      "amount": -50,
+      "what": "Paracelsis recruited as a Shivver — the first new name in the Cult since the campaign opened, and bought out of the same purse that paid for raising Rosalyn"
+    },
+    {
+      "id": "l1-chymist-caterina",
+      "cycle": 1,
+      "gang": "chymist-cult",
+      "amount": -35,
+      "what": "Caterina taken on as an Apprentice Chem Wytch, which is the cheapest body on the Escher list and the one the Cult have the most use for"
+    },
+    {
+      "id": "l1-chymist-throwing-knives",
+      "cycle": 1,
+      "gang": "chymist-cult",
+      "amount": -50,
+      "gear": [
+        {
+          "item": "Throwing knife",
+          "qty": 5,
+          "value": 10
+        }
+      ],
+      "what": "Five throwing knives, ten credits apiece. The Cult have not said who is carrying them"
+    },
+    {
+      "id": "l1-chymist-stiletto",
+      "cycle": 1,
+      "gang": "chymist-cult",
+      "amount": -25,
+      "gear": [
+        {
+          "item": "Stiletto knife",
+          "qty": 1,
+          "value": 25
+        }
+      ],
+      "what": "A stiletto knife, which is what every Escher in this gang who is worth anything already carries. Not yet handed to anybody"
+    },
+    {
       "id": "l1-chymist-rosalyn",
       "cycle": 1,
       "gang": "chymist-cult",
@@ -3214,7 +3256,7 @@
       "gang": "bjorn-prospectors",
       "fighter": "Okri Goldhands",
       "action": "Medical escort: Sven Silverhorn",
-      "notes": "The company champion spent the whole of the downtime carrying the medic to somebody who could do for them what they do for everybody else. Thirty credits out of the stash, and the Hollowbore finally stops costing Bjorn H.C.L.F anything."
+      "notes": "The company champion spent the whole of the downtime carrying the medic to somebody who could do for them what they do for everybody else. Fifty credits out of the stash, and the Hollowbore finally stops costing Bjorn H.C.L.F anything."
     },
     {
       "id": "e1-bjorn-sven-recovery",
@@ -3280,6 +3322,14 @@
       "fighter": "Vikram Azril",
       "action": "In recovery — no action",
       "notes": "Hobbled at the Hollowbore and still in recovery when the downtime came round. Nothing to spend it on."
+    },
+    {
+      "id": "e1-chymist-carmine",
+      "cycle": 1,
+      "gang": "chymist-cult",
+      "fighter": "Carmine",
+      "action": "In recovery — no action",
+      "notes": "The Chem Mother went down three times in the Last Round. A fighter in recovery spends the downtime recovering and nothing else, so the Cult ran their whole post-cycle without the one who runs it."
     },
     {
       "id": "e1-chymist-jean",
@@ -3477,7 +3527,15 @@
       "gang": "chymist-cult",
       "fighter": "Marie",
       "action": "Advancement roll: 9",
-      "notes": "The level the training bought, and a nine on the table for it. The Cult have not said what the Chem Wytch is taking."
+      "notes": "The level the training bought, and a nine on the table for it."
+    },
+    {
+      "id": "e1-chymist-marie-advance",
+      "cycle": 1,
+      "gang": "chymist-cult",
+      "fighter": "Marie",
+      "action": "Advance: Mentor (Savant)",
+      "notes": "Taken off the Savant set, and it is the third Mentor in the Cult — Carmine and Jean have both had it since the start. The Chem Wytch who has spent the cycle keeping people alive can now hand what she knows to somebody else. Ten credits: a hundred and twenty-five to a hundred and thirty-five."
     },
     {
       "id": "e1-chymist-kizzmekia-roll",
@@ -3485,7 +3543,15 @@
       "gang": "chymist-cult",
       "fighter": "Kizzmekia",
       "action": "Advancement roll: 9",
-      "notes": "The same number as Marie off the same table, for the level earned the hard way in the Rendering. Also unspent."
+      "notes": "The same number as Marie off the same table, for the level earned the hard way in the Rendering."
+    },
+    {
+      "id": "e1-chymist-kizzmekia-advance",
+      "cycle": 1,
+      "gang": "chymist-cult",
+      "fighter": "Kizzmekia",
+      "action": "Advance: Fearsome (Brawn)",
+      "notes": "Two Goliaths on the floor in the Rendering, one of them off a counter-charge she was not supposed to survive, and the Reach has drawn its own conclusion. Ten credits: a hundred and fifty to a hundred and sixty."
     },
     {
       "id": "e1-archeo-spydr-roll",
@@ -3722,6 +3788,7 @@
         },
         {
           "gang": "bjorn-prospectors",
+          "primary": 40,
           "xp": 6,
           "takedowns": 0,
           "outOfAction": 4,

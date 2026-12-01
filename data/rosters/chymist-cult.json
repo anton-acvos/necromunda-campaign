@@ -1,6 +1,6 @@
 {
   "gang": "chymist-cult",
-  "updated": "2026-11-27",
+  "updated": "2026-11-30",
   "note": "Hand-kept, off the player's own sheet. The generator does not touch this file.",
   "fighters": [
     {
@@ -126,7 +126,7 @@
       "keywords": [
         "Ganger"
       ],
-      "rating": 125,
+      "rating": 135,
       "xp": 19,
       "stats": [
         "5\"",
@@ -159,7 +159,8 @@
         }
       ],
       "skills": [
-        "Medicate"
+        "Medicate",
+        "Mentor"
       ],
       "rules": [],
       "wargear": [
@@ -274,7 +275,7 @@
       "keywords": [
         "Ganger"
       ],
-      "rating": 150,
+      "rating": 160,
       "xp": 19,
       "stats": [
         "5\"",
@@ -309,6 +310,7 @@
       ],
       "skills": [
         "Deadly Blows",
+        "Fearsome",
         "Hit & Run"
       ],
       "rules": [],
@@ -366,7 +368,7 @@
     },
     {
       "id": 8,
-      "name": "The Bonepipe",
+      "name": "Dr. The Bonepipe",
       "archetype": "Rogue Doc",
       "keywords": [
         "Hanger-on"
