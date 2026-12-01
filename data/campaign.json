@@ -2720,8 +2720,9 @@
       "kind": "expedition",
       "challenger": "chymist-cult",
       "target": "i-18",
+      "defender": "resource-extraction",
       "status": "open",
-      "notes": "Sola Dosis can reach I-18 two ways: through I-09 off Quarantine’s End and the Still Rows, or back through the Last Round, which they walked and won in cycle one. That makes all three of this cycle’s calls — I-08, I-13 and I-18 — the same cluster of tunnels around the Last Round, and the three gangs calling them may well hear each other down there. Nobody has been put opposite the Cult yet."
+      "notes": "Sola Dosis can reach I-18 two ways: through I-09 off Quarantine’s End and the Still Rows, or back through the Last Round, which they walked and won in cycle one. That makes all three of this cycle’s calls — I-08, I-13 and I-18 — the same cluster of tunnels around the Last Round, and the three gangs calling them may well hear each other down there. Resource Extraction LLC go down against the Cult, which puts the company in two tunnels this cycle: their own call at I-08 and this one, one wall over."
     }
   ],
   "ledger": [
