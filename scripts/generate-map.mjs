@@ -969,7 +969,9 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
     { id: 'c2-resource-deep', cycle: 2, kind: 'expedition', challenger: 'resource-extraction', target: 'i-08', defender: 'mycelium', status: 'open',
       notes: 'I-08 touches both the Brass Stair and the Scrap Shoals, so Resource Extraction LLC are walking into it off their own ground rather than through anybody else’s. The company that spent cycle one being paid to go underground has decided to go underground for itself. Mycelium Section go down against them, which is the first time these two have been in the same tunnel.' },
     { id: 'c2-mycelium-deep', cycle: 2, kind: 'expedition', challenger: 'mycelium', target: 'i-13', status: 'open',
-      notes: 'The first call in this campaign that reaches past the first rank of the deep. I-13 touches nothing on the surface at all: the Section have to go through I-10 or I-11 off the Sunken Nave to get to it, and the only charted thing next door is the Last Round, which is where they lost three to the Chymist Cult. Nobody has been put opposite them yet.' }
+      notes: 'The first call in this campaign that reaches past the first rank of the deep. I-13 touches nothing on the surface at all: the Section have to go through I-10 or I-11 off the Sunken Nave to get to it, and the only charted thing next door is the Last Round, which is where they lost three to the Chymist Cult. Nobody has been put opposite them yet.' },
+    { id: 'c2-chymist-deep', cycle: 2, kind: 'expedition', challenger: 'chymist-cult', target: 'i-18', status: 'open',
+      notes: 'Sola Dosis can reach I-18 two ways: through I-09 off Quarantine’s End and the Still Rows, or back through the Last Round, which they walked and won in cycle one. That makes all three of this cycle’s calls — I-08, I-13 and I-18 — the same cluster of tunnels around the Last Round, and the three gangs calling them may well hear each other down there. Nobody has been put opposite the Cult yet.' }
   ],
 
   /* The log. A challenge that nobody turned up for is still how ground
