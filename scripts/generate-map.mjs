@@ -820,7 +820,7 @@ const gangs = [
   { id: 'mycelium',            name: 'Mycelium Section',                  short: 'Mycelium',      house: 'House Delaque',      color: '#7d9683', player: 'Anton', rating: 1425, logo: 'assets/gangs/mycelium.svg', roster: 'data/rosters/mycelium.json' },
   { id: 'precinct-22',         name: 'Precinct 22',                       short: 'Precinct 22',   house: 'Palanite Enforcers', color: '#e8c23a', rating: 1365, roster: 'data/rosters/precinct-22.json' },
   { id: 'bjorn-prospectors',   name: 'Bjorn "H.C.L.F" Prospectors Group', short: 'Bjorn H.C.L.F', house: 'Ironhead Squats',    color: '#e8822c', player: 'Maxgame107', rating: 1240, roster: 'data/rosters/bjorn-prospectors.json' },
-  { id: 'resource-extraction', name: 'Resource Extraction LLC',           short: 'Resource Ext.', house: 'Ironhead Squats',    color: '#6f9c33', player: 'Almindor', rating: 1185, roster: 'data/rosters/resource-extraction.json' }
+  { id: 'resource-extraction', name: 'Resource Extraction LLC',           short: 'Resource Ext.', house: 'Ironhead Squats',    color: '#6f9c33', player: 'Almindor', rating: 1385, roster: 'data/rosters/resource-extraction.json' }
 ].map((g) => ({ rating: 1100, motto: '', ...g }));
 
 /* ---------- emit ---------- */
@@ -1019,13 +1019,13 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
     { id: 'l1-resource-respirators-out', cycle: 1, gang: 'resource-extraction',
       gear: [{ item: 'Respirator', qty: -2, value: 15 }],
       what: 'Both of them strapped on the same day they arrived \u2014 one to Karl, one to Helga, which is the two the company cannot work without' },
-    { id: 'l1-resource-jack', cycle: 1, gang: 'resource-extraction', amount: -70,
-      what: 'Jack signed on as an Ammo-Jack \u2014 a hundred credits of him less the thirty the Brass Stair knocks off, which is the second time this cycle a holding has paid a gang in people rather than in money' },
+    { id: 'l1-resource-jack', cycle: 1, gang: 'resource-extraction', amount: -85,
+      what: 'Jack signed on as an Ammo-Jack \u2014 a hundred and fifteen credits of him less the thirty the Brass Stair knocks off, which is the second time this cycle a holding has paid a gang in people rather than in money. He brought a boltgun, a power hammer and the only Gun-smith in the Reach with him' },
     { id: 'l1-resource-medicae', cycle: 1, gang: 'resource-extraction', amount: -20,
       gear: [{ item: 'Medicae kit', qty: -1, value: 20 }],
       what: 'A medicae kit for Nate, because the company has spent the whole cycle carrying people to other gangs\u2019 doctors' },
     { id: 'l1-resource-stim', cycle: 1, gang: 'resource-extraction', amount: -25,
-      gear: [{ item: 'Stim-slug stash', qty: -1, value: 25 }],
+      gear: [{ item: 'Stimm-slug stash', qty: -1, value: 25 }],
       what: 'A stim-slug stash for Helga, who wears the exo-suit and is the one they want still moving when it matters' },
 
     { id: 'l1-income-bjorn', cycle: 1, gang: 'bjorn-prospectors', amount: 55,
@@ -1281,6 +1281,9 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
     { id: 'e1-resource-bob-advance', cycle: 1, gang: 'resource-extraction', fighter: 'Bob',
       action: 'Advance: Movement +1',
       notes: 'Four inches to five on an Exo-Driller, which is the one number nobody expects to see move on that sheet. Ten credits: two hundred and eighty to two hundred and ninety.' },
+    { id: 'e1-resource-jack', cycle: 1, gang: 'resource-extraction', fighter: 'Jack',
+      action: 'Fresh recruit',
+      notes: 'Hired at the trading post on the Brass Stair\u2019s terms. An Ammo-Jack keeps the company\u2019s guns fed, which matters more to a gang this size than another body with a gun.' },
     { id: 'e1-resource-norn', cycle: 1, gang: 'resource-extraction', fighter: 'Norn',
       action: 'Training', xp: 2,
       notes: 'One experience to three. The Digger needs four for a level and the cycle ended a point short.' },

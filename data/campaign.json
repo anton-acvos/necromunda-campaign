@@ -295,7 +295,7 @@
       "roster": "data/rosters/bjorn-prospectors.json"
     },
     {
-      "rating": 1185,
+      "rating": 1385,
       "motto": "",
       "id": "resource-extraction",
       "name": "Resource Extraction LLC",
@@ -2783,8 +2783,8 @@
       "id": "l1-resource-jack",
       "cycle": 1,
       "gang": "resource-extraction",
-      "amount": -70,
-      "what": "Jack signed on as an Ammo-Jack — a hundred credits of him less the thirty the Brass Stair knocks off, which is the second time this cycle a holding has paid a gang in people rather than in money"
+      "amount": -85,
+      "what": "Jack signed on as an Ammo-Jack — a hundred and fifteen credits of him less the thirty the Brass Stair knocks off, which is the second time this cycle a holding has paid a gang in people rather than in money. He brought a boltgun, a power hammer and the only Gun-smith in the Reach with him"
     },
     {
       "id": "l1-resource-medicae",
@@ -2807,7 +2807,7 @@
       "amount": -25,
       "gear": [
         {
-          "item": "Stim-slug stash",
+          "item": "Stimm-slug stash",
           "qty": -1,
           "value": 25
         }
@@ -3438,6 +3438,14 @@
       "fighter": "Bob",
       "action": "Advance: Movement +1",
       "notes": "Four inches to five on an Exo-Driller, which is the one number nobody expects to see move on that sheet. Ten credits: two hundred and eighty to two hundred and ninety."
+    },
+    {
+      "id": "e1-resource-jack",
+      "cycle": 1,
+      "gang": "resource-extraction",
+      "fighter": "Jack",
+      "action": "Fresh recruit",
+      "notes": "Hired at the trading post on the Brass Stair’s terms. An Ammo-Jack keeps the company’s guns fed, which matters more to a gang this size than another body with a gun."
     },
     {
       "id": "e1-resource-norn",

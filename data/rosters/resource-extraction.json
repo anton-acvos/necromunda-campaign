@@ -123,7 +123,7 @@
       "wargear": [
         "Exo-Suit",
         "Respirator",
-        "Stim-slug stash"
+        "Stimm-slug stash"
       ],
       "status": null
     },
@@ -381,7 +381,7 @@
       "keywords": [
         "Prospect"
       ],
-      "rating": 85,
+      "rating": 170,
       "xp": 1,
       "stats": [
         "5\"",
@@ -410,6 +410,17 @@
             "Rapid Fire (1)",
             "Reliable"
           ]
+        },
+        {
+          "name": "Servo-chirurgic Claw (Unwieldy)",
+          "sr": "E",
+          "lr": "-",
+          "str": "S",
+          "ap": "-",
+          "l": "1",
+          "traits": [
+            "Rending (6+)"
+          ]
         }
       ],
       "skills": [],
@@ -418,6 +429,66 @@
         "Drop rig",
         "Photo-lumens"
       ],
+      "status": "Carries the Servo-chirurgic Claw out of the Blind Magazine. It is a poor weapon and a very good surgeon: once a round it can take a friendly fighter within an inch out of Seriously Injured and give them a wound back. The company put it on a Prospect because a Prospect is the one they can afford to have standing still."
+    },
+    {
+      "id": 8,
+      "name": "Jack",
+      "archetype": "Ammo-Jack",
+      "keywords": [
+        "Hanger-on"
+      ],
+      "rating": 115,
+      "xp": 13,
+      "stats": [
+        "5\"",
+        "4+",
+        "3+",
+        "3",
+        "3",
+        "1",
+        "2",
+        "1",
+        "5+",
+        "6",
+        "7",
+        "7",
+        "7"
+      ],
+      "weapons": [
+        {
+          "name": "Boltgun",
+          "sr": "12\"",
+          "lr": "24\"",
+          "str": "4",
+          "ap": "-1",
+          "l": "2",
+          "traits": [
+            "Ammo (3+)",
+            "Rapid Fire (1)"
+          ]
+        },
+        {
+          "name": "Power hammer",
+          "sr": "E",
+          "lr": "-",
+          "str": "S",
+          "ap": "-2",
+          "l": "2",
+          "traits": [
+            "Breaching (6+)",
+            "Concussive (6+)",
+            "Melee"
+          ]
+        }
+      ],
+      "skills": [
+        "Munitioneer"
+      ],
+      "rules": [
+        "Gun-smith"
+      ],
+      "wargear": [],
       "status": null
     }
   ]
