@@ -295,7 +295,7 @@
       "roster": "data/rosters/bjorn-prospectors.json"
     },
     {
-      "rating": 1400,
+      "rating": 1425,
       "motto": "",
       "id": "resource-extraction",
       "name": "Resource Extraction LLC",
@@ -2818,15 +2818,15 @@
       "id": "l1-resource-mesh",
       "cycle": 1,
       "gang": "resource-extraction",
-      "amount": -15,
+      "amount": -40,
       "gear": [
         {
           "item": "Mesh armour",
           "qty": -1,
-          "value": 15
+          "value": 40
         }
       ],
-      "what": "Mesh armour for Helga, bought once the company found forty credits off the Brass Stair they had not counted"
+      "what": "Mesh armour for Helga, forty credits, which is exactly the forty off the Brass Stair the company turned out to have been sitting on all cycle"
     },
     {
       "id": "l1-income-bjorn",
