@@ -819,7 +819,7 @@ const gangs = [
   { id: 'archeo-3',            name: 'Archeo-Acquisitions Team 3',        short: 'Archeo-3',      house: 'House Van Saar',     color: '#35a9c0', player: 'Gawarges', rating: 1480, roster: 'data/rosters/archeo-3.json' },
   { id: 'mycelium',            name: 'Mycelium Section',                  short: 'Mycelium',      house: 'House Delaque',      color: '#7d9683', player: 'Anton', rating: 1425, logo: 'assets/gangs/mycelium.svg', roster: 'data/rosters/mycelium.json' },
   { id: 'precinct-22',         name: 'Precinct 22',                       short: 'Precinct 22',   house: 'Palanite Enforcers', color: '#e8c23a', rating: 1365, roster: 'data/rosters/precinct-22.json' },
-  { id: 'bjorn-prospectors',   name: 'Bjorn "H.C.L.F" Prospectors Group', short: 'Bjorn H.C.L.F', house: 'Ironhead Squats',    color: '#e8822c', player: 'Maxgame107', rating: 1110, roster: 'data/rosters/bjorn-prospectors.json' },
+  { id: 'bjorn-prospectors',   name: 'Bjorn "H.C.L.F" Prospectors Group', short: 'Bjorn H.C.L.F', house: 'Ironhead Squats',    color: '#e8822c', player: 'Maxgame107', rating: 1240, roster: 'data/rosters/bjorn-prospectors.json' },
   { id: 'resource-extraction', name: 'Resource Extraction LLC',           short: 'Resource Ext.', house: 'Ironhead Squats',    color: '#6f9c33', player: 'Almindor', rating: 1100, roster: 'data/rosters/resource-extraction.json' }
 ].map((g) => ({ rating: 1100, motto: '', ...g }));
 
@@ -1011,6 +1011,26 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
     { id: 'l1-income-bjorn', cycle: 1, gang: 'bjorn-prospectors', amount: 55,
       what: 'Cycle one income \u2014 45 off Grudgehold and the Cinder Yard, and 10 for the one reputation the company has to its name' },
 
+    /* One hire, written down five times, because the Drill-Kyn and the
+       things he carries are bought separately and the company paid for
+       each of them. A hundred and thirty against a hundred and fifteen
+       banked: Bjorn H.C.L.F are fifteen credits over and the shortfall
+       is with the player. */
+    { id: 'l1-bjorn-dorin', cycle: 1, gang: 'bjorn-prospectors', amount: -45,
+      what: 'Dorin Fyrskyr signed on as a Drill-Kyn Specialist \u2014 the Sniper the company has wanted since the Hollowbore, and the body on its own before anything was hung off it' },
+    { id: 'l1-bjorn-dorin-rifle', cycle: 1, gang: 'bjorn-prospectors', amount: -55,
+      gear: [{ item: 'Long rifle', qty: -1, value: 55 }],
+      what: 'A long rifle for Dorin Fyrskyr \u2014 forty-eight inches of reach, which is more than anything else in the company has ever had' },
+    { id: 'l1-bjorn-dorin-stub', cycle: 1, gang: 'bjorn-prospectors', amount: -15,
+      gear: [{ item: 'Ironhead stub gun', qty: -1, value: 15 }],
+      what: 'An Ironhead stub gun for Dorin Fyrskyr, for anything that gets inside the rifle' },
+    { id: 'l1-bjorn-dorin-infra', cycle: 1, gang: 'bjorn-prospectors', amount: -10,
+      gear: [{ item: 'Infra-sight', qty: -1, value: 10 }],
+      what: 'An infra-sight on the long rifle. The Squats work in the dark and the rifle is no use in it without one' },
+    { id: 'l1-bjorn-dorin-knife', cycle: 1, gang: 'bjorn-prospectors', amount: -5,
+      gear: [{ item: 'Fighting knife', qty: -1, value: 5 }],
+      what: 'A fighting knife for Dorin Fyrskyr, which is the cheapest thing on the sheet and the last one he wants to use' },
+
     { id: 'l1-mycelium-reishi', cycle: 1, gang: 'mycelium', amount: -45,
       what: 'Spent on Reishi, a Ghost hired out of the post-cycle with Medicate on the sheet \u2014 the Section came out of the Hollowbore and the Last Round without anybody who could stop a bleed' },
 
@@ -1200,9 +1220,19 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
     { id: 'e1-bjorn-kadri', cycle: 1, gang: 'bjorn-prospectors', fighter: 'Kadri Cromson',
       action: 'Working a territory',
       notes: 'Up out of the dark from the Blind Magazine and straight onto the company ground. Fifteen credits for the cycle and no experience in it, which is the trade.' },
+    { id: 'e1-bjorn-dorin', cycle: 1, gang: 'bjorn-prospectors', fighter: 'Dorin Fyrskyr',
+      action: 'Fresh recruit',
+      notes: 'Signed on at the end of the cycle with a long rifle and an infra-sight, which is the first thing in the company that can hurt anybody past two dozen inches. No downtime of his own to spend.' },
     { id: 'e1-bjorn-alaric', cycle: 1, gang: 'bjorn-prospectors', fighter: 'Alaric Drenger',
       action: 'Working a territory',
       notes: 'One game and one point of experience to the Digger\u2019s name, and a cycle spent earning rather than learning. Fifteen credits for it.' },
+
+    { id: 'e1-bjorn-ironbeard', cycle: 1, gang: 'bjorn-prospectors', fighter: 'Bjorn Ironbeard',
+      action: 'In recovery \u2014 no action',
+      notes: 'The Charter Master went down at the Hollowbore and came up Enfeebled. A fighter in recovery spends the downtime recovering and does nothing else with it, so the company ran the cycle without its own name on the ground.' },
+    { id: 'e1-bjorn-vikram', cycle: 1, gang: 'bjorn-prospectors', fighter: 'Vikram Azril',
+      action: 'In recovery \u2014 no action',
+      notes: 'Hobbled at the Hollowbore and still in recovery when the downtime came round. Nothing to spend it on.' },
 
     /* Carmine has no entry. The Chem Mother went down three times in the
        Last Round and spent the whole downtime in recovery, which is not

@@ -284,7 +284,7 @@
       "roster": "data/rosters/precinct-22.json"
     },
     {
-      "rating": 1110,
+      "rating": 1240,
       "motto": "",
       "id": "bjorn-prospectors",
       "name": "Bjorn \"H.C.L.F\" Prospectors Group",
@@ -2754,6 +2754,69 @@
       "what": "Cycle one income — 45 off Grudgehold and the Cinder Yard, and 10 for the one reputation the company has to its name"
     },
     {
+      "id": "l1-bjorn-dorin",
+      "cycle": 1,
+      "gang": "bjorn-prospectors",
+      "amount": -45,
+      "what": "Dorin Fyrskyr signed on as a Drill-Kyn Specialist — the Sniper the company has wanted since the Hollowbore, and the body on its own before anything was hung off it"
+    },
+    {
+      "id": "l1-bjorn-dorin-rifle",
+      "cycle": 1,
+      "gang": "bjorn-prospectors",
+      "amount": -55,
+      "gear": [
+        {
+          "item": "Long rifle",
+          "qty": -1,
+          "value": 55
+        }
+      ],
+      "what": "A long rifle for Dorin Fyrskyr — forty-eight inches of reach, which is more than anything else in the company has ever had"
+    },
+    {
+      "id": "l1-bjorn-dorin-stub",
+      "cycle": 1,
+      "gang": "bjorn-prospectors",
+      "amount": -15,
+      "gear": [
+        {
+          "item": "Ironhead stub gun",
+          "qty": -1,
+          "value": 15
+        }
+      ],
+      "what": "An Ironhead stub gun for Dorin Fyrskyr, for anything that gets inside the rifle"
+    },
+    {
+      "id": "l1-bjorn-dorin-infra",
+      "cycle": 1,
+      "gang": "bjorn-prospectors",
+      "amount": -10,
+      "gear": [
+        {
+          "item": "Infra-sight",
+          "qty": -1,
+          "value": 10
+        }
+      ],
+      "what": "An infra-sight on the long rifle. The Squats work in the dark and the rifle is no use in it without one"
+    },
+    {
+      "id": "l1-bjorn-dorin-knife",
+      "cycle": 1,
+      "gang": "bjorn-prospectors",
+      "amount": -5,
+      "gear": [
+        {
+          "item": "Fighting knife",
+          "qty": -1,
+          "value": 5
+        }
+      ],
+      "what": "A fighting knife for Dorin Fyrskyr, which is the cheapest thing on the sheet and the last one he wants to use"
+    },
+    {
       "id": "l1-mycelium-reishi",
       "cycle": 1,
       "gang": "mycelium",
@@ -3187,12 +3250,36 @@
       "notes": "Up out of the dark from the Blind Magazine and straight onto the company ground. Fifteen credits for the cycle and no experience in it, which is the trade."
     },
     {
+      "id": "e1-bjorn-dorin",
+      "cycle": 1,
+      "gang": "bjorn-prospectors",
+      "fighter": "Dorin Fyrskyr",
+      "action": "Fresh recruit",
+      "notes": "Signed on at the end of the cycle with a long rifle and an infra-sight, which is the first thing in the company that can hurt anybody past two dozen inches. No downtime of his own to spend."
+    },
+    {
       "id": "e1-bjorn-alaric",
       "cycle": 1,
       "gang": "bjorn-prospectors",
       "fighter": "Alaric Drenger",
       "action": "Working a territory",
       "notes": "One game and one point of experience to the Digger’s name, and a cycle spent earning rather than learning. Fifteen credits for it."
+    },
+    {
+      "id": "e1-bjorn-ironbeard",
+      "cycle": 1,
+      "gang": "bjorn-prospectors",
+      "fighter": "Bjorn Ironbeard",
+      "action": "In recovery — no action",
+      "notes": "The Charter Master went down at the Hollowbore and came up Enfeebled. A fighter in recovery spends the downtime recovering and does nothing else with it, so the company ran the cycle without its own name on the ground."
+    },
+    {
+      "id": "e1-bjorn-vikram",
+      "cycle": 1,
+      "gang": "bjorn-prospectors",
+      "fighter": "Vikram Azril",
+      "action": "In recovery — no action",
+      "notes": "Hobbled at the Hollowbore and still in recovery when the downtime came round. Nothing to spend it on."
     },
     {
       "id": "e1-chymist-jean",
