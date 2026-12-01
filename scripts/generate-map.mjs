@@ -820,7 +820,7 @@ const gangs = [
   { id: 'mycelium',            name: 'Mycelium Section',                  short: 'Mycelium',      house: 'House Delaque',      color: '#7d9683', player: 'Anton', rating: 1425, logo: 'assets/gangs/mycelium.svg', roster: 'data/rosters/mycelium.json' },
   { id: 'precinct-22',         name: 'Precinct 22',                       short: 'Precinct 22',   house: 'Palanite Enforcers', color: '#e8c23a', rating: 1365, roster: 'data/rosters/precinct-22.json' },
   { id: 'bjorn-prospectors',   name: 'Bjorn "H.C.L.F" Prospectors Group', short: 'Bjorn H.C.L.F', house: 'Ironhead Squats',    color: '#e8822c', player: 'Maxgame107', rating: 1240, roster: 'data/rosters/bjorn-prospectors.json' },
-  { id: 'resource-extraction', name: 'Resource Extraction LLC',           short: 'Resource Ext.', house: 'Ironhead Squats',    color: '#6f9c33', player: 'Almindor', rating: 1100, roster: 'data/rosters/resource-extraction.json' }
+  { id: 'resource-extraction', name: 'Resource Extraction LLC',           short: 'Resource Ext.', house: 'Ironhead Squats',    color: '#6f9c33', player: 'Almindor', rating: 1185, roster: 'data/rosters/resource-extraction.json' }
 ].map((g) => ({ rating: 1100, motto: '', ...g }));
 
 /* ---------- emit ---------- */
@@ -1006,8 +1006,28 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
        gang that has not collected yet has no line. */
     { id: 'l1-income-mycelium', cycle: 1, gang: 'mycelium', amount: 80,
       what: 'Cycle one income \u2014 50 off the Sunken Nave and the Ratgut Tunnels, and 30 for three reputation the Reach is paying them for' },
-    { id: 'l1-income-resource-extraction', cycle: 1, gang: 'resource-extraction', amount: 95,
-      what: 'Cycle one income \u2014 65 off Holestead, the Scrap Shoals and the Brass Stair, and 30 for three reputation' },
+    /* Two of the three holdings were taken as their boon rather than
+       their money, which is how the company got its respirators and
+       its Ammo-Jack. Only Holestead paid in credits. */
+    { id: 'l1-income-resource-extraction', cycle: 1, gang: 'resource-extraction', amount: 50,
+      what: 'Cycle one income \u2014 20 off Holestead, which is 15 on the card and 5 for the block it sits in, and 30 for three reputation. The Scrap Shoals and the Brass Stair were both taken as their boon instead' },
+    { id: 'l1-resource-territory-work', cycle: 1, gang: 'resource-extraction', amount: 45,
+      what: 'Worked out of the company ground at the end of the cycle \u2014 Helga, Daedra and Alric at fifteen credits a head' },
+    { id: 'l1-resource-respirators', cycle: 1, gang: 'resource-extraction',
+      gear: [{ item: 'Respirator', qty: 2, value: 15 }],
+      what: 'Two respirators out of the Scrap Shoals, taken instead of the twenty credits the seam would have paid' },
+    { id: 'l1-resource-respirators-out', cycle: 1, gang: 'resource-extraction',
+      gear: [{ item: 'Respirator', qty: -2, value: 15 }],
+      what: 'Both of them strapped on the same day they arrived \u2014 one to Karl, one to Helga, which is the two the company cannot work without' },
+    { id: 'l1-resource-jack', cycle: 1, gang: 'resource-extraction', amount: -70,
+      what: 'Jack signed on as an Ammo-Jack \u2014 a hundred credits of him less the thirty the Brass Stair knocks off, which is the second time this cycle a holding has paid a gang in people rather than in money' },
+    { id: 'l1-resource-medicae', cycle: 1, gang: 'resource-extraction', amount: -20,
+      gear: [{ item: 'Medicae kit', qty: -1, value: 20 }],
+      what: 'A medicae kit for Nate, because the company has spent the whole cycle carrying people to other gangs\u2019 doctors' },
+    { id: 'l1-resource-stim', cycle: 1, gang: 'resource-extraction', amount: -25,
+      gear: [{ item: 'Stim-slug stash', qty: -1, value: 25 }],
+      what: 'A stim-slug stash for Helga, who wears the exo-suit and is the one they want still moving when it matters' },
+
     { id: 'l1-income-bjorn', cycle: 1, gang: 'bjorn-prospectors', amount: 55,
       what: 'Cycle one income \u2014 45 off Grudgehold and the Cinder Yard, and 10 for the one reputation the company has to its name' },
 
@@ -1243,6 +1263,30 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
     { id: 'e1-bjorn-vikram', cycle: 1, gang: 'bjorn-prospectors', fighter: 'Vikram Azril',
       action: 'In recovery \u2014 no action',
       notes: 'Hobbled at the Hollowbore and still in recovery when the downtime came round. Nothing to spend it on.' },
+
+    { id: 'e1-resource-karl', cycle: 1, gang: 'resource-extraction', fighter: 'Karl',
+      action: 'Trading post',
+      notes: 'The Charter Master went in with the whole of the stash and came back with an Ammo-Jack, a medicae kit and a stim-slug stash. Nobody else in the company had anything to spend.' },
+    { id: 'e1-resource-helga', cycle: 1, gang: 'resource-extraction', fighter: 'Helga',
+      action: 'Working a territory',
+      notes: 'Fifteen credits, and the exo-suit spent the downtime doing what it was built for rather than what the company keeps using it for.' },
+    { id: 'e1-resource-daedra', cycle: 1, gang: 'resource-extraction', fighter: 'Daedra',
+      action: 'Working a territory' },
+    { id: 'e1-resource-alric', cycle: 1, gang: 'resource-extraction', fighter: 'Alric',
+      action: 'Working a territory',
+      notes: 'Two Champions and a Gunner on the ground, forty-five credits between them, which is a third of everything the company had to spend.' },
+    { id: 'e1-resource-bob', cycle: 1, gang: 'resource-extraction', fighter: 'Bob',
+      action: 'Training', xp: 2,
+      notes: 'Thirty experience to thirty-two, and thirty-one is a level for a Brute.' },
+    { id: 'e1-resource-bob-advance', cycle: 1, gang: 'resource-extraction', fighter: 'Bob',
+      action: 'Advance: Movement +1',
+      notes: 'Four inches to five on an Exo-Driller, which is the one number nobody expects to see move on that sheet. Ten credits: two hundred and eighty to two hundred and ninety.' },
+    { id: 'e1-resource-norn', cycle: 1, gang: 'resource-extraction', fighter: 'Norn',
+      action: 'Training', xp: 2,
+      notes: 'One experience to three. The Digger needs four for a level and the cycle ended a point short.' },
+    { id: 'e1-resource-nate', cycle: 1, gang: 'resource-extraction', fighter: 'Nate',
+      action: 'Training', xp: 2,
+      notes: 'The same three as Norn, off the same cycle of standing in the dark and not being shot at.' },
 
     { id: 'e1-chymist-carmine', cycle: 1, gang: 'chymist-cult', fighter: 'Carmine',
       action: 'In recovery \u2014 no action',
