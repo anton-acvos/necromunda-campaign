@@ -792,6 +792,12 @@ body {
 .relic-head { display: flex; align-items: baseline; gap: 9px; }
 .relic-name { margin: 0; font-size: 0.95rem; letter-spacing: 0.01em; flex: 1 1 auto; }
 
+/* A set-aside piece carries a second tag, which is one more than a
+   narrow column holds: that row alone wraps, so the flag drops under
+   the name instead of off the edge. Everywhere else the name wraps
+   and the tag stays where it was. */
+.relic.is-aside .relic-head { flex-wrap: wrap; }
+
 /* the 2d6 result this piece sits on */
 .relic-roll {
   flex: none;
@@ -861,6 +867,19 @@ body {
 }
 
 .relic-who.is-lost { color: var(--ink-faint); font-style: italic; }
+
+/* Held back by the arbitrator. Dimmed like a piece nobody has, but
+   flagged, because the reason it is unheld is the opposite one. */
+.relic.is-aside { opacity: 0.72; border-style: dashed; }
+.relic-aside {
+  flex: none;
+  border-color: var(--line-bright);
+  color: var(--ink-faint);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  font-size: 0.62rem;
+}
+.relic-who.is-aside { color: var(--ink-faint); font-style: italic; }
 .relic-who .swatch { margin: 0; }
 
 .log { margin: 26px 0 0; }

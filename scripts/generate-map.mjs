@@ -907,7 +907,10 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
     { id: 'conversion-eradicator', roll: 10, name: 'Conversion Eradicator', kind: 'Personal equipment', holder: null, value: 110,
       effect: 'Every ranged weapon carried by this fighter gains +1 Strength and +1 AP, and becomes unstable.' },
 
-    { id: 'hagioscope', roll: 5, name: 'Hagioscope', kind: 'Wargear', holder: null, value: 60,
+    /* Set aside by the arbitrator rather than left on the table: this
+       and the Grav Cannon are what a gang takes off the Rogue
+       Battleclade, and the dice cannot hand either of them out. */
+    { id: 'hagioscope', name: 'Hagioscope', kind: 'Wargear', holder: null, value: 60,
       effect: 'Before the battle, nominate one enemy fighter to be scanned. Gain +1 to hit against that fighter until the end of the battle.' },
 
     { id: 'psychofamile-pheromones', roll: 6, name: 'Psychofamile Pheromones', kind: 'One-shot', holder: null, value: 45,
@@ -919,7 +922,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
     { id: 'obscuroptikon', roll: 11, name: 'The Obscuroptikon', kind: 'Wargear', holder: null, value: 120,
       effect: 'Ranged attacks targeting the bearer suffer \u22121 to hit. The field shows a shooter a corridor that is not there, and a fighter who walked out of it an hour ago.' },
 
-    { id: 'grav-cannon', roll: 3, name: 'Grav Cannon', kind: 'Weapon', holder: null, value: 145,
+    { id: 'grav-cannon', name: 'Grav Cannon', kind: 'Weapon', holder: null, value: 145,
       profile: { range: '12"/24"', lethality: 3, traits: ['Heavy', 'Ammo(5+)', 'Blast(5")', 'Graviton Pulse'] } },
 
     { id: 'taser-goad', roll: 8, name: 'Taser Goad', kind: 'Weapon', holder: null, value: 55,

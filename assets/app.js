@@ -956,9 +956,10 @@
     var head = h('div', 'plan-head');
     head.appendChild(h('h2', null, 'Archeotech of the deep'));
     var found = pool.filter(function (r) { return r.holder; }).length;
+    var onTable = pool.filter(function (r) { return r.roll != null; }).length;
     var worth = pool.reduce(function (n, r) { return n + (r.value || 0); }, 0);
     head.appendChild(h('p', 'plan-where',
-      pool.length + ' pieces catalogued, eleven of them on a 2d6 table \u2014 ' +
+      pool.length + ' pieces catalogued, ' + onTable + ' of them on a 2d6 table \u2014 ' +
       (found ? found + ' recovered, ' + (pool.length - found) + ' still down there'
              : 'none recovered yet') +
       (worth ? '. ' + worth + ' credits of it in all.' : '') +
@@ -975,7 +976,9 @@
     wrap.appendChild(h('p', 'relics-intro',
       'An expedition that wins its fight rolls 2d6 and comes back up with ' +
       'what the dice say. The curve is the point: a 7 is common and a 2 is ' +
-      'once a campaign. Nothing says which holding any of it is under \u2014 ' +
+      'once a campaign. A number with nothing against it is a piece the ' +
+      'arbitrator is holding back for something: roll it and roll again. ' +
+      'Nothing says which holding any of it is under \u2014 ' +
       'nobody knows until somebody walks the ground.'));
 
     var grid = h('div', 'relic-grid');
@@ -983,7 +986,11 @@
       return (x.roll || 99) - (y.roll || 99);
     }).forEach(function (r) {
       var held = r.holder ? gangOf(r.holder) : null;
-      var card = h('article', 'relic' + (held ? ' is-held' : ''));
+      /* No holder and no result on the table: nobody can roll for it,
+         so it is neither held nor out there to be found. */
+      var aside = !held && r.roll == null;
+      var card = h('article', 'relic' + (held ? ' is-held' : '')
+                              + (aside ? ' is-aside' : ''));
 
       var head = h('div', 'relic-head');
       var pip = h('span', 'relic-roll' + (r.roll == null ? ' is-off' : ''),
@@ -995,6 +1002,12 @@
       head.appendChild(pip);
       head.appendChild(h('h4', 'relic-name', r.name));
       if (r.kind) head.appendChild(h('span', 'tag relic-kind', r.kind));
+      if (aside) {
+        var flag = h('span', 'tag relic-aside', 'Unavailable');
+        flag.title = 'Off the 2d6 table. This one is not coming up out of the ' +
+                     'deep: the arbitrator has it, and will say what it takes to win it.';
+        head.appendChild(flag);
+      }
       card.appendChild(head);
 
       var line = profileLine(r.profile);
@@ -1011,6 +1024,9 @@
         sw.style.background = held.color;
         who.appendChild(sw);
         who.appendChild(document.createTextNode('Held by ' + (held.short || held.name)));
+      } else if (aside) {
+        who.classList.add('is-aside');
+        who.appendChild(document.createTextNode('Set aside \u2014 not on the table'));
       } else {
         who.classList.add('is-lost');
         who.appendChild(document.createTextNode('Still down there'));

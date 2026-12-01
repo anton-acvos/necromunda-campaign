@@ -2472,7 +2472,6 @@
     },
     {
       "id": "hagioscope",
-      "roll": 5,
       "name": "Hagioscope",
       "kind": "Wargear",
       "holder": null,
@@ -2499,7 +2498,6 @@
     },
     {
       "id": "grav-cannon",
-      "roll": 3,
       "name": "Grav Cannon",
       "kind": "Weapon",
       "holder": null,

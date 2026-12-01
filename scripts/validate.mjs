@@ -275,11 +275,18 @@ for (const [i, r] of (data.archeotech ?? []).entries()) {
     else seen.set(r.roll, r.id);
   }
   /* A piece keeps its result after somebody takes it: a roll that lands
-     on one already held is rolled again. Holes in the table would make
-     a roll mean nothing, so nothing is ever removed from it. */
+     on one already held is rolled again. A hole in the table is only
+     allowed when the arbitrator has deliberately held a piece back,
+     which is a piece with no roll and no holder: those read as the
+     arbitrator's to give, and the player rolls again on that number.
+     More holes than held-back pieces means one has gone missing. */
   const missing = [];
   for (let n = 2; n <= 12; n++) if (!seen.has(n)) missing.push(n);
-  if (seen.size && missing.length) warn(`archeotech: no piece on 2d6 result ${missing.join(', ')}`);
+  const reserved = (data.archeotech ?? []).filter((r) => r.roll == null && r.holder == null);
+  if (seen.size && missing.length > reserved.length) {
+    warn(`archeotech: ${missing.length} holes in the table (${missing.join(', ')}) ` +
+         `but only ${reserved.length} piece(s) held back`);
+  }
 }
 
 /* --- honours ---
