@@ -4,8 +4,8 @@
     "sector": "Sector 7-Gamma, Hive Primus",
     "edition": "N26",
     "arbitrator": "Anton",
-    "cycle": 1,
-    "lastUpdated": "2026-11-16",
+    "cycle": 2,
+    "lastUpdated": "2026-12-01",
     "phases": [
       {
         "id": "exploration",
@@ -295,7 +295,7 @@
       "roster": "data/rosters/bjorn-prospectors.json"
     },
     {
-      "rating": 1385,
+      "rating": 1400,
       "motto": "",
       "id": "resource-extraction",
       "name": "Resource Extraction LLC",
@@ -2813,6 +2813,20 @@
         }
       ],
       "what": "A stim-slug stash for Helga, who wears the exo-suit and is the one they want still moving when it matters"
+    },
+    {
+      "id": "l1-resource-mesh",
+      "cycle": 1,
+      "gang": "resource-extraction",
+      "amount": -15,
+      "gear": [
+        {
+          "item": "Mesh armour",
+          "qty": -1,
+          "value": 15
+        }
+      ],
+      "what": "Mesh armour for Helga, bought once the company found forty credits off the Brass Stair they had not counted"
     },
     {
       "id": "l1-income-bjorn",

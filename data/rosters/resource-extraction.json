@@ -71,7 +71,7 @@
       "keywords": [
         "Champion"
       ],
-      "rating": 225,
+      "rating": 240,
       "xp": 49,
       "stats": [
         "4\"",
@@ -122,6 +122,7 @@
       "rules": [],
       "wargear": [
         "Exo-Suit",
+        "Mesh armour",
         "Respirator",
         "Stimm-slug stash"
       ],

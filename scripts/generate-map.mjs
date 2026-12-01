@@ -820,7 +820,7 @@ const gangs = [
   { id: 'mycelium',            name: 'Mycelium Section',                  short: 'Mycelium',      house: 'House Delaque',      color: '#7d9683', player: 'Anton', rating: 1425, logo: 'assets/gangs/mycelium.svg', roster: 'data/rosters/mycelium.json' },
   { id: 'precinct-22',         name: 'Precinct 22',                       short: 'Precinct 22',   house: 'Palanite Enforcers', color: '#e8c23a', rating: 1365, roster: 'data/rosters/precinct-22.json' },
   { id: 'bjorn-prospectors',   name: 'Bjorn "H.C.L.F" Prospectors Group', short: 'Bjorn H.C.L.F', house: 'Ironhead Squats',    color: '#e8822c', player: 'Maxgame107', rating: 1240, roster: 'data/rosters/bjorn-prospectors.json' },
-  { id: 'resource-extraction', name: 'Resource Extraction LLC',           short: 'Resource Ext.', house: 'Ironhead Squats',    color: '#6f9c33', player: 'Almindor', rating: 1385, roster: 'data/rosters/resource-extraction.json' }
+  { id: 'resource-extraction', name: 'Resource Extraction LLC',           short: 'Resource Ext.', house: 'Ironhead Squats',    color: '#6f9c33', player: 'Almindor', rating: 1400, roster: 'data/rosters/resource-extraction.json' }
 ].map((g) => ({ rating: 1100, motto: '', ...g }));
 
 /* ---------- emit ---------- */
@@ -831,8 +831,8 @@ const data = {
     sector: 'Sector 7-Gamma, Hive Primus',
     edition: 'N26',
     arbitrator: 'Anton',
-    cycle: 1,
-    lastUpdated: '2026-11-16',
+    cycle: 2,
+    lastUpdated: '2026-12-01',
     /* The phase a cycle falls in is worked out from this plan, so there is
        only ever one number to change when the campaign moves on. */
     phases: [
@@ -1027,6 +1027,10 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
     { id: 'l1-resource-stim', cycle: 1, gang: 'resource-extraction', amount: -25,
       gear: [{ item: 'Stimm-slug stash', qty: -1, value: 25 }],
       what: 'A stim-slug stash for Helga, who wears the exo-suit and is the one they want still moving when it matters' },
+
+    { id: 'l1-resource-mesh', cycle: 1, gang: 'resource-extraction', amount: -15,
+      gear: [{ item: 'Mesh armour', qty: -1, value: 15 }],
+      what: 'Mesh armour for Helga, bought once the company found forty credits off the Brass Stair they had not counted' },
 
     { id: 'l1-income-bjorn', cycle: 1, gang: 'bjorn-prospectors', amount: 55,
       what: 'Cycle one income \u2014 45 off Grudgehold and the Cinder Yard, and 10 for the one reputation the company has to its name' },
