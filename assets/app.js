@@ -93,6 +93,55 @@
     });
   }
 
+  /* A challenge names ground that is already on the map, held or not. While
+     one is open the ground is hatched and tagged, on both sides of the
+     section border: the deep gets called for now too. */
+  function challengesOn(id) {
+    return (state.data.challenges || []).filter(function (c) {
+      return c.kind === 'challenge' && c.territory === id &&
+             (c.status || 'open') !== 'settled';
+    });
+  }
+
+  /* The hatching that marks contested ground. Held ground keeps the
+     near-white pattern, which reads over any gang colour including yellow.
+     Ground nobody holds has no colour of its own to protect, so it gets the
+     colours of whoever is calling for it: a stripe each, over the unclaimed
+     brown. Two gangs make two stripes; a third claim would make three. */
+  function contestFill(t) {
+    var calls = challengesOn(t.id);
+    if (!calls.length) return null;
+    if (t.owner) return 'url(#hatch-contested)';
+
+    var colors = [];
+    calls.forEach(function (c) {
+      [c.challenger, c.defender].forEach(function (gid) {
+        var g = gid ? gangOf(gid) : null;
+        if (g && g.color && colors.indexOf(g.color) < 0) colors.push(g.color);
+      });
+    });
+    if (!colors.length) return 'url(#hatch-contested)';
+
+    var pid = 'hatch-call-' + t.id;
+    var defs = document.querySelector('#map defs');
+    if (defs && !document.getElementById(pid)) {
+      var step = 6;
+      var pat = el('pattern', {
+        id: pid, class: 'gen-hatch',
+        width: step * colors.length, height: 10,
+        patternTransform: 'rotate(45)', patternUnits: 'userSpaceOnUse'
+      });
+      colors.forEach(function (col, i) {
+        pat.appendChild(el('line', {
+          x1: i * step + step / 2, y1: 0, x2: i * step + step / 2, y2: 10,
+          stroke: col, 'stroke-width': step - 2.4, opacity: 0.5
+        }));
+      });
+      defs.appendChild(pat);
+    }
+    return 'url(#' + pid + ')';
+  }
+
   function displayName(t) {
     return t.name || t.designation || t.id;
   }
@@ -158,6 +207,11 @@
     var gLabels = document.getElementById('layer-labels');
     [gBound, gTunnels, gLand, gInner, gGates, gLabels].forEach(function (n) { n.textContent = ''; });
 
+    /* The per-territory call patterns are built as the cells are drawn, so
+       the old ones go out with the old cells. */
+    Array.prototype.forEach.call(document.querySelectorAll('#map defs .gen-hatch'),
+      function (n) { n.parentNode.removeChild(n); });
+
     /* No sector outline is drawn: the blocks jut out past the circle they
        were clipped to, so their own edges are the silhouette. */
 
@@ -208,8 +262,9 @@
         'fill-opacity': g ? 0.55 : 1
       }));
 
-      if (t.contested) {
-        group.appendChild(el('path', { d: d, class: 'territory-overlay', fill: 'url(#hatch-contested)' }));
+      var hatch = contestFill(t);
+      if (hatch) {
+        group.appendChild(el('path', { d: d, class: 'territory-overlay', fill: hatch }));
       }
 
       group.addEventListener('click', function () { select(t.id, true); });
@@ -266,6 +321,7 @@
       if (!t.polygon) return;
       var g = ownerOf(t);
       var bids = expeditionsOn(t.id);
+      var calls = challengesOn(t.id);
       var bidder = bids.length ? gangOf(bids[0].challenger) : null;
       var group = el('g', {
         class: 'territory is-deep' + (bids.length ? ' is-target' : ''),
@@ -273,17 +329,22 @@
         tabindex: '0',
         role: 'button',
         'aria-label': displayName(t) + (t.surveyed ? ', walked' : ', unsurveyed') +
-          (bids.length ? ', expedition target' : '')
+          (bids.length ? ', expedition target' : '') +
+          (calls.length ? ', contested' : '')
       });
 
       /* A hover tooltip, because the coloured outline alone does not say
-         whose expedition it is. */
-      if (bids.length) {
+         whose expedition it is, and the hatching does not say whose call. */
+      if (bids.length || calls.length) {
         group.appendChild(el('title', {}, bids.map(function (c) {
           var ch = gangOf(c.challenger), df = gangOf(c.defender);
           return 'Expedition: ' + (ch ? ch.name : c.challenger) +
                  (df ? ' against ' + df.name : ', nobody paired with it yet');
-        }).join('\n')));
+        }).concat(calls.map(function (c) {
+          var ch = gangOf(c.challenger), df = gangOf(c.defender);
+          return 'Challenge: ' + (ch ? ch.name : c.challenger) +
+                 (df ? ' against ' + df.name : ', undefended');
+        })).join('\n')));
       }
 
       /* Held: the gang's colour. Walked but unheld: the same brown the
@@ -298,6 +359,13 @@
         fill: g ? g.color : (t.surveyed ? NEUTRAL : null),
         'fill-opacity': g ? (t.surveyed ? 0.55 : 0.5) : (t.surveyed ? 1 : null)
       }));
+
+      var deepHatch = contestFill(t);
+      if (deepHatch) {
+        group.appendChild(el('path', {
+          d: polygonPath(t.polygon), class: 'territory-overlay', fill: deepHatch
+        }));
+      }
 
       group.addEventListener('click', function () { select(t.id, true); });
       group.addEventListener('keydown', function (e) {

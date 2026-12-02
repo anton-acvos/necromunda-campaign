@@ -138,7 +138,7 @@ const outer = [
   { id: 'weeping-still',      name: 'The Weeping Still',      type: 'Synth Still',           owner: null,                   settlement: false,  income: 20, notes: 'Groundwater bleeds through the rockcrete in sheets and the condensers underneath catch every drop. What comes out the other end is sold as medicine.' },
   { id: 'quarantines-end',    name: "Quarantine's End",       type: 'Settlement',            owner: 'chymist-cult',         settlement: true,   income: 15, boon: 'Or recruit a ganger at a 25 credit discount', notes: 'A cracked crystalflex dome, sealed off for something nobody will name and unsealed by the Chymists, who insist the air is clean now.' },
   { id: 'the-still-rows',     name: 'The Still Rows',         type: 'Rogue Las Factoria',    owner: 'chymist-cult',         settlement: false,  income: 20, boon: 'Escher only: instead of the income, add two lasguns to the stash for free', effect: 'Faulty Machinery: at the start of each end phase, randomly select a fighter from each gang. If that fighter is active, they become suppressed.', notes: 'Condensers in rows the length of a dome, half of them re-tooled to stamp power cells. Sola Dosis insists the fumes are therapeutic and the lasguns are legal.' },
-  { id: 'black-ledger',       name: 'The Black Ledger',       type: 'Gambling Den',          owner: null,                   settlement: false,  income: 15, standing: '+1 Reputation', rep: 1, notes: 'Debts here are recorded in a real book. People have died trying to edit it.' },
+  { id: 'black-ledger',       name: 'The Black Ledger',       type: 'Gambling Den',          owner: 'mycelium',                   settlement: false,  income: 15, standing: '+1 Reputation', rep: 1, notes: 'Debts here are recorded in a real book. People have died trying to edit it.' },
   { id: 'sunken-nave',        name: 'The Sunken Nave',        type: 'Settlement',            owner: 'mycelium',             settlement: true,   income: 15, boon: 'Or recruit a ganger at a 25 credit discount', notes: 'Cawdor built it, something else kept it. Mycelium Section took the crypts and left the nave to the candles.' },
   { id: 'ratgut-tunnels',    name: 'Ratgut Tunnels',         type: 'Bounty Den',            owner: 'mycelium',             settlement: false,  income: 25, notes: 'Not mapped, not mappable. Mycelium Section charges for guides and keeps a second ledger of who is worth money to somebody up-hive.' },
   { id: 'the-bonepipe',       name: 'The Bonepipe',           type: 'Rogue Doc Shop',        owner: 'chymist-cult',         settlement: false,  income: 15, boon: 'Or recruit a Rogue Doc at a 30 credit discount, if you have none', notes: 'The doc is good. The doc is also why several gangers answer to new names.' },
@@ -655,7 +655,8 @@ const territories = outerSeeds.map((s) => {
     standing: t.standing,
     rep: t.rep || null,
     effect: t.effect,
-    contested: !!t.contested,
+    /* Set below, off the open challenges. Nobody marks this by hand. */
+    contested: false,
     bordersInner,
     labelX: lx,
     labelY: ly,
@@ -984,7 +985,15 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
     { id: 'c2-bjorn-magazine', cycle: 2, kind: 'challenge', challenger: 'bjorn-prospectors', territory: 'i-06', defender: 'resource-extraction', status: 'open',
       notes: 'The first challenge in this campaign for ground in the deep rather than on the surface. Nobody formally holds the Blind Magazine \u2014 no inner cell has an owner \u2014 but Resource Extraction LLC were the ones left standing in it when the lamps came up in cycle one, and they have been spending its Ammo-Jack discount since, so Bjorn are calling them for it. It is also Bjorn\u2019s second call this cycle, after the expedition to I-16 one wall over: the same shaft, approached twice.' },
     { id: 'c2-sumptown-deep', cycle: 2, kind: 'expedition', challenger: 'sumptown', target: 'i-14', defender: 'archeo-3', status: 'open',
-      notes: 'Sumptown come in last and walk into the middle of everybody. I-14 touches nothing on the surface, so the Goliaths have to go through I-01 off any of their three holdings or through I-12 off the Harvest Yard to reach it, and what is on the other side is I-13, I-15 and the Last Round \u2014 which is to say Mycelium Section, Team 3, the Cult and Precinct 22, all in the same ring of tunnels in the same cycle. Team 3 go down against them, which puts the Van Saar in two tunnels of their own and closes the board: every call this cycle now has somebody waiting in the dark for it.' }
+      notes: 'Sumptown come in last and walk into the middle of everybody. I-14 touches nothing on the surface, so the Goliaths have to go through I-01 off any of their three holdings or through I-12 off the Harvest Yard to reach it, and what is on the other side is I-13, I-15 and the Last Round \u2014 which is to say Mycelium Section, Team 3, the Cult and Precinct 22, all in the same ring of tunnels in the same cycle. Team 3 go down against them, which puts the Van Saar in two tunnels of their own and closes the board: every call this cycle now has somebody waiting in the dark for it.' },
+    { id: 'c2-chymist-still', cycle: 2, kind: 'challenge', challenger: 'chymist-cult', territory: 'weeping-still', defender: 'resource-extraction', status: 'open',
+      notes: 'The first call of the cycle that is not underground. The Weeping Still is unheld ground and it is wedged between the two gangs calling for it: Quarantine\u2019s End on one side is the Cult\u2019s, the Brass Stair on the other is Resource Extraction\u2019s, and both of them want the condensers. Sola Dosis have the better claim on paper \u2014 they already hold two stills and what the Weeping Still sells is medicine \u2014 but the Ironheads are the ones who can walk a crew onto it without crossing anybody. It is also the Cult\u2019s second call this cycle, after the expedition down to I-18, and the fourth fight the company is in: their own call at I-08, defending the Cult at I-18, defending Bjorn at the Blind Magazine, and this.' },
+    { id: 'c2-sumptown-market', cycle: 2, kind: 'challenge', challenger: 'sumptown', territory: 'cog-market', defender: 'bjorn-prospectors', status: 'open',
+      notes: 'The second time Sumptown Industries have filed on ground they do not touch, and they lost the first one. The Cog Market is unheld and it is nowhere near them \u2014 every holding the company has is at the far end of the sector by the Brood Vats, and the stalls are four territories west of that. What does touch the Cog Market is Bjorn\u2019s Cinder Yard, which opens straight onto it, so the Prospectors are the ones answering. Team 3 have two holdings on it as well, the Generatorium and Reclaimers\u2019 Breach, and are staying out of it. It puts Bjorn H.C.L.F in four fights this cycle and Sumptown in three.' },
+    { id: 'c2-precinct-writ', cycle: 2, kind: 'challenge', challenger: 'precinct-22', territory: 'i-03', defender: 'archeo-3', status: 'open',
+      notes: 'A reclamation force, sent under Lady Haera\u2019s personal orders, for the room Precinct 22 already lost once. They filed on the Writ Room off the back of the Pit Market in cycle one and Archeo-Acquisitions Team 3 came up out of Relumen and held it; four Van Saar stood on the objectives and the fifth, Skarper \u201cGofer\u201d Raleski, took a shield from Sergeant Heemeyer and became the first death of the campaign. The writs are still nailed to the walls and the Bounty Den is still the richest unheld thing in the deep at twenty-five a cycle. This is the first time the same two gangs have been called over the same ground twice. It also puts both of them in three fights, and three of the four other tunnels those two are already in open straight onto the Writ Room: I-02 is the Enforcers\u2019 own call, I-14 and I-15 are where Team 3 are, and all three share a wall with it. Only Mycelium\u2019s call at I-13, which the Enforcers are also answering, is away from the room.' },
+    { id: 'c2-mycelium-ledger', cycle: 2, kind: 'challenge', challenger: 'mycelium', territory: 'black-ledger', defender: 'chymist-cult', status: 'settled', battle: 'b11-black-ledger',
+      notes: 'The same shape as the Weeping Still, one side of the sector over. The Black Ledger is unheld and it sits between the two gangs calling for it: the Sunken Nave on one side is Mycelium\u2019s, the Still Rows on the other are the Cult\u2019s, and it is the richest thing left unclaimed above ground \u2014 fifteen a cycle and a point of reputation with it, which is another ten. It also means the Cult have a call out on one flank and a call coming in on the other, both over unheld ground and both in the same cycle: they are reaching west off Quarantine\u2019s End for the Weeping Still while Mycelium Section reach east off the Sunken Nave for the Ledger behind them. That puts Sola Dosis in four fights. Delaque gangs are not usually the ones who announce themselves, and a gambling den where the debts are written down in a real book is exactly the kind of ground Mycelium would rather own than burn.' }
   ],
 
   /* The log. A challenge that nobody turned up for is still how ground
@@ -1842,9 +1851,36 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
               note: 'Carried out of the Rendering and sent to a doc.' }
           ] }
       ],
-      summary: 'Sumptown Industries called for ground they do not touch and the Chymist Cult walked down to hold it. What was down there was a corpse farm, still running. The Cult went in without Carmine, who was in recovery, and without Rosalyn, who was waiting on a doctor, and still only lost one fighter: Jean went out of action and came up with a hand that no longer closes properly. Kizzmekia did most of the work \u2014 took a Goliath charge without taking a wound, answered it with a serious one, and put two of Sumptown out of action before the end. Twenty for the mission, twenty for the side job, twenty off the farm, and a point of reputation. The ground stays unheld.' }
+      summary: 'Sumptown Industries called for ground they do not touch and the Chymist Cult walked down to hold it. What was down there was a corpse farm, still running. The Cult went in without Carmine, who was in recovery, and without Rosalyn, who was waiting on a doctor, and still only lost one fighter: Jean went out of action and came up with a hand that no longer closes properly. Kizzmekia did most of the work \u2014 took a Goliath charge without taking a wound, answered it with a serious one, and put two of Sumptown out of action before the end. Twenty for the mission, twenty for the side job, twenty off the farm, and a point of reputation. The ground stays unheld.' },
+
+    /* No game: the Cult declined inside the cycle they called the Weeping
+       Still, which is four fights they would otherwise have been in. */
+    { id: 'b11-black-ledger',
+      date: '2026-12-02',
+      cycle: 2,
+      scenario: 'Challenge declined',
+      territory: 'black-ledger',
+      participants: ['mycelium', 'chymist-cult'],
+      winner: 'mycelium',
+      played: false,
+      rewards: [
+        { gang: 'mycelium', credits: 20, rep: 1 }
+      ],
+      summary: 'Mycelium Section called Sola Dosis out over the Gambling Den and the Cult did not come. It is the fourth concession of the campaign and the third the Cult have made: they gave up the Harvest Yard to Sumptown and the Brass Stair to Resource Extraction in cycle one, and now the book. The only one that ever went their way was the other direction of this exact pairing \u2014 Mycelium Section did not come to the Bonepipe, and the Cult took a Rogue Doc for nothing. They had reason: they were already down for the expedition to I-18, the defence of I-15 against Team 3, and their own call on the Weeping Still, and nobody fights four. The Black Ledger passes to Mycelium Section with the reputation that comes with it, and the debts are now recorded by people who were already keeping a second set of books.' }
   ]
 };
+
+/* A territory is contested exactly while a challenge for it is open, which
+   is what hatches it on the map and tags it in the panel. Settle the
+   challenge and the hatching goes away on its own. Works for the deep
+   cells too, now that ground down there gets called for. */
+const calledFor = new Set(data.challenges
+  .filter((c) => c.kind === 'challenge' && c.status === 'open' && c.territory)
+  .map((c) => c.territory));
+for (const t of data.territories) t.contested = calledFor.has(t.id);
+const missing = [...calledFor].filter((id) => !data.territories.some((t) => t.id === id));
+if (missing.length) throw new Error('challenge for unknown territory: ' + missing.join(', '));
+console.log('open   ' + (calledFor.size ? [...calledFor].join(', ') + ' contested' : 'nothing contested'));
 
 writeFileSync('data/campaign.json', JSON.stringify(data, null, 2) + '\n');
 

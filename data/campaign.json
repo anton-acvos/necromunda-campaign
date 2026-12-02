@@ -824,7 +824,7 @@
       "owner": null,
       "income": 15,
       "rep": null,
-      "contested": false,
+      "contested": true,
       "bordersInner": true,
       "labelX": 445.4,
       "labelY": 300.68,
@@ -1104,7 +1104,7 @@
       "owner": null,
       "income": 20,
       "rep": null,
-      "contested": false,
+      "contested": true,
       "bordersInner": true,
       "labelX": 1447.85,
       "labelY": 598.19,
@@ -1238,7 +1238,7 @@
       "ring": "ring",
       "type": "Gambling Den",
       "settlement": false,
-      "owner": null,
+      "owner": "mycelium",
       "income": 15,
       "standing": "+1 Reputation",
       "rep": 1,
@@ -1586,7 +1586,7 @@
       "boon": null,
       "standing": null,
       "rep": null,
-      "contested": false,
+      "contested": true,
       "labelX": 440.31,
       "labelY": 774.57,
       "polygon": [
@@ -1754,7 +1754,7 @@
       "boon": "Or recruit an Ammo-Jack at a 30 credit discount, if you have none",
       "standing": null,
       "rep": null,
-      "contested": false,
+      "contested": true,
       "labelX": 732.75,
       "labelY": 414.91,
       "polygon": [
@@ -2772,6 +2772,47 @@
       "defender": "archeo-3",
       "status": "open",
       "notes": "Sumptown come in last and walk into the middle of everybody. I-14 touches nothing on the surface, so the Goliaths have to go through I-01 off any of their three holdings or through I-12 off the Harvest Yard to reach it, and what is on the other side is I-13, I-15 and the Last Round — which is to say Mycelium Section, Team 3, the Cult and Precinct 22, all in the same ring of tunnels in the same cycle. Team 3 go down against them, which puts the Van Saar in two tunnels of their own and closes the board: every call this cycle now has somebody waiting in the dark for it."
+    },
+    {
+      "id": "c2-chymist-still",
+      "cycle": 2,
+      "kind": "challenge",
+      "challenger": "chymist-cult",
+      "territory": "weeping-still",
+      "defender": "resource-extraction",
+      "status": "open",
+      "notes": "The first call of the cycle that is not underground. The Weeping Still is unheld ground and it is wedged between the two gangs calling for it: Quarantine’s End on one side is the Cult’s, the Brass Stair on the other is Resource Extraction’s, and both of them want the condensers. Sola Dosis have the better claim on paper — they already hold two stills and what the Weeping Still sells is medicine — but the Ironheads are the ones who can walk a crew onto it without crossing anybody. It is also the Cult’s second call this cycle, after the expedition down to I-18, and the fourth fight the company is in: their own call at I-08, defending the Cult at I-18, defending Bjorn at the Blind Magazine, and this."
+    },
+    {
+      "id": "c2-sumptown-market",
+      "cycle": 2,
+      "kind": "challenge",
+      "challenger": "sumptown",
+      "territory": "cog-market",
+      "defender": "bjorn-prospectors",
+      "status": "open",
+      "notes": "The second time Sumptown Industries have filed on ground they do not touch, and they lost the first one. The Cog Market is unheld and it is nowhere near them — every holding the company has is at the far end of the sector by the Brood Vats, and the stalls are four territories west of that. What does touch the Cog Market is Bjorn’s Cinder Yard, which opens straight onto it, so the Prospectors are the ones answering. Team 3 have two holdings on it as well, the Generatorium and Reclaimers’ Breach, and are staying out of it. It puts Bjorn H.C.L.F in four fights this cycle and Sumptown in three."
+    },
+    {
+      "id": "c2-precinct-writ",
+      "cycle": 2,
+      "kind": "challenge",
+      "challenger": "precinct-22",
+      "territory": "i-03",
+      "defender": "archeo-3",
+      "status": "open",
+      "notes": "A reclamation force, sent under Lady Haera’s personal orders, for the room Precinct 22 already lost once. They filed on the Writ Room off the back of the Pit Market in cycle one and Archeo-Acquisitions Team 3 came up out of Relumen and held it; four Van Saar stood on the objectives and the fifth, Skarper “Gofer” Raleski, took a shield from Sergeant Heemeyer and became the first death of the campaign. The writs are still nailed to the walls and the Bounty Den is still the richest unheld thing in the deep at twenty-five a cycle. This is the first time the same two gangs have been called over the same ground twice. It also puts both of them in three fights, and three of the four other tunnels those two are already in open straight onto the Writ Room: I-02 is the Enforcers’ own call, I-14 and I-15 are where Team 3 are, and all three share a wall with it. Only Mycelium’s call at I-13, which the Enforcers are also answering, is away from the room."
+    },
+    {
+      "id": "c2-mycelium-ledger",
+      "cycle": 2,
+      "kind": "challenge",
+      "challenger": "mycelium",
+      "territory": "black-ledger",
+      "defender": "chymist-cult",
+      "status": "settled",
+      "battle": "b11-black-ledger",
+      "notes": "The same shape as the Weeping Still, one side of the sector over. The Black Ledger is unheld and it sits between the two gangs calling for it: the Sunken Nave on one side is Mycelium’s, the Still Rows on the other are the Cult’s, and it is the richest thing left unclaimed above ground — fifteen a cycle and a point of reputation with it, which is another ten. It also means the Cult have a call out on one flank and a call coming in on the other, both over unheld ground and both in the same cycle: they are reaching west off Quarantine’s End for the Weeping Still while Mycelium Section reach east off the Sunken Nave for the Ledger behind them. That puts Sola Dosis in four fights. Delaque gangs are not usually the ones who announce themselves, and a gambling den where the debts are written down in a real book is exactly the kind of ground Mycelium would rather own than burn."
     }
   ],
   "ledger": [
@@ -4747,6 +4788,27 @@
         }
       ],
       "summary": "Sumptown Industries called for ground they do not touch and the Chymist Cult walked down to hold it. What was down there was a corpse farm, still running. The Cult went in without Carmine, who was in recovery, and without Rosalyn, who was waiting on a doctor, and still only lost one fighter: Jean went out of action and came up with a hand that no longer closes properly. Kizzmekia did most of the work — took a Goliath charge without taking a wound, answered it with a serious one, and put two of Sumptown out of action before the end. Twenty for the mission, twenty for the side job, twenty off the farm, and a point of reputation. The ground stays unheld."
+    },
+    {
+      "id": "b11-black-ledger",
+      "date": "2026-12-02",
+      "cycle": 2,
+      "scenario": "Challenge declined",
+      "territory": "black-ledger",
+      "participants": [
+        "mycelium",
+        "chymist-cult"
+      ],
+      "winner": "mycelium",
+      "played": false,
+      "rewards": [
+        {
+          "gang": "mycelium",
+          "credits": 20,
+          "rep": 1
+        }
+      ],
+      "summary": "Mycelium Section called Sola Dosis out over the Gambling Den and the Cult did not come. It is the fourth concession of the campaign and the third the Cult have made: they gave up the Harvest Yard to Sumptown and the Brass Stair to Resource Extraction in cycle one, and now the book. The only one that ever went their way was the other direction of this exact pairing — Mycelium Section did not come to the Bonepipe, and the Cult took a Rogue Doc for nothing. They had reason: they were already down for the expedition to I-18, the defence of I-15 against Team 3, and their own call on the Weeping Still, and nobody fights four. The Black Ledger passes to Mycelium Section with the reputation that comes with it, and the debts are now recorded by people who were already keeping a second set of books."
     }
   ]
 }
