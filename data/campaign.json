@@ -239,7 +239,7 @@
       "roster": "data/rosters/sumptown.json"
     },
     {
-      "rating": 1270,
+      "rating": 1210,
       "motto": "",
       "id": "chymist-cult",
       "name": "'Sola Dosis' Chymist Cult",
@@ -2709,8 +2709,9 @@
       "kind": "expedition",
       "challenger": "mycelium",
       "target": "i-13",
+      "defender": "precinct-22",
       "status": "open",
-      "notes": "The first call in this campaign that reaches past the first rank of the deep. I-13 touches nothing on the surface at all: the Section have to go through I-10 or I-11 off the Sunken Nave to get to it, and the only charted thing next door is the Last Round, which is where they lost three to the Chymist Cult. Nobody has been put opposite them yet."
+      "notes": "The first call in this campaign that reaches past the first rank of the deep. I-13 touches nothing on the surface at all: the Section have to go through I-10 or I-11 off the Sunken Nave to get to it, and the only charted thing next door is the Last Round, which is where they lost three to the Chymist Cult. Precinct 22 are the ones going down after them, and they are coming a long way to do it: every deep square the Enforcers touch is at the other end of the sector, by their own holdings. They are calling it questioning. That puts Precinct 22 in two tunnels this cycle, their own call at I-02 and this one, at opposite ends of the Reach."
     },
     {
       "id": "c2-chymist-deep",
@@ -2731,6 +2732,34 @@
       "defender": "chymist-cult",
       "status": "open",
       "notes": "I-15 is the one square of the deep that touches both tunnels Team 3 have already walked: Relumen, which they called and won, and the Writ Room, which they held when Precinct 22 came down after them. It also touches the Last Round, which puts every call this cycle — I-08, I-13, I-15 and I-18 — in the same ring of tunnels. Four gangs underground at once, and every one of them now has somebody waiting in the dark except Mycelium Section at I-13. Sola Dosis go down against Team 3, which puts the Cult in two tunnels this cycle: their own call at I-18 and this one, three walls over."
+    },
+    {
+      "id": "c2-bjorn-deep",
+      "cycle": 2,
+      "kind": "expedition",
+      "challenger": "bjorn-prospectors",
+      "target": "i-16",
+      "status": "open",
+      "notes": "I-16 is the hub of the deep: five charted tunnels touch it — Relumen, the Rendering, the Blind Magazine, Hollowbore and the Last Round — and two of those are ones the Prospectors have already walked. They took the Blind Magazine shaft in cycle one and found the other Ironhead company coming the other way, and they were the ones holding Hollowbore when Mycelium Section came down it. Both ways in are therefore known ground and neither went their way. Nobody has been put opposite them yet."
+    },
+    {
+      "id": "c2-precinct-deep",
+      "cycle": 2,
+      "kind": "expedition",
+      "challenger": "precinct-22",
+      "target": "i-02",
+      "status": "open",
+      "notes": "I-02 is the one square of the deep that touches all three Enforcer holdings at once: Precinct House 22, Rustfall Row and the Pit Market all open onto it. Whatever is down there is under their own feet, which is a different kind of reason for going than anybody else has this cycle — every other call is in the ring of tunnels around the Last Round, and this one is at the far end of the sector. It also touches the Brood Vats, which are Sumptown’s, and the Writ Room, where Team 3 turned the Enforcers back in cycle one. Nobody has been put opposite them yet."
+    },
+    {
+      "id": "c2-bjorn-magazine",
+      "cycle": 2,
+      "kind": "challenge",
+      "challenger": "bjorn-prospectors",
+      "territory": "i-06",
+      "defender": "resource-extraction",
+      "status": "open",
+      "notes": "The first challenge in this campaign for ground in the deep rather than on the surface. Nobody formally holds the Blind Magazine — no inner cell has an owner — but Resource Extraction LLC were the ones left standing in it when the lamps came up in cycle one, and they have been spending its Ammo-Jack discount since, so Bjorn are calling them for it. It is also Bjorn’s second call this cycle, after the expedition to I-16 one wall over: the same shaft, approached twice."
     }
   ],
   "ledger": [

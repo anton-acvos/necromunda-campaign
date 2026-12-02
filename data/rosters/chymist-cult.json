@@ -1,6 +1,6 @@
 {
   "gang": "chymist-cult",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "note": "Hand-kept, off the player's own sheet. The generator does not touch this file.",
   "fighters": [
     {
@@ -172,18 +172,20 @@
     {
       "id": 4,
       "name": "Rosalyn",
-      "archetype": "Death Maiden",
+      "archetype": "Blade Maiden",
       "keywords": [
-        "Ganger"
+        "Champion",
+        "Ganger",
+        "Loner"
       ],
-      "rating": 210,
+      "rating": 150,
       "xp": 19,
       "stats": [
         "5\"",
         "4+",
         "4+",
         "3",
-        "3",
+        "4",
         "1",
         "4",
         "2",
@@ -213,11 +215,13 @@
         "Deadly Blows",
         "Hit & Run"
       ],
-      "rules": [],
+      "rules": [
+        "Death-Maiden (Toxin: may reroll a natural 1 to wound)"
+      ],
       "wargear": [
         "Mesh armour"
       ],
-      "status": "Raised as a Death Maiden at the end of cycle one. The statline below is still the Blade Maiden one — the Death Maiden profile has not been filed yet."
+      "status": "Died of the Last Round and was raised as a Death Maiden in the downtime, which Jean did the work for. She came back a point tougher and sixty credits cheaper than the Blade Maiden who went down."
     },
     {
       "id": 5,
