@@ -977,12 +977,14 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       notes: 'Sola Dosis can reach I-18 two ways: through I-09 off Quarantine’s End and the Still Rows, or back through the Last Round, which they walked and won in cycle one. That makes all three of this cycle’s calls — I-08, I-13 and I-18 — the same cluster of tunnels around the Last Round, and the three gangs calling them may well hear each other down there. Resource Extraction LLC go down against the Cult, which puts the company in two tunnels this cycle: their own call at I-08 and this one, one wall over.' },
     { id: 'c2-archeo-deep', cycle: 2, kind: 'expedition', challenger: 'archeo-3', target: 'i-15', defender: 'chymist-cult', status: 'open',
       notes: 'I-15 is the one square of the deep that touches both tunnels Team 3 have already walked: Relumen, which they called and won, and the Writ Room, which they held when Precinct 22 came down after them. It also touches the Last Round, which puts every call this cycle \u2014 I-08, I-13, I-15 and I-18 \u2014 in the same ring of tunnels. Four gangs underground at once, and every one of them now has somebody waiting in the dark except Mycelium Section at I-13. Sola Dosis go down against Team 3, which puts the Cult in two tunnels this cycle: their own call at I-18 and this one, three walls over.' },
-    { id: 'c2-bjorn-deep', cycle: 2, kind: 'expedition', challenger: 'bjorn-prospectors', target: 'i-16', status: 'open',
-      notes: 'I-16 is the hub of the deep: five charted tunnels touch it \u2014 Relumen, the Rendering, the Blind Magazine, Hollowbore and the Last Round \u2014 and two of those are ones the Prospectors have already walked. They took the Blind Magazine shaft in cycle one and found the other Ironhead company coming the other way, and they were the ones holding Hollowbore when Mycelium Section came down it. Both ways in are therefore known ground and neither went their way. Nobody has been put opposite them yet.' },
-    { id: 'c2-precinct-deep', cycle: 2, kind: 'expedition', challenger: 'precinct-22', target: 'i-02', status: 'open',
-      notes: 'I-02 is the one square of the deep that touches all three Enforcer holdings at once: Precinct House 22, Rustfall Row and the Pit Market all open onto it. Whatever is down there is under their own feet, which is a different kind of reason for going than anybody else has this cycle \u2014 every other call is in the ring of tunnels around the Last Round, and this one is at the far end of the sector. It also touches the Brood Vats, which are Sumptown\u2019s, and the Writ Room, where Team 3 turned the Enforcers back in cycle one. Nobody has been put opposite them yet.' },
+    { id: 'c2-bjorn-deep', cycle: 2, kind: 'expedition', challenger: 'bjorn-prospectors', target: 'i-16', defender: 'sumptown', status: 'open',
+      notes: 'I-16 is the hub of the deep: five charted tunnels touch it \u2014 Relumen, the Rendering, the Blind Magazine, Hollowbore and the Last Round \u2014 and two of those are ones the Prospectors have already walked. They took the Blind Magazine shaft in cycle one and found the other Ironhead company coming the other way, and they were the ones holding Hollowbore when Mycelium Section came down it. Both ways in are therefore known ground and neither went their way. Sumptown Industries are the ones going down after them, which is the first time the Goliaths and the Squats have been pointed at each other.' },
+    { id: 'c2-precinct-deep', cycle: 2, kind: 'expedition', challenger: 'precinct-22', target: 'i-02', defender: 'bjorn-prospectors', status: 'open',
+      notes: 'I-02 is the one square of the deep that touches all three Enforcer holdings at once: Precinct House 22, Rustfall Row and the Pit Market all open onto it. Whatever is down there is under their own feet, which is a different kind of reason for going than anybody else has this cycle \u2014 every other call is in the ring of tunnels around the Last Round, and this one is at the far end of the sector. It also touches the Brood Vats, which are Sumptown\u2019s, and the Writ Room, where Team 3 turned the Enforcers back in cycle one. Bjorn H.C.L.F go down against them, which is a long walk from Grudgehold to somebody else\u2019s basement, and it puts the Prospectors in three fights this cycle: their own call at I-16, their challenge for the Blind Magazine, and this.' },
     { id: 'c2-bjorn-magazine', cycle: 2, kind: 'challenge', challenger: 'bjorn-prospectors', territory: 'i-06', defender: 'resource-extraction', status: 'open',
-      notes: 'The first challenge in this campaign for ground in the deep rather than on the surface. Nobody formally holds the Blind Magazine \u2014 no inner cell has an owner \u2014 but Resource Extraction LLC were the ones left standing in it when the lamps came up in cycle one, and they have been spending its Ammo-Jack discount since, so Bjorn are calling them for it. It is also Bjorn\u2019s second call this cycle, after the expedition to I-16 one wall over: the same shaft, approached twice.' }
+      notes: 'The first challenge in this campaign for ground in the deep rather than on the surface. Nobody formally holds the Blind Magazine \u2014 no inner cell has an owner \u2014 but Resource Extraction LLC were the ones left standing in it when the lamps came up in cycle one, and they have been spending its Ammo-Jack discount since, so Bjorn are calling them for it. It is also Bjorn\u2019s second call this cycle, after the expedition to I-16 one wall over: the same shaft, approached twice.' },
+    { id: 'c2-sumptown-deep', cycle: 2, kind: 'expedition', challenger: 'sumptown', target: 'i-14', defender: 'archeo-3', status: 'open',
+      notes: 'Sumptown come in last and walk into the middle of everybody. I-14 touches nothing on the surface, so the Goliaths have to go through I-01 off any of their three holdings or through I-12 off the Harvest Yard to reach it, and what is on the other side is I-13, I-15 and the Last Round \u2014 which is to say Mycelium Section, Team 3, the Cult and Precinct 22, all in the same ring of tunnels in the same cycle. Team 3 go down against them, which puts the Van Saar in two tunnels of their own and closes the board: every call this cycle now has somebody waiting in the dark for it.' }
   ],
 
   /* The log. A challenge that nobody turned up for is still how ground
@@ -1023,6 +1025,15 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
        rate worked out from the ground they hold and the standing they
        have; a gang banks it once a cycle and that is one of these. A
        gang that has not collected yet has no line. */
+    /* The stronghold paid nothing: the company took its boon instead, and
+       a discount is not money until somebody spends it. The other two
+       holdings and the standing are the whole of the eighty. */
+    { id: 'l1-income-sumptown', cycle: 1, gang: 'sumptown', amount: 80,
+      what: 'Cycle one income \u2014 60 off the Brood Vats and the Harvest Yard at thirty apiece, and 20 for the two reputation the Reach pays them for. Sumptown itself paid nothing: the company took the stronghold\u2019s boon instead, a twenty-five credit discount on a ganger, which is still unspent' },
+    { id: 'l1-sumptown-territory-work', cycle: 1, gang: 'sumptown', amount: 30,
+      what: 'Worked out of the company ground at the end of the cycle \u2014 Chain-tooth Dax and Runt-biter at fifteen credits a head' },
+    { id: 'l1-sumptown-doc', cycle: 1, gang: 'sumptown', amount: -30,
+      what: 'Paid to a doc for Stubs Johnson, who was carried out of the Rendering. Drak walked him there himself, which is thirty credits and a leader\u2019s whole downtime' },
     { id: 'l1-income-mycelium', cycle: 1, gang: 'mycelium', amount: 80,
       what: 'Cycle one income \u2014 50 off the Sunken Nave and the Ratgut Tunnels, and 30 for three reputation the Reach is paying them for' },
     /* Two of the three holdings were taken as their boon rather than
@@ -1258,6 +1269,18 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       action: 'Advance: Overwatch',
       notes: 'Three games of turning up and watching, and the Shadow came back up with the first skill on the sheet. Ten credits on the rating.' },
 
+    { id: 'e1-sumptown-drak', cycle: 1, gang: 'sumptown', fighter: 'Drak',
+      action: 'Medical escort: Stubs Johnson',
+      notes: 'The Forge Tyrant went down on his own ground at Rustfall Row and spent the cycle getting over it. What he did with the downtime was walk one of his own gangers to a doctor \u2014 thirty credits, and nothing in it for him.' },
+    { id: 'e1-sumptown-stubs', cycle: 1, gang: 'sumptown', fighter: 'Stubs Johnson',
+      action: 'To the doc',
+      notes: 'Carried out of the Rendering and taken to somebody who could do something about it, with the leader walking him there.' },
+    { id: 'e1-sumptown-dax', cycle: 1, gang: 'sumptown', fighter: 'Chain-tooth Dax',
+      action: 'Working a territory',
+      notes: 'Went out of action at Rustfall Row getting a Goliath back up, and spent the downtime earning. Fifteen credits and no experience in it, which is the trade.' },
+    { id: 'e1-sumptown-runtbiter', cycle: 1, gang: 'sumptown', fighter: 'Runt-biter',
+      action: 'Working a territory',
+      notes: 'Fifteen credits off the company ground. Three of the seven have been given something to do with the cycle; the other four are still owed.' },
     { id: 'e1-bjorn-okri-escort', cycle: 1, gang: 'bjorn-prospectors', fighter: 'Okri Goldhands',
       action: 'Medical escort: Sven Silverhorn',
       notes: 'The company champion spent the whole of the downtime carrying the medic to somebody who could do for them what they do for everybody else. Fifty credits out of the stash, and the Hollowbore finally stops costing Bjorn H.C.L.F anything.' },
