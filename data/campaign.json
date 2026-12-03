@@ -2465,7 +2465,7 @@
       "id": "conversion-eradicator",
       "roll": 10,
       "name": "Conversion Eradicator",
-      "kind": "Personal equipment",
+      "kind": "Wargear",
       "holder": null,
       "value": 110,
       "effect": "Every ranged weapon carried by this fighter gains +1 Strength and +1 AP, and becomes unstable."

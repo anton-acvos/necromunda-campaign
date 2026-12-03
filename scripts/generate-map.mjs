@@ -906,7 +906,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
     { id: 'time-sink', roll: 4, name: 'The Time Sink', kind: 'Wargear', holder: null, value: 90,
       effect: 'Any enemy fighter within Engagement range suffers \u22121 WS. Time runs slow around the bearer, and it is not pleasant to stand near.' },
 
-    { id: 'conversion-eradicator', roll: 10, name: 'Conversion Eradicator', kind: 'Personal equipment', holder: null, value: 110,
+    { id: 'conversion-eradicator', roll: 10, name: 'Conversion Eradicator', kind: 'Wargear', holder: null, value: 110,
       effect: 'Every ranged weapon carried by this fighter gains +1 Strength and +1 AP, and becomes unstable.' },
 
     /* Set aside by the arbitrator rather than left on the table: this
