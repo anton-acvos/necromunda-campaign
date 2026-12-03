@@ -578,6 +578,21 @@
     }
     box.appendChild(bar);
 
+    /* Anything another gang has been allowed to do on this ground. It sits
+       under the owner, because it is a thing the owner granted. */
+    if (g) {
+      accordsNow().filter(function (a) {
+        return accordSides(a).indexOf(g.id) >= 0;
+      }).forEach(function (a) {
+        var who = gangOf(accordOther(a, g.id));
+        var p = h('p', 'notes is-accord');
+        p.appendChild(h('b', null, a.kind || 'Agreement'));
+        p.appendChild(document.createTextNode(
+          ' — with ' + (who ? who.name : '—') + ', ' + accordUntil(a) + '.'));
+        box.appendChild(p);
+      });
+    }
+
     if (t.section === 'inner' && !t.surveyed) {
       box.appendChild(h('p', 'notes',
         'The ground is charted and nothing else is. What this holding is, what it is worth and whatever already lives in it all get written down the first time a gang walks it.'));
@@ -824,6 +839,36 @@
       phase: p ? p.name.replace(/ Phase$/, '') : null,
       label: 'Cycle ' + cycle + (p ? ' \u00b7 ' + p.name.replace(/ Phase$/, '') : '')
     };
+  }
+
+  /* An agreement runs to the end of a named phase, so the cycle it expires
+     on is worked out from the plan rather than written down twice. One that
+     has run out is not shown at all: the board is what is true now. */
+  function accordsNow() {
+    var cur = (state.data.campaign || {}).cycle;
+    return (state.data.accords || []).filter(function (a) {
+      var band = phasePlan().filter(function (b) { return b.phase.id === a.phase; })[0];
+      if (!band || cur == null) return false;
+      return cur >= (a.from || band.from) && cur <= band.to;
+    });
+  }
+
+  /* An accord is either one-sided, with a gang granting another something,
+     or mutual, with two sides and no direction. Both shapes answer the same
+     question: who is in it. */
+  function accordSides(a) {
+    return a.between || [a.grantor, a.grantee].filter(Boolean);
+  }
+
+  function accordOther(a, id) {
+    return accordSides(a).filter(function (x) { return x !== id; })[0];
+  }
+
+  function accordUntil(a) {
+    var band = phasePlan().filter(function (b) { return b.phase.id === a.phase; })[0];
+    if (!band) return '';
+    return 'to the end of cycle ' + band.to +
+           ', the last of the ' + band.phase.name.replace(/ Phase$/, '') + ' phase';
   }
 
   function phaseOfCycle(cycle) {
@@ -2555,6 +2600,26 @@
     }
 
     card.appendChild(list);
+
+    /* Standing agreements, from either side of them. */
+    var deals = accordsNow().filter(function (a) {
+      return accordSides(a).indexOf(g.id) >= 0;
+    });
+    if (deals.length) {
+      var box = h('div', 'accords');
+      box.appendChild(h('h5', 'accords-head',
+        deals.length === 1 ? 'An understanding' : 'Understandings'));
+      deals.forEach(function (a) {
+        var other = gangOf(accordOther(a, g.id));
+        var p = h('p', 'accord-line');
+        p.appendChild(h('b', null, (a.kind || 'Agreement') + ' with ' +
+          (other ? other.name : '—')));
+        p.appendChild(document.createTextNode(' — ' + a.what + ', ' + accordUntil(a) + '.'));
+        box.appendChild(p);
+        if (a.notes) box.appendChild(h('p', 'accord-note', a.notes));
+      });
+      card.appendChild(box);
+    }
 
     card.appendChild(stashFold(g));
     var lock = lockupFold(g);

@@ -1248,6 +1248,28 @@ body {
 .fold-note { margin: 0; font-size: 0.78rem; color: var(--ink-faint); }
 .fold-note.is-off { color: var(--warn); }
 
+/* What a gang has agreed with another gang. Not ground and not a fight,
+   so it sits apart from both. */
+.accords {
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--warn);
+  padding: 10px 12px;
+  margin-top: 10px;
+}
+.accords-head {
+  margin: 0 0 6px;
+  font-family: var(--mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--warn);
+}
+.accord-line { margin: 0; font-size: 0.82rem; color: var(--ink-dim); }
+.accord-note + .accord-line { margin-top: 10px; }
+.accord-line b { color: var(--ink); }
+.accord-note { margin: 5px 0 0; font-size: 0.78rem; color: var(--ink-faint); }
+.notes.is-accord { color: var(--warn); }
+
 /* The dead, after the sheet rather than on it. */
 .fallen {
   border-top: 1px solid var(--line);

@@ -482,6 +482,43 @@ const rosterNames = new Map();
   }
 }
 
+/* An accord names two gangs, a stretch of the campaign and what was
+   agreed. The phase has to be one the plan actually has, or it would
+   never expire. */
+{
+  const phaseIds = new Set((data.campaign?.phases ?? []).map((p) => p.id));
+  const ids = new Set();
+  for (const [i, a] of (data.accords ?? []).entries()) {
+    const at = `accords[${i}]`;
+    if (!a.id) err(`${at}.id: required`);
+    else if (ids.has(a.id)) err(`${at}.id: duplicate "${a.id}"`);
+    else ids.add(a.id);
+    /* One-sided: a grantor lets a grantee do something. Mutual: two sides
+       and no direction. Either shape, but not neither and not both. */
+    const sides = a.between ?? [a.grantor, a.grantee].filter(Boolean);
+    if (a.between && (a.grantor || a.grantee)) {
+      err(`${at}: has both "between" and a grantor/grantee \u2014 pick one shape`);
+    }
+    if (sides.length !== 2) {
+      err(`${at}: an agreement is between two gangs, got ${sides.length}`);
+    }
+    for (const id of sides) {
+      if (!gangIds.has(id)) err(`${at}: unknown gang id "${id}"`);
+    }
+    if (sides.length === 2 && sides[0] === sides[1]) {
+      err(`${at}: a gang cannot make an agreement with itself`);
+    }
+    if (!Number.isInteger(a.from) || a.from < 1) {
+      err(`${at}.from: required \u2014 the cycle it starts, in campaign time`);
+    }
+    if (!a.phase) err(`${at}.phase: required \u2014 the phase it runs to the end of`);
+    else if (!phaseIds.has(a.phase)) {
+      err(`${at}.phase: no phase "${a.phase}" in the plan`);
+    }
+    if (!a.what) err(`${at}.what: required \u2014 one line saying what was agreed`);
+  }
+}
+
 /* The dead were on the sheet when the thing happened, so every check that
    wants a roster name takes them too. Merged in here, once, rather than
    taught to each check separately. */

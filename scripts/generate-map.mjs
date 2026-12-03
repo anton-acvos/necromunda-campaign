@@ -1247,6 +1247,23 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
      renown on the Heroes board: renown is for what a fighter did to the
      other gangs, and everybody gets the same actions. A fighter stuck in
      recovery has no entry, because recovery is not something they did. */
+  /* What gangs have agreed between themselves. Not a fight and not ground:
+     a thing one gang lets another do, for a stated stretch of the campaign.
+     `phase` is the phase it runs to the end of, which the site turns into a
+     cycle, so the agreement expires on its own when the campaign moves on
+     and nobody has to remember to delete it. */
+  accords: [
+    { id: 'a1-escher-delaque-passage', kind: 'Passage', from: 1, phase: 'exploration',
+      between: ['chymist-cult', 'mycelium'], mutual: true,
+      what: 'Each may cross the other\u2019s ground unchallenged',
+      notes: 'Agreed between Sola Dosis and Mycelium Section at the start of the Exploration phase, before either had walked the deep. It opens the whole eastern side of the Reach to both of them: Quarantine\u2019s End, the Still Rows and the Bonepipe on the Cult\u2019s side, the Sunken Nave, the Ratgut Tunnels and the Black Ledger on the Section\u2019s, and between them every approach to I-09, I-10 and I-11 without either crossing anybody else.' },
+
+    { id: 'a1-escher-delaque-claims', kind: 'Claims', from: 1, phase: 'exploration',
+      between: ['chymist-cult', 'mycelium'], mutual: true,
+      what: 'The Bonepipe for the Black Ledger \u2014 neither contests the other\u2019s',
+      notes: 'The other half of the same arrangement, and the reason two challenges went the way they did. Mycelium Section did not come to the Bonepipe in cycle one and the Rogue Doc went to the Cult unopposed; Sola Dosis did not come to the Black Ledger in cycle two and the Gambling Den went to the Section the same way. Both parties maintain that the fight at the Last Round, in which four Escher went down and Mycelium Section lost nobody, was an unfortunate accident.' }
+  ],
+
   /* Who is not coming back. A dead fighter leaves the roster, because a
      roster is who a gang can field, but the log keeps naming them: the
      battle they died in, the downtime that killed them. This is the list

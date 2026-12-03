@@ -3385,6 +3385,34 @@
       "what": "Carried out of the Last Round with a critical injury and nobody reached a doc in time. The Cult spent the downtime and sixty credits putting her back on her feet anyway, and what stood up at the end of it was a Death Maiden. Everything in the Reach that has seen her since knows what she is. That is worth something nobody earned with a gun."
     }
   ],
+  "accords": [
+    {
+      "id": "a1-escher-delaque-passage",
+      "kind": "Passage",
+      "from": 1,
+      "phase": "exploration",
+      "between": [
+        "chymist-cult",
+        "mycelium"
+      ],
+      "mutual": true,
+      "what": "Each may cross the other’s ground unchallenged",
+      "notes": "Agreed between Sola Dosis and Mycelium Section at the start of the Exploration phase, before either had walked the deep. It opens the whole eastern side of the Reach to both of them: Quarantine’s End, the Still Rows and the Bonepipe on the Cult’s side, the Sunken Nave, the Ratgut Tunnels and the Black Ledger on the Section’s, and between them every approach to I-09, I-10 and I-11 without either crossing anybody else."
+    },
+    {
+      "id": "a1-escher-delaque-claims",
+      "kind": "Claims",
+      "from": 1,
+      "phase": "exploration",
+      "between": [
+        "chymist-cult",
+        "mycelium"
+      ],
+      "mutual": true,
+      "what": "The Bonepipe for the Black Ledger — neither contests the other’s",
+      "notes": "The other half of the same arrangement, and the reason two challenges went the way they did. Mycelium Section did not come to the Bonepipe in cycle one and the Rogue Doc went to the Cult unopposed; Sola Dosis did not come to the Black Ledger in cycle two and the Gambling Den went to the Section the same way. Both parties maintain that the fight at the Last Round, in which four Escher went down and Mycelium Section lost nobody, was an unfortunate accident."
+    }
+  ],
   "fallen": [
     {
       "gang": "archeo-3",
