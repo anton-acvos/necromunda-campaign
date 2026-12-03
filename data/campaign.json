@@ -2711,9 +2711,9 @@
       "kind": "expedition",
       "challenger": "mycelium",
       "target": "i-13",
-      "defender": "precinct-22",
+      "defender": "sumptown",
       "status": "open",
-      "notes": "The first call in this campaign that reaches past the first rank of the deep. I-13 touches nothing on the surface at all: the Section have to go through I-10 or I-11 off the Sunken Nave to get to it, and the only charted thing next door is the Last Round, which is where they lost three to the Chymist Cult. Precinct 22 are the ones going down after them, and they are coming a long way to do it: every deep square the Enforcers touch is at the other end of the sector, by their own holdings. They are calling it questioning. That puts Precinct 22 in two tunnels this cycle, their own call at I-02 and this one, at opposite ends of the Reach."
+      "notes": "The first call in this campaign that reaches past the first rank of the deep. I-13 touches nothing on the surface at all: the Section have to go through I-10 or I-11 off the Sunken Nave to get to it, and the only charted thing next door is the Last Round, which is where they lost three to the Chymist Cult. Sumptown Industries are the ones going down after them, and they do not have far to go: I-13 shares a wall with I-14, which is the Goliaths’ own call this cycle, and another with I-12, which opens off the Harvest Yard. Two Sumptown crews in adjoining tunnels on the same night. The Goliaths and the Delaque have never been pointed at each other before."
     },
     {
       "id": "c2-chymist-deep",
@@ -2721,9 +2721,9 @@
       "kind": "expedition",
       "challenger": "chymist-cult",
       "target": "i-18",
-      "defender": "resource-extraction",
+      "defender": "bjorn-prospectors",
       "status": "open",
-      "notes": "Sola Dosis can reach I-18 two ways: through I-09 off Quarantine’s End and the Still Rows, or back through the Last Round, which they walked and won in cycle one. That makes all three of this cycle’s calls — I-08, I-13 and I-18 — the same cluster of tunnels around the Last Round, and the three gangs calling them may well hear each other down there. Resource Extraction LLC go down against the Cult, which puts the company in two tunnels this cycle: their own call at I-08 and this one, one wall over."
+      "notes": "Sola Dosis can reach I-18 two ways: through I-09 off Quarantine’s End and the Still Rows, or back through the Last Round, which they walked and won in cycle one. That makes all three of this cycle’s calls — I-08, I-13 and I-18 — the same cluster of tunnels around the Last Round, and the three gangs calling them may well hear each other down there. Bjorn H.C.L.F go down against the Cult, which is a long way from Grudgehold and reached the way the Prospectors reach anything down there — through the Last Round, which touches I-18 on one side and I-16, their own call, on the other. Two Bjorn crews either side of the same drinking hole. The Squats and the Escher have never met."
     },
     {
       "id": "c2-archeo-deep",
@@ -2741,9 +2741,9 @@
       "kind": "expedition",
       "challenger": "bjorn-prospectors",
       "target": "i-16",
-      "defender": "sumptown",
+      "defender": "precinct-22",
       "status": "open",
-      "notes": "I-16 is the hub of the deep: five charted tunnels touch it — Relumen, the Rendering, the Blind Magazine, Hollowbore and the Last Round — and two of those are ones the Prospectors have already walked. They took the Blind Magazine shaft in cycle one and found the other Ironhead company coming the other way, and they were the ones holding Hollowbore when Mycelium Section came down it. Both ways in are therefore known ground and neither went their way. Sumptown Industries are the ones going down after them, which is the first time the Goliaths and the Squats have been pointed at each other."
+      "notes": "I-16 is the hub of the deep: five charted tunnels touch it — Relumen, the Rendering, the Blind Magazine, Hollowbore and the Last Round — and two of those are ones the Prospectors have already walked. They took the Blind Magazine shaft in cycle one and found the other Ironhead company coming the other way, and they were the ones holding Hollowbore when Mycelium Section came down it. Both ways in are therefore known ground and neither went their way. Precinct 22 are the ones going down after them, which is the longest reach the Enforcers have made: every square of the deep they touch is at the far end of the sector by their own holdings, and the hub is as deep in as anybody goes. Precinct 22 and the Prospectors have never met."
     },
     {
       "id": "c2-precinct-deep",
@@ -2751,9 +2751,9 @@
       "kind": "expedition",
       "challenger": "precinct-22",
       "target": "i-02",
-      "defender": "bjorn-prospectors",
+      "defender": "resource-extraction",
       "status": "open",
-      "notes": "I-02 is the one square of the deep that touches all three Enforcer holdings at once: Precinct House 22, Rustfall Row and the Pit Market all open onto it. Whatever is down there is under their own feet, which is a different kind of reason for going than anybody else has this cycle — every other call is in the ring of tunnels around the Last Round, and this one is at the far end of the sector. It also touches the Brood Vats, which are Sumptown’s, and the Writ Room, where Team 3 turned the Enforcers back in cycle one. Bjorn H.C.L.F go down against them, which is a long walk from Grudgehold to somebody else’s basement, and it puts the Prospectors in three fights this cycle: their own call at I-16, their challenge for the Blind Magazine, and this."
+      "notes": "I-02 is the one square of the deep that touches all three Enforcer holdings at once: Precinct House 22, Rustfall Row and the Pit Market all open onto it. Whatever is down there is under their own feet, which is a different kind of reason for going than anybody else has this cycle — every other call is in the ring of tunnels around the Last Round, and this one is at the far end of the sector. It also touches the Brood Vats, which are Sumptown’s, and the Writ Room, where Team 3 turned the Enforcers back in cycle one. Resource Extraction LLC go down against them, which is the longest walk anybody makes this cycle: every piece of ground the company holds is at the opposite end of the Reach, and I-02 opens onto nothing but Enforcer holdings, the Brood Vats and the Writ Room. The company and the Enforcers have never met either."
     },
     {
       "id": "c2-bjorn-magazine",
@@ -2784,7 +2784,7 @@
       "territory": "weeping-still",
       "defender": "resource-extraction",
       "status": "open",
-      "notes": "The first call of the cycle that is not underground. The Weeping Still is unheld ground and it is wedged between the two gangs calling for it: Quarantine’s End on one side is the Cult’s, the Brass Stair on the other is Resource Extraction’s, and both of them want the condensers. Sola Dosis have the better claim on paper — they already hold two stills and what the Weeping Still sells is medicine — but the Ironheads are the ones who can walk a crew onto it without crossing anybody. It is also the Cult’s second call this cycle, after the expedition down to I-18, and the fourth fight the company is in: their own call at I-08, defending the Cult at I-18, defending Bjorn at the Blind Magazine, and this."
+      "notes": "The first call of the cycle that is not underground. The Weeping Still is unheld ground and it is wedged between the two gangs calling for it: Quarantine’s End on one side is the Cult’s, the Brass Stair on the other is Resource Extraction’s, and both of them want the condensers. Sola Dosis have the better claim on paper — they already hold two stills and what the Weeping Still sells is medicine — but the Ironheads are the ones who can walk a crew onto it without crossing anybody. It is also the Cult’s second call this cycle, after the expedition down to I-18, and the fourth fight the company is in: their own call at I-08, their challenge for Hollowbore, the walk down after the Enforcers at I-02, and this. Nobody in the Reach is in more."
     },
     {
       "id": "c2-sumptown-market",
@@ -2804,7 +2804,7 @@
       "territory": "i-03",
       "defender": "archeo-3",
       "status": "open",
-      "notes": "A reclamation force, sent under Lady Haera’s personal orders, for the room Precinct 22 already lost once. They filed on the Writ Room off the back of the Pit Market in cycle one and Archeo-Acquisitions Team 3 came up out of Relumen and held it; four Van Saar stood on the objectives and the fifth, Skarper “Gofer” Raleski, took a shield from Sergeant Heemeyer and became the first death of the campaign. The writs are still nailed to the walls and the Bounty Den is still the richest unheld thing in the deep at twenty-five a cycle. This is the first time the same two gangs have been called over the same ground twice. It also puts both of them in three fights, and three of the four other tunnels those two are already in open straight onto the Writ Room: I-02 is the Enforcers’ own call, I-14 and I-15 are where Team 3 are, and all three share a wall with it. Only Mycelium’s call at I-13, which the Enforcers are also answering, is away from the room."
+      "notes": "A reclamation force, sent under Lady Haera’s personal orders, for the room Precinct 22 already lost once. They filed on the Writ Room off the back of the Pit Market in cycle one and Archeo-Acquisitions Team 3 came up out of Relumen and held it; four Van Saar stood on the objectives and the fifth, Skarper “Gofer” Raleski, took a shield from Sergeant Heemeyer and became the first death of the campaign. The writs are still nailed to the walls and the Bounty Den is still the richest unheld thing in the deep at twenty-five a cycle. This is the first time the same two gangs have been called over the same ground twice. It also puts both of them in three fights, and three of the four other tunnels those two are in open straight onto the Writ Room: I-02 is the Enforcers’ own call, I-14 and I-15 are where Team 3 are, and all three share a wall with it. Only I-16, where the Enforcers are going down after Bjorn, is away from the room, and that is the far side of the deep."
     },
     {
       "id": "c2-mycelium-ledger",
