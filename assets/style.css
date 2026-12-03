@@ -1275,9 +1275,8 @@ body {
   color: var(--warn);
 }
 .accord-line { margin: 0; font-size: 0.82rem; color: var(--ink-dim); }
-.accord-note + .accord-line { margin-top: 10px; }
+.accord-line + .accord-line { margin-top: 5px; }
 .accord-line b { color: var(--ink); }
-.accord-note { margin: 5px 0 0; font-size: 0.78rem; color: var(--ink-faint); }
 .notes.is-accord { color: var(--warn); }
 
 /* The dead, after the sheet rather than on it. */

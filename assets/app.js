@@ -867,8 +867,7 @@
   function accordUntil(a) {
     var band = phasePlan().filter(function (b) { return b.phase.id === a.phase; })[0];
     if (!band) return '';
-    return 'to the end of cycle ' + band.to +
-           ', the last of the ' + band.phase.name.replace(/ Phase$/, '') + ' phase';
+    return 'to the end of cycle ' + band.to;
   }
 
   function phaseOfCycle(cycle) {
@@ -2620,10 +2619,9 @@
         var other = gangOf(accordOther(a, g.id));
         var p = h('p', 'accord-line');
         p.appendChild(h('b', null, (a.kind || 'Agreement') + ' with ' +
-          (other ? other.name : '—')));
+          (other ? (other.short || other.name) : '—')));
         p.appendChild(document.createTextNode(' — ' + a.what + ', ' + accordUntil(a) + '.'));
         box.appendChild(p);
-        if (a.notes) box.appendChild(h('p', 'accord-note', a.notes));
       });
       card.appendChild(box);
     }
