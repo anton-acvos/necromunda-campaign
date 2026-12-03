@@ -1646,7 +1646,7 @@
       "boon": null,
       "standing": "+1 Reputation",
       "rep": 1,
-      "contested": false,
+      "contested": true,
       "labelX": 453.47,
       "labelY": 598.55,
       "polygon": [
@@ -2826,6 +2826,18 @@
       "defender": "bjorn-prospectors",
       "status": "open",
       "notes": "Mine Workings, twenty a cycle or two respirators out of the stores, and a mining company calling for them. Hollowbore is a worked seam the Squats never filed; Mycelium Section charted it in cycle one, beating Bjorn to it by a day and leaving four Squats on the floor, and then walked out without claiming it. Resource Extraction LLC touch it from two sides — Holestead and the Scrap Shoals both open onto it — which is more of the ground around it than anybody else has. It is the second call for deep ground this cycle and the first since the Blind Magazine proved a cell down there can carry a name, which the company watched happen one wall over, having given that one up without a shot. Bjorn H.C.L.F answer for it, which makes this the third time the two Ironhead companies have been pointed at the same ground and the second in two cycles at the bottom of the same shaft. Bjorn lost the race to Hollowbore in cycle one by a day, they own the Blind Magazine one wall over because the company walked away from it last week, and Grudgehold opens onto the seam as well. Neither of them is going to call this a misunderstanding twice."
+    },
+    {
+      "id": "c2-archeo-relumen",
+      "cycle": 2,
+      "kind": "challenge",
+      "challenger": "archeo-3",
+      "territory": "i-04",
+      "calledOn": "precinct-22",
+      "defender": "mycelium",
+      "status": "open",
+      "prize": "Precinct 22 stand down, so the ground is not what is on the table. If Mycelium Section hold Relumen they do not take it — they take a favour owed by Lady Haera, who will stand with them in one fight, in a cycle of their choosing, for nothing.",
+      "notes": "Archeo-Acquisitions Team 3 filed on the generatorium they lit themselves. Relumen has been burning on its own governors since cycle one and nobody holds it, which is fifteen a cycle and a point of reputation sitting in a tunnel that opens straight onto Reclaimers’ Breach, the Team’s own ground. The call went in against Precinct 22 and Lady Haera ordered them out of it, then hired House Delaque to hold the stack in their place — the first time in this campaign a gang has been paid to fight somebody else’s challenge. It puts Mycelium Section back in Relumen against the gang that took it off them: the Section went down against Team 3 there in cycle one and came out with three on the floor, Slippery Jack enfeebled and the Destroying Angel out cold. This time they are not playing for the ground. It is Team 3’s fourth fight of the cycle and the Section’s third, which leaves nobody in the Reach in fewer than three."
     }
   ],
   "ledger": [

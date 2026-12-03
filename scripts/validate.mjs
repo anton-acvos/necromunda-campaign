@@ -237,6 +237,19 @@ for (const [i, c] of (data.challenges ?? []).entries()) {
   if (c.kind === 'expedition' && stake && !innerIds.has(stake)) {
     err(`${at}.target: "${stake}" is not in the deep`);
   }
+  /* A call can be filed against one gang and answered by another, which
+     is what `calledOn` records. It is only meaningful if somebody else
+     actually turned up, so it needs a defender that is not itself. */
+  if (c.calledOn != null) {
+    if (!gangIds.has(c.calledOn)) err(`${at}.calledOn: unknown gang id "${c.calledOn}"`);
+    if (!c.defender) err(`${at}.calledOn: set, but nobody is down as the defender`);
+    else if (c.calledOn === c.defender) {
+      err(`${at}.calledOn: same gang as the defender, so nobody stood down`);
+    }
+    if (c.calledOn === c.challenger) {
+      err(`${at}.calledOn: a gang cannot file a call against itself`);
+    }
+  }
 }
 
 /* --- archeotech --- */

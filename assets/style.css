@@ -689,6 +689,16 @@ body {
 .slate-what .swatch { margin: 0; }
 .slate-who { font-size: 0.8rem; color: var(--ink-faint); }
 .slate-note { font-size: 0.82rem; line-height: 1.45; color: var(--ink-dim); max-width: 70ch; }
+/* What is on the table, when it is not the ground the call names. */
+.slate-prize {
+  margin: 0;
+  padding-left: 9px;
+  border-left: 3px solid var(--warn);
+  font-size: 0.82rem;
+  line-height: 1.45;
+  color: var(--ink-dim);
+  max-width: 70ch;
+}
 
 .slate-row.is-done { border-left-color: var(--line); background: var(--bg-raised); }
 .slate-row.is-done .slate-who { color: var(--ink-dim); }

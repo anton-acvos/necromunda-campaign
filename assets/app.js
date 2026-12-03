@@ -1030,6 +1030,7 @@
 
       var under = done ? outcomeOf(c) : standingOf(c);
       if (under) body.appendChild(h('p', 'slate-who', under));
+      if (c.prize) body.appendChild(h('p', 'slate-prize', c.prize));
       if (c.notes) body.appendChild(h('p', 'slate-note', c.notes));
 
       row.appendChild(body);
@@ -1052,7 +1053,13 @@
       return c.kind === 'expedition' ? 'Nobody paired with it yet'
                                      : 'Defender to be decided';
     }
-    return c.kind === 'expedition' ? 'Stumbles into ' + (d.short || d.name) : null;
+    if (c.kind === 'expedition') return 'Stumbles into ' + (d.short || d.name);
+    if (c.calledOn) {
+      var o = gangOf(c.calledOn);
+      return (o ? (o.short || o.name) : c.calledOn) + ' were called and stood down \u2014 ' +
+             (d.short || d.name) + ' answer in their place';
+    }
+    return null;
   }
 
   /* How it went, read off the log entry the challenge points at. */
