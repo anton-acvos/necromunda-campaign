@@ -384,16 +384,34 @@
         }));
       }
 
-      gLabels.appendChild(el('text', {
-        x: t.labelX, y: t.labelY - 1,
-        class: 'deep-name' + (t.surveyed ? ' is-walked' : '')
-      }, t.surveyed && t.name ? t.name : (t.designation || t.id)));
-      var subY = t.labelY + 14;
+      var subY;
       if (g) {
+        /* A cell with an owner is ordinary ground that happens to be below
+           the border, so it is labelled the way the ring is: the deep's own
+           lettering is pitched to read over fog, not over a gang colour. */
+        var dLines = wrapLabel(t.name || t.designation || t.id);
+        var dBase = t.labelY - (dLines.length > 1 ? 8 : 0) - 2;
+        dLines.forEach(function (line, i) {
+          gLabels.appendChild(el('text', {
+            x: t.labelX, y: dBase + i * 19, class: 'territory-name'
+          }, line));
+        });
+        subY = dBase + dLines.length * 19 + 1;
+      } else {
         gLabels.appendChild(el('text', {
-          x: t.labelX, y: subY, class: 'deep-sub'
+          x: t.labelX, y: t.labelY - 1,
+          class: 'deep-name' + (t.surveyed ? ' is-walked' : '')
+        }, t.surveyed && t.name ? t.name : (t.designation || t.id)));
+        subY = t.labelY + 14;
+      }
+      if (g) {
+        /* Ground with an owner reads the same on both sides of the border:
+           the deep's dim blue is for cells nobody holds, and it disappears
+           over a gang colour. */
+        gLabels.appendChild(el('text', {
+          x: t.labelX, y: subY, class: 'territory-owner'
         }, g.short || g.house));
-        subY += 13;
+        subY += 15;
       }
       if (bids.length) {
         gLabels.appendChild(el('text', {

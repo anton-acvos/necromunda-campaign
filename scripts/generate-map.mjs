@@ -2,7 +2,8 @@
    Builds a weighted Voronoi (power) tessellation so territories read as
    countries sharing borders, not nodes on a graph, and so every tile comes
    out about the same size. Emits data/campaign.json. */
-import { writeFileSync } from 'node:fs';
+import { writeFileSync, readFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 
 /* The charted section is one band: all twenty-two holdings, held and
    unclaimed alike, sit on a single ring around the deep. Tile sizes are
@@ -995,7 +996,9 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
     { id: 'c2-precinct-writ', cycle: 2, kind: 'challenge', challenger: 'precinct-22', territory: 'i-03', defender: 'archeo-3', status: 'open',
       notes: 'A reclamation force, sent under Lady Haera\u2019s personal orders, for the room Precinct 22 already lost once. They filed on the Writ Room off the back of the Pit Market in cycle one and Archeo-Acquisitions Team 3 came up out of Relumen and held it; four Van Saar stood on the objectives and the fifth, Skarper \u201cGofer\u201d Raleski, took a shield from Sergeant Heemeyer and became the first death of the campaign. The writs are still nailed to the walls and the Bounty Den is still the richest unheld thing in the deep at twenty-five a cycle. This is the first time the same two gangs have been called over the same ground twice. It also puts both of them in three fights, and three of the four other tunnels those two are already in open straight onto the Writ Room: I-02 is the Enforcers\u2019 own call, I-14 and I-15 are where Team 3 are, and all three share a wall with it. Only Mycelium\u2019s call at I-13, which the Enforcers are also answering, is away from the room.' },
     { id: 'c2-mycelium-ledger', cycle: 2, kind: 'challenge', challenger: 'mycelium', territory: 'black-ledger', defender: 'chymist-cult', status: 'settled', battle: 'b11-black-ledger',
-      notes: 'The same shape as the Weeping Still, one side of the sector over. The Black Ledger is unheld and it sits between the two gangs calling for it: the Sunken Nave on one side is Mycelium\u2019s, the Still Rows on the other are the Cult\u2019s, and it is the richest thing left unclaimed above ground \u2014 fifteen a cycle and a point of reputation with it, which is another ten. It also means the Cult have a call out on one flank and a call coming in on the other, both over unheld ground and both in the same cycle: they are reaching west off Quarantine\u2019s End for the Weeping Still while Mycelium Section reach east off the Sunken Nave for the Ledger behind them. That puts Sola Dosis in four fights. Delaque gangs are not usually the ones who announce themselves, and a gambling den where the debts are written down in a real book is exactly the kind of ground Mycelium would rather own than burn.' }
+      notes: 'The same shape as the Weeping Still, one side of the sector over. The Black Ledger is unheld and it sits between the two gangs calling for it: the Sunken Nave on one side is Mycelium\u2019s, the Still Rows on the other are the Cult\u2019s, and it is the richest thing left unclaimed above ground \u2014 fifteen a cycle and a point of reputation with it, which is another ten. It also means the Cult have a call out on one flank and a call coming in on the other, both over unheld ground and both in the same cycle: they are reaching west off Quarantine\u2019s End for the Weeping Still while Mycelium Section reach east off the Sunken Nave for the Ledger behind them. That puts Sola Dosis in four fights. Delaque gangs are not usually the ones who announce themselves, and a gambling den where the debts are written down in a real book is exactly the kind of ground Mycelium would rather own than burn.' },
+    { id: 'c2-resource-hollowbore', cycle: 2, kind: 'challenge', challenger: 'resource-extraction', territory: 'i-07', defender: 'bjorn-prospectors', status: 'open',
+      notes: 'Mine Workings, twenty a cycle or two respirators out of the stores, and a mining company calling for them. Hollowbore is a worked seam the Squats never filed; Mycelium Section charted it in cycle one, beating Bjorn to it by a day and leaving four Squats on the floor, and then walked out without claiming it. Resource Extraction LLC touch it from two sides \u2014 Holestead and the Scrap Shoals both open onto it \u2014 which is more of the ground around it than anybody else has. It is the second call for deep ground this cycle and the first since the Blind Magazine proved a cell down there can carry a name, which the company watched happen one wall over, having given that one up without a shot. Bjorn H.C.L.F answer for it, which makes this the third time the two Ironhead companies have been pointed at the same ground and the second in two cycles at the bottom of the same shaft. Bjorn lost the race to Hollowbore in cycle one by a day, they own the Blind Magazine one wall over because the company walked away from it last week, and Grudgehold opens onto the seam as well. Neither of them is going to call this a misunderstanding twice.' }
   ],
 
   /* The log. A challenge that nobody turned up for is still how ground
@@ -1896,9 +1899,10 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       winner: 'bjorn-prospectors',
       played: false,
       rewards: [
-        { gang: 'bjorn-prospectors', rep: 1 }
+        { gang: 'bjorn-prospectors', rep: 1 },
+        { gang: 'resource-extraction', credits: 20 }
       ],
-      summary: 'The two Ironhead companies shot at each other in the dark over this store in cycle one and neither of them knew who they were shooting at. Bjorn called for it properly this time and Resource Extraction LLC did not come down to argue, which is the second concession of the cycle and the first the company has ever made. The Blind Magazine is Bjorn\u2019s: a Bullet Den at the bottom of the Deadfall, fifteen a cycle or an Ammo-Jack at thirty off, and a point of reputation for taking it. It is also the first cell of the deep that anybody owns. Every other holding down there has been walked, fought over and left; this one has a name on it.' }
+      summary: 'The two Ironhead companies shot at each other in the dark over this store in cycle one and neither of them knew who they were shooting at. Bjorn called for it properly this time and Resource Extraction LLC did not come down to argue, which is the second concession of the cycle and the first the company has ever made. The Blind Magazine is Bjorn\u2019s: a Bullet Den at the bottom of the Deadfall, fifteen a cycle or an Ammo-Jack at thirty off, and a point of reputation for taking it. It is also the first cell of the deep that anybody owns. Every other holding down there has been walked, fought over and left; this one has a name on it. The company took twenty credits for the loss, which is the going rate for standing down and rather less than the Bullet Den pays a year.' }
   ]
 };
 
@@ -1915,6 +1919,27 @@ if (missing.length) throw new Error('challenge for unknown territory: ' + missin
 console.log('open   ' + (calledFor.size ? [...calledFor].join(', ') + ' contested' : 'nothing contested'));
 
 writeFileSync('data/campaign.json', JSON.stringify(data, null, 2) + '\n');
+
+/* The page asks for its script and stylesheet with ?v= on the end so a
+   browser holding yesterday's copy is made to fetch today's. That used to
+   be a date somebody had to remember to change, and somebody did not, so
+   it is each file's own content hash now: it cannot go stale, and it does
+   not change when the file has not. */
+{
+  const stamp = (p) => createHash('sha1').update(readFileSync(p)).digest('hex').slice(0, 10);
+  const before = readFileSync('index.html', 'utf8');
+  let html = before;
+  for (const asset of ['assets/style.css', 'assets/app.js']) {
+    const lit = asset.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    const re = new RegExp(lit + '\\?v=[A-Za-z0-9]*');
+    if (!re.test(html)) throw new Error(`index.html does not ask for ${asset}?v=`);
+    html = html.replace(re, `${asset}?v=${stamp(asset)}`);
+  }
+  if (html !== before) {
+    writeFileSync('index.html', html);
+    console.log('stamped  index.html, so a refresh gets the new script');
+  }
+}
 
 const o = territories.filter((t) => t.section === 'outer');
 console.log(`outer ${o.length}: ${o.filter(t => t.owner).length} held, ${o.filter(t => !t.owner).length} unclaimed, ${o.filter(t => t.settlement).length} settlements`);

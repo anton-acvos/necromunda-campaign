@@ -1802,7 +1802,7 @@
       "boon": "Or take two respirators",
       "standing": null,
       "rep": null,
-      "contested": false,
+      "contested": true,
       "labelX": 913.31,
       "labelY": 466.1,
       "polygon": [
@@ -2816,6 +2816,16 @@
       "status": "settled",
       "battle": "b11-black-ledger",
       "notes": "The same shape as the Weeping Still, one side of the sector over. The Black Ledger is unheld and it sits between the two gangs calling for it: the Sunken Nave on one side is Mycelium’s, the Still Rows on the other are the Cult’s, and it is the richest thing left unclaimed above ground — fifteen a cycle and a point of reputation with it, which is another ten. It also means the Cult have a call out on one flank and a call coming in on the other, both over unheld ground and both in the same cycle: they are reaching west off Quarantine’s End for the Weeping Still while Mycelium Section reach east off the Sunken Nave for the Ledger behind them. That puts Sola Dosis in four fights. Delaque gangs are not usually the ones who announce themselves, and a gambling den where the debts are written down in a real book is exactly the kind of ground Mycelium would rather own than burn."
+    },
+    {
+      "id": "c2-resource-hollowbore",
+      "cycle": 2,
+      "kind": "challenge",
+      "challenger": "resource-extraction",
+      "territory": "i-07",
+      "defender": "bjorn-prospectors",
+      "status": "open",
+      "notes": "Mine Workings, twenty a cycle or two respirators out of the stores, and a mining company calling for them. Hollowbore is a worked seam the Squats never filed; Mycelium Section charted it in cycle one, beating Bjorn to it by a day and leaving four Squats on the floor, and then walked out without claiming it. Resource Extraction LLC touch it from two sides — Holestead and the Scrap Shoals both open onto it — which is more of the ground around it than anybody else has. It is the second call for deep ground this cycle and the first since the Blind Magazine proved a cell down there can carry a name, which the company watched happen one wall over, having given that one up without a shot. Bjorn H.C.L.F answer for it, which makes this the third time the two Ironhead companies have been pointed at the same ground and the second in two cycles at the bottom of the same shaft. Bjorn lost the race to Hollowbore in cycle one by a day, they own the Blind Magazine one wall over because the company walked away from it last week, and Grudgehold opens onto the seam as well. Neither of them is going to call this a misunderstanding twice."
     }
   ],
   "ledger": [
@@ -4856,9 +4866,13 @@
         {
           "gang": "bjorn-prospectors",
           "rep": 1
+        },
+        {
+          "gang": "resource-extraction",
+          "credits": 20
         }
       ],
-      "summary": "The two Ironhead companies shot at each other in the dark over this store in cycle one and neither of them knew who they were shooting at. Bjorn called for it properly this time and Resource Extraction LLC did not come down to argue, which is the second concession of the cycle and the first the company has ever made. The Blind Magazine is Bjorn’s: a Bullet Den at the bottom of the Deadfall, fifteen a cycle or an Ammo-Jack at thirty off, and a point of reputation for taking it. It is also the first cell of the deep that anybody owns. Every other holding down there has been walked, fought over and left; this one has a name on it."
+      "summary": "The two Ironhead companies shot at each other in the dark over this store in cycle one and neither of them knew who they were shooting at. Bjorn called for it properly this time and Resource Extraction LLC did not come down to argue, which is the second concession of the cycle and the first the company has ever made. The Blind Magazine is Bjorn’s: a Bullet Den at the bottom of the Deadfall, fifteen a cycle or an Ammo-Jack at thirty off, and a point of reputation for taking it. It is also the first cell of the deep that anybody owns. Every other holding down there has been walked, fought over and left; this one has a name on it. The company took twenty credits for the loss, which is the going rate for standing down and rather less than the Bullet Den pays a year."
     }
   ]
 }
