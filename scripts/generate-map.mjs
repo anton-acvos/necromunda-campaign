@@ -816,7 +816,7 @@ const gateways = [
 /* ---------- gangs ---------- */
 
 const gangs = [
-  { id: 'sumptown',            name: 'Sumptown Industries',               short: 'Sumptown',      house: 'House Goliath',      color: '#e03131', player: 'C0dy', rating: 970, roster: 'data/rosters/sumptown.json' },
+  { id: 'sumptown',            name: 'Sumptown Industries',               short: 'Sumptown',      house: 'House Goliath',      color: '#e03131', player: 'C0dy', rating: 1210, roster: 'data/rosters/sumptown.json' },
   { id: 'chymist-cult',        name: "'Sola Dosis' Chymist Cult",         short: 'Sola Dosis',    house: 'House Escher',       color: '#9d7ad4', logo: 'assets/gangs/chymist-cult.webp', player: 'AmaraTheSilent', rating: 1210, roster: 'data/rosters/chymist-cult.json' },
   { id: 'archeo-3',            name: 'Archeo-Acquisitions Team 3',        short: 'Archeo-3',      house: 'House Van Saar',     color: '#35a9c0', player: 'Gawarges', rating: 1480, roster: 'data/rosters/archeo-3.json' },
   { id: 'mycelium',            name: 'Mycelium Section',                  short: 'Mycelium',      house: 'House Delaque',      color: '#c3bdb2', player: 'Anton', rating: 1425, logo: 'assets/gangs/mycelium.svg', roster: 'data/rosters/mycelium.json' },
@@ -1048,11 +1048,25 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
        a discount is not money until somebody spends it. The other two
        holdings and the standing are the whole of the eighty. */
     { id: 'l1-income-sumptown', cycle: 1, gang: 'sumptown', amount: 80,
-      what: 'Cycle one income \u2014 60 off the Brood Vats and the Harvest Yard at thirty apiece, and 20 for the two reputation the Reach pays them for. Sumptown itself paid nothing: the company took the stronghold\u2019s boon instead, a twenty-five credit discount on a ganger, which is still unspent' },
+      what: 'Cycle one income \u2014 60 off the Brood Vats and the Harvest Yard at thirty apiece, and 20 for the two reputation the Reach pays them for. Sumptown itself paid nothing: the company took the stronghold\u2019s boon instead, a twenty-five credit discount on a ganger, and it went on Wally Sump-Sucker in the post-cycle' },
     { id: 'l1-sumptown-territory-work', cycle: 1, gang: 'sumptown', amount: 30,
       what: 'Worked out of the company ground at the end of the cycle \u2014 Chain-tooth Dax and Runt-biter at fifteen credits a head' },
     { id: 'l1-sumptown-doc', cycle: 1, gang: 'sumptown', amount: -30,
       what: 'Paid to a doc for Stubs Johnson, who was carried out of the Rendering. Drak walked him there himself, which is thirty credits and a leader\u2019s whole downtime' },
+    { id: 'l1-sumptown-wally', cycle: 1, gang: 'sumptown', amount: -20,
+      what: 'Wally Sump-Sucker signed on as a Bruiser \u2014 forty-five credits of ganger less the twenty-five Sumptown knocks off its own hiring, which is the boon the company took in place of the stronghold\u2019s money in cycle one and has been sitting on ever since' },
+    { id: 'l1-sumptown-wally-knife', cycle: 1, gang: 'sumptown', amount: -5,
+      gear: [{ item: 'Fighting knife', qty: -1, value: 5 }],
+      what: 'A fighting knife for Wally Sump-Sucker. The stub cannon he carries came off Billy-fo-finger and cost the company nothing' },
+    { id: 'l1-sumptown-slughead', cycle: 1, gang: 'sumptown', amount: -45,
+      what: 'SlugHead Krell signed on as a Bruiser, at the full price \u2014 the discount only came round once' },
+    { id: 'l1-sumptown-slughead-shotgun', cycle: 1, gang: 'sumptown', amount: -35,
+      gear: [{ item: 'Combat shotgun', qty: -1, value: 35 }],
+      what: 'A combat shotgun for SlugHead Krell, who was handed Billy-fo-finger\u2019s cleaver on the way in and wanted something that reaches' },
+    { id: 'l1-sumptown-goggles', cycle: 1, gang: 'sumptown', amount: -70,
+      gear: [{ item: 'Photo-goggles', qty: -2, value: 35 }],
+      what: 'Two sets of photo-goggles at thirty-five apiece, onto Drak and Chain-tooth Dax. The company fights around its leader and its champion and would rather both of them could see in the dark' },
+
     { id: 'l1-income-mycelium', cycle: 1, gang: 'mycelium', amount: 80,
       what: 'Cycle one income \u2014 50 off the Sunken Nave and the Ratgut Tunnels, and 30 for three reputation the Reach is paying them for' },
     /* Two of the three holdings were taken as their boon rather than
@@ -1330,7 +1344,10 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       notes: 'Went out of action at Rustfall Row getting a Goliath back up, and spent the downtime earning. Fifteen credits and no experience in it, which is the trade.' },
     { id: 'e1-sumptown-runtbiter', cycle: 1, gang: 'sumptown', fighter: 'Runt-biter',
       action: 'Working a territory',
-      notes: 'Fifteen credits off the company ground. Three of the seven have been given something to do with the cycle; the other four are still owed.' },
+      notes: 'Fifteen credits off the company ground, and the last of the downtime Sumptown had to hand out. Of the seven who started the cycle, Billy-fo-finger did not survive it, Stubs Johnson was walked to a doctor, Grub Knuckle spent his on a level, and Dunny Smokestack is the one the company found nothing for.' },
+    { id: 'e1-sumptown-grub-advance', cycle: 1, gang: 'sumptown', fighter: 'Grub Knuckle',
+      action: 'Advance: Fast Shot',
+      notes: 'The level the Gunner came out of the Rendering with, and the last thing Sumptown had left to do with cycle one. Eight on two dice, which buys a secondary skill, and what he took was Fast Shot.' },
     { id: 'e1-bjorn-okri-escort', cycle: 1, gang: 'bjorn-prospectors', fighter: 'Okri Goldhands',
       action: 'Medical escort: Sven Silverhorn',
       notes: 'The company champion spent the whole of the downtime carrying the medic to somebody who could do for them what they do for everybody else. Fifty credits out of the stash, and the Hollowbore finally stops costing Bjorn H.C.L.F anything.' },

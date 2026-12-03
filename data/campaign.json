@@ -228,7 +228,7 @@
   },
   "gangs": [
     {
-      "rating": 970,
+      "rating": 1210,
       "motto": "",
       "id": "sumptown",
       "name": "Sumptown Industries",
@@ -2881,7 +2881,7 @@
       "cycle": 1,
       "gang": "sumptown",
       "amount": 80,
-      "what": "Cycle one income — 60 off the Brood Vats and the Harvest Yard at thirty apiece, and 20 for the two reputation the Reach pays them for. Sumptown itself paid nothing: the company took the stronghold’s boon instead, a twenty-five credit discount on a ganger, which is still unspent"
+      "what": "Cycle one income — 60 off the Brood Vats and the Harvest Yard at thirty apiece, and 20 for the two reputation the Reach pays them for. Sumptown itself paid nothing: the company took the stronghold’s boon instead, a twenty-five credit discount on a ganger, and it went on Wally Sump-Sucker in the post-cycle"
     },
     {
       "id": "l1-sumptown-territory-work",
@@ -2896,6 +2896,62 @@
       "gang": "sumptown",
       "amount": -30,
       "what": "Paid to a doc for Stubs Johnson, who was carried out of the Rendering. Drak walked him there himself, which is thirty credits and a leader’s whole downtime"
+    },
+    {
+      "id": "l1-sumptown-wally",
+      "cycle": 1,
+      "gang": "sumptown",
+      "amount": -20,
+      "what": "Wally Sump-Sucker signed on as a Bruiser — forty-five credits of ganger less the twenty-five Sumptown knocks off its own hiring, which is the boon the company took in place of the stronghold’s money in cycle one and has been sitting on ever since"
+    },
+    {
+      "id": "l1-sumptown-wally-knife",
+      "cycle": 1,
+      "gang": "sumptown",
+      "amount": -5,
+      "gear": [
+        {
+          "item": "Fighting knife",
+          "qty": -1,
+          "value": 5
+        }
+      ],
+      "what": "A fighting knife for Wally Sump-Sucker. The stub cannon he carries came off Billy-fo-finger and cost the company nothing"
+    },
+    {
+      "id": "l1-sumptown-slughead",
+      "cycle": 1,
+      "gang": "sumptown",
+      "amount": -45,
+      "what": "SlugHead Krell signed on as a Bruiser, at the full price — the discount only came round once"
+    },
+    {
+      "id": "l1-sumptown-slughead-shotgun",
+      "cycle": 1,
+      "gang": "sumptown",
+      "amount": -35,
+      "gear": [
+        {
+          "item": "Combat shotgun",
+          "qty": -1,
+          "value": 35
+        }
+      ],
+      "what": "A combat shotgun for SlugHead Krell, who was handed Billy-fo-finger’s cleaver on the way in and wanted something that reaches"
+    },
+    {
+      "id": "l1-sumptown-goggles",
+      "cycle": 1,
+      "gang": "sumptown",
+      "amount": -70,
+      "gear": [
+        {
+          "item": "Photo-goggles",
+          "qty": -2,
+          "value": 35
+        }
+      ],
+      "what": "Two sets of photo-goggles at thirty-five apiece, onto Drak and Chain-tooth Dax. The company fights around its leader and its champion and would rather both of them could see in the dark"
     },
     {
       "id": "l1-income-mycelium",
@@ -3578,7 +3634,15 @@
       "gang": "sumptown",
       "fighter": "Runt-biter",
       "action": "Working a territory",
-      "notes": "Fifteen credits off the company ground. Three of the seven have been given something to do with the cycle; the other four are still owed."
+      "notes": "Fifteen credits off the company ground, and the last of the downtime Sumptown had to hand out. Of the seven who started the cycle, Billy-fo-finger did not survive it, Stubs Johnson was walked to a doctor, Grub Knuckle spent his on a level, and Dunny Smokestack is the one the company found nothing for."
+    },
+    {
+      "id": "e1-sumptown-grub-advance",
+      "cycle": 1,
+      "gang": "sumptown",
+      "fighter": "Grub Knuckle",
+      "action": "Advance: Fast Shot",
+      "notes": "The level the Gunner came out of the Rendering with, and the last thing Sumptown had left to do with cycle one. Eight on two dice, which buys a secondary skill, and what he took was Fast Shot."
     },
     {
       "id": "e1-bjorn-okri-escort",
