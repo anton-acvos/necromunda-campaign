@@ -125,7 +125,7 @@
     var pid = 'hatch-call-' + t.id;
     var defs = document.querySelector('#map defs');
     if (defs && !document.getElementById(pid)) {
-      var step = 6;
+      var step = 15;
       var pat = el('pattern', {
         id: pid, class: 'gen-hatch',
         width: step * colors.length, height: 10,
@@ -134,7 +134,7 @@
       colors.forEach(function (col, i) {
         pat.appendChild(el('line', {
           x1: i * step + step / 2, y1: 0, x2: i * step + step / 2, y2: 10,
-          stroke: col, 'stroke-width': step - 2.4, opacity: 0.5
+          stroke: col, 'stroke-width': step - 3.5, opacity: 0.5
         }));
       });
       defs.appendChild(pat);

@@ -268,7 +268,7 @@
       "name": "Mycelium Section",
       "short": "Mycelium",
       "house": "House Delaque",
-      "color": "#7d9683",
+      "color": "#c3bdb2",
       "player": "Anton",
       "logo": "assets/gangs/mycelium.svg",
       "roster": "data/rosters/mycelium.json"
