@@ -705,10 +705,10 @@ const WALKED = {
   'I-06': {
     name: 'The Blind Magazine',
     type: 'Bullet Den',
-    owner: null,
+    owner: 'bjorn-prospectors',
     income: 15,
     boon: 'Or recruit an Ammo-Jack at a 30 credit discount, if you have none',
-    notes: 'A munitions store at the bottom of the Deadfall, stacked and sealed and dark enough that the two Ironhead companies who walked into it from opposite ends shot at each other before either worked out who the other was. Resource Extraction LLC held the floor when the lamps came up. Nobody holds the ground.'
+    notes: 'A munitions store at the bottom of the Deadfall, stacked and sealed and dark enough that the two Ironhead companies who walked into it from opposite ends shot at each other before either worked out who the other was. Resource Extraction LLC held the floor when the lamps came up, and gave it up a cycle later without a second shot being fired. Bjorn \u201cH.C.L.F\u201d hold it: the first cell of the deep anybody has ever owned.'
   },
 
   'I-17': {
@@ -815,7 +815,7 @@ const gateways = [
 /* ---------- gangs ---------- */
 
 const gangs = [
-  { id: 'sumptown',            name: 'Sumptown Industries',               short: 'Sumptown',      house: 'House Goliath',      color: '#e03131', player: 'C0dy', rating: 1075, roster: 'data/rosters/sumptown.json' },
+  { id: 'sumptown',            name: 'Sumptown Industries',               short: 'Sumptown',      house: 'House Goliath',      color: '#e03131', player: 'C0dy', rating: 970, roster: 'data/rosters/sumptown.json' },
   { id: 'chymist-cult',        name: "'Sola Dosis' Chymist Cult",         short: 'Sola Dosis',    house: 'House Escher',       color: '#9d7ad4', logo: 'assets/gangs/chymist-cult.webp', player: 'AmaraTheSilent', rating: 1210, roster: 'data/rosters/chymist-cult.json' },
   { id: 'archeo-3',            name: 'Archeo-Acquisitions Team 3',        short: 'Archeo-3',      house: 'House Van Saar',     color: '#35a9c0', player: 'Gawarges', rating: 1480, roster: 'data/rosters/archeo-3.json' },
   { id: 'mycelium',            name: 'Mycelium Section',                  short: 'Mycelium',      house: 'House Delaque',      color: '#7d9683', player: 'Anton', rating: 1425, logo: 'assets/gangs/mycelium.svg', roster: 'data/rosters/mycelium.json' },
@@ -929,10 +929,12 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
     { id: 'taser-goad', roll: 8, name: 'Taser Goad', kind: 'Weapon', holder: null, value: 55,
       profile: { range: 'E', str: 'S+1', lethality: 1, traits: ['Melee', 'Shock(5+)', 'Concussive(5+)'] } },
 
-    { id: 'servo-arc-claw', name: 'Servo-arc Claw', kind: 'Weapon', holder: 'archeo-3', value: 80,
+    { id: 'servo-arc-claw', name: 'Servo-arc Claw', kind: 'Weapon', holder: 'archeo-3',
+      bearer: 'Krell "Crackles" Rache', value: 80,
       profile: { range: 'E', str: 'S+2', ap: '1', lethality: 2, traits: ['Unwieldy', 'Shock(5+)', 'Rending(5+)', 'Damage(2)'] } },
 
-    { id: 'servo-chirurgic-claw', roll: 9, name: 'Servo-chirurgic Claw', kind: 'Weapon', holder: 'resource-extraction', value: 85,
+    { id: 'servo-chirurgic-claw', roll: 9, name: 'Servo-chirurgic Claw', kind: 'Weapon', holder: 'resource-extraction',
+      bearer: 'Norn', value: 85,
       profile: { range: 'E', str: 'S', lethality: 1, traits: ['Unwieldy', 'Rending(6+)'] },
       effect: 'Blessed Augmetic Surgery (Double) \u2014 choose a friendly Seriously Injured fighter within 1". That fighter is no longer Seriously Injured and regains 1 lost Wound.' },
 
@@ -982,7 +984,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       notes: 'I-16 is the hub of the deep: five charted tunnels touch it \u2014 Relumen, the Rendering, the Blind Magazine, Hollowbore and the Last Round \u2014 and two of those are ones the Prospectors have already walked. They took the Blind Magazine shaft in cycle one and found the other Ironhead company coming the other way, and they were the ones holding Hollowbore when Mycelium Section came down it. Both ways in are therefore known ground and neither went their way. Sumptown Industries are the ones going down after them, which is the first time the Goliaths and the Squats have been pointed at each other.' },
     { id: 'c2-precinct-deep', cycle: 2, kind: 'expedition', challenger: 'precinct-22', target: 'i-02', defender: 'bjorn-prospectors', status: 'open',
       notes: 'I-02 is the one square of the deep that touches all three Enforcer holdings at once: Precinct House 22, Rustfall Row and the Pit Market all open onto it. Whatever is down there is under their own feet, which is a different kind of reason for going than anybody else has this cycle \u2014 every other call is in the ring of tunnels around the Last Round, and this one is at the far end of the sector. It also touches the Brood Vats, which are Sumptown\u2019s, and the Writ Room, where Team 3 turned the Enforcers back in cycle one. Bjorn H.C.L.F go down against them, which is a long walk from Grudgehold to somebody else\u2019s basement, and it puts the Prospectors in three fights this cycle: their own call at I-16, their challenge for the Blind Magazine, and this.' },
-    { id: 'c2-bjorn-magazine', cycle: 2, kind: 'challenge', challenger: 'bjorn-prospectors', territory: 'i-06', defender: 'resource-extraction', status: 'open',
+    { id: 'c2-bjorn-magazine', cycle: 2, kind: 'challenge', challenger: 'bjorn-prospectors', territory: 'i-06', defender: 'resource-extraction', status: 'settled', battle: 'b12-blind-magazine',
       notes: 'The first challenge in this campaign for ground in the deep rather than on the surface. Nobody formally holds the Blind Magazine \u2014 no inner cell has an owner \u2014 but Resource Extraction LLC were the ones left standing in it when the lamps came up in cycle one, and they have been spending its Ammo-Jack discount since, so Bjorn are calling them for it. It is also Bjorn\u2019s second call this cycle, after the expedition to I-16 one wall over: the same shaft, approached twice.' },
     { id: 'c2-sumptown-deep', cycle: 2, kind: 'expedition', challenger: 'sumptown', target: 'i-14', defender: 'archeo-3', status: 'open',
       notes: 'Sumptown come in last and walk into the middle of everybody. I-14 touches nothing on the surface, so the Goliaths have to go through I-01 off any of their three holdings or through I-12 off the Harvest Yard to reach it, and what is on the other side is I-13, I-15 and the Last Round \u2014 which is to say Mycelium Section, Team 3, the Cult and Precinct 22, all in the same ring of tunnels in the same cycle. Team 3 go down against them, which puts the Van Saar in two tunnels of their own and closes the board: every call this cycle now has somebody waiting in the dark for it.' },
@@ -1242,6 +1244,17 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
      renown on the Heroes board: renown is for what a fighter did to the
      other gangs, and everybody gets the same actions. A fighter stuck in
      recovery has no entry, because recovery is not something they did. */
+  /* Who is not coming back. A dead fighter leaves the roster, because a
+     roster is who a gang can field, but the log keeps naming them: the
+     battle they died in, the downtime that killed them. This is the list
+     that says a name off the sheet is dead rather than mistyped. */
+  fallen: [
+    { gang: 'archeo-3', fighter: 'Skarper "Gofer" Raleski', cycle: 1, battle: 'b9-writ-room',
+      what: 'Took a shield from Sergeant Marvin Heemeyer in the Writ Room. The first death of the campaign, and sixty credits off the Van Saar rating.' },
+    { gang: 'sumptown', fighter: 'Billy-fo-finger', cycle: 1,
+      what: 'Carried off the stacks at Rustfall Row and never seen by a doctor. The second death of the campaign and the first nobody caused.' }
+  ],
+
   endOfCycle: [
     { id: 'e1-mycelium-death-cap', cycle: 1, gang: 'mycelium', fighter: 'Death Cap',
       action: 'Training', xp: 2,
@@ -1283,7 +1296,10 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       notes: 'The Forge Tyrant went down on his own ground at Rustfall Row and spent the cycle getting over it. What he did with the downtime was walk one of his own gangers to a doctor \u2014 thirty credits, and nothing in it for him.' },
     { id: 'e1-sumptown-stubs', cycle: 1, gang: 'sumptown', fighter: 'Stubs Johnson',
       action: 'To the doc',
-      notes: 'Carried out of the Rendering and taken to somebody who could do something about it, with the leader walking him there.' },
+      notes: 'Carried out of the Rendering and taken to somebody who could do something about it, with the leader walking him there. Full recovery: thirty credits, and he comes back with nothing to show for it, which is the best outcome a Goliath gets out of a doctor.' },
+    { id: 'e1-sumptown-billy', cycle: 1, gang: 'sumptown', fighter: 'Billy-fo-finger',
+      action: 'Died of his injuries',
+      notes: 'Carried off the stacks at Rustfall Row and never seen by anybody who could help. Sumptown had one doctor\u2019s fee in the cycle and spent it on Stubs Johnson, who the leader walked there himself. Billy was left to the company\u2019s own medical arrangements and did not come out of them. He is the second death of the campaign and the first that nobody caused: a hundred and five credits off the Goliath rating, and seven fighters down to six.' },
     { id: 'e1-sumptown-dax', cycle: 1, gang: 'sumptown', fighter: 'Chain-tooth Dax',
       action: 'Working a territory',
       notes: 'Went out of action at Rustfall Row getting a Goliath back up, and spent the downtime earning. Fifteen credits and no experience in it, which is the trade.' },
@@ -1867,7 +1883,22 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
         { gang: 'mycelium', credits: 20, rep: 1 },
         { gang: 'chymist-cult', credits: 10 }
       ],
-      summary: 'Mycelium Section called Sola Dosis out over the Gambling Den and the Cult did not come. It is the fourth concession of the campaign and the third the Cult have made: they gave up the Harvest Yard to Sumptown and the Brass Stair to Resource Extraction in cycle one, and now the book. The only one that ever went their way was the other direction of this exact pairing \u2014 Mycelium Section did not come to the Bonepipe, and the Cult took a Rogue Doc for nothing. They had reason: they were already down for the expedition to I-18, the defence of I-15 against Team 3, and their own call on the Weeping Still, and nobody fights four. The Black Ledger passes to Mycelium Section with the reputation that comes with it, and the debts are now recorded by people who were already keeping a second set of books. Sola Dosis rolled a one for the loss and took ten credits for it, which is the smallest sum anybody has been paid for standing down: the Harvest Yard and the Brass Stair were worth twenty and thirty to them, and Mycelium got thirty for the Bonepipe.' }
+      summary: 'Mycelium Section called Sola Dosis out over the Gambling Den and the Cult did not come. It is the fourth concession of the campaign and the third the Cult have made: they gave up the Harvest Yard to Sumptown and the Brass Stair to Resource Extraction in cycle one, and now the book. The only one that ever went their way was the other direction of this exact pairing \u2014 Mycelium Section did not come to the Bonepipe, and the Cult took a Rogue Doc for nothing. They had reason: they were already down for the expedition to I-18, the defence of I-15 against Team 3, and their own call on the Weeping Still, and nobody fights four. The Black Ledger passes to Mycelium Section with the reputation that comes with it, and the debts are now recorded by people who were already keeping a second set of books. Sola Dosis rolled a one for the loss and took ten credits for it, which is the smallest sum anybody has been paid for standing down: the Harvest Yard and the Brass Stair were worth twenty and thirty to them, and Mycelium got thirty for the Bonepipe.' },
+
+    /* No game, and the first time ground in the deep has changed hands
+       rather than simply been walked away from. */
+    { id: 'b12-blind-magazine',
+      date: '2026-12-02',
+      cycle: 2,
+      scenario: 'Challenge declined',
+      territory: 'i-06',
+      participants: ['bjorn-prospectors', 'resource-extraction'],
+      winner: 'bjorn-prospectors',
+      played: false,
+      rewards: [
+        { gang: 'bjorn-prospectors', rep: 1 }
+      ],
+      summary: 'The two Ironhead companies shot at each other in the dark over this store in cycle one and neither of them knew who they were shooting at. Bjorn called for it properly this time and Resource Extraction LLC did not come down to argue, which is the second concession of the cycle and the first the company has ever made. The Blind Magazine is Bjorn\u2019s: a Bullet Den at the bottom of the Deadfall, fifteen a cycle or an Ammo-Jack at thirty off, and a point of reputation for taking it. It is also the first cell of the deep that anybody owns. Every other holding down there has been walked, fought over and left; this one has a name on it.' }
   ]
 };
 

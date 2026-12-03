@@ -482,6 +482,43 @@ const rosterNames = new Map();
   }
 }
 
+/* The dead were on the sheet when the thing happened, so every check that
+   wants a roster name takes them too. Merged in here, once, rather than
+   taught to each check separately. */
+for (const [i, f] of (data.fallen ?? []).entries()) {
+  const at = `fallen[${i}]`;
+  if (!f.fighter) err(`${at}.fighter: required \u2014 name the dead`);
+  if (!f.gang) err(`${at}.gang: required \u2014 whose fighter it was`);
+  else if (!gangIds.has(f.gang)) err(`${at}.gang: unknown gang id "${f.gang}"`);
+  if (!Number.isInteger(f.cycle) || f.cycle < 1) {
+    err(`${at}.cycle: required \u2014 when they died, in campaign time`);
+  }
+  if (!f.what) err(`${at}.what: required \u2014 one line saying how`);
+  if (f.gang && f.fighter) {
+    const live = rosterNames.get(f.gang);
+    if (live && live.has(f.fighter)) {
+      err(`${at}: "${f.fighter}" is dead and still on ${f.gang}\u2019s sheet`);
+    }
+    if (!rosterNames.has(f.gang)) rosterNames.set(f.gang, new Set());
+    rosterNames.get(f.gang).add(f.fighter);
+  }
+}
+
+/* A piece that names a bearer names somebody real. The rosters have just
+   been read, so this is the one place the two can be checked against
+   each other. */
+for (const r of data.archeotech ?? []) {
+  if (!r.bearer) continue;
+  if (!r.holder) {
+    err(`archeotech (${r.id}).bearer: named "${r.bearer}", but no gang holds the piece`);
+    continue;
+  }
+  const names = rosterNames.get(r.holder);
+  if (names && !names.has(r.bearer)) {
+    warn(`archeotech (${r.id}): "${r.bearer}" is not a name on ${r.holder}'s roster`);
+  }
+}
+
 /* --- ledger ---
 
    Money that did not come out of a battle. A battle's rewards are not

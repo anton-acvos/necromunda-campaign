@@ -328,7 +328,8 @@
         'data-id': t.id,
         tabindex: '0',
         role: 'button',
-        'aria-label': displayName(t) + (t.surveyed ? ', walked' : ', unsurveyed') +
+        'aria-label': displayName(t) +
+          (g ? ', held by ' + g.name : (t.surveyed ? ', walked' : ', unsurveyed')) +
           (bids.length ? ', expedition target' : '') +
           (calls.length ? ', contested' : '')
       });
@@ -1092,6 +1093,9 @@
         sw.style.background = held.color;
         who.appendChild(sw);
         who.appendChild(document.createTextNode('Held by ' + (held.short || held.name)));
+        /* Who is actually carrying it. A gang can hold a piece without
+           anybody having it strapped on. */
+        if (r.bearer) who.appendChild(h('span', 'relic-bearer', r.bearer));
       } else if (aside) {
         who.classList.add('is-aside');
         who.appendChild(document.createTextNode('Set aside \u2014 not on the table'));
@@ -2346,6 +2350,25 @@
       host.appendChild(h('p', 'fold-note', 'Sheet as of ' + r.updated + '.'));
     }
     fs_.forEach(function (f) { host.appendChild(fighterCard(f, gang)); });
+
+    /* The dead are off the sheet, so they are listed after it rather than
+       among it. A gang that has lost nobody gets no line. */
+    var gone = (state.data.fallen || []).filter(function (f) {
+      return gang && f.gang === gang.id;
+    });
+    if (gone.length) {
+      var box = h('div', 'fallen');
+      box.appendChild(h('h5', 'fallen-head',
+        gone.length === 1 ? 'One name off the sheet' : gone.length + ' names off the sheet'));
+      gone.forEach(function (f) {
+        var p = h('p', 'fallen-line');
+        p.appendChild(h('b', null, f.fighter));
+        p.appendChild(document.createTextNode(
+          ' — cycle ' + f.cycle + '. ' + (f.what || '')));
+        box.appendChild(p);
+      });
+      host.appendChild(box);
+    }
   }
 
   /* The fold does the fetching, once, the first time it is opened. */

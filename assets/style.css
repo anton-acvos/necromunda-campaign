@@ -868,6 +868,10 @@ body {
 
 .relic-who.is-lost { color: var(--ink-faint); font-style: italic; }
 
+/* The fighter carrying it, set off from the gang that holds it. */
+.relic-bearer { color: var(--ink-faint); }
+.relic-bearer::before { content: '\00b7'; margin: 0 5px 0 1px; }
+
 /* Held back by the arbitrator. Dimmed like a piece nobody has, but
    flagged, because the reason it is unheld is the opposite one. */
 .relic.is-aside { opacity: 0.72; border-style: dashed; }
@@ -1243,6 +1247,27 @@ body {
 
 .fold-note { margin: 0; font-size: 0.78rem; color: var(--ink-faint); }
 .fold-note.is-off { color: var(--warn); }
+
+/* The dead, after the sheet rather than on it. */
+.fallen {
+  border-top: 1px solid var(--line);
+  padding-top: 10px;
+  margin-top: 4px;
+}
+.fallen-head {
+  margin: 0 0 6px;
+  font-family: var(--mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+}
+.fallen-line {
+  margin: 0 0 6px;
+  font-size: 0.78rem;
+  color: var(--ink-dim);
+}
+.fallen-line b { color: var(--ink); }
 
 .fighter {
   border: 1px solid var(--line);

@@ -228,7 +228,7 @@
   },
   "gangs": [
     {
-      "rating": 1075,
+      "rating": 970,
       "motto": "",
       "id": "sumptown",
       "name": "Sumptown Industries",
@@ -1748,13 +1748,13 @@
       "section": "inner",
       "surveyed": true,
       "type": "Bullet Den",
-      "owner": null,
+      "owner": "bjorn-prospectors",
       "hidden": false,
       "income": 15,
       "boon": "Or recruit an Ammo-Jack at a 30 credit discount, if you have none",
       "standing": null,
       "rep": null,
-      "contested": true,
+      "contested": false,
       "labelX": 732.75,
       "labelY": 414.91,
       "polygon": [
@@ -1787,7 +1787,7 @@
         "i-07",
         "i-16"
       ],
-      "notes": "A munitions store at the bottom of the Deadfall, stacked and sealed and dark enough that the two Ironhead companies who walked into it from opposite ends shot at each other before either worked out who the other was. Resource Extraction LLC held the floor when the lamps came up. Nobody holds the ground."
+      "notes": "A munitions store at the bottom of the Deadfall, stacked and sealed and dark enough that the two Ironhead companies who walked into it from opposite ends shot at each other before either worked out who the other was. Resource Extraction LLC held the floor when the lamps came up, and gave it up a cycle later without a second shot being fired. Bjorn “H.C.L.F” hold it: the first cell of the deep anybody has ever owned."
     },
     {
       "id": "i-07",
@@ -2536,6 +2536,7 @@
       "name": "Servo-arc Claw",
       "kind": "Weapon",
       "holder": "archeo-3",
+      "bearer": "Krell \"Crackles\" Rache",
       "value": 80,
       "profile": {
         "range": "E",
@@ -2556,6 +2557,7 @@
       "name": "Servo-chirurgic Claw",
       "kind": "Weapon",
       "holder": "resource-extraction",
+      "bearer": "Norn",
       "value": 85,
       "profile": {
         "range": "E",
@@ -2760,7 +2762,8 @@
       "challenger": "bjorn-prospectors",
       "territory": "i-06",
       "defender": "resource-extraction",
-      "status": "open",
+      "status": "settled",
+      "battle": "b12-blind-magazine",
       "notes": "The first challenge in this campaign for ground in the deep rather than on the surface. Nobody formally holds the Blind Magazine — no inner cell has an owner — but Resource Extraction LLC were the ones left standing in it when the lamps came up in cycle one, and they have been spending its Ammo-Jack discount since, so Bjorn are calling them for it. It is also Bjorn’s second call this cycle, after the expedition to I-16 one wall over: the same shaft, approached twice."
     },
     {
@@ -3372,6 +3375,21 @@
       "what": "Carried out of the Last Round with a critical injury and nobody reached a doc in time. The Cult spent the downtime and sixty credits putting her back on her feet anyway, and what stood up at the end of it was a Death Maiden. Everything in the Reach that has seen her since knows what she is. That is worth something nobody earned with a gun."
     }
   ],
+  "fallen": [
+    {
+      "gang": "archeo-3",
+      "fighter": "Skarper \"Gofer\" Raleski",
+      "cycle": 1,
+      "battle": "b9-writ-room",
+      "what": "Took a shield from Sergeant Marvin Heemeyer in the Writ Room. The first death of the campaign, and sixty credits off the Van Saar rating."
+    },
+    {
+      "gang": "sumptown",
+      "fighter": "Billy-fo-finger",
+      "cycle": 1,
+      "what": "Carried off the stacks at Rustfall Row and never seen by a doctor. The second death of the campaign and the first nobody caused."
+    }
+  ],
   "endOfCycle": [
     {
       "id": "e1-mycelium-death-cap",
@@ -3486,7 +3504,15 @@
       "gang": "sumptown",
       "fighter": "Stubs Johnson",
       "action": "To the doc",
-      "notes": "Carried out of the Rendering and taken to somebody who could do something about it, with the leader walking him there."
+      "notes": "Carried out of the Rendering and taken to somebody who could do something about it, with the leader walking him there. Full recovery: thirty credits, and he comes back with nothing to show for it, which is the best outcome a Goliath gets out of a doctor."
+    },
+    {
+      "id": "e1-sumptown-billy",
+      "cycle": 1,
+      "gang": "sumptown",
+      "fighter": "Billy-fo-finger",
+      "action": "Died of his injuries",
+      "notes": "Carried off the stacks at Rustfall Row and never seen by anybody who could help. Sumptown had one doctor’s fee in the cycle and spent it on Stubs Johnson, who the leader walked there himself. Billy was left to the company’s own medical arrangements and did not come out of them. He is the second death of the campaign and the first that nobody caused: a hundred and five credits off the Goliath rating, and seven fighters down to six."
     },
     {
       "id": "e1-sumptown-dax",
@@ -4813,6 +4839,26 @@
         }
       ],
       "summary": "Mycelium Section called Sola Dosis out over the Gambling Den and the Cult did not come. It is the fourth concession of the campaign and the third the Cult have made: they gave up the Harvest Yard to Sumptown and the Brass Stair to Resource Extraction in cycle one, and now the book. The only one that ever went their way was the other direction of this exact pairing — Mycelium Section did not come to the Bonepipe, and the Cult took a Rogue Doc for nothing. They had reason: they were already down for the expedition to I-18, the defence of I-15 against Team 3, and their own call on the Weeping Still, and nobody fights four. The Black Ledger passes to Mycelium Section with the reputation that comes with it, and the debts are now recorded by people who were already keeping a second set of books. Sola Dosis rolled a one for the loss and took ten credits for it, which is the smallest sum anybody has been paid for standing down: the Harvest Yard and the Brass Stair were worth twenty and thirty to them, and Mycelium got thirty for the Bonepipe."
+    },
+    {
+      "id": "b12-blind-magazine",
+      "date": "2026-12-02",
+      "cycle": 2,
+      "scenario": "Challenge declined",
+      "territory": "i-06",
+      "participants": [
+        "bjorn-prospectors",
+        "resource-extraction"
+      ],
+      "winner": "bjorn-prospectors",
+      "played": false,
+      "rewards": [
+        {
+          "gang": "bjorn-prospectors",
+          "rep": 1
+        }
+      ],
+      "summary": "The two Ironhead companies shot at each other in the dark over this store in cycle one and neither of them knew who they were shooting at. Bjorn called for it properly this time and Resource Extraction LLC did not come down to argue, which is the second concession of the cycle and the first the company has ever made. The Blind Magazine is Bjorn’s: a Bullet Den at the bottom of the Deadfall, fifteen a cycle or an Ammo-Jack at thirty off, and a point of reputation for taking it. It is also the first cell of the deep that anybody owns. Every other holding down there has been walked, fought over and left; this one has a name on it."
     }
   ]
 }
