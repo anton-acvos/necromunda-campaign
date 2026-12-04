@@ -1,6 +1,6 @@
 {
   "gang": "resource-extraction",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "note": "Hand-kept, off the player's own sheet. The generator does not touch this file.",
   "fighters": [
     {
@@ -333,7 +333,7 @@
       "keywords": [
         "Prospect"
       ],
-      "rating": 115,
+      "rating": 200,
       "xp": 1,
       "stats": [
         "5\"",
@@ -365,6 +365,18 @@
             "Rapid Fire (1)",
             "Template"
           ]
+        },
+        {
+          "name": "Servo-chirurgic Claw",
+          "sr": "E",
+          "lr": "-",
+          "str": "S",
+          "ap": "-",
+          "l": "1",
+          "traits": [
+            "Unwieldy",
+            "Rending (6+)"
+          ]
         }
       ],
       "skills": [],
@@ -382,7 +394,7 @@
       "keywords": [
         "Prospect"
       ],
-      "rating": 170,
+      "rating": 85,
       "xp": 1,
       "stats": [
         "5\"",
@@ -411,17 +423,6 @@
             "Rapid Fire (1)",
             "Reliable"
           ]
-        },
-        {
-          "name": "Servo-chirurgic Claw (Unwieldy)",
-          "sr": "E",
-          "lr": "-",
-          "str": "S",
-          "ap": "-",
-          "l": "1",
-          "traits": [
-            "Rending (6+)"
-          ]
         }
       ],
       "skills": [],
@@ -430,7 +431,7 @@
         "Drop rig",
         "Photo-lumens"
       ],
-      "status": "Carries the Servo-chirurgic Claw out of the Blind Magazine. It is a poor weapon and a very good surgeon: once a round it can take a friendly fighter within an inch out of Seriously Injured and give them a wound back. The company put it on a Prospect because a Prospect is the one they can afford to have standing still."
+      "status": null
     },
     {
       "id": 8,

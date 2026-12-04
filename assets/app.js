@@ -1855,6 +1855,11 @@
     function take(src, g) {
       var relic = g.piece ? relicOf(g.piece) : null;
       if (g.piece && !relic) return;
+      /* A piece somebody is carrying is not in the lockup. The archeotech
+         tab names the bearer, and that is the one place it has to be
+         written down: strapping it on takes it off this list by itself,
+         so nobody has to remember to write a second line taking it out. */
+      if (relic && relic.bearer) return;
       out.push({
         key: g.piece ? 'piece:' + g.piece : 'item:' + g.item,
         name: relic ? relic.name : g.item,

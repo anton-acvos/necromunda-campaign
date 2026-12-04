@@ -123,13 +123,14 @@
           ]
         },
         {
-          "name": "Servo-arc Claw (Unwieldy)",
+          "name": "Servo-arc Claw",
           "sr": "E",
           "lr": "-",
           "str": "S+2",
           "ap": "-1",
           "l": "2",
           "traits": [
+            "Unwieldy",
             "Shock (5+)",
             "Rending (5+)",
             "Damage (2)"
