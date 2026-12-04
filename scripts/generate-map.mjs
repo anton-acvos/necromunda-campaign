@@ -944,7 +944,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       bearer: 'Krell "Crackles" Rache', value: 80,
       profile: { range: 'E', str: 'S+2', ap: '1', lethality: 2, traits: ['Unwieldy', 'Shock(5+)', 'Rending(5+)', 'Damage(2)'] } },
 
-    { id: 'servo-chirurgic-claw', roll: 9, name: 'Servo-chirurgic Claw', kind: 'Weapon', holder: 'resource-extraction',
+    { id: 'servo-chirurgic-claw', name: 'Servo-chirurgic Claw', kind: 'Weapon', holder: 'resource-extraction',
       bearer: 'Norn', value: 85,
       profile: { range: 'E', str: 'S', lethality: 1, traits: ['Unwieldy', 'Rending(6+)'] },
       effect: 'Blessed Augmetic Surgery (Double) \u2014 choose a friendly Seriously Injured fighter within 1". That fighter is no longer Seriously Injured and regains 1 lost Wound.' },
@@ -1268,7 +1268,11 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
 
     { id: 'h1-rosalyn-raised', gang: 'chymist-cult', fighter: 'Rosalyn',
       title: 'Did Not Stay Dead', cycle: 1, battle: 'b8-last-round',
-      what: 'Carried out of the Last Round with a critical injury and nobody reached a doc in time. The Cult spent the downtime and sixty credits putting her back on her feet anyway, and what stood up at the end of it was a Death Maiden. Everything in the Reach that has seen her since knows what she is. That is worth something nobody earned with a gun.' }
+      what: 'Carried out of the Last Round with a critical injury and nobody reached a doc in time. The Cult spent the downtime and sixty credits putting her back on her feet anyway, and what stood up at the end of it was a Death Maiden. Everything in the Reach that has seen her since knows what she is. That is worth something nobody earned with a gun.' },
+
+    { id: 'h2-death-cap-fire', gang: 'mycelium', fighter: 'Death Cap',
+      title: 'Would Not Burn', cycle: 2, battle: 'b13-long-odds',
+      what: 'Set alight twice on the floor of the Long Odds and seriously injured by it both times, and got up both times. Four of the six Delaque who went down that shaft were carried back out of it; the Psy-Gheist walked, with nothing lasting on the sheet and the burns to show anyone who asks. A gang that loses its leader to a critical injury and still holds the floor does it on the ones who will not go down.' }
   ],
 
   /* End-of-cycle actions. Between games a gang spends its fighters on

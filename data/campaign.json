@@ -2552,7 +2552,6 @@
     },
     {
       "id": "servo-chirurgic-claw",
-      "roll": 9,
       "name": "Servo-chirurgic Claw",
       "kind": "Weapon",
       "holder": "resource-extraction",
@@ -3519,6 +3518,15 @@
       "cycle": 1,
       "battle": "b8-last-round",
       "what": "Carried out of the Last Round with a critical injury and nobody reached a doc in time. The Cult spent the downtime and sixty credits putting her back on her feet anyway, and what stood up at the end of it was a Death Maiden. Everything in the Reach that has seen her since knows what she is. That is worth something nobody earned with a gun."
+    },
+    {
+      "id": "h2-death-cap-fire",
+      "gang": "mycelium",
+      "fighter": "Death Cap",
+      "title": "Would Not Burn",
+      "cycle": 2,
+      "battle": "b13-long-odds",
+      "what": "Set alight twice on the floor of the Long Odds and seriously injured by it both times, and got up both times. Four of the six Delaque who went down that shaft were carried back out of it; the Psy-Gheist walked, with nothing lasting on the sheet and the burns to show anyone who asks. A gang that loses its leader to a critical injury and still holds the floor does it on the ones who will not go down."
     }
   ],
   "accords": [
