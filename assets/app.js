@@ -557,7 +557,11 @@
     }
     if (t.section === 'inner' && t.surveyed) {
       head.appendChild(h('span', 'tag deep-tag', 'In the deep'));
-      if (!t.owner) head.appendChild(h('span', 'tag is-open', 'Open to a call'));
+      /* Ground that has been called for is not open to a call: somebody
+         has already made the one that counts. */
+      if (!t.owner && !t.contested) {
+        head.appendChild(h('span', 'tag is-open', 'Open to a call'));
+      }
     }
     if (t.section === 'inner' && expeditionsOn(t.id).length) {
       head.appendChild(h('span', 'tag target', 'Expedition target'));
