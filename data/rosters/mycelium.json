@@ -1,6 +1,6 @@
 {
   "gang": "mycelium",
-  "updated": "2026-11-27",
+  "updated": "2026-12-03",
   "note": "Hand-kept, off the player’s own sheet. The generator does not touch this file. The xp values are the N26 starting baselines — the sheet never carried them, so they were filled in from the archetype.",
   "fighters": [
     {
@@ -67,7 +67,7 @@
       "wargear": [
         "Respirator"
       ],
-      "status": null,
+      "status": "Carried off the floor of the Long Odds with a critical injury. Without a doctor before the cycle turns, the Section lose their leader.",
       "xp": 61
     },
     {
@@ -207,7 +207,7 @@
       "wargear": [
         "Psychoteric Wyrm"
       ],
-      "status": null,
+      "status": "Set alight twice at the Long Odds and seriously injured by it twice, and stood up both times.",
       "xp": 4
     },
     {
@@ -303,7 +303,7 @@
       ],
       "rules": [],
       "wargear": [],
-      "status": null,
+      "status": "In recovery after the Long Odds — a hand that no longer closes the way it did.",
       "xp": 13
     },
     {
@@ -569,7 +569,7 @@
       "wargear": [
         "Respirator"
       ],
-      "status": null,
+      "status": "In recovery after the Long Odds — hobbled, and a step slower for good.",
       "xp": 13
     }
   ]

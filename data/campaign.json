@@ -228,7 +228,7 @@
   },
   "gangs": [
     {
-      "rating": 1210,
+      "rating": 1280,
       "motto": "",
       "id": "sumptown",
       "name": "Sumptown Industries",
@@ -1851,17 +1851,17 @@
     },
     {
       "id": "i-08",
-      "name": null,
+      "name": "The Long Odds",
       "designation": "I-08",
       "section": "inner",
-      "surveyed": false,
-      "type": null,
+      "surveyed": true,
+      "type": "Gambling Den",
       "owner": null,
       "hidden": false,
-      "income": null,
+      "income": 15,
       "boon": null,
-      "standing": null,
-      "rep": null,
+      "standing": "+1 Reputation",
+      "rep": 1,
       "contested": false,
       "labelX": 1124.03,
       "labelY": 631.73,
@@ -1902,7 +1902,7 @@
         "i-18",
         "scrap-shoals"
       ],
-      "notes": null
+      "notes": "A gambling house at the bottom of the shaft between the Brass Stair and the Scrap Shoals: tables still set, chits still stacked, and a wheel that turns. Resource Extraction LLC filed on the tunnel and Mycelium Section went down to meet them. The Section held the floor and paid for it — four of the six came out on stretchers. Nobody holds the ground."
     },
     {
       "id": "i-09",
@@ -2445,10 +2445,9 @@
   "archeotech": [
     {
       "id": "voidshell-harness",
-      "roll": 12,
       "name": "The Voidshell Harness",
       "kind": "Wargear",
-      "holder": null,
+      "holder": "mycelium",
       "value": 150,
       "effect": "Once per battle, take a 2+ save against a single attack. This save takes priority over the core rules for saves."
     },
@@ -2702,7 +2701,8 @@
       "challenger": "resource-extraction",
       "target": "i-08",
       "defender": "mycelium",
-      "status": "open",
+      "status": "settled",
+      "battle": "b13-long-odds",
       "notes": "I-08 touches both the Brass Stair and the Scrap Shoals, so Resource Extraction LLC are walking into it off their own ground rather than through anybody else’s. The company that spent cycle one being paid to go underground has decided to go underground for itself. Mycelium Section go down against them, which is the first time these two have been in the same tunnel."
     },
     {
@@ -2952,6 +2952,34 @@
         }
       ],
       "what": "Two sets of photo-goggles at thirty-five apiece, onto Drak and Chain-tooth Dax. The company fights around its leader and its champion and would rather both of them could see in the dark"
+    },
+    {
+      "id": "l1-sumptown-goggles-dunny",
+      "cycle": 1,
+      "gang": "sumptown",
+      "amount": -35,
+      "gear": [
+        {
+          "item": "Photo-goggles",
+          "qty": -1,
+          "value": 35
+        }
+      ],
+      "what": "A third set of photo-goggles, onto Dunny Smokestack — the company found nothing for him to do with the downtime and bought him eyes instead"
+    },
+    {
+      "id": "l1-sumptown-dirtbike",
+      "cycle": 1,
+      "gang": "sumptown",
+      "amount": -35,
+      "gear": [
+        {
+          "item": "Dirtbike",
+          "qty": -1,
+          "value": 35
+        }
+      ],
+      "what": "A dirtbike under SlugHead Krell, and the last credit Sumptown had — the cycle closes on nothing in the stash"
     },
     {
       "id": "l1-income-mycelium",
@@ -4977,6 +5005,87 @@
         }
       ],
       "summary": "The two Ironhead companies shot at each other in the dark over this store in cycle one and neither of them knew who they were shooting at. Bjorn called for it properly this time and Resource Extraction LLC did not come down to argue, which is the second concession of the cycle and the first the company has ever made. The Blind Magazine is Bjorn’s: a Bullet Den at the bottom of the Deadfall, fifteen a cycle or an Ammo-Jack at thirty off, and a point of reputation for taking it. It is also the first cell of the deep that anybody owns. Every other holding down there has been walked, fought over and left; this one has a name on it. The company took twenty credits for the loss, which is the going rate for standing down and rather less than the Bullet Den pays a year."
+    },
+    {
+      "id": "b13-long-odds",
+      "date": "2026-12-03",
+      "cycle": 2,
+      "scenario": "Expedition",
+      "territory": "i-08",
+      "participants": [
+        "resource-extraction",
+        "mycelium"
+      ],
+      "winner": "mycelium",
+      "played": true,
+      "rewards": [
+        {
+          "gang": "mycelium",
+          "primary": 40,
+          "credits": 15,
+          "rep": 2,
+          "xp": 15,
+          "takedowns": 1,
+          "outOfAction": 4,
+          "gear": [
+            {
+              "piece": "voidshell-harness"
+            }
+          ],
+          "notes": "Forty for the mission and a point of reputation for holding the floor, then fifteen and a second point for the thing they were standing on: a gambling den nobody had on a map. The harness came out of the same room.",
+          "fighters": [
+            {
+              "fighter": "Slippery Jack",
+              "xp": 3,
+              "objective": true,
+              "xpFor": "Turning up, an objective, and one for seriously injuring one of theirs",
+              "outOfAction": true,
+              "injury": "Critical injury",
+              "note": "Needs a doctor."
+            },
+            {
+              "fighter": "Destroying Angel",
+              "xp": 4,
+              "takedowns": 1,
+              "objective": true,
+              "xpFor": "Turning up, an objective, and two for putting one of theirs out of action"
+            },
+            {
+              "fighter": "Death Cap",
+              "xp": 2,
+              "objective": true,
+              "xpFor": "Turning up, and an objective",
+              "note": "Set alight twice and seriously injured by it twice, and got up both times."
+            },
+            {
+              "fighter": "Puffball",
+              "xp": 2,
+              "objective": true,
+              "xpFor": "Turning up, and an objective",
+              "outOfAction": true,
+              "injury": "Hand Injury (-1 Weapon Skill)",
+              "note": "Into recovery."
+            },
+            {
+              "fighter": "Reishi",
+              "xp": 3,
+              "objective": true,
+              "xpFor": "Turning up, an objective, and one for getting somebody back on their feet",
+              "outOfAction": true,
+              "injury": "Hobbled (-1 Movement)",
+              "note": "Into recovery."
+            },
+            {
+              "fighter": "Psychoteric Wyrm",
+              "xp": 1,
+              "xpFor": "Turning up",
+              "outOfAction": true,
+              "note": "Out cold, and came up with nothing lasting."
+            }
+          ]
+        }
+      ],
+      "summary": "Resource Extraction LLC walked into the shaft between their own two holdings and Mycelium Section were waiting at the bottom of it. The Section won and came out of it in pieces: four of the six went down, Slippery Jack is on a slab with a critical injury and will not see cycle three without a doctor, Puffball has a hand that no longer does what it is told, and Reishi will not walk at speed again. Death Cap was set alight twice and got up twice. What they were standing on turned out to be a gambling den — the Long Odds — which is fifteen a cycle and a point of reputation to whoever ends up holding it, and a Voidshell Harness came out of a locker behind the wheel. Nobody holds the ground."
     }
   ]
 }

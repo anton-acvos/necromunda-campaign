@@ -712,6 +712,16 @@ const WALKED = {
     notes: 'A munitions store at the bottom of the Deadfall, stacked and sealed and dark enough that the two Ironhead companies who walked into it from opposite ends shot at each other before either worked out who the other was. Resource Extraction LLC held the floor when the lamps came up, and gave it up a cycle later without a second shot being fired. Bjorn \u201cH.C.L.F\u201d hold it: the first cell of the deep anybody has ever owned.'
   },
 
+  'I-08': {
+    name: 'The Long Odds',
+    type: 'Gambling Den',
+    owner: null,
+    income: 15,
+    standing: '+1 Reputation',
+    rep: 1,
+    notes: 'A gambling house at the bottom of the shaft between the Brass Stair and the Scrap Shoals: tables still set, chits still stacked, and a wheel that turns. Resource Extraction LLC filed on the tunnel and Mycelium Section went down to meet them. The Section held the floor and paid for it \u2014 four of the six came out on stretchers. Nobody holds the ground.'
+  },
+
   'I-17': {
     name: 'The Last Round',
     type: 'Drinking Hole',
@@ -816,7 +826,7 @@ const gateways = [
 /* ---------- gangs ---------- */
 
 const gangs = [
-  { id: 'sumptown',            name: 'Sumptown Industries',               short: 'Sumptown',      house: 'House Goliath',      color: '#e03131', player: 'C0dy', rating: 1210, roster: 'data/rosters/sumptown.json' },
+  { id: 'sumptown',            name: 'Sumptown Industries',               short: 'Sumptown',      house: 'House Goliath',      color: '#e03131', player: 'C0dy', rating: 1280, roster: 'data/rosters/sumptown.json' },
   { id: 'chymist-cult',        name: "'Sola Dosis' Chymist Cult",         short: 'Sola Dosis',    house: 'House Escher',       color: '#9d7ad4', logo: 'assets/gangs/chymist-cult.webp', player: 'AmaraTheSilent', rating: 1210, roster: 'data/rosters/chymist-cult.json' },
   { id: 'archeo-3',            name: 'Archeo-Acquisitions Team 3',        short: 'Archeo-3',      house: 'House Van Saar',     color: '#35a9c0', player: 'Gawarges', rating: 1480, roster: 'data/rosters/archeo-3.json' },
   { id: 'mycelium',            name: 'Mycelium Section',                  short: 'Mycelium',      house: 'House Delaque',      color: '#c3bdb2', player: 'Anton', rating: 1425, logo: 'assets/gangs/mycelium.svg', roster: 'data/rosters/mycelium.json' },
@@ -900,7 +910,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
      plain words, because a curio that does nothing is still worth having
      if everyone wants one. */
   archeotech: [
-    { id: 'voidshell-harness', roll: 12, name: 'The Voidshell Harness', kind: 'Wargear', holder: null, value: 150,
+    { id: 'voidshell-harness', name: 'The Voidshell Harness', kind: 'Wargear', holder: 'mycelium', value: 150,
       effect: 'Once per battle, take a 2+ save against a single attack. This save takes priority over the core rules for saves.' },
 
     { id: 'time-sink', roll: 4, name: 'The Time Sink', kind: 'Wargear', holder: null, value: 90,
@@ -973,7 +983,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       notes: 'Sumptown filed on the deep the cycle they lost Rustfall Row to the Enforcers. Ground nobody holds costs nothing to call for, and Sumptown would rather walk a tunnel than knock on the same door twice. The Chymist Cult go down against them, which points the same two gangs at each other for the second time this cycle: the first was the Harvest Yard, and the Chymists stood down rather than hold the gate.' },
 
     /* Cycle two. */
-    { id: 'c2-resource-deep', cycle: 2, kind: 'expedition', challenger: 'resource-extraction', target: 'i-08', defender: 'mycelium', status: 'open',
+    { id: 'c2-resource-deep', cycle: 2, kind: 'expedition', challenger: 'resource-extraction', target: 'i-08', defender: 'mycelium', status: 'settled', battle: 'b13-long-odds',
       notes: 'I-08 touches both the Brass Stair and the Scrap Shoals, so Resource Extraction LLC are walking into it off their own ground rather than through anybody else’s. The company that spent cycle one being paid to go underground has decided to go underground for itself. Mycelium Section go down against them, which is the first time these two have been in the same tunnel.' },
     { id: 'c2-mycelium-deep', cycle: 2, kind: 'expedition', challenger: 'mycelium', target: 'i-13', defender: 'sumptown', status: 'open',
       notes: 'The first call in this campaign that reaches past the first rank of the deep. I-13 touches nothing on the surface at all: the Section have to go through I-10 or I-11 off the Sunken Nave to get to it, and the only charted thing next door is the Last Round, which is where they lost three to the Chymist Cult. Sumptown Industries are the ones going down after them, and they do not have far to go: I-13 shares a wall with I-14, which is the Goliaths\u2019 own call this cycle, and another with I-12, which opens off the Harvest Yard. Two Sumptown crews in adjoining tunnels on the same night. The Goliaths and the Delaque have never been pointed at each other before.' },
@@ -1066,6 +1076,12 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
     { id: 'l1-sumptown-goggles', cycle: 1, gang: 'sumptown', amount: -70,
       gear: [{ item: 'Photo-goggles', qty: -2, value: 35 }],
       what: 'Two sets of photo-goggles at thirty-five apiece, onto Drak and Chain-tooth Dax. The company fights around its leader and its champion and would rather both of them could see in the dark' },
+    { id: 'l1-sumptown-goggles-dunny', cycle: 1, gang: 'sumptown', amount: -35,
+      gear: [{ item: 'Photo-goggles', qty: -1, value: 35 }],
+      what: 'A third set of photo-goggles, onto Dunny Smokestack \u2014 the company found nothing for him to do with the downtime and bought him eyes instead' },
+    { id: 'l1-sumptown-dirtbike', cycle: 1, gang: 'sumptown', amount: -35,
+      gear: [{ item: 'Dirtbike', qty: -1, value: 35 }],
+      what: 'A dirtbike under SlugHead Krell, and the last credit Sumptown had \u2014 the cycle closes on nothing in the stash' },
 
     { id: 'l1-income-mycelium', cycle: 1, gang: 'mycelium', amount: 80,
       what: 'Cycle one income \u2014 50 off the Sunken Nave and the Ratgut Tunnels, and 30 for three reputation the Reach is paying them for' },
@@ -1941,7 +1957,44 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
         { gang: 'bjorn-prospectors', rep: 1 },
         { gang: 'resource-extraction', credits: 20 }
       ],
-      summary: 'The two Ironhead companies shot at each other in the dark over this store in cycle one and neither of them knew who they were shooting at. Bjorn called for it properly this time and Resource Extraction LLC did not come down to argue, which is the second concession of the cycle and the first the company has ever made. The Blind Magazine is Bjorn\u2019s: a Bullet Den at the bottom of the Deadfall, fifteen a cycle or an Ammo-Jack at thirty off, and a point of reputation for taking it. It is also the first cell of the deep that anybody owns. Every other holding down there has been walked, fought over and left; this one has a name on it. The company took twenty credits for the loss, which is the going rate for standing down and rather less than the Bullet Den pays a year.' }
+      summary: 'The two Ironhead companies shot at each other in the dark over this store in cycle one and neither of them knew who they were shooting at. Bjorn called for it properly this time and Resource Extraction LLC did not come down to argue, which is the second concession of the cycle and the first the company has ever made. The Blind Magazine is Bjorn\u2019s: a Bullet Den at the bottom of the Deadfall, fifteen a cycle or an Ammo-Jack at thirty off, and a point of reputation for taking it. It is also the first cell of the deep that anybody owns. Every other holding down there has been walked, fought over and left; this one has a name on it. The company took twenty credits for the loss, which is the going rate for standing down and rather less than the Bullet Den pays a year.' },
+
+    { id: 'b13-long-odds',
+      date: '2026-12-03',
+      cycle: 2,
+      scenario: 'Expedition',
+      territory: 'i-08',
+      participants: ['resource-extraction', 'mycelium'],
+      winner: 'mycelium',
+      played: true,
+      rewards: [
+        /* Off the Mycelium player's own note. Resource Extraction LLC
+           have not filed their side yet, so nothing is written down for
+           them: no experience, no injuries, and not the credits a loss
+           pays. */
+        { gang: 'mycelium', primary: 40, credits: 15, rep: 2, xp: 15, takedowns: 1, outOfAction: 4,
+          gear: [{ piece: 'voidshell-harness' }],
+          notes: 'Forty for the mission and a point of reputation for holding the floor, then fifteen and a second point for the thing they were standing on: a gambling den nobody had on a map. The harness came out of the same room.',
+          fighters: [
+            { fighter: 'Slippery Jack', xp: 3, objective: true,
+              xpFor: 'Turning up, an objective, and one for seriously injuring one of theirs',
+              outOfAction: true, injury: 'Critical injury', note: 'Needs a doctor.' },
+            { fighter: 'Destroying Angel', xp: 4, takedowns: 1, objective: true,
+              xpFor: 'Turning up, an objective, and two for putting one of theirs out of action' },
+            { fighter: 'Death Cap', xp: 2, objective: true,
+              xpFor: 'Turning up, and an objective',
+              note: 'Set alight twice and seriously injured by it twice, and got up both times.' },
+            { fighter: 'Puffball', xp: 2, objective: true,
+              xpFor: 'Turning up, and an objective',
+              outOfAction: true, injury: 'Hand Injury (-1 Weapon Skill)', note: 'Into recovery.' },
+            { fighter: 'Reishi', xp: 3, objective: true,
+              xpFor: 'Turning up, an objective, and one for getting somebody back on their feet',
+              outOfAction: true, injury: 'Hobbled (-1 Movement)', note: 'Into recovery.' },
+            { fighter: 'Psychoteric Wyrm', xp: 1, xpFor: 'Turning up',
+              outOfAction: true, note: 'Out cold, and came up with nothing lasting.' }
+          ] }
+      ],
+      summary: 'Resource Extraction LLC walked into the shaft between their own two holdings and Mycelium Section were waiting at the bottom of it. The Section won and came out of it in pieces: four of the six went down, Slippery Jack is on a slab with a critical injury and will not see cycle three without a doctor, Puffball has a hand that no longer does what it is told, and Reishi will not walk at speed again. Death Cap was set alight twice and got up twice. What they were standing on turned out to be a gambling den \u2014 the Long Odds \u2014 which is fifteen a cycle and a point of reputation to whoever ends up holding it, and a Voidshell Harness came out of a locker behind the wheel. Nobody holds the ground.' }
   ]
 };
 

@@ -159,7 +159,7 @@
         "Specialist",
         "Heavy"
       ],
-      "rating": 150,
+      "rating": 185,
       "xp": 13,
       "stats": [
         "4\"",
@@ -217,7 +217,9 @@
         "Hip-shooting"
       ],
       "rules": [],
-      "wargear": [],
+      "wargear": [
+        "Photo-goggles"
+      ],
       "status": null
     },
     {
@@ -480,7 +482,7 @@
       "keywords": [
         "Ganger"
       ],
-      "rating": 85,
+      "rating": 120,
       "xp": 0,
       "stats": [
         "4\"",
@@ -537,8 +539,10 @@
       ],
       "skills": [],
       "rules": [],
-      "wargear": [],
-      "status": "Carrying Billy-fo-finger’s cleaver and a combat shotgun the company bought him."
+      "wargear": [
+        "Dirtbike"
+      ],
+      "status": "Carrying Billy-fo-finger’s cleaver, a combat shotgun the company bought him, and the only bike in Sumptown."
     }
   ]
 }
