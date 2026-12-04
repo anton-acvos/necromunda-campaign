@@ -239,7 +239,7 @@
       "roster": "data/rosters/sumptown.json"
     },
     {
-      "rating": 1210,
+      "rating": 1285,
       "motto": "",
       "id": "chymist-cult",
       "name": "'Sola Dosis' Chymist Cult",
@@ -3363,7 +3363,8 @@
       "gear": [
         {
           "item": "Lasgun",
-          "qty": 2
+          "qty": 2,
+          "value": 15
         }
       ],
       "what": "Two lasguns out of the Still Rows, which is what a Rogue Las Factoria pays an Escher gang that would rather have guns than twenty credits"
@@ -3401,7 +3402,7 @@
           "value": 10
         }
       ],
-      "what": "Five throwing knives, ten credits apiece. The Cult have not said who is carrying them"
+      "what": "Five throwing knives, ten credits apiece"
     },
     {
       "id": "l1-chymist-stiletto",
@@ -3415,7 +3416,46 @@
           "value": 25
         }
       ],
-      "what": "A stiletto knife, which is what every Escher in this gang who is worth anything already carries. Not yet handed to anybody"
+      "what": "A stiletto knife, which is what every Escher in this gang who is worth anything already carries"
+    },
+    {
+      "id": "l2-chymist-knives-out",
+      "cycle": 2,
+      "gang": "chymist-cult",
+      "gear": [
+        {
+          "item": "Throwing knife",
+          "qty": -5,
+          "value": 10
+        }
+      ],
+      "what": "All five throwing knives out of the lockup and onto belts, one apiece — Carmine, Jean, Marie, Curie and Caterina"
+    },
+    {
+      "id": "l2-chymist-lasguns-out",
+      "cycle": 2,
+      "gang": "chymist-cult",
+      "gear": [
+        {
+          "item": "Lasgun",
+          "qty": -2,
+          "value": 15
+        }
+      ],
+      "what": "Both lasguns off the rack — one to Marie, one to Curie, who are now the two Escher in the Cult carrying something that shoots further than a pistol"
+    },
+    {
+      "id": "l2-chymist-stiletto-out",
+      "cycle": 2,
+      "gang": "chymist-cult",
+      "gear": [
+        {
+          "item": "Stiletto knife",
+          "qty": -1,
+          "value": 25
+        }
+      ],
+      "what": "The stiletto to Caterina, the newest name in the Cult, who walks in carrying the same thing everybody senior to her does"
     },
     {
       "id": "l1-chymist-rosalyn",
@@ -4047,7 +4087,7 @@
       "gang": "chymist-cult",
       "fighter": "Kizzmekia",
       "action": "Advance: Fearsome (Brawn)",
-      "notes": "Two Goliaths on the floor in the Rendering, one of them off a counter-charge she was not supposed to survive, and the Reach has drawn its own conclusion. Ten credits: a hundred and fifty to a hundred and sixty."
+      "notes": "Two Goliaths on the floor in the Rendering, one of them off a counter-charge she was not supposed to survive, and the Reach has drawn its own conclusion. Fifteen credits: a hundred and fifty to a hundred and sixty-five."
     },
     {
       "id": "e1-archeo-spydr-roll",

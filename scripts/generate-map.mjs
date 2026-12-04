@@ -827,7 +827,7 @@ const gateways = [
 
 const gangs = [
   { id: 'sumptown',            name: 'Sumptown Industries',               short: 'Sumptown',      house: 'House Goliath',      color: '#e03131', player: 'C0dy', rating: 1280, roster: 'data/rosters/sumptown.json' },
-  { id: 'chymist-cult',        name: "'Sola Dosis' Chymist Cult",         short: 'Sola Dosis',    house: 'House Escher',       color: '#9d7ad4', logo: 'assets/gangs/chymist-cult.webp', player: 'AmaraTheSilent', rating: 1210, roster: 'data/rosters/chymist-cult.json' },
+  { id: 'chymist-cult',        name: "'Sola Dosis' Chymist Cult",         short: 'Sola Dosis',    house: 'House Escher',       color: '#9d7ad4', logo: 'assets/gangs/chymist-cult.webp', player: 'AmaraTheSilent', rating: 1285, roster: 'data/rosters/chymist-cult.json' },
   { id: 'archeo-3',            name: 'Archeo-Acquisitions Team 3',        short: 'Archeo-3',      house: 'House Van Saar',     color: '#35a9c0', player: 'Gawarges', rating: 1480, roster: 'data/rosters/archeo-3.json' },
   { id: 'mycelium',            name: 'Mycelium Section',                  short: 'Mycelium',      house: 'House Delaque',      color: '#c3bdb2', player: 'Anton', rating: 1425, logo: 'assets/gangs/mycelium.svg', roster: 'data/rosters/mycelium.json' },
   { id: 'precinct-22',         name: 'Precinct 22',                       short: 'Precinct 22',   house: 'Palanite Enforcers', color: '#e8c23a', rating: 1365, roster: 'data/rosters/precinct-22.json' },
@@ -1202,7 +1202,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
     { id: 'l1-income-chymist', cycle: 1, gang: 'chymist-cult', amount: 50,
       what: 'Cycle one income \u2014 20 off Quarantine\u2019s End, which is 15 on the card and 5 for sitting next to the rest of the block, and 30 for three reputation. The Bonepipe and the Still Rows were both taken as their boon instead of their money' },
     { id: 'l1-chymist-lasguns', cycle: 1, gang: 'chymist-cult',
-      gear: [{ item: 'Lasgun', qty: 2 }],
+      gear: [{ item: 'Lasgun', qty: 2, value: 15 }],
       what: 'Two lasguns out of the Still Rows, which is what a Rogue Las Factoria pays an Escher gang that would rather have guns than twenty credits' },
     { id: 'l1-chymist-bonepipe', cycle: 1, gang: 'chymist-cult', amount: -60,
       what: 'Dr. The Bonepipe recruited \u2014 ninety credits of Rogue Doc less the thirty the Bonepipe itself knocks off, which is the whole reason the Cult took the discount over the money' },
@@ -1212,10 +1212,22 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       what: 'Caterina taken on as an Apprentice Chem Wytch, which is the cheapest body on the Escher list and the one the Cult have the most use for' },
     { id: 'l1-chymist-throwing-knives', cycle: 1, gang: 'chymist-cult', amount: -50,
       gear: [{ item: 'Throwing knife', qty: 5, value: 10 }],
-      what: 'Five throwing knives, ten credits apiece. The Cult have not said who is carrying them' },
+      what: 'Five throwing knives, ten credits apiece' },
     { id: 'l1-chymist-stiletto', cycle: 1, gang: 'chymist-cult', amount: -25,
       gear: [{ item: 'Stiletto knife', qty: 1, value: 25 }],
-      what: 'A stiletto knife, which is what every Escher in this gang who is worth anything already carries. Not yet handed to anybody' },
+      what: 'A stiletto knife, which is what every Escher in this gang who is worth anything already carries' },
+
+    /* All eight out again, which is the first time any gang in the Reach
+       has emptied its lockup. */
+    { id: 'l2-chymist-knives-out', cycle: 2, gang: 'chymist-cult',
+      gear: [{ item: 'Throwing knife', qty: -5, value: 10 }],
+      what: 'All five throwing knives out of the lockup and onto belts, one apiece \u2014 Carmine, Jean, Marie, Curie and Caterina' },
+    { id: 'l2-chymist-lasguns-out', cycle: 2, gang: 'chymist-cult',
+      gear: [{ item: 'Lasgun', qty: -2, value: 15 }],
+      what: 'Both lasguns off the rack \u2014 one to Marie, one to Curie, who are now the two Escher in the Cult carrying something that shoots further than a pistol' },
+    { id: 'l2-chymist-stiletto-out', cycle: 2, gang: 'chymist-cult',
+      gear: [{ item: 'Stiletto knife', qty: -1, value: 25 }],
+      what: 'The stiletto to Caterina, the newest name in the Cult, who walks in carrying the same thing everybody senior to her does' },
 
     { id: 'l1-chymist-rosalyn', cycle: 1, gang: 'chymist-cult', amount: -60,
       what: 'Totally Legal Zombification \u2014 sixty credits spent turning Rosalyn, who died of the Last Round, into a Death Maiden' }
@@ -1502,7 +1514,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       notes: 'The same number as Marie off the same table, for the level earned the hard way in the Rendering.' },
     { id: 'e1-chymist-kizzmekia-advance', cycle: 1, gang: 'chymist-cult', fighter: 'Kizzmekia',
       action: 'Advance: Fearsome (Brawn)',
-      notes: 'Two Goliaths on the floor in the Rendering, one of them off a counter-charge she was not supposed to survive, and the Reach has drawn its own conclusion. Ten credits: a hundred and fifty to a hundred and sixty.' },
+      notes: 'Two Goliaths on the floor in the Rendering, one of them off a counter-charge she was not supposed to survive, and the Reach has drawn its own conclusion. Fifteen credits: a hundred and fifty to a hundred and sixty-five.' },
     { id: 'e1-archeo-spydr-roll', cycle: 1, gang: 'archeo-3', fighter: 'Spydr 17',
       action: 'Advancement roll: 6',
       notes: 'Twenty-nine experience to thirty-two in the Writ Room, which is level eight for the Arachni-Rig, and a six to spend on it.' },

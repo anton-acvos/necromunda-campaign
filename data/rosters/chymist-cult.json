@@ -1,6 +1,6 @@
 {
   "gang": "chymist-cult",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "note": "Hand-kept, off the player's own sheet. The generator does not touch this file.",
   "fighters": [
     {
@@ -10,7 +10,7 @@
       "keywords": [
         "Leader"
       ],
-      "rating": 265,
+      "rating": 275,
       "xp": 73,
       "stats": [
         "5\"",
@@ -53,6 +53,17 @@
             "Toxin (3+)",
             "Shred (6+)"
           ]
+        },
+        {
+          "name": "Throwing knife",
+          "sr": "3\"",
+          "lr": "6\"",
+          "str": "S",
+          "ap": "-1",
+          "l": "1",
+          "traits": [
+            "Toxin (5+)"
+          ]
         }
       ],
       "skills": [
@@ -75,7 +86,7 @@
       "keywords": [
         "Champion"
       ],
-      "rating": 175,
+      "rating": 185,
       "xp": 49,
       "stats": [
         "5\"",
@@ -105,6 +116,17 @@
             "Toxin (3+)",
             "Shred (6+)"
           ]
+        },
+        {
+          "name": "Throwing knife",
+          "sr": "3\"",
+          "lr": "6\"",
+          "str": "S",
+          "ap": "-1",
+          "l": "1",
+          "traits": [
+            "Toxin (5+)"
+          ]
         }
       ],
       "skills": [
@@ -126,7 +148,7 @@
       "keywords": [
         "Ganger"
       ],
-      "rating": 135,
+      "rating": 160,
       "xp": 19,
       "stats": [
         "5\"",
@@ -155,6 +177,28 @@
             "Melee",
             "Toxin (3+)",
             "Shred (6+)"
+          ]
+        },
+        {
+          "name": "Throwing knife",
+          "sr": "3\"",
+          "lr": "6\"",
+          "str": "S",
+          "ap": "-1",
+          "l": "1",
+          "traits": [
+            "Toxin (5+)"
+          ]
+        },
+        {
+          "name": "Lasgun",
+          "sr": "8\"",
+          "lr": "24\"",
+          "str": "3",
+          "ap": "-",
+          "l": "1",
+          "traits": [
+            "Plentiful"
           ]
         }
       ],
@@ -230,7 +274,7 @@
       "keywords": [
         "Ganger"
       ],
-      "rating": 125,
+      "rating": 150,
       "xp": 19,
       "stats": [
         "5\"",
@@ -260,6 +304,28 @@
             "Toxin (3+)",
             "Shred (6+)"
           ]
+        },
+        {
+          "name": "Throwing knife",
+          "sr": "3\"",
+          "lr": "6\"",
+          "str": "S",
+          "ap": "-1",
+          "l": "1",
+          "traits": [
+            "Toxin (5+)"
+          ]
+        },
+        {
+          "name": "Lasgun",
+          "sr": "8\"",
+          "lr": "24\"",
+          "str": "3",
+          "ap": "-",
+          "l": "1",
+          "traits": [
+            "Plentiful"
+          ]
         }
       ],
       "skills": [
@@ -279,7 +345,7 @@
       "keywords": [
         "Ganger"
       ],
-      "rating": 160,
+      "rating": 165,
       "xp": 19,
       "stats": [
         "5\"",
