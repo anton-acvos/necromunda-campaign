@@ -942,7 +942,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       effect: 'Before the battle, nominate one enemy fighter to be scanned. Gain +1 to hit against that fighter until the end of the battle.' },
 
     { id: 'psychofamile-pheromones', name: 'Psychofamile Pheromones', kind: 'One-shot', holder: 'archeo-3', value: 45,
-      effect: 'Target an enemy fighter. For one round they are treated as a friendly model.' },
+      effect: 'Pheromone Burst (Single) \u2014 target an enemy fighter within 3\". For one round they are treated as a friendly model. The bearer has to be close enough to be breathed on.' },
 
     /* Took the Servo-arc Claw's slot the cycle Team 3 carried that one out
        of the deep. A piece drops off the table when somebody holds it, and

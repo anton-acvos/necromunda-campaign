@@ -2483,7 +2483,7 @@
       "kind": "One-shot",
       "holder": "archeo-3",
       "value": 45,
-      "effect": "Target an enemy fighter. For one round they are treated as a friendly model."
+      "effect": "Pheromone Burst (Single) — target an enemy fighter within 3\". For one round they are treated as a friendly model. The bearer has to be close enough to be breathed on."
     },
     {
       "id": "obscuroptikon",
