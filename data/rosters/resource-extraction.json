@@ -1,6 +1,6 @@
 {
   "gang": "resource-extraction",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "note": "Hand-kept, off the player's own sheet. The generator does not touch this file.",
   "fighters": [
     {
@@ -431,7 +431,7 @@
         "Drop rig",
         "Photo-lumens"
       ],
-      "status": null
+      "status": "Carried out of the Long Odds in critical condition. Without a doctor before the cycle turns, the company lose him."
     },
     {
       "id": 8,

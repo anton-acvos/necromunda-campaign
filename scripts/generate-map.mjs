@@ -1299,7 +1299,11 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
 
     { id: 'h2-death-cap-fire', gang: 'mycelium', fighter: 'Death Cap',
       title: 'Would Not Burn', cycle: 2, battle: 'b13-long-odds',
-      what: 'Set alight twice on the floor of the Long Odds and seriously injured by it both times, and got up both times. Four of the six Delaque who went down that shaft were carried back out of it; the Psy-Gheist walked, with nothing lasting on the sheet and the burns to show anyone who asks. A gang that loses its leader to a critical injury and still holds the floor does it on the ones who will not go down.' }
+      what: 'Set alight twice on the floor of the Long Odds and seriously injured by it both times, and got up both times. Four of the six Delaque who went down that shaft were carried back out of it; the Psy-Gheist walked, with nothing lasting on the sheet and the burns to show anyone who asks. A gang that loses its leader to a critical injury and still holds the floor does it on the ones who will not go down.' },
+
+    { id: 'h2-nate-flamer', gang: 'resource-extraction', fighter: 'Nate',
+      title: 'Three Turns, One Flamer', cycle: 2, battle: 'b13-long-odds',
+      what: 'A Prospect on his first game, left on his own with a hand flamer, holding three of Mycelium Section off for three turns together. He went down doing it and came back up on rapid healing, and by the end of it he had seriously injured two of them and put two out of action: eight experience out of one fight, which is the most anybody in the Reach has taken off a single game. The Section held the room. They did not get past him to do it.' }
   ],
 
   /* End-of-cycle actions. Between games a gang spends its fighters on
@@ -2011,10 +2015,6 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       winner: 'mycelium',
       played: true,
       rewards: [
-        /* Off the Mycelium player's own note. Resource Extraction LLC
-           have not filed their side yet, so nothing is written down for
-           them: no experience, no injuries, and not the credits a loss
-           pays. */
         { gang: 'mycelium', primary: 40, credits: 15, rep: 2, xp: 15, takedowns: 1, outOfAction: 4,
           gear: [{ piece: 'voidshell-harness' }],
           notes: 'Forty for the mission and a point of reputation for holding the floor, then fifteen and a second point for the thing they were standing on: a gambling den nobody had on a map. The harness came out of the same room.',
@@ -2035,9 +2035,31 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
               outOfAction: true, injury: 'Hobbled (-1 Movement)', note: 'Into recovery.' },
             { fighter: 'Psychoteric Wyrm', xp: 1, xpFor: 'Turning up',
               outOfAction: true, note: 'Out cold, and came up with nothing lasting.' }
+          ] },
+        /* Filed two days after the Section's side. The three kills are
+           Slippery Jack, Puffball and Reishi; the Psychoteric Wyrm went
+           down as well and the company do not count the beast, which is
+           why their takedowns read one short of what the Section lost. */
+        { gang: 'resource-extraction', primary: 30, sidejob: 20, xp: 19, takedowns: 3, outOfAction: 1,
+          notes: 'Thirty for the loss and twenty for the implanting, which the company finished on the floor of a gambling den while losing the room. Three of the Section went down to them and the beast with them, and it still was not enough: they walked out of the shaft between their own two holdings with nothing but the fifty and a Prospect in critical condition.',
+          fighters: [
+            { fighter: 'Nate', xp: 8,
+              xpFor: 'Turning up, two for seriously injuring theirs twice, and four for putting two of them out of action',
+              takedowns: 2,
+              note: 'Held three of the Section off on his own with a hand flamer for three turns, went down doing it, and came back up on rapid healing. Eight experience in one fight, which is the most anybody in the Reach has taken off a single game, and it was his first.' },
+            { fighter: 'Bob', xp: 5, takedowns: 1,
+              xpFor: 'Turning up, two for putting the Section\u2019s leader out of action, and one for seriously injuring somebody else',
+              note: 'Put Slippery Jack on the floor, and Slippery Jack has not got up since.' },
+            { fighter: 'Daedra', xp: 3, objective: true,
+              xpFor: 'Turning up, an objective, and one for seriously injuring one of theirs' },
+            { fighter: 'Norn', xp: 2, objective: true,
+              xpFor: 'Turning up, and an objective',
+              outOfAction: true, injury: 'Critical injury',
+              note: 'In critical condition. Without a doctor before the cycle turns, the company lose him \u2014 the same position Mycelium Section are in with their leader, out of the same room.' },
+            { fighter: 'Helga', xp: 1, xpFor: 'Turning up' }
           ] }
       ],
-      summary: 'Resource Extraction LLC walked into the shaft between their own two holdings and Mycelium Section were waiting at the bottom of it. The Section won and came out of it in pieces: four of the six went down, Slippery Jack is on a slab with a critical injury and will not see cycle three without a doctor, Puffball has a hand that no longer does what it is told, and Reishi will not walk at speed again. Death Cap was set alight twice and got up twice. What they were standing on turned out to be a gambling den \u2014 the Long Odds \u2014 which is fifteen a cycle and a point of reputation to whoever ends up holding it, and a Voidshell Harness came out of a locker behind the wheel. Nobody holds the ground.' }
+      summary: 'Resource Extraction LLC walked into the shaft between their own two holdings and Mycelium Section were waiting at the bottom of it. The Section won and came out of it in pieces: four of the six went down, Slippery Jack is on a slab with a critical injury and will not see cycle three without a doctor, Puffball has a hand that no longer does what it is told, and Reishi will not walk at speed again. Death Cap was set alight twice and got up twice. What they were standing on turned out to be a gambling den \u2014 the Long Odds \u2014 which is fifteen a cycle and a point of reputation to whoever ends up holding it, and a Voidshell Harness came out of a locker behind the wheel. The company did not come out of it clean either: Norn is in critical condition on the same terms as Slippery Jack, and Nate took eight experience off the fight, which is the most anybody in the Reach has had out of one game. Nobody holds the ground.' }
 ,
 
     { id: 'b14-mess-shack',
