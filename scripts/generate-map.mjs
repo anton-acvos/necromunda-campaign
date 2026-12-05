@@ -680,19 +680,19 @@ const WALKED = {
   'I-03': {
     name: 'The Writ Room',
     type: 'Bounty Den',
-    owner: null,
+    owner: 'precinct-22',
     income: 25,
-    notes: 'A room at the end of the Theta Run with the writs still nailed to the walls: bounties posted by somebody long gone, on people who are mostly dead, in hands nobody can read any more. Precinct 22 filed on it off their own Pit Market and Archeo-Acquisitions Team 3 came up out of Relumen to meet them. The Enforcers lost the room and left a man in it. Nobody holds the ground.'
+    notes: 'A room at the end of the Theta Run with the writs still nailed to the walls: bounties posted by somebody long gone, on people who are mostly dead, in hands nobody can read any more. Precinct 22 filed on it off their own Pit Market and Archeo-Acquisitions Team 3 came up out of Relumen to meet them. The Enforcers lost the room and left a man in it \u2014 and then took it in a settlement a cycle later, without a shot, when Team 3 conceded it in exchange for Relumen. The first ground in the deep Precinct 22 have held.'
   },
 
   'I-04': {
     name: 'Relumen',
     type: 'Generatorium',
-    owner: null,
+    owner: 'archeo-3',
     income: 15,
     standing: '+1 Reputation',
     rep: 1,
-    notes: 'A generatorium that had been dark long enough for the dust to settle in drifts. Archeo-Acquisitions Team 3 found the fault, cleared it, and the stack came back up on its own governors. It has been lit ever since, and nobody holds it.'
+    notes: 'A generatorium that had been dark long enough for the dust to settle in drifts. Archeo-Acquisitions Team 3 found the fault, cleared it, and the stack came back up on its own governors. It has been lit ever since. Team 3 held it against Mycelium Section in cycle one and took it outright in cycle two, when Precinct 22 conceded it as their half of a settlement over the Writ Room.'
   },
 
   'I-05': {
@@ -730,13 +730,21 @@ const WALKED = {
     notes: 'The Chymist Cult filed on this one for the air and found a bar: a drinking hole one wall over from the Hollowbore, still stocked, still standing, and nobody behind the counter for a very long time. Mycelium Section held the room and left in a hurry. Nobody holds the ground.'
   },
 
+  'I-16': {
+    name: 'Five Ways Mess',
+    type: 'Mess Shack',
+    owner: null,
+    income: 15,
+    notes: 'Five charted tunnels meet at I-16 and what sits in the middle of them is a mess shack: long tables, a cold range, and stores that somebody has been keeping stocked. Bjorn H.C.L.F walked the hub and Precinct 22 came down the length of the sector after them. The Enforcers held the room. Nobody holds the ground.'
+  },
+
   'I-07': {
     name: 'Hollowbore',
     type: 'Mine Workings',
-    owner: null,
+    owner: 'resource-extraction',
     income: 20,
     boon: 'Or take two respirators',
-    notes: 'A worked seam the Squats never filed, running back further than the lamps reach. Mycelium Section charted it and came back up with the air filters off the dead. Nobody holds it: it is simply on the map now, and anyone may call for it.'
+    notes: 'A worked seam the Squats never filed, running back further than the lamps reach. Mycelium Section charted it and came back up with the air filters off the dead. Resource Extraction LLC called for it in cycle two and Bjorn H.C.L.F, who had lost the race to it by a day, declined to come down and argue. The seam is the company\u2019s first ground in the deep.'
   }
 };
 
@@ -991,7 +999,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       notes: 'Sola Dosis can reach I-18 two ways: through I-09 off Quarantine’s End and the Still Rows, or back through the Last Round, which they walked and won in cycle one. That makes all three of this cycle’s calls — I-08, I-13 and I-18 — the same cluster of tunnels around the Last Round, and the three gangs calling them may well hear each other down there. Bjorn H.C.L.F go down against the Cult, which is a long way from Grudgehold and reached the way the Prospectors reach anything down there \u2014 through the Last Round, which touches I-18 on one side and I-16, their own call, on the other. Two Bjorn crews either side of the same drinking hole. The Squats and the Escher have never met.' },
     { id: 'c2-archeo-deep', cycle: 2, kind: 'expedition', challenger: 'archeo-3', target: 'i-15', defender: 'chymist-cult', status: 'open',
       notes: 'I-15 is the one square of the deep that touches both tunnels Team 3 have already walked: Relumen, which they called and won, and the Writ Room, which they held when Precinct 22 came down after them. It also touches the Last Round, which puts every call this cycle \u2014 I-08, I-13, I-15 and I-18 \u2014 in the same ring of tunnels. Four gangs underground at once, and every one of them now has somebody waiting in the dark except Mycelium Section at I-13. Sola Dosis go down against Team 3, which puts the Cult in two tunnels this cycle: their own call at I-18 and this one, three walls over.' },
-    { id: 'c2-bjorn-deep', cycle: 2, kind: 'expedition', challenger: 'bjorn-prospectors', target: 'i-16', defender: 'precinct-22', status: 'open',
+    { id: 'c2-bjorn-deep', cycle: 2, kind: 'expedition', challenger: 'bjorn-prospectors', target: 'i-16', defender: 'precinct-22', status: 'settled', battle: 'b14-mess-shack',
       notes: 'I-16 is the hub of the deep: five charted tunnels touch it \u2014 Relumen, the Rendering, the Blind Magazine, Hollowbore and the Last Round \u2014 and two of those are ones the Prospectors have already walked. They took the Blind Magazine shaft in cycle one and found the other Ironhead company coming the other way, and they were the ones holding Hollowbore when Mycelium Section came down it. Both ways in are therefore known ground and neither went their way. Precinct 22 are the ones going down after them, which is the longest reach the Enforcers have made: every square of the deep they touch is at the far end of the sector by their own holdings, and the hub is as deep in as anybody goes. Precinct 22 and the Prospectors have never met.' },
     { id: 'c2-precinct-deep', cycle: 2, kind: 'expedition', challenger: 'precinct-22', target: 'i-02', defender: 'resource-extraction', status: 'open',
       notes: 'I-02 is the one square of the deep that touches all three Enforcer holdings at once: Precinct House 22, Rustfall Row and the Pit Market all open onto it. Whatever is down there is under their own feet, which is a different kind of reason for going than anybody else has this cycle \u2014 every other call is in the ring of tunnels around the Last Round, and this one is at the far end of the sector. It also touches the Brood Vats, which are Sumptown\u2019s, and the Writ Room, where Team 3 turned the Enforcers back in cycle one. Resource Extraction LLC go down against them, which is the longest walk anybody makes this cycle: every piece of ground the company holds is at the opposite end of the Reach, and I-02 opens onto nothing but Enforcer holdings, the Brood Vats and the Writ Room. The company and the Enforcers have never met either.' },
@@ -1003,17 +1011,16 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       notes: 'The first call of the cycle that is not underground. The Weeping Still is unheld ground and it is wedged between the two gangs calling for it: Quarantine\u2019s End on one side is the Cult\u2019s, the Brass Stair on the other is Resource Extraction\u2019s, and both of them want the condensers. Sola Dosis have the better claim on paper \u2014 they already hold two stills and what the Weeping Still sells is medicine \u2014 but the Ironheads are the ones who can walk a crew onto it without crossing anybody. It is also the Cult\u2019s second call this cycle, after the expedition down to I-18, and the fourth fight the company is in: their own call at I-08, their challenge for Hollowbore, the walk down after the Enforcers at I-02, and this. Nobody in the Reach is in more.' },
     { id: 'c2-sumptown-market', cycle: 2, kind: 'challenge', challenger: 'sumptown', territory: 'cog-market', defender: 'bjorn-prospectors', status: 'open',
       notes: 'The second time Sumptown Industries have filed on ground they do not touch, and they lost the first one. The Cog Market is unheld and it is nowhere near them \u2014 every holding the company has is at the far end of the sector by the Brood Vats, and the stalls are four territories west of that. What does touch the Cog Market is Bjorn\u2019s Cinder Yard, which opens straight onto it, so the Prospectors are the ones answering. Team 3 have two holdings on it as well, the Generatorium and Reclaimers\u2019 Breach, and are staying out of it. It puts Bjorn H.C.L.F in four fights this cycle and Sumptown in three.' },
-    { id: 'c2-precinct-writ', cycle: 2, kind: 'challenge', challenger: 'precinct-22', territory: 'i-03', defender: 'archeo-3', status: 'open',
+    { id: 'c2-precinct-writ', cycle: 2, kind: 'challenge', challenger: 'precinct-22', territory: 'i-03', defender: 'archeo-3', status: 'settled', battle: 'b15-writ-room',
       notes: 'A reclamation force, sent under Lady Haera\u2019s personal orders, for the room Precinct 22 already lost once. They filed on the Writ Room off the back of the Pit Market in cycle one and Archeo-Acquisitions Team 3 came up out of Relumen and held it; four Van Saar stood on the objectives and the fifth, Skarper \u201cGofer\u201d Raleski, took a shield from Sergeant Heemeyer and became the first death of the campaign. The writs are still nailed to the walls and the Bounty Den is still the richest unheld thing in the deep at twenty-five a cycle. This is the first time the same two gangs have been called over the same ground twice. It also puts both of them in three fights, and three of the four other tunnels those two are in open straight onto the Writ Room: I-02 is the Enforcers\u2019 own call, I-14 and I-15 are where Team 3 are, and all three share a wall with it. Only I-16, where the Enforcers are going down after Bjorn, is away from the room, and that is the far side of the deep.' },
     { id: 'c2-mycelium-ledger', cycle: 2, kind: 'challenge', challenger: 'mycelium', territory: 'black-ledger', defender: 'chymist-cult', status: 'settled', battle: 'b11-black-ledger',
       notes: 'The same shape as the Weeping Still, one side of the sector over. The Black Ledger is unheld and it sits between the two gangs calling for it: the Sunken Nave on one side is Mycelium\u2019s, the Still Rows on the other are the Cult\u2019s, and it is the richest thing left unclaimed above ground \u2014 fifteen a cycle and a point of reputation with it, which is another ten. It also means the Cult have a call out on one flank and a call coming in on the other, both over unheld ground and both in the same cycle: they are reaching west off Quarantine\u2019s End for the Weeping Still while Mycelium Section reach east off the Sunken Nave for the Ledger behind them. That puts Sola Dosis in four fights. Delaque gangs are not usually the ones who announce themselves, and a gambling den where the debts are written down in a real book is exactly the kind of ground Mycelium would rather own than burn.' },
-    { id: 'c2-resource-hollowbore', cycle: 2, kind: 'challenge', challenger: 'resource-extraction', territory: 'i-07', defender: 'bjorn-prospectors', status: 'open',
+    { id: 'c2-resource-hollowbore', cycle: 2, kind: 'challenge', challenger: 'resource-extraction', territory: 'i-07', defender: 'bjorn-prospectors', status: 'settled', battle: 'b17-hollowbore',
       notes: 'Mine Workings, twenty a cycle or two respirators out of the stores, and a mining company calling for them. Hollowbore is a worked seam the Squats never filed; Mycelium Section charted it in cycle one, beating Bjorn to it by a day and leaving four Squats on the floor, and then walked out without claiming it. Resource Extraction LLC touch it from two sides \u2014 Holestead and the Scrap Shoals both open onto it \u2014 which is more of the ground around it than anybody else has. It is the second call for deep ground this cycle and the first since the Blind Magazine proved a cell down there can carry a name, which the company watched happen one wall over, having given that one up without a shot. Bjorn H.C.L.F answer for it, which makes this the third time the two Ironhead companies have been pointed at the same ground and the second in two cycles at the bottom of the same shaft. Bjorn lost the race to Hollowbore in cycle one by a day, they own the Blind Magazine one wall over because the company walked away from it last week, and Grudgehold opens onto the seam as well. Neither of them is going to call this a misunderstanding twice.' },
 
     { id: 'c2-archeo-relumen', cycle: 2, kind: 'challenge', challenger: 'archeo-3', territory: 'i-04',
-      calledOn: 'precinct-22', defender: 'mycelium', status: 'open',
-      prize: 'Precinct 22 stand down, so the ground is not what is on the table. If Mycelium Section hold Relumen they do not take it \u2014 they take a favour owed by Lady Haera, who will stand with them in one fight, in a cycle of their choosing, for nothing.',
-      notes: 'Archeo-Acquisitions Team 3 filed on the generatorium they lit themselves. Relumen has been burning on its own governors since cycle one and nobody holds it, which is fifteen a cycle and a point of reputation sitting in a tunnel that opens straight onto Reclaimers\u2019 Breach, the Team\u2019s own ground. The call went in against Precinct 22 and Lady Haera ordered them out of it, then hired House Delaque to hold the stack in their place \u2014 the first time in this campaign a gang has been paid to fight somebody else\u2019s challenge. It puts Mycelium Section back in Relumen against the gang that took it off them: the Section went down against Team 3 there in cycle one and came out with three on the floor, Slippery Jack enfeebled and the Destroying Angel out cold. This time they are not playing for the ground. It is Team 3\u2019s fourth fight of the cycle and the Section\u2019s third, which leaves nobody in the Reach in fewer than three.' }
+      defender: 'precinct-22', status: 'settled', battle: 'b16-relumen',
+      notes: 'Archeo-Acquisitions Team 3 filed on the generatorium they lit themselves. Relumen has been burning on its own governors since cycle one and nobody holds it, which is fifteen a cycle and a point of reputation sitting in a tunnel that opens straight onto Reclaimers\u2019 Breach, the Team\u2019s own ground. The call went in on Precinct 22, who have a call of their own out on Team 3 this cycle for the Writ Room \u2014 the room the Van Saar came up out of Relumen to take off them in cycle one, and the fight that cost Team 3 the first death of the campaign. So the two of them are filed against each other in both directions at once, each standing on ground the other wants. It is Team 3\u2019s fourth fight of the cycle and the Enforcers\u2019 fourth as well.' }
   ],
 
   /* The log. A challenge that nobody turned up for is still how ground
@@ -1229,6 +1236,13 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       gear: [{ item: 'Stiletto knife', qty: -1, value: 25 }],
       what: 'The stiletto to Caterina, the newest name in the Cult, who walks in carrying the same thing everybody senior to her does' },
 
+    /* The price of the settlement itself, on top of what each half of it
+       paid out. The Enforcers wanted the Writ Room more than Team 3
+       wanted Relumen, and paid the difference. */
+    { id: 'l2-precinct-settlement', cycle: 2, gang: 'precinct-22', amount: -40,
+      what: 'Forty credits to Archeo-Acquisitions Team 3 for the settlement over the Writ Room and Relumen \u2014 the first time in this campaign one gang has paid another not to fight' },
+    { id: 'l2-archeo-settlement', cycle: 2, gang: 'archeo-3', amount: 40,
+      what: 'Forty credits from Precinct 22 for conceding the Writ Room \u2014 Team 3 walked out of a room they had already died holding and were paid for the privilege' },
     { id: 'l1-chymist-rosalyn', cycle: 1, gang: 'chymist-cult', amount: -60,
       what: 'Totally Legal Zombification \u2014 sixty credits spent turning Rosalyn, who died of the Last Round, into a Death Maiden' }
   ],
@@ -2011,6 +2025,95 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
           ] }
       ],
       summary: 'Resource Extraction LLC walked into the shaft between their own two holdings and Mycelium Section were waiting at the bottom of it. The Section won and came out of it in pieces: four of the six went down, Slippery Jack is on a slab with a critical injury and will not see cycle three without a doctor, Puffball has a hand that no longer does what it is told, and Reishi will not walk at speed again. Death Cap was set alight twice and got up twice. What they were standing on turned out to be a gambling den \u2014 the Long Odds \u2014 which is fifteen a cycle and a point of reputation to whoever ends up holding it, and a Voidshell Harness came out of a locker behind the wheel. Nobody holds the ground.' }
+,
+
+    { id: 'b14-mess-shack',
+      date: '2026-12-04',
+      cycle: 2,
+      scenario: 'Expedition',
+      territory: 'i-16',
+      participants: ['bjorn-prospectors', 'precinct-22'],
+      winner: 'precinct-22',
+      played: true,
+      rewards: [
+        { gang: 'precinct-22', primary: 20, sidejob: 30, credits: 15, rep: 1, xp: 16, takedowns: 2, outOfAction: 0,
+          notes: 'Twenty for the mission and thirty for the side job, which is the first time in this campaign a side job has paid better than the fight it was attached to. Fifteen more for putting the mess shack on the map, and a point of reputation for holding it.',
+          fighters: [
+            { fighter: 'Precinct Captain Uriel', xp: 4, takedowns: 1, objective: true,
+              xpFor: 'Turning up, an objective, and two for putting one of theirs out of action' },
+            { fighter: 'Sergeant Marvin Heemeyer', xp: 3, objective: true,
+              xpFor: 'Turning up, an objective, and one for seriously injuring one of theirs' },
+            { fighter: 'Sergeant Daniel "Backbreaker" Jones', xp: 2, objective: true,
+              xpFor: 'Turning up, and an objective' },
+            { fighter: 'Azazel the Unbroken', xp: 3, objective: true,
+              xpFor: 'Turning up, an objective, and one for seriously injuring one of theirs' },
+            { fighter: 'Specialist Hazard', xp: 4, takedowns: 1, objective: true,
+              xpFor: 'Turning up, an objective, and two for putting one of theirs out of action' }
+          ] },
+        { gang: 'bjorn-prospectors', credits: 10, xp: 7, takedowns: 0, outOfAction: 2,
+          notes: 'Ten credits for the walk. The Prospectors have now gone down three tunnels and come back up from all three with somebody else holding the room.',
+          fighters: [
+            { fighter: 'The Iron Bowling Ball', xp: 2, objective: true,
+              xpFor: 'Turning up, and an objective' },
+            { fighter: 'Okri Goldhands', xp: 2, objective: true,
+              xpFor: 'Turning up, and an objective' },
+            { fighter: 'Dorin Fyrskyr', xp: 2, objective: true,
+              xpFor: 'Turning up, and an objective',
+              outOfAction: true, injury: 'Grievous wound',
+              note: 'In recovery to the end of cycle two.' },
+            { fighter: 'Kadri Cromson', xp: 1, xpFor: 'Turning up',
+              outOfAction: true, injury: 'Grievous wound',
+              note: 'In recovery to the end of cycle two.' }
+          ] }
+      ],
+      summary: 'Bjorn H.C.L.F filed on the hub of the deep \u2014 five charted tunnels meet at I-16, two of them ones the Prospectors had already walked \u2014 and Precinct 22 made the longest reach of the campaign to meet them there. The Enforcers held the room, which turned out to be a mess shack: long tables, a cold range, and stores somebody had kept stocked, worth fifteen a cycle to whoever ends up holding it. Fifty credits to Precinct 22 across the mission and a side job that paid more than the mission did, plus the fifteen for the find and a point of reputation; ten credits to the Prospectors for the walk. The two gangs had never met before today. Two of the four Prospectors were carried out with grievous wounds and are in recovery to the end of the cycle; nothing lasting came back on an Enforcer sheet. Nobody holds the ground.' }
+,
+
+    /* No game either way. The two of them were filed against each other in
+       both directions and traded the rooms instead of playing for them. */
+    { id: 'b15-writ-room',
+      date: '2026-12-04',
+      cycle: 2,
+      scenario: 'Challenge settled',
+      territory: 'i-03',
+      participants: ['precinct-22', 'archeo-3'],
+      winner: 'precinct-22',
+      played: false,
+      rewards: [
+        { gang: 'precinct-22', credits: 60, rep: 1 },
+        { gang: 'archeo-3', credits: 10 }
+      ],
+      summary: 'Precinct 22 called for the room they lost in cycle one and Archeo-Acquisitions Team 3 handed it back without a game. Half of a settlement agreed across a table: the Van Saar concede the Writ Room and the Enforcers concede Relumen the same day. The Writ Room is Precinct 22\u2019s \u2014 a Bounty Den at the end of the Theta Run, twenty-five a cycle, and the first ground in the deep the Enforcers have ever held. Sergeant Marvin Heemeyer killed a Van Saar champion in that room six weeks ago; nobody shot at anybody for it this time.' },
+
+    { id: 'b16-relumen',
+      date: '2026-12-04',
+      cycle: 2,
+      scenario: 'Challenge settled',
+      territory: 'i-04',
+      participants: ['archeo-3', 'precinct-22'],
+      winner: 'archeo-3',
+      played: false,
+      rewards: [
+        { gang: 'archeo-3', credits: 20, rep: 1 },
+        { gang: 'precinct-22', credits: 20 }
+      ],
+      summary: 'The other half of the same settlement. Archeo-Acquisitions Team 3 filed on the generatorium they lit themselves and Precinct 22 stood out of it rather than send a patrol to the far end of the sector a second time in a cycle. Relumen is Team 3\u2019s \u2014 fifteen a cycle and a point of reputation standing, on a stack they fixed in cycle one and then had to fight Mycelium Section for. Each half paid out like the concession it was \u2014 sixty credits and a point of reputation to Precinct 22 for the Writ Room, twenty credits and a point of reputation to Team 3 for Relumen, and the going rate to whoever stood out of each \u2014 and Precinct 22 paid forty credits on top to get the deal signed. Two gangs swapped the ground they each already had a claim on, and the Enforcers came out of it forty credits lighter and holding the better room.' }
+,
+
+    /* Declined. The point of reputation is in; the credits either way are
+       not rolled yet. */
+    { id: 'b17-hollowbore',
+      date: '2026-12-04',
+      cycle: 2,
+      scenario: 'Challenge declined',
+      territory: 'i-07',
+      participants: ['resource-extraction', 'bjorn-prospectors'],
+      winner: 'resource-extraction',
+      played: false,
+      rewards: [
+        { gang: 'resource-extraction', rep: 1 }
+      ],
+      summary: 'The third time the two Ironhead companies have been pointed at the same ground and the second in two cycles at the bottom of the same shaft, and this one did not get played either. Bjorn H.C.L.F declined, so Hollowbore is Resource Extraction LLC\u2019s: Mine Workings, twenty a cycle or two respirators out of the stores, on a seam Bjorn lost the race to by a day in cycle one and then gave up without coming down for it. It is the company\u2019s first ground in the deep, and it squares the ledger between them \u2014 Bjorn took the Blind Magazine when the company stood out of that one last week, and the company take the seam one wall over when Bjorn stand out of this. The credits have not been rolled yet.' }
   ]
 };
 

@@ -1,6 +1,6 @@
 {
   "gang": "bjorn-prospectors",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "note": "Hand-kept, off the player's own sheet. The generator does not touch this file.",
   "fighters": [
     {
@@ -280,7 +280,7 @@
       "wargear": [
         "Photo-lumens"
       ],
-      "status": null
+      "status": "Carried out of the Five Ways Mess with a grievous wound — in recovery to the end of cycle two."
     },
     {
       "id": 5,
@@ -538,7 +538,7 @@
       "wargear": [
         "Infra-sight"
       ],
-      "status": null
+      "status": "Carried out of the Five Ways Mess with a grievous wound — in recovery to the end of cycle two."
     }
   ]
 }
