@@ -730,6 +730,14 @@ const WALKED = {
     notes: 'The Chymist Cult filed on this one for the air and found a bar: a drinking hole one wall over from the Hollowbore, still stocked, still standing, and nobody behind the counter for a very long time. Mycelium Section held the room and left in a hurry. Nobody holds the ground.'
   },
 
+  'I-15': {
+    name: 'The Dust Quarter',
+    type: 'Old Ruins',
+    owner: null,
+    income: 20,
+    notes: 'A collapsed block of old habs between Relumen and the Writ Room, standing in its own rubble with the dust lying where it fell. Archeo-Acquisitions Team 3 filed on it and Sola Dosis came to meet them. The Van Saar held the ruins and came out of them with a vial of Psychofamile Pheromones and an Escher ganger in a sack. Nobody holds the ground.'
+  },
+
   'I-16': {
     name: 'Five Ways Mess',
     type: 'Mess Shack',
@@ -933,7 +941,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
     { id: 'hagioscope', name: 'Hagioscope', kind: 'Wargear', holder: null, value: 60,
       effect: 'Before the battle, nominate one enemy fighter to be scanned. Gain +1 to hit against that fighter until the end of the battle.' },
 
-    { id: 'psychofamile-pheromones', roll: 6, name: 'Psychofamile Pheromones', kind: 'One-shot', holder: null, value: 45,
+    { id: 'psychofamile-pheromones', name: 'Psychofamile Pheromones', kind: 'One-shot', holder: 'archeo-3', value: 45,
       effect: 'Target an enemy fighter. For one round they are treated as a friendly model.' },
 
     /* Took the Servo-arc Claw's slot the cycle Team 3 carried that one out
@@ -997,7 +1005,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       notes: 'The first call in this campaign that reaches past the first rank of the deep. I-13 touches nothing on the surface at all: the Section have to go through I-10 or I-11 off the Sunken Nave to get to it, and the only charted thing next door is the Last Round, which is where they lost three to the Chymist Cult. Sumptown Industries are the ones going down after them, and they do not have far to go: I-13 shares a wall with I-14, which is the Goliaths\u2019 own call this cycle, and another with I-12, which opens off the Harvest Yard. Two Sumptown crews in adjoining tunnels on the same night. The Goliaths and the Delaque have never been pointed at each other before.' },
     { id: 'c2-chymist-deep', cycle: 2, kind: 'expedition', challenger: 'chymist-cult', target: 'i-18', defender: 'bjorn-prospectors', status: 'open',
       notes: 'Sola Dosis can reach I-18 two ways: through I-09 off Quarantine’s End and the Still Rows, or back through the Last Round, which they walked and won in cycle one. That makes all three of this cycle’s calls — I-08, I-13 and I-18 — the same cluster of tunnels around the Last Round, and the three gangs calling them may well hear each other down there. Bjorn H.C.L.F go down against the Cult, which is a long way from Grudgehold and reached the way the Prospectors reach anything down there \u2014 through the Last Round, which touches I-18 on one side and I-16, their own call, on the other. Two Bjorn crews either side of the same drinking hole. The Squats and the Escher have never met.' },
-    { id: 'c2-archeo-deep', cycle: 2, kind: 'expedition', challenger: 'archeo-3', target: 'i-15', defender: 'chymist-cult', status: 'open',
+    { id: 'c2-archeo-deep', cycle: 2, kind: 'expedition', challenger: 'archeo-3', target: 'i-15', defender: 'chymist-cult', status: 'settled', battle: 'b18-dust-quarter',
       notes: 'I-15 is the one square of the deep that touches both tunnels Team 3 have already walked: Relumen, which they called and won, and the Writ Room, which they held when Precinct 22 came down after them. It also touches the Last Round, which puts every call this cycle \u2014 I-08, I-13, I-15 and I-18 \u2014 in the same ring of tunnels. Four gangs underground at once, and every one of them now has somebody waiting in the dark except Mycelium Section at I-13. Sola Dosis go down against Team 3, which puts the Cult in two tunnels this cycle: their own call at I-18 and this one, three walls over.' },
     { id: 'c2-bjorn-deep', cycle: 2, kind: 'expedition', challenger: 'bjorn-prospectors', target: 'i-16', defender: 'precinct-22', status: 'settled', battle: 'b14-mess-shack',
       notes: 'I-16 is the hub of the deep: five charted tunnels touch it \u2014 Relumen, the Rendering, the Blind Magazine, Hollowbore and the Last Round \u2014 and two of those are ones the Prospectors have already walked. They took the Blind Magazine shaft in cycle one and found the other Ironhead company coming the other way, and they were the ones holding Hollowbore when Mycelium Section came down it. Both ways in are therefore known ground and neither went their way. Precinct 22 are the ones going down after them, which is the longest reach the Enforcers have made: every square of the deep they touch is at the far end of the sector by their own holdings, and the hub is as deep in as anybody goes. Precinct 22 and the Prospectors have never met.' },
@@ -1243,6 +1251,11 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       what: 'Forty credits to Archeo-Acquisitions Team 3 for the settlement over the Writ Room and Relumen \u2014 the first time in this campaign one gang has paid another not to fight' },
     { id: 'l2-archeo-settlement', cycle: 2, gang: 'archeo-3', amount: 40,
       what: 'Forty credits from Precinct 22 for conceding the Writ Room \u2014 Team 3 walked out of a room they had already died holding and were paid for the privilege' },
+    /* The first ransom in the Reach. Ten credits, one way. */
+    { id: 'l2-chymist-ransom', cycle: 2, gang: 'chymist-cult', amount: -10,
+      what: 'Ten credits to Archeo-Acquisitions Team 3 to get Marie back out of the Dust Quarter \u2014 cheaper than the Chem Wytch, and she is still out until cycle three' },
+    { id: 'l2-archeo-ransom', cycle: 2, gang: 'archeo-3', amount: 10,
+      what: 'Ten credits from Sola Dosis for Marie, who the Team carried out of the ruins when the Cult broke' },
     { id: 'l1-chymist-rosalyn', cycle: 1, gang: 'chymist-cult', amount: -60,
       what: 'Totally Legal Zombification \u2014 sixty credits spent turning Rosalyn, who died of the Last Round, into a Death Maiden' }
   ],
@@ -2114,6 +2127,54 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
         { gang: 'resource-extraction', rep: 1 }
       ],
       summary: 'The third time the two Ironhead companies have been pointed at the same ground and the second in two cycles at the bottom of the same shaft, and this one did not get played either. Bjorn H.C.L.F declined, so Hollowbore is Resource Extraction LLC\u2019s: Mine Workings, twenty a cycle or two respirators out of the stores, on a seam Bjorn lost the race to by a day in cycle one and then gave up without coming down for it. It is the company\u2019s first ground in the deep, and it squares the ledger between them \u2014 Bjorn took the Blind Magazine when the company stood out of that one last week, and the company take the seam one wall over when Bjorn stand out of this. The credits have not been rolled yet.' }
+,
+
+    { id: 'b18-dust-quarter',
+      date: '2026-12-04',
+      cycle: 2,
+      scenario: 'Expedition',
+      territory: 'i-15',
+      participants: ['archeo-3', 'chymist-cult'],
+      winner: 'archeo-3',
+      played: true,
+      rewards: [
+        { gang: 'archeo-3', primary: 30, sidejob: 20, credits: 20, rep: 1, xp: 15, takedowns: 2, outOfAction: 0,
+          gear: [{ piece: 'psychofamile-pheromones' }],
+          notes: 'Thirty for the fight and a point of reputation for winning it, twenty for the side job, and twenty for putting a block of Old Ruins on the map. The ruins also gave up a vial of Psychofamile Pheromones, which is the second piece of archeotech Team 3 have pulled out of the deep and the first one-shot anybody in the Reach has found.',
+          fighters: [
+            { fighter: 'Krell "Crackles" Rache', xp: 5, takedowns: 1,
+              xpFor: 'Turning up, three for putting the Chem Mother out of action, and one for seriously injuring somebody else' },
+            { fighter: 'Spydr 17', xp: 4,
+              xpFor: 'Turning up, and seriously injuring one of theirs',
+              note: 'Filed as four. The breakdown the Van Saar gave accounts for three of them.' },
+            { fighter: 'Gristel "Skarper II" Kabel', xp: 3, takedowns: 1,
+              xpFor: 'Turning up, and two for putting a ganger out of action' },
+            { fighter: 'Skorgen "Fixer" Plasen', xp: 2,
+              xpFor: 'Turning up, and one for seriously injuring one of theirs' },
+            { fighter: 'Kirsche "Deathwish" Pashkel', xp: 1, xpFor: 'Turning up',
+              note: 'Spent most of the game being beaten on by an Escher champion and stayed on their feet for it.' }
+          ] },
+        { gang: 'chymist-cult', primary: 20, sidejob: 30, xp: 8, takedowns: 0, outOfAction: 3,
+          notes: 'Twenty for the loss and thirty for the side job, which the Cult finished while losing the ruins. Three of the five went down and one of those did not come back on her own: Marie was carried off by the Van Saar and bought back for ten credits.',
+          fighters: [
+            { fighter: 'Marie', xp: 3,
+              xpFor: 'Turning up, one for an assist and one for mentoring',
+              outOfAction: true, injury: 'Captured',
+              note: 'Taken off the board by Team 3 when the Cult fled and ransomed back for ten credits. Out until cycle three.' },
+            { fighter: 'Jean', xp: 2,
+              xpFor: 'Turning up, and one for seriously injuring one of theirs',
+              note: 'Got off the ruins on her own feet.' },
+            { fighter: 'Carmine', xp: 1, xpFor: 'Turning up',
+              outOfAction: true, injury: 'Out cold',
+              note: 'Put down by Krell \u201cCrackles\u201d Rache, and came up with nothing lasting.' },
+            { fighter: 'Kizzmekia', xp: 1, xpFor: 'Turning up',
+              note: 'Got off the ruins on her own feet.' },
+            { fighter: 'Paracelsis', xp: 1, xpFor: 'Turning up',
+              outOfAction: true, injury: 'Out cold',
+              note: 'Her first game, and she still has no sheet in this record \u2014 the fifty credits that bought her are in the cycle-one ledger and nothing else.' }
+          ] }
+      ],
+      summary: 'Archeo-Acquisitions Team 3 filed on the one square of the deep that touches both rooms they already had a claim on, and Sola Dosis went down to meet them. The Van Saar held the ruins. Krell \u201cCrackles\u201d Rache put the Chem Mother out of action, Gristel \u201cSkarper II\u201d Kabel put a ganger down, and when the Cult fled the Team carried Marie off with them \u2014 the first capture of the campaign, bought back for ten credits and out until cycle three. Three of the five Escher went down and none of them came up with anything lasting. Ninety credits and a point of reputation to Team 3 across the fight, the side job and the find, which was a block of Old Ruins worth twenty a cycle; fifty to the Cult for the loss and a side job they finished anyway. A vial of Psychofamile Pheromones came out of the rubble. Nobody holds the ground.' }
   ]
 };
 

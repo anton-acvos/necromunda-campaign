@@ -2236,14 +2236,14 @@
     },
     {
       "id": "i-15",
-      "name": null,
+      "name": "The Dust Quarter",
       "designation": "I-15",
       "section": "inner",
-      "surveyed": false,
-      "type": null,
+      "surveyed": true,
+      "type": "Old Ruins",
       "owner": null,
       "hidden": false,
-      "income": null,
+      "income": 20,
       "boon": null,
       "standing": null,
       "rep": null,
@@ -2280,7 +2280,7 @@
         "i-16",
         "i-17"
       ],
-      "notes": null
+      "notes": "A collapsed block of old habs between Relumen and the Writ Room, standing in its own rubble with the dust lying where it fell. Archeo-Acquisitions Team 3 filed on it and Sola Dosis came to meet them. The Van Saar held the ruins and came out of them with a vial of Psychofamile Pheromones and an Escher ganger in a sack. Nobody holds the ground."
     },
     {
       "id": "i-16",
@@ -2479,10 +2479,9 @@
     },
     {
       "id": "psychofamile-pheromones",
-      "roll": 6,
       "name": "Psychofamile Pheromones",
       "kind": "One-shot",
-      "holder": null,
+      "holder": "archeo-3",
       "value": 45,
       "effect": "Target an enemy fighter. For one round they are treated as a friendly model."
     },
@@ -2731,7 +2730,8 @@
       "challenger": "archeo-3",
       "target": "i-15",
       "defender": "chymist-cult",
-      "status": "open",
+      "status": "settled",
+      "battle": "b18-dust-quarter",
       "notes": "I-15 is the one square of the deep that touches both tunnels Team 3 have already walked: Relumen, which they called and won, and the Writ Room, which they held when Precinct 22 came down after them. It also touches the Last Round, which puts every call this cycle — I-08, I-13, I-15 and I-18 — in the same ring of tunnels. Four gangs underground at once, and every one of them now has somebody waiting in the dark except Mycelium Section at I-13. Sola Dosis go down against Team 3, which puts the Cult in two tunnels this cycle: their own call at I-18 and this one, three walls over."
     },
     {
@@ -3471,6 +3471,20 @@
       "gang": "archeo-3",
       "amount": 40,
       "what": "Forty credits from Precinct 22 for conceding the Writ Room — Team 3 walked out of a room they had already died holding and were paid for the privilege"
+    },
+    {
+      "id": "l2-chymist-ransom",
+      "cycle": 2,
+      "gang": "chymist-cult",
+      "amount": -10,
+      "what": "Ten credits to Archeo-Acquisitions Team 3 to get Marie back out of the Dust Quarter — cheaper than the Chem Wytch, and she is still out until cycle three"
+    },
+    {
+      "id": "l2-archeo-ransom",
+      "cycle": 2,
+      "gang": "archeo-3",
+      "amount": 10,
+      "what": "Ten credits from Sola Dosis for Marie, who the Team carried out of the ruins when the Cult broke"
     },
     {
       "id": "l1-chymist-rosalyn",
@@ -5320,6 +5334,116 @@
         }
       ],
       "summary": "The third time the two Ironhead companies have been pointed at the same ground and the second in two cycles at the bottom of the same shaft, and this one did not get played either. Bjorn H.C.L.F declined, so Hollowbore is Resource Extraction LLC’s: Mine Workings, twenty a cycle or two respirators out of the stores, on a seam Bjorn lost the race to by a day in cycle one and then gave up without coming down for it. It is the company’s first ground in the deep, and it squares the ledger between them — Bjorn took the Blind Magazine when the company stood out of that one last week, and the company take the seam one wall over when Bjorn stand out of this. The credits have not been rolled yet."
+    },
+    {
+      "id": "b18-dust-quarter",
+      "date": "2026-12-04",
+      "cycle": 2,
+      "scenario": "Expedition",
+      "territory": "i-15",
+      "participants": [
+        "archeo-3",
+        "chymist-cult"
+      ],
+      "winner": "archeo-3",
+      "played": true,
+      "rewards": [
+        {
+          "gang": "archeo-3",
+          "primary": 30,
+          "sidejob": 20,
+          "credits": 20,
+          "rep": 1,
+          "xp": 15,
+          "takedowns": 2,
+          "outOfAction": 0,
+          "gear": [
+            {
+              "piece": "psychofamile-pheromones"
+            }
+          ],
+          "notes": "Thirty for the fight and a point of reputation for winning it, twenty for the side job, and twenty for putting a block of Old Ruins on the map. The ruins also gave up a vial of Psychofamile Pheromones, which is the second piece of archeotech Team 3 have pulled out of the deep and the first one-shot anybody in the Reach has found.",
+          "fighters": [
+            {
+              "fighter": "Krell \"Crackles\" Rache",
+              "xp": 5,
+              "takedowns": 1,
+              "xpFor": "Turning up, three for putting the Chem Mother out of action, and one for seriously injuring somebody else"
+            },
+            {
+              "fighter": "Spydr 17",
+              "xp": 4,
+              "xpFor": "Turning up, and seriously injuring one of theirs",
+              "note": "Filed as four. The breakdown the Van Saar gave accounts for three of them."
+            },
+            {
+              "fighter": "Gristel \"Skarper II\" Kabel",
+              "xp": 3,
+              "takedowns": 1,
+              "xpFor": "Turning up, and two for putting a ganger out of action"
+            },
+            {
+              "fighter": "Skorgen \"Fixer\" Plasen",
+              "xp": 2,
+              "xpFor": "Turning up, and one for seriously injuring one of theirs"
+            },
+            {
+              "fighter": "Kirsche \"Deathwish\" Pashkel",
+              "xp": 1,
+              "xpFor": "Turning up",
+              "note": "Spent most of the game being beaten on by an Escher champion and stayed on their feet for it."
+            }
+          ]
+        },
+        {
+          "gang": "chymist-cult",
+          "primary": 20,
+          "sidejob": 30,
+          "xp": 8,
+          "takedowns": 0,
+          "outOfAction": 3,
+          "notes": "Twenty for the loss and thirty for the side job, which the Cult finished while losing the ruins. Three of the five went down and one of those did not come back on her own: Marie was carried off by the Van Saar and bought back for ten credits.",
+          "fighters": [
+            {
+              "fighter": "Marie",
+              "xp": 3,
+              "xpFor": "Turning up, one for an assist and one for mentoring",
+              "outOfAction": true,
+              "injury": "Captured",
+              "note": "Taken off the board by Team 3 when the Cult fled and ransomed back for ten credits. Out until cycle three."
+            },
+            {
+              "fighter": "Jean",
+              "xp": 2,
+              "xpFor": "Turning up, and one for seriously injuring one of theirs",
+              "note": "Got off the ruins on her own feet."
+            },
+            {
+              "fighter": "Carmine",
+              "xp": 1,
+              "xpFor": "Turning up",
+              "outOfAction": true,
+              "injury": "Out cold",
+              "note": "Put down by Krell “Crackles” Rache, and came up with nothing lasting."
+            },
+            {
+              "fighter": "Kizzmekia",
+              "xp": 1,
+              "xpFor": "Turning up",
+              "note": "Got off the ruins on her own feet."
+            },
+            {
+              "fighter": "Paracelsis",
+              "xp": 1,
+              "xpFor": "Turning up",
+              "outOfAction": true,
+              "injury": "Out cold",
+              "note": "Her first game, and she still has no sheet in this record — the fifty credits that bought her are in the cycle-one ledger and nothing else."
+            }
+          ]
+        }
+      ],
+      "summary": "Archeo-Acquisitions Team 3 filed on the one square of the deep that touches both rooms they already had a claim on, and Sola Dosis went down to meet them. The Van Saar held the ruins. Krell “Crackles” Rache put the Chem Mother out of action, Gristel “Skarper II” Kabel put a ganger down, and when the Cult fled the Team carried Marie off with them — the first capture of the campaign, bought back for ten credits and out until cycle three. Three of the five Escher went down and none of them came up with anything lasting. Ninety credits and a point of reputation to Team 3 across the fight, the side job and the find, which was a block of Old Ruins worth twenty a cycle; fifty to the Cult for the loss and a side job they finished anyway. A vial of Psychofamile Pheromones came out of the rubble. Nobody holds the ground."
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "gang": "chymist-cult",
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "note": "Hand-kept, off the player's own sheet. The generator does not touch this file.",
   "fighters": [
     {
@@ -211,7 +211,7 @@
         "Blood Rush",
         "Servo-medicae"
       ],
-      "status": null
+      "status": "Captured in the Dust Quarter and bought back off Archeo-Acquisitions Team 3 for ten credits. Out until cycle three."
     },
     {
       "id": 4,
