@@ -1316,8 +1316,8 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       what: 'Set alight twice on the floor of the Long Odds and seriously injured by it both times, and got up both times. Four of the six Delaque who went down that shaft were carried back out of it; the Psy-Gheist walked, with nothing lasting on the sheet and the burns to show anyone who asks. A gang that loses its leader to a critical injury and still holds the floor does it on the ones who will not go down.' },
 
     { id: 'h2-drak-angel', gang: 'sumptown', fighter: 'Drak',
-      title: 'Scarred the Angel', cycle: 2, battle: 'b19-powder-room',
-      what: 'The same badge Spydr 17 wears for the generatorium, and the second time anybody in the Reach has managed it. Drak put the Destroying Angel out of action on the floor of the Powder Room and did not do it cleanly: she came off that floor with Horrid Scars and the Nacht-Ghul is Fearsome now, which is a thing Sumptown Industries did to her and which every gang in the Reach has to look at from here on. The Psychoteric Wyrm went down in the same room and came up hating Drak personally. Sumptown lost the fight.' },
+      title: 'Felled the Angel', cycle: 2, battle: 'b19-powder-room',
+      what: 'The same badge Spydr 17 wears for the generatorium, and the second time anybody in the Reach has managed it. The Destroying Angel is the highest-renown fighter in the campaign and she went at the Goliath leader on the floor of the Powder Room: Drak turned aside most of what she swung at him and then knocked her out cold. She came off that floor with Horrid Scars, so the Nacht-Ghul is Fearsome now, which is a thing Sumptown Industries did to her and which every gang in the Reach has to look at from here on. The Psychoteric Wyrm went down in the same room and came up hating Drak personally. Sumptown still lost the fight.' },
 
     { id: 'h2-nate-flamer', gang: 'resource-extraction', fighter: 'Nate',
       title: 'Three Turns, One Flamer', cycle: 2, battle: 'b13-long-odds',
@@ -2248,7 +2248,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
               xpFor: 'Turning up, and an objective' },
             { fighter: 'Destroying Angel', xp: 1, xpFor: 'Turning up',
               outOfAction: true, injury: 'Horrid Scars',
-              note: 'Put down by Drak himself. The scars left the Nacht-Ghul Fearsome, which is on the sheet now, and anybody who has to look at her gives her a wider berth for it.' },
+              note: 'Went at Drak on the floor of the Powder Room and lost the exchange: the Goliath turned aside most of what she swung and knocked her out cold. The scars left the Nacht-Ghul Fearsome, which is on the sheet now, and anybody who has to look at her gives her a wider berth for it.' },
             { fighter: 'Psychoteric Wyrm', xp: 1, xpFor: 'Turning up',
               outOfAction: true,
               note: 'Went down, came up with nothing lasting on it, and will not forget who put it there: Hatred (Drak) is on the sheet. The beast has now been carried off two floors running.' }
