@@ -730,6 +730,15 @@ const WALKED = {
     notes: 'The Chymist Cult filed on this one for the air and found a bar: a drinking hole one wall over from the Hollowbore, still stocked, still standing, and nobody behind the counter for a very long time. Mycelium Section held the room and left in a hurry. Nobody holds the ground.'
   },
 
+  'I-13': {
+    name: 'The Powder Room',
+    type: 'Bullet Den',
+    owner: null,
+    income: 15,
+    boon: 'Or recruit an Ammo-Jack at a 30 credit discount, if you have none',
+    notes: 'The deepest cell anybody in the Reach has stood in, and what was in it was ammunition: racks of it, sorted and labelled, in a room that touches nothing on the surface at all. Mycelium Section walked it through the second rank of the deep and Sumptown Industries came down to meet them. The Section held the room and found the Witchseed in it. Nobody holds the ground.'
+  },
+
   'I-15': {
     name: 'The Dust Quarter',
     type: 'Old Ruins',
@@ -965,7 +974,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       profile: { range: 'E', str: 'S', lethality: 1, traits: ['Unwieldy', 'Rending(6+)'] },
       effect: 'Blessed Augmetic Surgery (Double) \u2014 choose a friendly Seriously Injured fighter within 1". That fighter is no longer Seriously Injured and regains 1 lost Wound.' },
 
-    { id: 'witchseed', roll: 2, name: 'The Witchseed', kind: 'Implant', holder: null, value: 140,
+    { id: 'witchseed', name: 'The Witchseed', kind: 'Implant', holder: 'mycelium', value: 140,
       effect: 'Fitted to one fighter, once, and never taken back out. That fighter gains the Wyrd keyword and Wyrd powers as a secondary skill set, and may take powers out of it as advances like any other skill. Nothing is added to them. Something that was always in there is simply no longer shut.' },
 
     { id: 'archaeotoaster', roll: 7, name: 'Archaeotoaster', kind: 'Curio', holder: null, value: 125,
@@ -1001,7 +1010,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
     /* Cycle two. */
     { id: 'c2-resource-deep', cycle: 2, kind: 'expedition', challenger: 'resource-extraction', target: 'i-08', defender: 'mycelium', status: 'settled', battle: 'b13-long-odds',
       notes: 'I-08 touches both the Brass Stair and the Scrap Shoals, so Resource Extraction LLC are walking into it off their own ground rather than through anybody else’s. The company that spent cycle one being paid to go underground has decided to go underground for itself. Mycelium Section go down against them, which is the first time these two have been in the same tunnel.' },
-    { id: 'c2-mycelium-deep', cycle: 2, kind: 'expedition', challenger: 'mycelium', target: 'i-13', defender: 'sumptown', status: 'open',
+    { id: 'c2-mycelium-deep', cycle: 2, kind: 'expedition', challenger: 'mycelium', target: 'i-13', defender: 'sumptown', status: 'settled', battle: 'b19-powder-room',
       notes: 'The first call in this campaign that reaches past the first rank of the deep. I-13 touches nothing on the surface at all: the Section have to go through I-10 or I-11 off the Sunken Nave to get to it, and the only charted thing next door is the Last Round, which is where they lost three to the Chymist Cult. Sumptown Industries are the ones going down after them, and they do not have far to go: I-13 shares a wall with I-14, which is the Goliaths\u2019 own call this cycle, and another with I-12, which opens off the Harvest Yard. Two Sumptown crews in adjoining tunnels on the same night. The Goliaths and the Delaque have never been pointed at each other before.' },
     { id: 'c2-chymist-deep', cycle: 2, kind: 'expedition', challenger: 'chymist-cult', target: 'i-18', defender: 'bjorn-prospectors', status: 'open',
       notes: 'Sola Dosis can reach I-18 two ways: through I-09 off Quarantine’s End and the Still Rows, or back through the Last Round, which they walked and won in cycle one. That makes all three of this cycle’s calls — I-08, I-13 and I-18 — the same cluster of tunnels around the Last Round, and the three gangs calling them may well hear each other down there. Bjorn H.C.L.F go down against the Cult, which is a long way from Grudgehold and reached the way the Prospectors reach anything down there \u2014 through the Last Round, which touches I-18 on one side and I-16, their own call, on the other. Two Bjorn crews either side of the same drinking hole. The Squats and the Escher have never met.' },
@@ -1256,6 +1265,11 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       what: 'Ten credits to Archeo-Acquisitions Team 3 to get Marie back out of the Dust Quarter \u2014 cheaper than the Chem Wytch, and she is still out until cycle three' },
     { id: 'l2-archeo-ransom', cycle: 2, gang: 'archeo-3', amount: 10,
       what: 'Ten credits from Sola Dosis for Marie, who the Team carried out of the ruins when the Cult broke' },
+    /* The toll, both halves of it. */
+    { id: 'l2-mycelium-passage', cycle: 2, gang: 'mycelium', amount: -50,
+      what: 'Fifty credits to Sumptown Industries for the right of passage through their ground to the end of the Exploration phase \u2014 the only way to reach I-13 at all' },
+    { id: 'l2-sumptown-passage', cycle: 2, gang: 'sumptown', amount: 50,
+      what: 'Fifty credits from Mycelium Section for crossing Goliath ground, which is the first money anybody in the Reach has made without fighting for it' },
     { id: 'l1-chymist-rosalyn', cycle: 1, gang: 'chymist-cult', amount: -60,
       what: 'Totally Legal Zombification \u2014 sixty credits spent turning Rosalyn, who died of the Last Round, into a Death Maiden' }
   ],
@@ -1301,6 +1315,10 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       title: 'Would Not Burn', cycle: 2, battle: 'b13-long-odds',
       what: 'Set alight twice on the floor of the Long Odds and seriously injured by it both times, and got up both times. Four of the six Delaque who went down that shaft were carried back out of it; the Psy-Gheist walked, with nothing lasting on the sheet and the burns to show anyone who asks. A gang that loses its leader to a critical injury and still holds the floor does it on the ones who will not go down.' },
 
+    { id: 'h2-drak-angel', gang: 'sumptown', fighter: 'Drak',
+      title: 'Scarred the Angel', cycle: 2, battle: 'b19-powder-room',
+      what: 'The same badge Spydr 17 wears for the generatorium, and the second time anybody in the Reach has managed it. Drak put the Destroying Angel out of action on the floor of the Powder Room and did not do it cleanly: she came off that floor with Horrid Scars and the Nacht-Ghul is Fearsome now, which is a thing Sumptown Industries did to her and which every gang in the Reach has to look at from here on. The Psychoteric Wyrm went down in the same room and came up hating Drak personally. Sumptown lost the fight.' },
+
     { id: 'h2-nate-flamer', gang: 'resource-extraction', fighter: 'Nate',
       title: 'Three Turns, One Flamer', cycle: 2, battle: 'b13-long-odds',
       what: 'A Prospect on his first game, left on his own with a hand flamer, holding three of Mycelium Section off for three turns together. He went down doing it and came back up on rapid healing, and by the end of it he had seriously injured two of them and put two out of action: eight experience out of one fight, which is the most anybody in the Reach has taken off a single game. The Section held the room. They did not get past him to do it.' }
@@ -1335,6 +1353,11 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
      cycle, so the agreement expires on its own when the campaign moves on
      and nobody has to remember to delete it. */
   accords: [
+    { id: 'a2-goliath-delaque-passage', kind: 'Passage', from: 2, phase: 'exploration',
+      grantor: 'sumptown', grantee: 'mycelium',
+      what: 'Mycelium Section may cross Sumptown ground unchallenged, for fifty credits',
+      notes: 'The first agreement in the Reach that anybody has been paid for. Mycelium Section needed to reach I-13, which touches nothing on the surface at all, and the ways in run through ground Sumptown Industries hold; the Goliaths named a price and the Section paid it. Fifty credits, good to the end of the Exploration phase. It cost them the whole of what the Powder Room paid out and then some, and they walked into the deepest room anybody has stood in and came out of it with the Witchseed, so neither side is complaining. Sumptown then came down the same tunnel to fight them for it anyway, which the agreement does not forbid.' },
+
     { id: 'a1-escher-delaque-passage', kind: 'Passage', from: 1, phase: 'exploration',
       between: ['chymist-cult', 'mycelium'], mutual: true,
       what: 'Each may cross the other\u2019s ground unchallenged',
@@ -2187,16 +2210,51 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
               xpFor: 'Turning up, and one for seriously injuring one of theirs',
               note: 'Got off the ruins on her own feet.' },
             { fighter: 'Carmine', xp: 1, xpFor: 'Turning up',
-              outOfAction: true, injury: 'Out cold',
-              note: 'Put down by Krell \u201cCrackles\u201d Rache, and came up with nothing lasting.' },
+              outOfAction: true,
+              note: 'Put down by Krell \u201cCrackles\u201d Rache and out cold for it, and came up with nothing lasting.' },
             { fighter: 'Kizzmekia', xp: 1, xpFor: 'Turning up',
               note: 'Got off the ruins on her own feet.' },
             { fighter: 'Paracelsis', xp: 1, xpFor: 'Turning up',
-              outOfAction: true, injury: 'Out cold',
-              note: 'Her first game, and she still has no sheet in this record \u2014 the fifty credits that bought her are in the cycle-one ledger and nothing else.' }
+              outOfAction: true,
+              note: 'Out cold, with nothing lasting on it. Her first game, and she still has no sheet in this record \u2014 the fifty credits that bought her are in the cycle-one ledger and nothing else.' }
           ] }
       ],
       summary: 'Archeo-Acquisitions Team 3 filed on the one square of the deep that touches both rooms they already had a claim on, and Sola Dosis went down to meet them. The Van Saar held the ruins. Krell \u201cCrackles\u201d Rache put the Chem Mother out of action, Gristel \u201cSkarper II\u201d Kabel put a ganger down, and when the Cult fled the Team carried Marie off with them \u2014 the first capture of the campaign, bought back for ten credits and out until cycle three. Three of the five Escher went down and none of them came up with anything lasting. Ninety credits and a point of reputation to Team 3 across the fight, the side job and the find, which was a block of Old Ruins worth twenty a cycle; fifty to the Cult for the loss and a side job they finished anyway. A vial of Psychofamile Pheromones came out of the rubble. Nobody holds the ground.' }
+,
+
+    { id: 'b19-powder-room',
+      date: '2026-12-05',
+      cycle: 2,
+      scenario: 'Expedition',
+      territory: 'i-13',
+      participants: ['mycelium', 'sumptown'],
+      winner: 'mycelium',
+      played: true,
+      rewards: [
+        /* Off the Mycelium player's note. Sumptown Industries have not
+           filed their side: no experience, no injuries, and not the
+           credits a loss pays. */
+        { gang: 'mycelium', primary: 50, credits: 15, rep: 1, xp: 14, takedowns: 1, outOfAction: 2,
+          gear: [{ piece: 'witchseed' }],
+          notes: 'Fifty for the mission and a point of reputation for holding the room, then fifteen for putting a Bullet Den on the map. The Witchseed came out of the same racks \u2014 the second piece of archeotech the Section have pulled out of the deep in three days, and the one nobody in the Reach wanted to be the gang to find.',
+          fighters: [
+            { fighter: 'Fly Agaric', xp: 6, takedowns: 1, objective: true,
+              xpFor: 'Turning up, an objective, two for putting one of theirs out of action, one for seriously injuring another, and one apiece for two recovery tests she helped with' },
+            { fighter: 'Death Cap', xp: 2, objective: true,
+              xpFor: 'Turning up, and an objective' },
+            { fighter: 'Amanita', xp: 2, objective: true,
+              xpFor: 'Turning up, and an objective' },
+            { fighter: 'Galerina', xp: 2, objective: true,
+              xpFor: 'Turning up, and an objective' },
+            { fighter: 'Destroying Angel', xp: 1, xpFor: 'Turning up',
+              outOfAction: true, injury: 'Horrid Scars',
+              note: 'Put down by Drak himself. The scars left the Nacht-Ghul Fearsome, which is on the sheet now, and anybody who has to look at her gives her a wider berth for it.' },
+            { fighter: 'Psychoteric Wyrm', xp: 1, xpFor: 'Turning up',
+              outOfAction: true,
+              note: 'Went down, came up with nothing lasting on it, and will not forget who put it there: Hatred (Drak) is on the sheet. The beast has now been carried off two floors running.' }
+          ] }
+      ],
+      summary: 'The first call in this campaign to reach past the first rank of the deep, and Mycelium Section made it with four fit bodies and a beast. I-13 touches nothing on the surface at all, so the Section went through the second rank to get to it and Sumptown Industries came down after them. The Section held the room. Fly Agaric took six experience out of it, two of those for a fighter she put out of action and two for dragging people back onto their feet. Drak put the Destroying Angel down and left her with Horrid Scars, which makes the Nacht-Ghul Fearsome, and the Psychoteric Wyrm went down a second floor running and came up hating him personally. What was in the room was ammunition \u2014 a Bullet Den, fifteen a cycle \u2014 and the Witchseed was in the racks with it. Nobody holds the ground.' }
   ]
 };
 

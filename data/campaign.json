@@ -2130,15 +2130,15 @@
     },
     {
       "id": "i-13",
-      "name": null,
+      "name": "The Powder Room",
       "designation": "I-13",
       "section": "inner",
-      "surveyed": false,
-      "type": null,
+      "surveyed": true,
+      "type": "Bullet Den",
       "owner": null,
       "hidden": false,
-      "income": null,
-      "boon": null,
+      "income": 15,
+      "boon": "Or recruit an Ammo-Jack at a 30 credit discount, if you have none",
       "standing": null,
       "rep": null,
       "contested": false,
@@ -2179,7 +2179,7 @@
         "i-17",
         "i-18"
       ],
-      "notes": null
+      "notes": "The deepest cell anybody in the Reach has stood in, and what was in it was ammunition: racks of it, sorted and labelled, in a room that touches nothing on the surface at all. Mycelium Section walked it through the second rank of the deep and Sumptown Industries came down to meet them. The Section held the room and found the Witchseed in it. Nobody holds the ground."
     },
     {
       "id": "i-14",
@@ -2569,10 +2569,9 @@
     },
     {
       "id": "witchseed",
-      "roll": 2,
       "name": "The Witchseed",
       "kind": "Implant",
-      "holder": null,
+      "holder": "mycelium",
       "value": 140,
       "effect": "Fitted to one fighter, once, and never taken back out. That fighter gains the Wyrd keyword and Wyrd powers as a secondary skill set, and may take powers out of it as advances like any other skill. Nothing is added to them. Something that was always in there is simply no longer shut."
     },
@@ -2710,7 +2709,8 @@
       "challenger": "mycelium",
       "target": "i-13",
       "defender": "sumptown",
-      "status": "open",
+      "status": "settled",
+      "battle": "b19-powder-room",
       "notes": "The first call in this campaign that reaches past the first rank of the deep. I-13 touches nothing on the surface at all: the Section have to go through I-10 or I-11 off the Sunken Nave to get to it, and the only charted thing next door is the Last Round, which is where they lost three to the Chymist Cult. Sumptown Industries are the ones going down after them, and they do not have far to go: I-13 shares a wall with I-14, which is the Goliaths’ own call this cycle, and another with I-12, which opens off the Harvest Yard. Two Sumptown crews in adjoining tunnels on the same night. The Goliaths and the Delaque have never been pointed at each other before."
     },
     {
@@ -3487,6 +3487,20 @@
       "what": "Ten credits from Sola Dosis for Marie, who the Team carried out of the ruins when the Cult broke"
     },
     {
+      "id": "l2-mycelium-passage",
+      "cycle": 2,
+      "gang": "mycelium",
+      "amount": -50,
+      "what": "Fifty credits to Sumptown Industries for the right of passage through their ground to the end of the Exploration phase — the only way to reach I-13 at all"
+    },
+    {
+      "id": "l2-sumptown-passage",
+      "cycle": 2,
+      "gang": "sumptown",
+      "amount": 50,
+      "what": "Fifty credits from Mycelium Section for crossing Goliath ground, which is the first money anybody in the Reach has made without fighting for it"
+    },
+    {
       "id": "l1-chymist-rosalyn",
       "cycle": 1,
       "gang": "chymist-cult",
@@ -3559,6 +3573,15 @@
       "what": "Set alight twice on the floor of the Long Odds and seriously injured by it both times, and got up both times. Four of the six Delaque who went down that shaft were carried back out of it; the Psy-Gheist walked, with nothing lasting on the sheet and the burns to show anyone who asks. A gang that loses its leader to a critical injury and still holds the floor does it on the ones who will not go down."
     },
     {
+      "id": "h2-drak-angel",
+      "gang": "sumptown",
+      "fighter": "Drak",
+      "title": "Scarred the Angel",
+      "cycle": 2,
+      "battle": "b19-powder-room",
+      "what": "The same badge Spydr 17 wears for the generatorium, and the second time anybody in the Reach has managed it. Drak put the Destroying Angel out of action on the floor of the Powder Room and did not do it cleanly: she came off that floor with Horrid Scars and the Nacht-Ghul is Fearsome now, which is a thing Sumptown Industries did to her and which every gang in the Reach has to look at from here on. The Psychoteric Wyrm went down in the same room and came up hating Drak personally. Sumptown lost the fight."
+    },
+    {
       "id": "h2-nate-flamer",
       "gang": "resource-extraction",
       "fighter": "Nate",
@@ -3569,6 +3592,16 @@
     }
   ],
   "accords": [
+    {
+      "id": "a2-goliath-delaque-passage",
+      "kind": "Passage",
+      "from": 2,
+      "phase": "exploration",
+      "grantor": "sumptown",
+      "grantee": "mycelium",
+      "what": "Mycelium Section may cross Sumptown ground unchallenged, for fifty credits",
+      "notes": "The first agreement in the Reach that anybody has been paid for. Mycelium Section needed to reach I-13, which touches nothing on the surface at all, and the ways in run through ground Sumptown Industries hold; the Goliaths named a price and the Section paid it. Fifty credits, good to the end of the Exploration phase. It cost them the whole of what the Powder Room paid out and then some, and they walked into the deepest room anybody has stood in and came out of it with the Witchseed, so neither side is complaining. Sumptown then came down the same tunnel to fight them for it anyway, which the agreement does not forbid."
+    },
     {
       "id": "a1-escher-delaque-passage",
       "kind": "Passage",
@@ -5477,8 +5510,7 @@
               "xp": 1,
               "xpFor": "Turning up",
               "outOfAction": true,
-              "injury": "Out cold",
-              "note": "Put down by Krell “Crackles” Rache, and came up with nothing lasting."
+              "note": "Put down by Krell “Crackles” Rache and out cold for it, and came up with nothing lasting."
             },
             {
               "fighter": "Kizzmekia",
@@ -5491,13 +5523,85 @@
               "xp": 1,
               "xpFor": "Turning up",
               "outOfAction": true,
-              "injury": "Out cold",
-              "note": "Her first game, and she still has no sheet in this record — the fifty credits that bought her are in the cycle-one ledger and nothing else."
+              "note": "Out cold, with nothing lasting on it. Her first game, and she still has no sheet in this record — the fifty credits that bought her are in the cycle-one ledger and nothing else."
             }
           ]
         }
       ],
       "summary": "Archeo-Acquisitions Team 3 filed on the one square of the deep that touches both rooms they already had a claim on, and Sola Dosis went down to meet them. The Van Saar held the ruins. Krell “Crackles” Rache put the Chem Mother out of action, Gristel “Skarper II” Kabel put a ganger down, and when the Cult fled the Team carried Marie off with them — the first capture of the campaign, bought back for ten credits and out until cycle three. Three of the five Escher went down and none of them came up with anything lasting. Ninety credits and a point of reputation to Team 3 across the fight, the side job and the find, which was a block of Old Ruins worth twenty a cycle; fifty to the Cult for the loss and a side job they finished anyway. A vial of Psychofamile Pheromones came out of the rubble. Nobody holds the ground."
+    },
+    {
+      "id": "b19-powder-room",
+      "date": "2026-12-05",
+      "cycle": 2,
+      "scenario": "Expedition",
+      "territory": "i-13",
+      "participants": [
+        "mycelium",
+        "sumptown"
+      ],
+      "winner": "mycelium",
+      "played": true,
+      "rewards": [
+        {
+          "gang": "mycelium",
+          "primary": 50,
+          "credits": 15,
+          "rep": 1,
+          "xp": 14,
+          "takedowns": 1,
+          "outOfAction": 2,
+          "gear": [
+            {
+              "piece": "witchseed"
+            }
+          ],
+          "notes": "Fifty for the mission and a point of reputation for holding the room, then fifteen for putting a Bullet Den on the map. The Witchseed came out of the same racks — the second piece of archeotech the Section have pulled out of the deep in three days, and the one nobody in the Reach wanted to be the gang to find.",
+          "fighters": [
+            {
+              "fighter": "Fly Agaric",
+              "xp": 6,
+              "takedowns": 1,
+              "objective": true,
+              "xpFor": "Turning up, an objective, two for putting one of theirs out of action, one for seriously injuring another, and one apiece for two recovery tests she helped with"
+            },
+            {
+              "fighter": "Death Cap",
+              "xp": 2,
+              "objective": true,
+              "xpFor": "Turning up, and an objective"
+            },
+            {
+              "fighter": "Amanita",
+              "xp": 2,
+              "objective": true,
+              "xpFor": "Turning up, and an objective"
+            },
+            {
+              "fighter": "Galerina",
+              "xp": 2,
+              "objective": true,
+              "xpFor": "Turning up, and an objective"
+            },
+            {
+              "fighter": "Destroying Angel",
+              "xp": 1,
+              "xpFor": "Turning up",
+              "outOfAction": true,
+              "injury": "Horrid Scars",
+              "note": "Put down by Drak himself. The scars left the Nacht-Ghul Fearsome, which is on the sheet now, and anybody who has to look at her gives her a wider berth for it."
+            },
+            {
+              "fighter": "Psychoteric Wyrm",
+              "xp": 1,
+              "xpFor": "Turning up",
+              "outOfAction": true,
+              "note": "Went down, came up with nothing lasting on it, and will not forget who put it there: Hatred (Drak) is on the sheet. The beast has now been carried off two floors running."
+            }
+          ]
+        }
+      ],
+      "summary": "The first call in this campaign to reach past the first rank of the deep, and Mycelium Section made it with four fit bodies and a beast. I-13 touches nothing on the surface at all, so the Section went through the second rank to get to it and Sumptown Industries came down after them. The Section held the room. Fly Agaric took six experience out of it, two of those for a fighter she put out of action and two for dragging people back onto their feet. Drak put the Destroying Angel down and left her with Horrid Scars, which makes the Nacht-Ghul Fearsome, and the Psychoteric Wyrm went down a second floor running and came up hating him personally. What was in the room was ammunition — a Bullet Den, fifteen a cycle — and the Witchseed was in the racks with it. Nobody holds the ground."
     }
   ]
 }

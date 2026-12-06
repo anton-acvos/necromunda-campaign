@@ -1,6 +1,6 @@
 {
   "gang": "mycelium",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "note": "Hand-kept, off the player’s own sheet. The generator does not touch this file. The xp values are the N26 starting baselines — the sheet never carried them, so they were filled in from the archetype.",
   "fighters": [
     {
@@ -137,13 +137,14 @@
       ],
       "skills": [
         "Inspiring",
-        "Rain of Blows"
+        "Rain of Blows",
+        "Fearsome"
       ],
       "rules": [
         "From the Shadows"
       ],
       "wargear": [],
-      "status": null,
+      "status": "Put down by Drak in the Powder Room and scarred for it — Horrid Scars, and Fearsome with them.",
       "xp": 37
     },
     {
@@ -252,10 +253,11 @@
       "rules": [
         "Psychoteric Node",
         "Leash Range (12\")",
-        "Burrowing"
+        "Burrowing",
+        "Hatred (Drak)"
       ],
       "wargear": [],
-      "status": null,
+      "status": "Carried off a second floor running, and has taken it personally: Hatred (Drak).",
       "xp": 13
     },
     {
