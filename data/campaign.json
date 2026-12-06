@@ -3998,7 +3998,7 @@
       "id": "e1-precinct-hazard",
       "cycle": 1,
       "gang": "precinct-22",
-      "fighter": "Specialist Hazard",
+      "fighter": "Specialist Hazzard",
       "action": "Training",
       "xp": 2,
       "notes": "Seventeen experience to nineteen, and nineteen is level six. Both Specialists trained, and both of them came out of it a level up on the same number."
@@ -4010,7 +4010,7 @@
       "fighter": "Specialist Ian",
       "action": "Training",
       "xp": 2,
-      "notes": "Seventeen to nineteen, the same as Hazard off the same downtime. Two Patrol Officers who went into the cycle level with each other and came out of it level again."
+      "notes": "Seventeen to nineteen, the same as Hazzard off the same downtime. Two Patrol Officers who went into the cycle level with each other and came out of it level again."
     },
     {
       "id": "e1-precinct-jones",
@@ -4229,7 +4229,7 @@
       "id": "e1-precinct-hazard-roll",
       "cycle": 1,
       "gang": "precinct-22",
-      "fighter": "Specialist Hazard",
+      "fighter": "Specialist Hazzard",
       "action": "Advancement roll: 7",
       "notes": "The commonest number on the table, and like Ian’s two it hands the choice to the dice rather than to the player."
     },
@@ -4237,7 +4237,7 @@
       "id": "e1-precinct-hazard-advance",
       "cycle": 1,
       "gang": "precinct-22",
-      "fighter": "Specialist Hazard",
+      "fighter": "Specialist Hazzard",
       "action": "Advance: Marksman (random)",
       "notes": "Drawn at random and it came up Marksman, which is the second one in the Precinct — the Captain has had it all along. Five credits: a hundred and fifteen to a hundred and twenty."
     },
@@ -4483,7 +4483,7 @@
               "xp": 4
             },
             {
-              "fighter": "Specialist Hazard",
+              "fighter": "Specialist Hazzard",
               "xp": 4,
               "takedowns": 1,
               "xpFor": "Turning up, a serious injury and a Sumptown fighter put down"
@@ -5302,7 +5302,7 @@
               "xpFor": "Turning up, an objective, and one for seriously injuring one of theirs"
             },
             {
-              "fighter": "Specialist Hazard",
+              "fighter": "Specialist Hazzard",
               "xp": 4,
               "takedowns": 1,
               "objective": true,
