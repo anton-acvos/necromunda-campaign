@@ -490,17 +490,16 @@ const rosterNames = new Map();
     /* The balance rule. A gang is allowed as many champions, brutes and
        hangers-on as it has ordinary bodies to go round them, and not one
        more: the heavy side has to be equal to the light side or smaller.
-       The leader sits outside it, because every gang has to have one and
-       there is nothing to weigh. Anything with none of those keywords is
-       light, beasts and pets included, because they are still somebody to
-       put on the board. */
+       A leader counts as a model without any of those subtypes, so the
+       leader is on the light side however the sheet words it. Anything
+       else with none of those keywords is light too, beasts and pets
+       included, because they are still somebody to put on the board. */
     const HEAVY = new Set(['Champion', 'Brute', 'Hanger-on']);
     let heavy = 0;
     let light = 0;
     for (const f of fighters) {
       const kw = f.keywords ?? [];
-      if (kw.includes('Leader')) continue;
-      if (kw.some((k) => HEAVY.has(k))) heavy += 1;
+      if (!kw.includes('Leader') && kw.some((k) => HEAVY.has(k))) heavy += 1;
       else light += 1;
     }
     if (fighters.length && heavy > light) {
