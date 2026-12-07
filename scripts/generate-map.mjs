@@ -975,7 +975,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       effect: 'Blessed Augmetic Surgery (Double) \u2014 choose a friendly Seriously Injured fighter within 1". That fighter is no longer Seriously Injured and regains 1 lost Wound.' },
 
     { id: 'witchseed', name: 'The Witchseed', kind: 'Implant', holder: 'mycelium', value: 140,
-      effect: 'Fitted to one fighter, once, and never taken back out. That fighter gains the Wyrd keyword and Wyrd powers as a secondary skill set, and may take powers out of it as advances like any other skill. Nothing is added to them. Something that was always in there is simply no longer shut.' },
+      effect: 'Fitted to one fighter, once, and never taken back out. That fighter gains the Wyrd keyword and one Wyrd power of the player\u2019s choice. Nothing is added to them. Something that was always in there is simply no longer shut.' },
 
     { id: 'archaeotoaster', roll: 7, name: 'Archaeotoaster', kind: 'Curio', holder: null, value: 125,
       effect: 'A genuine bread-toasting machine out of the Dark Age of Technology. It does nothing of any value, and everybody wants one. Gain +1 reputation.' }
