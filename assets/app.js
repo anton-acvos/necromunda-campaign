@@ -1860,6 +1860,11 @@
          written down: strapping it on takes it off this list by itself,
          so nobody has to remember to write a second line taking it out. */
       if (relic && relic.bearer) return;
+      /* And a piece belongs to whoever holds it now. The gang that found
+         it keeps the line in its log either way: selling it on takes it
+         off their shelf and puts it on the buyer's, off the one field
+         that says who has it. */
+      if (relic && relic.holder !== gang.id) return;
       out.push({
         key: g.piece ? 'piece:' + g.piece : 'item:' + g.item,
         name: relic ? relic.name : g.item,

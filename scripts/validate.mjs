@@ -387,9 +387,14 @@ function checkGear(at, gangId, gear) {
     } else if (g.piece) {
       const piece = (data.archeotech ?? []).find((r) => r.id === g.piece);
       if (!piece) err(`${w}.piece: unknown archeotech id "${g.piece}"`);
-      else if (qty > 0 && piece.holder !== gangId) {
+      /* Two gangs can legitimately write a line about one piece: the one
+         that dug it up, which "foundBy" remembers once it moves on, and
+         the one that has it now. Anybody else naming it is a typo. */
+      else if (qty > 0 && gangId !== piece.holder &&
+               gangId !== (piece.foundBy ?? piece.holder)) {
+        const found = piece.foundBy ?? piece.holder;
         err(`${w}.piece: "${g.piece}" went to ${gangId}, but the piece says ` +
-            `${piece.holder ?? 'nobody'} is holding it`);
+            `${found ?? 'nobody'} found it and ${piece.holder ?? 'nobody'} holds it`);
       } else if (qty < 0 && piece.holder === gangId) {
         err(`${w}.piece: "${g.piece}" is written off ${gangId}, but the piece ` +
             `still says they are holding it`);

@@ -2571,7 +2571,8 @@
       "id": "witchseed",
       "name": "The Witchseed",
       "kind": "Implant",
-      "holder": "mycelium",
+      "foundBy": "mycelium",
+      "holder": "bjorn-prospectors",
       "value": 140,
       "effect": "Fitted to one fighter, once, and never taken back out. That fighter gains the Wyrd keyword and one Wyrd power of the player’s choice. Nothing is added to them. Something that was always in there is simply no longer shut."
     },
@@ -3499,6 +3500,25 @@
       "gang": "sumptown",
       "amount": 50,
       "what": "Fifty credits from Mycelium Section for crossing Goliath ground, which is the first money anybody in the Reach has made without fighting for it"
+    },
+    {
+      "id": "l2-mycelium-witchseed",
+      "cycle": 2,
+      "gang": "mycelium",
+      "amount": 120,
+      "what": "The Witchseed sold to Bjorn H.C.L.F for a hundred and twenty — found in the Powder Room on Saturday and out of the lockup before the cycle turned, which is the Section declining to be the gang that fits it"
+    },
+    {
+      "id": "l2-bjorn-witchseed",
+      "cycle": 2,
+      "gang": "bjorn-prospectors",
+      "amount": -120,
+      "gear": [
+        {
+          "piece": "witchseed"
+        }
+      ],
+      "what": "The Witchseed bought off Mycelium Section for a hundred and twenty, twenty under book. Somebody in the company is going to end up with the Wyrd keyword and a power to go with it"
     },
     {
       "id": "l1-chymist-rosalyn",

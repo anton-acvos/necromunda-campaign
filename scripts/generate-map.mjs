@@ -974,7 +974,8 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       profile: { range: 'E', str: 'S', lethality: 1, traits: ['Unwieldy', 'Rending(6+)'] },
       effect: 'Blessed Augmetic Surgery (Double) \u2014 choose a friendly Seriously Injured fighter within 1". That fighter is no longer Seriously Injured and regains 1 lost Wound.' },
 
-    { id: 'witchseed', name: 'The Witchseed', kind: 'Implant', holder: 'mycelium', value: 140,
+    { id: 'witchseed', name: 'The Witchseed', kind: 'Implant',
+      foundBy: 'mycelium', holder: 'bjorn-prospectors', value: 140,
       effect: 'Fitted to one fighter, once, and never taken back out. That fighter gains the Wyrd keyword and one Wyrd power of the player\u2019s choice. Nothing is added to them. Something that was always in there is simply no longer shut.' },
 
     { id: 'archaeotoaster', roll: 7, name: 'Archaeotoaster', kind: 'Curio', holder: null, value: 125,
@@ -1270,6 +1271,14 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       what: 'Fifty credits to Sumptown Industries for the right of passage through their ground to the end of the Exploration phase \u2014 the only way to reach I-13 at all' },
     { id: 'l2-sumptown-passage', cycle: 2, gang: 'sumptown', amount: 50,
       what: 'Fifty credits from Mycelium Section for crossing Goliath ground, which is the first money anybody in the Reach has made without fighting for it' },
+    /* Sold on, not dug up: the first time a piece of archeotech in the
+       Reach has changed hands for credits. A hundred and twenty against
+       a hundred and forty of book value. */
+    { id: 'l2-mycelium-witchseed', cycle: 2, gang: 'mycelium', amount: 120,
+      what: 'The Witchseed sold to Bjorn H.C.L.F for a hundred and twenty \u2014 found in the Powder Room on Saturday and out of the lockup before the cycle turned, which is the Section declining to be the gang that fits it' },
+    { id: 'l2-bjorn-witchseed', cycle: 2, gang: 'bjorn-prospectors', amount: -120,
+      gear: [{ piece: 'witchseed' }],
+      what: 'The Witchseed bought off Mycelium Section for a hundred and twenty, twenty under book. Somebody in the company is going to end up with the Wyrd keyword and a power to go with it' },
     { id: 'l1-chymist-rosalyn', cycle: 1, gang: 'chymist-cult', amount: -60,
       what: 'Totally Legal Zombification \u2014 sixty credits spent turning Rosalyn, who died of the Last Round, into a Death Maiden' }
   ],
