@@ -487,6 +487,27 @@ const rosterNames = new Map();
       }
     }
 
+    /* The balance rule. A gang is allowed as many champions, brutes and
+       hangers-on as it has ordinary bodies to go round them, and not one
+       more: the heavy side has to be equal to the light side or smaller.
+       The leader sits outside it, because every gang has to have one and
+       there is nothing to weigh. Anything with none of those keywords is
+       light, beasts and pets included, because they are still somebody to
+       put on the board. */
+    const HEAVY = new Set(['Champion', 'Brute', 'Hanger-on']);
+    let heavy = 0;
+    let light = 0;
+    for (const f of fighters) {
+      const kw = f.keywords ?? [];
+      if (kw.includes('Leader')) continue;
+      if (kw.some((k) => HEAVY.has(k))) heavy += 1;
+      else light += 1;
+    }
+    if (fighters.length && heavy > light) {
+      warn(`${g.roster}: ${heavy} champions/brutes/hangers-on against ` +
+           `${light} ordinary fighter(s) \u2014 the heavy side has to be the smaller one`);
+    }
+
     /* The sheet and the gang record are two copies of one number, so say
        when they stop agreeing rather than letting the site do it. */
     if (g.rating != null && fighters.length && g.rating !== rating) {
