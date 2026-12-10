@@ -1,6 +1,6 @@
 {
   "gang": "precinct-22",
-  "updated": "2026-11-28",
+  "updated": "2026-12-10",
   "note": "Hand-kept, off the player's own sheet. The generator does not touch this file.",
   "fighters": [
     {
@@ -620,7 +620,7 @@
     {
       "id": 10,
       "name": "Patrolman Sergeant Ironwood",
-      "archetype": "Patrolman Sergeant",
+      "archetype": "Enforcer Sergeant",
       "keywords": [
         "Champion"
       ],
@@ -628,18 +628,18 @@
       "xp": 37,
       "stats": [
         "5\"",
-        "3+",
+        "4+",
         "3+",
         "3",
-        "3",
+        "4",
         "2",
         "4",
         "2",
         "5+",
+        "8",
         "7",
         "7",
-        "7",
-        "7"
+        "6"
       ],
       "weapons": [
         {
@@ -676,7 +676,7 @@
       "wargear": [
         "Medkit"
       ],
-      "status": "Recruited at the end of cycle one for ninety credits. The statline below is the Palanite Patrol Sergeant profile and has not been checked against the card."
+      "status": "Recruited at the end of cycle one for ninety credits. The statline was written off a Palanite Patrol Sergeant, which is not a profile in the book; the nearest champion the Enforcers actually have is an Enforcer Sergeant, and that is what is on the card now — a point of weapon skill and a point of intelligence lighter than what was here, a point of toughness and a point of leadership better."
     }
   ]
 }
