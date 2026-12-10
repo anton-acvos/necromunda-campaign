@@ -206,14 +206,14 @@
         "Whispers in the Dark"
       ],
       "wargear": [
-        "Psychoteric Wyrm"
+        "Psychoteric Wyrm (Ergot)"
       ],
       "status": "Set alight twice at the Long Odds and seriously injured by it twice, and stood up both times.",
       "xp": 4
     },
     {
       "id": 4,
-      "name": "Psychoteric Wyrm",
+      "name": "Ergot",
       "archetype": "Psychoteric Wyrm",
       "keywords": [
         "Beast",
@@ -257,7 +257,7 @@
         "Burrowing"
       ],
       "wargear": [],
-      "status": "Carried off a second floor running, and has taken it personally: Hatred (Drak).",
+      "status": "Named for the rye mould that makes people see things, which is the nearest the Section could get to what it does. Carried off a second floor running and has taken it personally: Hatred (Drak).",
       "xp": 13
     },
     {

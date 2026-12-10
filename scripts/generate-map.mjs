@@ -1331,7 +1331,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       what: 'Helga came across the condenser floor in the exo-rig and Claire stood where she was. The charge put the Gun Maiden down, and on the way down she set off whatever she was still carrying: the Exo Master came out of the blast seriously hurt, which is the only thing any Escher did to an Ironhead all night. Sola Dosis lost the Weeping Still and five of the seven who went to it were carried off — Carmine and Rosalyn each a point of toughness lighter for good, Jean marked, Paracelsis grievous. Claire got up with nothing lasting on her, which for the decision she made is a better outcome than she had any right to. Every other badge in the Reach was won by somebody who was winning.' },
     { id: 'h2-drak-angel', gang: 'sumptown', fighter: 'Drak',
       title: 'Felled the Angel', cycle: 2, battle: 'b19-powder-room',
-      what: 'The same badge Spydr 17 wears for the generatorium, and the second time anybody in the Reach has managed it. The Destroying Angel is the highest-renown fighter in the campaign and she went at the Goliath leader on the floor of the Powder Room: Drak turned aside most of what she swung at him and then knocked her out cold. She came off that floor with Horrid Scars, so the Nacht-Ghul is Fearsome now, which is a thing Sumptown Industries did to her and which every gang in the Reach has to look at from here on. The Psychoteric Wyrm went down in the same room and came up hating Drak personally. Sumptown still lost the fight.' },
+      what: 'The same badge Spydr 17 wears for the generatorium, and the second time anybody in the Reach has managed it. The Destroying Angel is the highest-renown fighter in the campaign and she went at the Goliath leader on the floor of the Powder Room: Drak turned aside most of what she swung at him and then knocked her out cold. She came off that floor with Horrid Scars, so the Nacht-Ghul is Fearsome now, which is a thing Sumptown Industries did to her and which every gang in the Reach has to look at from here on. Ergot, the wyrm that fights off Death Cap, went down in the same room and came up hating Drak personally. Sumptown still lost the fight.' },
 
     { id: 'h2-nate-flamer', gang: 'resource-extraction', fighter: 'Nate',
       title: 'Three Turns, One Flamer', cycle: 2, battle: 'b13-long-odds',
@@ -1404,7 +1404,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
     { id: 'e1-mycelium-death-cap-advance', cycle: 1, gang: 'mycelium', fighter: 'Death Cap',
       action: 'Advance: Willpower +1',
       notes: 'The level the training bought, spent on nerve. Willpower 7 to 8, and five credits on the rating.' },
-    { id: 'e1-mycelium-wyrm', cycle: 1, gang: 'mycelium', fighter: 'Psychoteric Wyrm',
+    { id: 'e1-mycelium-wyrm', cycle: 1, gang: 'mycelium', fighter: 'Ergot',
       action: 'Training', xp: 2,
       notes: 'Training is the only end-of-cycle action a beast can take. It took it.' },
     { id: 'e1-mycelium-destroying-angel', cycle: 1, gang: 'mycelium', fighter: 'Destroying Angel',
@@ -1905,7 +1905,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
               xpFor: 'Turning up, one for an objective, and two for killing a ganger' },
             { fighter: 'Death Cap',        xp: 1, xpFor: 'Turning up' },
             { fighter: 'Puffball',         xp: 1, xpFor: 'Turning up' },
-            { fighter: 'Psychoteric Wyrm', xp: 1, xpFor: 'Turning up' }
+            { fighter: 'Ergot', xp: 1, xpFor: 'Turning up' }
           ] },
         /* Four Escher went down and three of them came up with something
            lasting. The fourth is Marie or Curie and the report does not
@@ -2073,11 +2073,11 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
             { fighter: 'Reishi', xp: 3, objective: true,
               xpFor: 'Turning up, an objective, and one for getting somebody back on their feet',
               outOfAction: true, injury: 'Hobbled (-1 Movement)', note: 'Into recovery.' },
-            { fighter: 'Psychoteric Wyrm', xp: 1, xpFor: 'Turning up',
+            { fighter: 'Ergot', xp: 1, xpFor: 'Turning up',
               outOfAction: true, note: 'Out cold, and came up with nothing lasting.' }
           ] },
         /* Filed two days after the Section's side. The three kills are
-           Slippery Jack, Puffball and Reishi; the Psychoteric Wyrm went
+           Slippery Jack, Puffball and Reishi; Ergot went
            down as well and the company do not count the beast, which is
            why their takedowns read one short of what the Section lost. */
         { gang: 'resource-extraction', primary: 30, sidejob: 20, xp: 19, takedowns: 3, outOfAction: 1,
@@ -2311,7 +2311,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
             { fighter: 'Destroying Angel', xp: 1, xpFor: 'Turning up',
               outOfAction: true, injury: 'Horrid Scars',
               note: 'Went at Drak on the floor of the Powder Room and lost the exchange: the Goliath turned aside most of what she swung and knocked her out cold. The scars left the Nacht-Ghul Fearsome, which is on the sheet now, and anybody who has to look at her gives her a wider berth for it.' },
-            { fighter: 'Psychoteric Wyrm', xp: 1, xpFor: 'Turning up',
+            { fighter: 'Ergot', xp: 1, xpFor: 'Turning up',
               outOfAction: true,
               note: 'Went down, came up with nothing lasting on it, and will not forget who put it there: Hatred (Drak) is on the sheet. The beast has now been carried off two floors running.' }
           ] },
@@ -2328,7 +2328,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
           fighters: [
             { fighter: 'Drak', xp: 9, objective: true, takedowns: 2,
               xpFor: 'Turning up, an objective, two for seriously injuring a champion, three for putting a champion out of action, and two for the beast',
-              note: 'Nine experience off one floor. Only the Destroying Angel has ever beaten that in a single game \u2014 ten at the Hollowbore \u2014 and she is the fighter Drak put down here. The Psychoteric Wyrm went down with her and has had Hatred (Drak) on its card ever since.' },
+              note: 'Nine experience off one floor. Only the Destroying Angel has ever beaten that in a single game \u2014 ten at the Hollowbore \u2014 and she is the fighter Drak put down here. Ergot went down with her and has had Hatred (Drak) on its card ever since.' },
             { fighter: 'Chain-tooth Dax', xp: 2, objective: true,
               xpFor: 'Turning up, and an objective' },
             { fighter: 'Grub Knuckle', xp: 2, objective: true,
@@ -2341,7 +2341,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
               note: 'Tried to get off the floor and did not. A one on the attempt, then sixty-six on what came after, and the lead slug in his head went off where he stood \u2014 dead on the spot, with nothing to carry to a doctor. The third death of the campaign, the second name Sumptown have lost in two cycles, and the first that Mycelium Section can claim.' }
           ] }
       ],
-      summary: 'The first call in this campaign to reach past the first rank of the deep, and Mycelium Section made it with four fit bodies and a beast. I-13 touches nothing on the surface at all, so the Section went through the second rank to get to it and Sumptown Industries came down after them. The Section held the room. Fly Agaric took six experience out of it, two of those for a fighter she put out of action and two for dragging people back onto their feet. Drak put the Destroying Angel down and left her with Horrid Scars, which makes the Nacht-Ghul Fearsome, and the Psychoteric Wyrm went down a second floor running and came up hating him personally. What was in the room was ammunition \u2014 a Bullet Den, fifteen a cycle \u2014 and the Witchseed was in the racks with it. Nobody holds the ground. Sumptown Industries filed on the tenth and the other half of the night reads worse for them than the first: thirty for the loss, thirty for the side job \u2014 Runt-biter came up out of the Powder Room with the evidence Precinct 22 had planted down there and handed it to the Delaque \u2014 nine experience to Drak, and SlugHead Krell dead on the floor. He tried to get clear, the rolls went against him twice, and the lead slug in his head went off: the third death of the campaign, the first Mycelium Section have caused, and the second name off the Goliath sheet in two cycles. His cleaver, his combat shotgun and the only bike the company owned are back in the lockup.' }
+      summary: 'The first call in this campaign to reach past the first rank of the deep, and Mycelium Section made it with four fit bodies and a beast. I-13 touches nothing on the surface at all, so the Section went through the second rank to get to it and Sumptown Industries came down after them. The Section held the room. Fly Agaric took six experience out of it, two of those for a fighter she put out of action and two for dragging people back onto their feet. Drak put the Destroying Angel down and left her with Horrid Scars, which makes the Nacht-Ghul Fearsome, and Ergot went down a second floor running and came up hating him personally. What was in the room was ammunition \u2014 a Bullet Den, fifteen a cycle \u2014 and the Witchseed was in the racks with it. Nobody holds the ground. Sumptown Industries filed on the tenth and the other half of the night reads worse for them than the first: thirty for the loss, thirty for the side job \u2014 Runt-biter came up out of the Powder Room with the evidence Precinct 22 had planted down there and handed it to the Delaque \u2014 nine experience to Drak, and SlugHead Krell dead on the floor. He tried to get clear, the rolls went against him twice, and the lead slug in his head went off: the third death of the campaign, the first Mycelium Section have caused, and the second name off the Goliath sheet in two cycles. His cleaver, his combat shotgun and the only bike the company owned are back in the lockup.' }
   ]
 };
 
