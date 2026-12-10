@@ -1101,10 +1101,10 @@
       "ring": "ring",
       "type": "Synth Still",
       "settlement": false,
-      "owner": null,
+      "owner": "resource-extraction",
       "income": 20,
       "rep": null,
-      "contested": true,
+      "contested": false,
       "bordersInner": true,
       "labelX": 1447.85,
       "labelY": 598.19,
@@ -1138,7 +1138,7 @@
         "i-09",
         "quarantines-end"
       ],
-      "notes": "Groundwater bleeds through the rockcrete in sheets and the condensers underneath catch every drop. What comes out the other end is sold as medicine."
+      "notes": "Groundwater bleeds through the rockcrete in sheets and the condensers underneath catch every drop. What comes out the other end is sold as medicine. Sola Dosis filed on it off Quarantine’s End and Resource Extraction LLC answered off the Brass Stair, one territory the other way; the company won and took it. A mining outfit now sells the Reach its medicine."
     },
     {
       "id": "quarantines-end",
@@ -2784,7 +2784,8 @@
       "challenger": "chymist-cult",
       "territory": "weeping-still",
       "defender": "resource-extraction",
-      "status": "open",
+      "status": "settled",
+      "battle": "b20-weeping-still",
       "notes": "The first call of the cycle that is not underground. The Weeping Still is unheld ground and it is wedged between the two gangs calling for it: Quarantine’s End on one side is the Cult’s, the Brass Stair on the other is Resource Extraction’s, and both of them want the condensers. Sola Dosis have the better claim on paper — they already hold two stills and what the Weeping Still sells is medicine — but the Ironheads are the ones who can walk a crew onto it without crossing anybody. It is also the Cult’s second call this cycle, after the expedition down to I-18, and the fourth fight the company is in: their own call at I-08, their challenge for Hollowbore, the walk down after the Enforcers at I-02, and this. Nobody in the Reach is in more."
     },
     {
@@ -5549,6 +5550,33 @@
         }
       ],
       "summary": "Archeo-Acquisitions Team 3 filed on the one square of the deep that touches both rooms they already had a claim on, and Sola Dosis went down to meet them. The Van Saar held the ruins. Krell “Crackles” Rache put the Chem Mother out of action, Gristel “Skarper II” Kabel put a ganger down, and when the Cult fled the Team carried Marie off with them — the first capture of the campaign, bought back for ten credits and out until cycle three. Three of the five Escher went down and none of them came up with anything lasting. Ninety credits and a point of reputation to Team 3 across the fight, the side job and the find, which was a block of Old Ruins worth twenty a cycle; fifty to the Cult for the loss and a side job they finished anyway. A vial of Psychofamile Pheromones came out of the rubble. Nobody holds the ground."
+    },
+    {
+      "id": "b20-weeping-still",
+      "date": "2026-12-09",
+      "cycle": 2,
+      "scenario": "Challenge",
+      "territory": "weeping-still",
+      "participants": [
+        "resource-extraction",
+        "chymist-cult"
+      ],
+      "winner": "resource-extraction",
+      "played": true,
+      "rewards": [
+        {
+          "gang": "resource-extraction",
+          "rep": 1,
+          "notes": "A point of reputation for the win. The company have not sent their credits or their experience through yet."
+        },
+        {
+          "gang": "chymist-cult",
+          "primary": 20,
+          "sidejob": 30,
+          "notes": "Twenty for the loss and thirty for the side job, which is fifty credits out of a fight they did not win — more than the Cult have taken off any game this cycle. No experience filed with it."
+        }
+      ],
+      "summary": "The first call of the cycle that was not underground, and the only one of the two gangs’ four fights apiece that either of them could reach on foot. The Weeping Still sits between Quarantine’s End and the Brass Stair, and both of them wanted the condensers: Sola Dosis had the better claim on paper, two stills already and a trade in medicine, and Resource Extraction LLC had the shorter walk. The walk won, and the ground changed hands with it: the condensers are the company’s, which is the first thing above ground anybody has taken off a played game this cycle rather than off a concession. It also leaves Sola Dosis the only gang in the Reach to have gone into four fights and come out of all of them with nothing but credits."
     },
     {
       "id": "b19-powder-room",
