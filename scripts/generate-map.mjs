@@ -2249,8 +2249,8 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
            nothing else, so their crew is still a blank. */
         { gang: 'resource-extraction', rep: 1,
           notes: 'A point of reputation for the win. The company have not sent their credits or their experience through yet, and the five Escher they carried off are on the Cult\u2019s side of the record only.' },
-        { gang: 'chymist-cult', primary: 20, sidejob: 30, xp: 17, takedowns: 1, outOfAction: 5,
-          notes: 'Twenty for the loss and thirty for the side job, which is fifty credits out of a fight they did not win. The experience is the real figure: seventeen across seven fighters, the most Sola Dosis have taken off any game, and they paid for it — five of the seven were carried off and two of them will not get the toughness back.',
+        { gang: 'chymist-cult', primary: 20, sidejob: 30, xp: 19, takedowns: 1, outOfAction: 5,
+          notes: 'Twenty for the loss and thirty for the side job, which is fifty credits out of a fight they did not win. The experience is the real figure: nineteen across seven fighters, the most Sola Dosis have taken off any game, and they paid for it — five of the seven were carried off and two of them will not get the toughness back.',
           fighters: [
             { fighter: 'Curie', xp: 5, objective: true,
               xpFor: 'Turning up, an objective, and three assists',
@@ -2273,8 +2273,9 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
               injury: 'Enfeebled (-1 Toughness)',
               xpFor: 'Turning up',
               note: 'The Chem Mother has now been carried off two games running, and this one cost her a point of toughness she does not get back. Out cold in the Dust Quarter was luck; the Weeping Still was not.' },
-            { fighter: 'Caterina', xp: 0,
-              note: 'Unharmed, and the night paid her nothing. The prospect has no sheet in this record either.' }
+            { fighter: 'Caterina', xp: 2,
+              xpFor: 'A point from each of two mentors',
+              note: 'Came off the condensers unhurt and better at the job than she went on. Both of the Cult\u2019s Mentors were working on her — Carmine and Jean, who were between them carried off the floor and left Fearsome for it — and that is a point apiece. She still has no sheet in this record.' }
           ] }
       ],
       summary: 'The first call of the cycle that was not underground, and the only one of the two gangs’ four fights apiece that either of them could reach on foot. The Weeping Still sits between Quarantine’s End and the Brass Stair, and both of them wanted the condensers: Sola Dosis had the better claim on paper, two stills already and a trade in medicine, and Resource Extraction LLC had the shorter walk. The walk won, and the ground changed hands with it: the condensers are the company’s, which is the first thing above ground anybody has taken off a played game this cycle rather than off a concession. It also leaves Sola Dosis the only gang in the Reach to have gone into four fights and come out of all of them with nothing but credits. What the Cult will tell it by is Claire: charged down by Helga in the exo-rig, going out of action, and taking the Exo Master with her on the way by setting off whatever she had left.' },

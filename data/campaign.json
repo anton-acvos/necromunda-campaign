@@ -5582,10 +5582,10 @@
           "gang": "chymist-cult",
           "primary": 20,
           "sidejob": 30,
-          "xp": 17,
+          "xp": 19,
           "takedowns": 1,
           "outOfAction": 5,
-          "notes": "Twenty for the loss and thirty for the side job, which is fifty credits out of a fight they did not win. The experience is the real figure: seventeen across seven fighters, the most Sola Dosis have taken off any game, and they paid for it — five of the seven were carried off and two of them will not get the toughness back.",
+          "notes": "Twenty for the loss and thirty for the side job, which is fifty credits out of a fight they did not win. The experience is the real figure: nineteen across seven fighters, the most Sola Dosis have taken off any game, and they paid for it — five of the seven were carried off and two of them will not get the toughness back.",
           "fighters": [
             {
               "fighter": "Curie",
@@ -5638,8 +5638,9 @@
             },
             {
               "fighter": "Caterina",
-              "xp": 0,
-              "note": "Unharmed, and the night paid her nothing. The prospect has no sheet in this record either."
+              "xp": 2,
+              "xpFor": "A point from each of two mentors",
+              "note": "Came off the condensers unhurt and better at the job than she went on. Both of the Cult’s Mentors were working on her — Carmine and Jean, who were between them carried off the floor and left Fearsome for it — and that is a point apiece. She still has no sheet in this record."
             }
           ]
         }
