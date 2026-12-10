@@ -502,7 +502,7 @@
 
   function select(id, updateHash) {
     if (id === 'campaign' || id === 'gangs' || id === 'heroes' ||
-        id === 'archeotech' || id === 'triumphs') {
+        id === 'archeotech' || id === 'triumphs' || id === 'memorial') {
       showTab(id);
       if (id === 'heroes') drawHeroes();
       if (updateHash && window.location.hash !== '#' + id) history.replaceState(null, '', '#' + id);
@@ -1346,7 +1346,8 @@
      reasons are the same five phrases over and over and the numbers are
      what anybody is reading for. */
   function crewLine(f) {
-    var li = h('li', 'crew' + (f.outOfAction ? ' is-down' : ''));
+    var li = h('li', 'crew' + (f.outOfAction ? ' is-down' : '') +
+                     (f.died ? ' is-dead' : ''));
 
     var why = [];
     if (f.xpFor) why.push(f.xpFor);
@@ -1359,7 +1360,8 @@
     li.appendChild(top);
 
     var hurt = [];
-    if (f.outOfAction) hurt.push('out of action');
+    if (f.died) hurt.push('out of action, and dead of it');
+    else if (f.outOfAction) hurt.push('out of action');
     if (f.injury) hurt.push(f.injury);
     if (hurt.length) li.appendChild(h('p', 'crew-hurt', hurt.join(', ')));
     return li;
@@ -1398,8 +1400,7 @@
     row.appendChild(side);
 
     var extra = [];
-    if ((r.gear || []).length) extra.push(r.gear.map(gearWords).join(
-));
+    if ((r.gear || []).length) extra.push(r.gear.map(gearWords).join(', '));
     if (r.notes) extra.push(r.notes);
     if (extra.length) row.appendChild(h('p', 'log-paid-extra', extra.join(' — ')));
 
@@ -2185,6 +2186,113 @@
     host.appendChild(grid);
   }
 
+  /* ---------- the memorial ----------
+
+     Everybody who is not coming back, newest death first. The dead
+     leave the roster, because a roster is who a gang can field, and
+     until now a gang card's closing line was the only place any of
+     them were written down. The cause of death comes off the fallen
+     record, which is the one thing about a fighter that cannot be
+     derived. Everything else here is: the games are the battle entries
+     that still name them, and the experience, the takedowns and the
+     renown are counted off those exactly as the Heroes board counts
+     them, so the two pages cannot disagree about the same fighter. */
+  function graveRows() {
+    var rows = (state.data.fallen || []).map(function (f, i) {
+      var p = renownParts(f.gang, f.fighter);
+      return {
+        fallen: f,
+        gang: gangOf(f.gang),
+        games: logXpOf(f.gang, f.fighter).length,
+        xp: p.earned + downtimeXpOf(f.gang, f.fighter),
+        kills: p.kills,
+        renown: renownFrom(p),
+        honours: p.honours,
+        order: i
+      };
+    });
+    /* Newest first. Two in the same cycle keep the order the record was
+       written in, reversed, because that is the order they were added. */
+    return rows.sort(function (a, b) {
+      return ((b.fallen.cycle || 0) - (a.fallen.cycle || 0)) || (b.order - a.order);
+    });
+  }
+
+  function drawMemorial() {
+    var host = document.getElementById('panel-memorial');
+    host.textContent = '';
+    host.appendChild(h('h2', 'panel-title', 'The Memorial'));
+
+    var rows = graveRows();
+    if (!rows.length) {
+      host.appendChild(h('p', 'detail-empty',
+        'Nobody has been killed yet. The page fills itself when somebody is.'));
+      return;
+    }
+
+    var seen = {};
+    rows.forEach(function (r) { seen[r.fallen.gang] = 1; });
+    var gangs = Object.keys(seen).length;
+    host.appendChild(h('p', 'panel-sub',
+      (rows.length === 1 ? 'One fighter' : rows.length + ' fighters') +
+      ' who are not coming back, out of ' +
+      (gangs === 1 ? 'one gang' : gangs + ' gangs') + ', newest first. A dead ' +
+      'fighter comes off the roster, because a roster is who a gang can ' +
+      'field \u2014 so this is the one page they stay on. What each of them ' +
+      'did is counted off the log, which still names them.'));
+
+    var list = h('ol', 'grave-list');
+    rows.forEach(function (r) {
+      var f = r.fallen;
+      var li = h('li', 'grave');
+
+      var name = h('p', 'grave-name');
+      if (r.gang) {
+        var sw = h('span', 'swatch');
+        sw.style.background = r.gang.color;
+        name.appendChild(sw);
+      }
+      name.appendChild(document.createTextNode(f.fighter));
+      li.appendChild(name);
+
+      var bits = [];
+      if (f.archetype) bits.push(f.archetype);
+      if (r.gang) bits.push(r.gang.short || r.gang.name);
+      bits.push('cycle ' + f.cycle);
+      bits.push(r.games + (r.games === 1 ? ' game' : ' games'));
+      if (r.xp) bits.push(r.xp + ' experience');
+      if (r.kills) bits.push(r.kills + ' taken out');
+      if (r.renown) bits.push(r.renown + ' renown');
+      li.appendChild(h('p', 'grave-what', bits.join('  \u00b7  ')));
+
+      if (f.what) li.appendChild(h('p', 'grave-how', f.what));
+
+      /* A badge outlives the fighter. Nobody on this list has one yet,
+         and the first who does should not need the page changing. */
+      r.honours.forEach(function (o) {
+        var line = h('p', 'grave-honour');
+        line.appendChild(h('span', 'hero-honour-tag', o.title));
+        if (o.what) line.appendChild(document.createTextNode(o.what));
+        li.appendChild(line);
+      });
+
+      var where = h('p', 'grave-where');
+      var b = f.battle ? battleOf(f.battle) : null;
+      if (b) {
+        where.appendChild(document.createTextNode('The game: '));
+        where.appendChild(logLink(b));
+      } else {
+        where.appendChild(document.createTextNode(
+          'Not killed in a game \u2014 died between them, in the cycle ' +
+          f.cycle + ' downtime.'));
+      }
+      li.appendChild(where);
+
+      list.appendChild(li);
+    });
+    host.appendChild(list);
+  }
+
   /* ---------- rosters ----------
 
      A roster is its own file under data/rosters/, hand-kept, one per gang,
@@ -2950,11 +3058,11 @@
 
   function showTab(name) {
     var panels = { map: 'panel-map', campaign: 'panel-campaign', gangs: 'panel-gangs',
-                   heroes: 'panel-heroes', triumphs: 'panel-triumphs',
-                   archeotech: 'panel-archeotech' };
+                   heroes: 'panel-heroes', memorial: 'panel-memorial',
+                   triumphs: 'panel-triumphs', archeotech: 'panel-archeotech' };
     var tabs = { map: 'tab-map', campaign: 'tab-campaign', gangs: 'tab-gangs',
-                 heroes: 'tab-heroes', triumphs: 'tab-triumphs',
-                 archeotech: 'tab-archeotech' };
+                 heroes: 'tab-heroes', memorial: 'tab-memorial',
+                 triumphs: 'tab-triumphs', archeotech: 'tab-archeotech' };
     Object.keys(panels).forEach(function (key) {
       var on = key === name;
       document.getElementById(panels[key]).hidden = !on;
@@ -3004,18 +3112,21 @@
     drawStandings();
     drawTimeline();
     drawGangs();
+    drawMemorial();
     drawTriumphs();
     drawRelics();
 
     document.getElementById('tab-map').addEventListener('click', function () {
       showTab('map');
-      if (['#campaign', '#gangs', '#heroes', '#triumphs', '#archeotech'].indexOf(window.location.hash) >= 0) {
+      if (['#campaign', '#gangs', '#heroes', '#memorial', '#triumphs',
+           '#archeotech'].indexOf(window.location.hash) >= 0) {
         history.replaceState(null, '', state.selected ? '#' + state.selected : window.location.pathname);
       }
     });
     document.getElementById('tab-campaign').addEventListener('click', function () { select('campaign', true); });
     document.getElementById('tab-gangs').addEventListener('click', function () { select('gangs', true); });
     document.getElementById('tab-heroes').addEventListener('click', function () { select('heroes', true); });
+    document.getElementById('tab-memorial').addEventListener('click', function () { select('memorial', true); });
     document.getElementById('tab-triumphs').addEventListener('click', function () { select('triumphs', true); });
     document.getElementById('tab-archeotech').addEventListener('click', function () { select('archeotech', true); });
 

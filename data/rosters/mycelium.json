@@ -1,6 +1,6 @@
 {
   "gang": "mycelium",
-  "updated": "2026-12-05",
+  "updated": "2026-12-10",
   "note": "Hand-kept, off the player’s own sheet. The generator does not touch this file. The xp values are the N26 starting baselines — the sheet never carried them, so they were filled in from the archetype.",
   "fighters": [
     {
@@ -217,7 +217,8 @@
       "archetype": "Psychoteric Wyrm",
       "keywords": [
         "Beast",
-        "Pet"
+        "Pet",
+        "Hatred (Drak)"
       ],
       "rating": 0,
       "stats": [
@@ -253,8 +254,7 @@
       "rules": [
         "Psychoteric Node",
         "Leash Range (12\")",
-        "Burrowing",
-        "Hatred (Drak)"
+        "Burrowing"
       ],
       "wargear": [],
       "status": "Carried off a second floor running, and has taken it personally: Hatred (Drak).",

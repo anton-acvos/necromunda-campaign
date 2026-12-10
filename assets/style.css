@@ -10,6 +10,7 @@
   --accent: #d2652a;
   --warn: #f0d060;
   --good: #8aae6a;
+  --dead: #b8503f;
   --deep: #8c99c6;
   --neutral-fill: #2b2521;
   --radius: 10px;
@@ -1021,6 +1022,11 @@ body {
 }
 
 .crew.is-down { border-left-color: var(--warn); }
+/* Dead, not laid up. The name goes quiet and the left edge goes the
+   one colour nothing else on the card uses. */
+.crew.is-dead { border-left-color: var(--dead); }
+.crew.is-dead .crew-name { text-decoration: line-through; color: var(--ink-dim); }
+.crew.is-dead .crew-hurt { color: var(--dead); }
 .crew > * { margin: 0; }
 
 .crew-head {
@@ -1657,6 +1663,61 @@ body {
 .lockup-amt { margin-left: auto; font-family: var(--mono); }
 .lockup-line.is-out { color: var(--ink-faint); }
 .lockup-line.is-out .lockup-amt { color: var(--warn); }
+
+/* The Memorial. One block per name, and the block is mostly the line
+   that says how: the whole point of the page is the cause of death, so
+   the derived numbers sit above it in small type and get out of the
+   way. No ranking and no ordering by worth — only by when. */
+.grave-list {
+  display: grid;
+  gap: 10px;
+  margin: 16px 0 18px;
+  padding: 0;
+  list-style: none;
+}
+
+.grave {
+  padding: 12px 14px;
+  background: var(--bg-raised);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--dead);
+  border-radius: var(--radius);
+}
+
+.grave-name {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin: 0;
+  font-weight: 600;
+}
+
+.grave-what {
+  margin: 3px 0 0;
+  font-family: var(--mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+}
+
+.grave-how {
+  margin: 9px 0 0;
+  font-size: 0.82rem;
+  color: var(--ink-dim);
+}
+
+.grave-honour {
+  margin: 8px 0 0;
+  font-size: 0.78rem;
+  color: var(--ink-dim);
+}
+
+.grave-where {
+  margin: 8px 0 0;
+  font-size: 0.74rem;
+  color: var(--ink-faint);
+}
 
 /* The Heroes board. One row per fighter: rank, who they are and what
    they are remembered for, then the renown with its own working. */

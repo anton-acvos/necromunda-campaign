@@ -657,6 +657,23 @@ function checkRecord(at, b, r) {
     if (f.outOfAction != null && typeof f.outOfAction !== 'boolean') {
       err(`${fat}.outOfAction: true or false — a count belongs on the gang's record`);
     }
+    /* A fighter who died in the game went out of action in it first:
+       that is the body the other side counts, and leaving it off would
+       quietly take one off their takedowns. The name also has to be in
+       the fallen list, which is the one place that says a name off the
+       sheet is dead rather than mistyped. */
+    if (f.died != null && typeof f.died !== 'boolean') {
+      err(`${fat}.died: true or false`);
+    }
+    if (f.died && !f.outOfAction) {
+      err(`${fat}.died: "${f.fighter}" died in "${b.id}" but is not down as ` +
+          `out of action in it, so the other side is short a body`);
+    }
+    if (f.died && !(data.fallen ?? []).some((x) =>
+          x.gang === r.gang && x.fighter === f.fighter)) {
+      err(`${fat}.died: "${f.fighter}" died in "${b.id}" and is not in the ` +
+          `fallen list`);
+    }
     /* The book pays an objective once per model per battle, so there is
        nothing a number could say that true does not. */
     if (f.objective != null && f.objective !== true) {

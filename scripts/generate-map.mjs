@@ -851,7 +851,7 @@ const gateways = [
 /* ---------- gangs ---------- */
 
 const gangs = [
-  { id: 'sumptown',            name: 'Sumptown Industries',               short: 'Sumptown',      house: 'House Goliath',      color: '#e03131', player: 'C0dy', rating: 1280, roster: 'data/rosters/sumptown.json' },
+  { id: 'sumptown',            name: 'Sumptown Industries',               short: 'Sumptown',      house: 'House Goliath',      color: '#e03131', player: 'C0dy', rating: 1160, roster: 'data/rosters/sumptown.json' },
   { id: 'chymist-cult',        name: "'Sola Dosis' Chymist Cult",         short: 'Sola Dosis',    house: 'House Escher',       color: '#9d7ad4', logo: 'assets/gangs/chymist-cult.webp', player: 'AmaraTheSilent', rating: 1285, roster: 'data/rosters/chymist-cult.json' },
   { id: 'archeo-3',            name: 'Archeo-Acquisitions Team 3',        short: 'Archeo-3',      house: 'House Van Saar',     color: '#35a9c0', player: 'Gawarges', rating: 1480, roster: 'data/rosters/archeo-3.json' },
   { id: 'mycelium',            name: 'Mycelium Section',                  short: 'Mycelium',      house: 'House Delaque',      color: '#c3bdb2', player: 'Anton', rating: 1425, logo: 'assets/gangs/mycelium.svg', roster: 'data/rosters/mycelium.json' },
@@ -1096,7 +1096,8 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
     { id: 'l1-sumptown-slughead', cycle: 1, gang: 'sumptown', amount: -45,
       what: 'SlugHead Krell signed on as a Bruiser, at the full price \u2014 the discount only came round once' },
     { id: 'l1-sumptown-slughead-shotgun', cycle: 1, gang: 'sumptown', amount: -35,
-      gear: [{ item: 'Combat shotgun', qty: -1, value: 35 }],
+      gear: [{ item: 'Combat shotgun', value: 35, note: 'bought' },
+             { item: 'Combat shotgun', qty: -1, value: 35, note: 'onto SlugHead Krell the same day' }],
       what: 'A combat shotgun for SlugHead Krell, who was handed Billy-fo-finger\u2019s cleaver on the way in and wanted something that reaches' },
     { id: 'l1-sumptown-goggles', cycle: 1, gang: 'sumptown', amount: -70,
       gear: [{ item: 'Photo-goggles', qty: -2, value: 35 }],
@@ -1105,7 +1106,8 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       gear: [{ item: 'Photo-goggles', qty: -1, value: 35 }],
       what: 'A third set of photo-goggles, onto Dunny Smokestack \u2014 the company found nothing for him to do with the downtime and bought him eyes instead' },
     { id: 'l1-sumptown-dirtbike', cycle: 1, gang: 'sumptown', amount: -35,
-      gear: [{ item: 'Dirtbike', qty: -1, value: 35 }],
+      gear: [{ item: 'Dirtbike', value: 35, note: 'bought' },
+             { item: 'Dirtbike', qty: -1, value: 35, note: 'under SlugHead Krell the same day' }],
       what: 'A dirtbike under SlugHead Krell, and the last credit Sumptown had \u2014 the cycle closes on nothing in the stash' },
 
     { id: 'l1-income-mycelium', cycle: 1, gang: 'mycelium', amount: 80,
@@ -1333,7 +1335,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
 
     { id: 'h2-nate-flamer', gang: 'resource-extraction', fighter: 'Nate',
       title: 'Three Turns, One Flamer', cycle: 2, battle: 'b13-long-odds',
-      what: 'A Prospect on his first game, left on his own with a hand flamer, holding three of Mycelium Section off for three turns together. He went down doing it and came back up on rapid healing, and by the end of it he had seriously injured two of them and put two out of action: eight experience out of one fight, which is the most anybody in the Reach has taken off a single game. The Section held the room. They did not get past him to do it.' }
+      what: 'A Prospect on his first game, left on his own with a hand flamer, holding three of Mycelium Section off for three turns together. He went down doing it and came back up on rapid healing, and by the end of it he had seriously injured two of them and put two out of action: eight experience out of one fight, which is the most any Resource Extraction fighter has ever taken off one, and more than anybody else at the Long Odds managed. The Section held the room. They did not get past him to do it.' }
   ],
 
   /* End-of-cycle actions. Between games a gang spends its fighters on
@@ -1389,7 +1391,10 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
     { gang: 'archeo-3', fighter: 'Skarper "Gofer" Raleski', cycle: 1, battle: 'b9-writ-room',
       what: 'Took a shield from Sergeant Marvin Heemeyer in the Writ Room. The first death of the campaign, and sixty credits off the Van Saar rating.' },
     { gang: 'sumptown', fighter: 'Billy-fo-finger', cycle: 1,
-      what: 'Carried off the stacks at Rustfall Row and never seen by a doctor. The second death of the campaign and the first nobody caused.' }
+      what: 'Carried off the stacks at Rustfall Row and never seen by a doctor. Sumptown had one doctor\u2019s fee that cycle and spent it on Stubs Johnson. The second death of the campaign and the first nobody caused.' },
+    { gang: 'sumptown', fighter: 'SlugHead Krell', archetype: 'Bruiser', cycle: 2,
+      battle: 'b19-powder-room',
+      what: 'Signed on at full price in the cycle-one downtime, fought one game, and did not come off the floor of it. Fly Agaric put him out of action in the Powder Room; he tried to get clear, rolled a one, then rolled sixty-six on what followed, and the lead slug in his head went off where he stood. The third death of the campaign and the first Mycelium Section have caused. A hundred and twenty credits off the Goliath rating, and his cleaver, his combat shotgun and the only bike Sumptown owned went back into the lockup.' }
   ],
 
   endOfCycle: [
@@ -2288,15 +2293,15 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       winner: 'mycelium',
       played: true,
       rewards: [
-        /* Off the Mycelium player's note. Sumptown Industries have not
-           filed their side: no experience, no injuries, and not the
-           credits a loss pays. */
+        /* Both sides, filed four days apart: the Mycelium player's note
+           on the night, Sumptown Industries' on the tenth. */
         { gang: 'mycelium', primary: 50, credits: 15, rep: 1, xp: 14, takedowns: 1, outOfAction: 2,
           gear: [{ piece: 'witchseed' }],
           notes: 'Fifty for the mission and a point of reputation for holding the room, then fifteen for putting a Bullet Den on the map. The Witchseed came out of the same racks \u2014 the second piece of archeotech the Section have pulled out of the deep in three days, and the one nobody in the Reach wanted to be the gang to find.',
           fighters: [
             { fighter: 'Fly Agaric', xp: 6, takedowns: 1, objective: true,
-              xpFor: 'Turning up, an objective, two for putting one of theirs out of action, one for seriously injuring another, and one apiece for two recovery tests she helped with' },
+              xpFor: 'Turning up, an objective, two for putting one of theirs out of action, one for seriously injuring another, and one apiece for two recovery tests she helped with',
+              note: 'The fighter she put out of action was SlugHead Krell, and he did not get up: the roll that followed came up sixty-six and the lead slug in his head went off. The first death Mycelium Section have caused, and the Phantom is the one who caused it.' },
             { fighter: 'Death Cap', xp: 2, objective: true,
               xpFor: 'Turning up, and an objective' },
             { fighter: 'Amanita', xp: 2, objective: true,
@@ -2309,9 +2314,34 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
             { fighter: 'Psychoteric Wyrm', xp: 1, xpFor: 'Turning up',
               outOfAction: true,
               note: 'Went down, came up with nothing lasting on it, and will not forget who put it there: Hatred (Drak) is on the sheet. The beast has now been carried off two floors running.' }
+          ] },
+        /* And Sumptown Industries', four days later. The loss roll, the
+           side job Runt-biter did, and the fighter they did not bring
+           home. */
+        { gang: 'sumptown', primary: 30, sidejob: 30, xp: 15, takedowns: 2, outOfAction: 1,
+          gear: [
+            { item: 'Cleaver', note: 'Billy-fo-finger\u2019s, handed on once already and now back on the shelf. Nobody has ever written a price on it' },
+            { item: 'Combat shotgun', value: 35 },
+            { item: 'Dirtbike', value: 35 }
+          ],
+          notes: 'Thirty for the loss roll and thirty for the side job, which Runt-biter did: the evidence Precinct 22 planted down there came up out of the Powder Room in his hands and went to the Delaque. Fifteen experience across four fighters and nine of it to Drak. The company also came back one body short \u2014 SlugHead Krell went down and stayed down \u2014 and his cleaver, his combat shotgun and the only bike in Sumptown are back in the lockup, which is the whole of what the night paid them in kit.',
+          fighters: [
+            { fighter: 'Drak', xp: 9, objective: true, takedowns: 2,
+              xpFor: 'Turning up, an objective, two for seriously injuring a champion, three for putting a champion out of action, and two for the beast',
+              note: 'Nine experience off one floor. Only the Destroying Angel has ever beaten that in a single game \u2014 ten at the Hollowbore \u2014 and she is the fighter Drak put down here. The Psychoteric Wyrm went down with her and has had Hatred (Drak) on its card ever since.' },
+            { fighter: 'Chain-tooth Dax', xp: 2, objective: true,
+              xpFor: 'Turning up, and an objective' },
+            { fighter: 'Grub Knuckle', xp: 2, objective: true,
+              xpFor: 'Turning up, and an objective',
+              note: 'Seriously injured and off the floor under his own power, with Hatred (Fly Agaric) on his card for it. The Phantom killed the man next to him in the same room.' },
+            { fighter: 'Runt-biter', xp: 2, objective: true,
+              xpFor: 'Turning up, and an objective',
+              note: 'The side job, and thirty credits of it: Precinct 22 planted the evidence in the deep in cycle one and Runt-biter is the one who found it again and handed it straight to the gang the Enforcers wanted it used on.' },
+            { fighter: 'SlugHead Krell', xp: 0, outOfAction: true, died: true,
+              note: 'Tried to get off the floor and did not. A one on the attempt, then sixty-six on what came after, and the lead slug in his head went off where he stood \u2014 dead on the spot, with nothing to carry to a doctor. The third death of the campaign, the second name Sumptown have lost in two cycles, and the first that Mycelium Section can claim.' }
           ] }
       ],
-      summary: 'The first call in this campaign to reach past the first rank of the deep, and Mycelium Section made it with four fit bodies and a beast. I-13 touches nothing on the surface at all, so the Section went through the second rank to get to it and Sumptown Industries came down after them. The Section held the room. Fly Agaric took six experience out of it, two of those for a fighter she put out of action and two for dragging people back onto their feet. Drak put the Destroying Angel down and left her with Horrid Scars, which makes the Nacht-Ghul Fearsome, and the Psychoteric Wyrm went down a second floor running and came up hating him personally. What was in the room was ammunition \u2014 a Bullet Den, fifteen a cycle \u2014 and the Witchseed was in the racks with it. Nobody holds the ground.' }
+      summary: 'The first call in this campaign to reach past the first rank of the deep, and Mycelium Section made it with four fit bodies and a beast. I-13 touches nothing on the surface at all, so the Section went through the second rank to get to it and Sumptown Industries came down after them. The Section held the room. Fly Agaric took six experience out of it, two of those for a fighter she put out of action and two for dragging people back onto their feet. Drak put the Destroying Angel down and left her with Horrid Scars, which makes the Nacht-Ghul Fearsome, and the Psychoteric Wyrm went down a second floor running and came up hating him personally. What was in the room was ammunition \u2014 a Bullet Den, fifteen a cycle \u2014 and the Witchseed was in the racks with it. Nobody holds the ground. Sumptown Industries filed on the tenth and the other half of the night reads worse for them than the first: thirty for the loss, thirty for the side job \u2014 Runt-biter came up out of the Powder Room with the evidence Precinct 22 had planted down there and handed it to the Delaque \u2014 nine experience to Drak, and SlugHead Krell dead on the floor. He tried to get clear, the rolls went against him twice, and the lead slug in his head went off: the third death of the campaign, the first Mycelium Section have caused, and the second name off the Goliath sheet in two cycles. His cleaver, his combat shotgun and the only bike the company owned are back in the lockup.' }
   ]
 };
 
