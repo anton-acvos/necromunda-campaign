@@ -3594,6 +3594,15 @@
       "what": "Set alight twice on the floor of the Long Odds and seriously injured by it both times, and got up both times. Four of the six Delaque who went down that shaft were carried back out of it; the Psy-Gheist walked, with nothing lasting on the sheet and the burns to show anyone who asks. A gang that loses its leader to a critical injury and still holds the floor does it on the ones who will not go down."
     },
     {
+      "id": "h2-claire-exit",
+      "gang": "chymist-cult",
+      "fighter": "Claire",
+      "title": "Explosive Exit",
+      "cycle": 2,
+      "battle": "b20-weeping-still",
+      "what": "Helga came across the condenser floor in the exo-rig and Claire stood where she was. The charge put the Gun Maiden down, and on the way down she set off whatever she was still carrying: the Exo Master came out of the blast seriously hurt, which is the only thing any Escher did to an Ironhead all night. Sola Dosis lost the Weeping Still and five of the seven who went to it were carried off — Carmine and Rosalyn each a point of toughness lighter for good, Jean marked, Paracelsis grievous. Claire got up with nothing lasting on her, which for the decision she made is a better outcome than she had any right to. Every other badge in the Reach was won by somebody who was winning."
+    },
+    {
       "id": "h2-drak-angel",
       "gang": "sumptown",
       "fighter": "Drak",
@@ -5600,7 +5609,7 @@
               "takedowns": 1,
               "outOfAction": true,
               "xpFor": "Turning up, and two for putting a champion out of action",
-              "note": "Out cold when she went down, with nothing lasting on it. The only fighter in Escher colours to put an Ironhead on the floor, and a champion at that."
+              "note": "Helga came at her across the condenser floor in the exo-rig and Claire did not get out of the way. She went down to the charge, and on the way down she took whatever she was carrying and went up with it — the Exo Master came out of the blast seriously hurt. Out cold afterwards with nothing lasting on it, which is the cheapest anybody has got off a decision like that. The only fighter in Escher colours to put an Ironhead on the floor, and a champion at that."
             },
             {
               "fighter": "Jean",
@@ -5635,7 +5644,7 @@
           ]
         }
       ],
-      "summary": "The first call of the cycle that was not underground, and the only one of the two gangs’ four fights apiece that either of them could reach on foot. The Weeping Still sits between Quarantine’s End and the Brass Stair, and both of them wanted the condensers: Sola Dosis had the better claim on paper, two stills already and a trade in medicine, and Resource Extraction LLC had the shorter walk. The walk won, and the ground changed hands with it: the condensers are the company’s, which is the first thing above ground anybody has taken off a played game this cycle rather than off a concession. It also leaves Sola Dosis the only gang in the Reach to have gone into four fights and come out of all of them with nothing but credits."
+      "summary": "The first call of the cycle that was not underground, and the only one of the two gangs’ four fights apiece that either of them could reach on foot. The Weeping Still sits between Quarantine’s End and the Brass Stair, and both of them wanted the condensers: Sola Dosis had the better claim on paper, two stills already and a trade in medicine, and Resource Extraction LLC had the shorter walk. The walk won, and the ground changed hands with it: the condensers are the company’s, which is the first thing above ground anybody has taken off a played game this cycle rather than off a concession. It also leaves Sola Dosis the only gang in the Reach to have gone into four fights and come out of all of them with nothing but credits. What the Cult will tell it by is Claire: charged down by Helga in the exo-rig, going out of action, and taking the Exo Master with her on the way by setting off whatever she had left."
     },
     {
       "id": "b19-powder-room",
