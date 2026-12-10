@@ -2739,7 +2739,12 @@
      loads one at a time, so the first look fetches the missing ones and
      the cache is shared with the folds. */
   var RENOWN = { xp: 1, takedown: 3, scar: 2, honour: 5 };
-  var HERO_LIMIT = 10;
+  /* How far down the board reads. Ten was the whole field when the
+     campaign started and is now about a sixth of it, which was putting
+     badged fighters off the end: an honour the arbitrator wrote down
+     should be somewhere a reader can find it. Fifteen is still a board
+     rather than a list. */
+  var HERO_LIMIT = 15;
 
   function withRosters(then) {
     var want = (state.data.gangs || []).filter(function (g) {
