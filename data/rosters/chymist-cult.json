@@ -1,6 +1,6 @@
 {
   "gang": "chymist-cult",
-  "updated": "2026-12-04",
+  "updated": "2026-12-09",
   "note": "Hand-kept, off the player's own sheet. The generator does not touch this file.",
   "fighters": [
     {
@@ -77,7 +77,7 @@
         "Mesh armour",
         "Paralysing"
       ],
-      "status": null
+      "status": "Carried off the Weeping Still enfeebled and in recovery — a point of toughness gone for good. Two games running the Chem Mother has been the one they picked up off the floor."
     },
     {
       "id": 2,
@@ -131,6 +131,7 @@
       ],
       "skills": [
         "Backstab",
+        "Fearsome",
         "Inspiring",
         "Medicate",
         "Mentor"
@@ -139,7 +140,7 @@
       "wargear": [
         "Mesh armour"
       ],
-      "status": null
+      "status": "Carried off the Weeping Still and left with horrid scars for it. The Clan Chymist who raised Rosalyn out of the Last Round is Fearsome now."
     },
     {
       "id": 3,
@@ -265,7 +266,7 @@
       "wargear": [
         "Mesh armour"
       ],
-      "status": "Died of the Last Round and was raised as a Death Maiden in the downtime, which Jean did the work for. She came back a point tougher and sixty credits cheaper than the Blade Maiden who went down."
+      "status": "Died of the Last Round and was raised as a Death Maiden in the downtime, which Jean did the work for. She came back a point tougher and sixty credits cheaper than the Blade Maiden who went down, and the Weeping Still took that point straight back: enfeebled, and in recovery."
     },
     {
       "id": 5,

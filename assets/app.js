@@ -937,10 +937,13 @@
     host.appendChild(foot);
   }
 
-  /* The cycle at a glance: every challenge called, in the order it was
-     issued, which is the order they resolve in. Settled ones keep their
-     place and carry their result, so the run of the cycle reads top to
-     bottom without opening the log underneath.
+  /* What is left to play, in the order it was called. A settled
+     challenge is a game, and a game has a record: it belongs in the log
+     underneath with its crews, its credits and its casualties, not up
+     here as a line saying who won. Carrying both meant the top of the
+     cycle grew as the cycle went on, and the thing a reader actually
+     wants from it — what is still outstanding — got shorter and harder
+     to find. A count says how many have gone, and that is enough.
 
      An expedition names the holding it was nominated for. The designation
      is all anyone gets — the map already lets you click any deep tile and
@@ -998,6 +1001,10 @@
     var called = (state.data.challenges || []).filter(function (c) {
       return c.cycle == null || c.cycle === cycle;
     });
+    var open = called.filter(function (c) {
+      return (c.status || 'open') !== 'settled';
+    });
+    var gone = called.length - open.length;
 
     var wrap = h('section', 'slate');
     if (!called.length) {
@@ -1005,10 +1012,27 @@
       return wrap;
     }
 
+    /* The one line that says what became of the rest, so a reader who
+       remembers a fight being called does not think it was dropped. */
+    var line;
+    if (!open.length) {
+      line = 'Everything called this cycle has been played. ' +
+             (gone === 1 ? 'The game is in the log below.'
+                         : 'All ' + gone + ' games are in the log below.');
+    } else {
+      line = (open.length === 1 ? 'One fight still outstanding'
+                                : open.length + ' fights still outstanding') +
+             (gone ? ', and ' + gone + ' already played \u2014 those are in the ' +
+                     'log below, with their crews.'
+                   : '. Nothing has been played yet.');
+    }
+    wrap.appendChild(h('p', 'hint slate-left', line));
+
+    if (!open.length) return wrap;
+
     var list = h('ol', 'slate-list');
-    called.forEach(function (c, i) {
-      var done = (c.status || 'open') === 'settled';
-      var row = h('li', 'slate-row' + (done ? ' is-done' : ''));
+    open.forEach(function (c, i) {
+      var row = h('li', 'slate-row');
       row.appendChild(h('span', 'slate-no', String(i + 1)));
 
       var body = h('div', 'slate-body');
@@ -1031,14 +1055,13 @@
       }
       body.appendChild(what);
 
-      var under = done ? outcomeOf(c) : standingOf(c);
+      var under = standingOf(c);
       if (under) body.appendChild(h('p', 'slate-who', under));
       if (c.prize) body.appendChild(h('p', 'slate-prize', c.prize));
       if (c.notes) body.appendChild(h('p', 'slate-note', c.notes));
 
       row.appendChild(body);
-      row.appendChild(h('span', 'tag ' + (done ? 'is-done' : 'is-open'),
-                        done ? 'Settled' : 'Outstanding'));
+      row.appendChild(h('span', 'tag is-open', 'Outstanding'));
       list.appendChild(row);
     });
 
@@ -1063,15 +1086,6 @@
              (d.short || d.name) + ' answer in their place';
     }
     return null;
-  }
-
-  /* How it went, read off the log entry the challenge points at. */
-  function outcomeOf(c) {
-    var b = c.battle ? battleOf(c.battle) : null;
-    if (!b) return 'Settled';
-    var w = b.winner ? gangOf(b.winner) : null;
-    var head = b.scenario ? b.scenario + ' \u2014 ' : '';
-    return head + (w ? (w.short || w.name) + ' took it' : 'no decisive result');
   }
 
   /* ---------- what is down there ----------
@@ -2605,10 +2619,18 @@
     }
 
     /* So the holdings and this one line add up to the figure in the
-       corner, instead of the reader wondering where the rest came from. */
+       corner, instead of the reader wondering where the rest came from.
+
+       It sits beside the ground rather than among it. The holdings wrap
+       three to a row and this one does not wrap at all: it is a single
+       standing line, it is not a territory, and a gang that takes one
+       more holding should not shunt it down the card. */
+    var wrap = h('div', 'holdings-wrap');
+    wrap.appendChild(list);
+
     var repPay = repIncomeOf(g);
     if (repPay) {
-      var repLi = h('li', 'holding is-standing');
+      var repLi = h('div', 'holding is-standing standing-tile');
       var repRow = h('div', 'holding-row');
       repRow.appendChild(h('span', 'holding-name is-plain', 'Standing in the Reach'));
       repRow.appendChild(h('span', 'holding-income', repPay + ' cr'));
@@ -2616,10 +2638,10 @@
       repLi.appendChild(h('p', 'holding-type',
         repOf(g) + ' reputation at ' + REP_RATE + ' credits a cycle. Not ground: it ' +
         'pays while the Reach thinks well of them and stops when it does not.'));
-      list.appendChild(repLi);
+      wrap.appendChild(repLi);
     }
 
-    card.appendChild(list);
+    card.appendChild(wrap);
 
     /* Standing agreements, from either side of them. */
     var deals = accordsNow().filter(function (a) {

@@ -447,9 +447,56 @@ body {
   padding: 0;
   list-style: none;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  /* Three to a row, and no more. A holding's line carries a name, a tag
+     and a number, and spreading five of them across a wide monitor
+     leaves each track narrower than the words in it. The count is set
+     rather than fitted, because the dividing lines below have to know
+     which holdings start a row. */
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 10px 20px;
   align-content: start;
+}
+
+/* Ground on one side, standing on the other. The holdings wrap inside
+   their own three columns; the reputation line keeps the top right
+   corner however many holdings there are. */
+.holdings-wrap {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 1fr);
+  gap: 10px 20px;
+  align-items: start;
+}
+
+/* A second row of ground reads as a second row, not as more of the
+   first. Everything past the third holding takes a rule above it, so
+   the break runs across all three columns at once. */
+.holding:nth-child(n + 4) {
+  border-top: 1px solid var(--line);
+  padding-top: 10px;
+}
+
+/* Two across, and the rule moves up to match. Three only fits once the
+   card is wide enough to give each column room for a name, a tag and a
+   number side by side; under that the third column costs more in
+   wrapped text than it buys in rows. */
+@media (max-width: 1520px) {
+  .holdings { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .holding:nth-child(n + 4) { border-top: 0; padding-top: 0; }
+  .holding:nth-child(n + 3) { border-top: 1px solid var(--line); padding-top: 10px; }
+}
+
+/* Narrower still and the standing line cannot hold a column of its own
+   either: it goes under the ground rather than squeezing it. */
+@media (max-width: 1100px) {
+  .holdings-wrap { grid-template-columns: 1fr; }
+}
+/* One column, and a rule between every holding. The gang's numbers keep
+   a column of their own until the card stacks at 760, so the ground is
+   working with a good deal less width than the window suggests. */
+@media (max-width: 960px) {
+  .holdings { grid-template-columns: 1fr; }
+  .holding:nth-child(n + 3) { border-top: 0; padding-top: 0; }
+  .holding:nth-child(n + 2) { border-top: 1px solid var(--line); padding-top: 10px; }
 }
 
 .holding {
@@ -654,6 +701,12 @@ body {
 
 .slate-list { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; }
 
+/* The count of what has already gone. It heads the list rather than
+   sitting in it, so it does not read as another fight. */
+.slate-left {
+  margin: 0 0 10px;
+}
+
 .slate-row {
   display: grid;
   grid-template-columns: 26px 1fr auto;
@@ -700,8 +753,6 @@ body {
   max-width: 70ch;
 }
 
-.slate-row.is-done { border-left-color: var(--line); background: var(--bg-raised); }
-.slate-row.is-done .slate-who { color: var(--ink-dim); }
 
 
 /* ---------- the log ---------- */
@@ -1066,7 +1117,6 @@ body {
 .tag.deep-tag { border-color: #3c445e; background: #171c28; color: #9fb0e0; }
 .tag.target { border-color: #6b5520; background: #2a2113; color: var(--warn); }
 .tag.is-open { border-color: #6b5520; color: var(--warn); }
-.tag.is-done { border-color: var(--line-bright); color: var(--ink-faint); }
 
 .owner-bar {
   display: flex;

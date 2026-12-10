@@ -2240,14 +2240,39 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       winner: 'resource-extraction',
       played: true,
       rewards: [
-        /* Half a record. The company have filed their reputation and 
-           nothing else; the Cult filed both credit rolls and no 
-           experience. Both sides go in as they came, because a figure 
-           nobody has sent is not a zero. */
+        /* Still half a record, but the other half now. Sola Dosis have
+           filed everything — credits, experience, and seven fighters
+           one by one. The company have filed a point of reputation and
+           nothing else, so their crew is still a blank. */
         { gang: 'resource-extraction', rep: 1,
-          notes: 'A point of reputation for the win. The company have not sent their credits or their experience through yet.' },
-        { gang: 'chymist-cult', primary: 20, sidejob: 30,
-          notes: 'Twenty for the loss and thirty for the side job, which is fifty credits out of a fight they did not win — more than the Cult have taken off any game this cycle. No experience filed with it.' }
+          notes: 'A point of reputation for the win. The company have not sent their credits or their experience through yet, and the five Escher they carried off are on the Cult\u2019s side of the record only.' },
+        { gang: 'chymist-cult', primary: 20, sidejob: 30, xp: 17, takedowns: 1, outOfAction: 5,
+          notes: 'Twenty for the loss and thirty for the side job, which is fifty credits out of a fight they did not win. The experience is the real figure: seventeen across seven fighters, the most Sola Dosis have taken off any game, and they paid for it — five of the seven were carried off and two of them will not get the toughness back.',
+          fighters: [
+            { fighter: 'Curie', xp: 5, objective: true,
+              xpFor: 'Turning up, an objective, and three assists',
+              note: 'Walked off the condensers without a mark on her and with more experience than anybody on either side. A Chem Wytch who was worth nineteen at the start of the campaign is the best thing the Cult put on the board.' },
+            { fighter: 'Rosalyn', xp: 4, objective: true, outOfAction: true,
+              injury: 'Enfeebled (-1 Toughness)',
+              xpFor: 'Turning up, an objective, and two for seriously injuring two of theirs',
+              note: 'The Death Maiden came off the Last Round a point tougher than the Blade Maiden who went into it, and the Weeping Still has taken that point straight back off her. She put two Squats down hard before it happened.' },
+            { fighter: 'Claire', xp: 3, takedowns: 1, outOfAction: true,
+              xpFor: 'Turning up, and two for putting a champion out of action',
+              note: 'Out cold when she went down, with nothing lasting on it. The only fighter in Escher colours to put an Ironhead on the floor, and a champion at that.' },
+            { fighter: 'Jean', xp: 2, outOfAction: true, injury: 'Horrid Scars',
+              xpFor: 'Turning up, and one for seriously injuring one of theirs',
+              note: 'Carried off and left marked for it. The Clan Chymist who raised Rosalyn out of the Last Round is Fearsome now, which is the second set of horrid scars in the Reach this cycle — Destroying Angel took the first.' },
+            { fighter: 'Paracelsis', xp: 2, objective: true, outOfAction: true,
+              injury: 'Grievous wound',
+              xpFor: 'Turning up, and an objective',
+              note: 'Grievous, and in recovery until somebody sees to the wound. Her second game, her second time carried off, and she still has no sheet in this record.' },
+            { fighter: 'Carmine', xp: 1, outOfAction: true,
+              injury: 'Enfeebled (-1 Toughness)',
+              xpFor: 'Turning up',
+              note: 'The Chem Mother has now been carried off two games running, and this one cost her a point of toughness she does not get back. Out cold in the Dust Quarter was luck; the Weeping Still was not.' },
+            { fighter: 'Caterina', xp: 0,
+              note: 'Unharmed, and the night paid her nothing. The prospect has no sheet in this record either.' }
+          ] }
       ],
       summary: 'The first call of the cycle that was not underground, and the only one of the two gangs’ four fights apiece that either of them could reach on foot. The Weeping Still sits between Quarantine’s End and the Brass Stair, and both of them wanted the condensers: Sola Dosis had the better claim on paper, two stills already and a trade in medicine, and Resource Extraction LLC had the shorter walk. The walk won, and the ground changed hands with it: the condensers are the company’s, which is the first thing above ground anybody has taken off a played game this cycle rather than off a concession. It also leaves Sola Dosis the only gang in the Reach to have gone into four fights and come out of all of them with nothing but credits.' },
     { id: 'b19-powder-room',
