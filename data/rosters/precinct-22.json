@@ -56,35 +56,6 @@
           ]
         },
         {
-          "name": "Combi-boltgun/grenade launcher (Palanite Enforcers) — stun grenade",
-          "sr": "6\"",
-          "lr": "24\"",
-          "str": "2",
-          "ap": "-1",
-          "l": "1",
-          "traits": [
-            "Ammo (3+)",
-            "Combi",
-            "Concussive (5+)",
-            "Knockback (5+)"
-          ]
-        },
-        {
-          "name": "Combi-boltgun/grenade launcher (Palanite Enforcers) — choke gas grenades",
-          "sr": "6\"",
-          "lr": "24\"",
-          "str": "-",
-          "ap": "-",
-          "l": "1",
-          "traits": [
-            "Ammo (5+)",
-            "Blast (3\")",
-            "Combi",
-            "Gas",
-            "Toxin (3+)"
-          ]
-        },
-        {
           "name": "Power sword",
           "sr": "E",
           "lr": "-",

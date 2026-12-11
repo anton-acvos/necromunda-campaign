@@ -1388,7 +1388,8 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
      battle they died in, the downtime that killed them. This is the list
      that says a name off the sheet is dead rather than mistyped. */
   fallen: [
-    { gang: 'archeo-3', fighter: 'Skarper "Gofer" Raleski', cycle: 1, battle: 'b9-writ-room',
+    { gang: 'archeo-3', fighter: 'Skarper "Gofer" Raleski', archetype: 'Subtek', cycle: 1,
+      battle: 'b9-writ-room',
       what: 'Took a shield from Sergeant Marvin Heemeyer in the Writ Room. The first death of the campaign, and sixty credits off the Van Saar rating.' },
     { gang: 'sumptown', fighter: 'Billy-fo-finger', cycle: 1,
       what: 'Carried off the stacks at Rustfall Row and never seen by a doctor. Sumptown had one doctor\u2019s fee that cycle and spent it on Stubs Johnson. The second death of the campaign and the first nobody caused.' },
