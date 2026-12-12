@@ -1335,7 +1335,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
 
     { id: 'h2-nate-flamer', gang: 'resource-extraction', fighter: 'Nate',
       title: 'Three Turns, One Flamer', cycle: 2, battle: 'b13-long-odds',
-      what: 'A Prospect on his first game, left on his own with a hand flamer, holding three of Mycelium Section off for three turns together. He went down doing it and came back up on rapid healing, and by the end of it he had seriously injured two of them and put two out of action: eight experience out of one fight, which is the most any Resource Extraction fighter has ever taken off one, and more than anybody else at the Long Odds managed. The Section held the room. They did not get past him to do it.' }
+      what: 'A Prospect on his first game, left on his own with a hand flamer, holding three of Mycelium Section off for three turns together. He went down doing it and came back up on rapid healing, and by the end of it he had seriously injured two of them and put two out of action: eight experience out of one fight, which was more than anybody else at the Long Odds managed and is still the most any Resource Extraction fighter on legs rather than tracks has taken off a game. The Section held the room. They did not get past him to do it.' }
   ],
 
   /* End-of-cycle actions. Between games a gang spends its fighters on
@@ -1677,7 +1677,23 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
 
      The gang's own xp on the record above is the total, not a sum the
      site works out, because a gang can earn experience no fighter is
-     credited with. */
+     credited with.
+
+     What a fighter is paid, which is the thing that has been got
+     wrong twice and should be read before filing anything:
+
+       turning up            1
+       an objective          1 apiece
+       a serious injury      1, whoever it lands on. A leader or a
+                             champion is worth no more than a juve
+                             for being hurt
+       out of action         2 for a regular fighter, 3 for a leader
+                             or a champion. This is the only place
+                             rank is worth anything
+
+     The Iron Bowling Ball's three at the Blind Magazine is the one
+     line that does not follow it: two for seriously injuring a
+     champion, let stand by the arbitrator rather than corrected. */
 
   battles: [
     { id: 'b1-bonepipe',
@@ -1735,12 +1751,12 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       winner: 'mycelium',
       played: true,
       rewards: [
-        { gang: 'mycelium', primary: 40, sidejob: 10, rep: 1, xp: 15, takedowns: 4, outOfAction: 0,
+        { gang: 'mycelium', primary: 40, sidejob: 10, rep: 1, xp: 14, takedowns: 4, outOfAction: 0,
           gear: [{ item: 'Respirator', qty: 2, value: 15, note: 'Off the dead, on the way back up' }],
           fighters: [
             { fighter: 'Slippery Jack',    xp: 2, takedowns: 1, xpFor: 'Turning up, and putting one of them out of action' },
-            { fighter: 'Destroying Angel', xp: 10, takedowns: 3,
-              xpFor: 'Turning up; two for seriously injuring the Charter Master and three more for putting him out of action; two apiece for two more of them',
+            { fighter: 'Destroying Angel', xp: 9, takedowns: 3,
+              xpFor: 'Turning up; one for seriously injuring the Charter Master and three more for putting him out of action; two apiece for two more of them',
               note: 'Three of the four Squats who went down are on this one line. Slippery Jack had the fourth.' },
             { fighter: 'Amanita',          xp: 1, xpFor: 'Turning up' },
             { fighter: 'Galerina',         xp: 1, xpFor: 'Turning up' },
@@ -1895,11 +1911,11 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       winner: 'mycelium',
       played: true,
       rewards: [
-        { gang: 'mycelium', primary: 40, sidejob: 20, credits: 15, rep: 1, xp: 20, takedowns: 4, outOfAction: 0,
+        { gang: 'mycelium', primary: 40, sidejob: 20, credits: 15, rep: 1, xp: 19, takedowns: 4, outOfAction: 0,
           notes: 'The fifteen came with putting a drinking hole on the map. Nothing else came up: Mycelium Section were out of the tunnels before anybody searched them, so the archeotech, if there is any, is still down there.',
           fighters: [
-            { fighter: 'Fly Agaric',       xp: 9, takedowns: 2, objective: true,
-              xpFor: 'Turning up, one for an objective, two for killing a ganger, two for seriously injuring the leader and three more for finishing the leader' },
+            { fighter: 'Fly Agaric',       xp: 8, takedowns: 2, objective: true,
+              xpFor: 'Turning up, one for an objective, two for killing a ganger, one for seriously injuring the leader and three more for finishing the leader' },
             { fighter: 'Destroying Angel', xp: 4, takedowns: 1, objective: true,
               xpFor: 'Turning up, one for an objective, and two for killing a ganger' },
             { fighter: 'Amanita',          xp: 4, takedowns: 1, objective: true,
@@ -1929,7 +1945,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
               note: 'Came out of the drinking hole hating the Delaque by name, which is now a permanent fixture of the sheet.' }
           ] }
       ],
-      summary: 'The Chymist Cult went down the Deadfall after the air and Mycelium Section were waiting one wall over from the seam they charted last time. What was down there was a drinking hole, still stocked, and the Delaque held the room: four Escher went out of action and Mycelium Section lost nobody. The leader was seriously injured and then finished by the same hand. Fly Agaric did most of it and came back up worth nine experience. Nobody searched the place: the Delaque were out of the tunnels before the idea came up, so whatever archeotech is in there is still in there. Forty for the mission, twenty for the side job, fifteen for the discovery, and the ground stays unheld. The Chymist Cult took thirty for the loss and very little else: Rosalyn will not survive the week without a doctor, and Kizzmekia came back up hating Mycelium Section specifically and permanently.' },
+      summary: 'The Chymist Cult went down the Deadfall after the air and Mycelium Section were waiting one wall over from the seam they charted last time. What was down there was a drinking hole, still stocked, and the Delaque held the room: four Escher went out of action and Mycelium Section lost nobody. The leader was seriously injured and then finished by the same hand. Fly Agaric did most of it and came back up worth eight experience. Nobody searched the place: the Delaque were out of the tunnels before the idea came up, so whatever archeotech is in there is still in there. Forty for the mission, twenty for the side job, fifteen for the discovery, and the ground stays unheld. The Chymist Cult took thirty for the loss and very little else: Rosalyn will not survive the week without a doctor, and Kizzmekia came back up hating Mycelium Section specifically and permanently.' },
 
     { id: 'b9-writ-room',
       cycle: 1,
@@ -2087,7 +2103,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
             { fighter: 'Nate', xp: 8,
               xpFor: 'Turning up, two for seriously injuring theirs twice, and four for putting two of them out of action',
               takedowns: 2,
-              note: 'Held three of the Section off on his own with a hand flamer for three turns, went down doing it, and came back up on rapid healing. Eight experience in one fight, which is the most anybody in the Reach has taken off a single game, and it was his first.' },
+              note: 'Held three of the Section off on his own with a hand flamer for three turns, went down doing it, and came back up on rapid healing. Eight experience in one fight, one short of the most anybody in the Reach had taken off a single game at that point, and it was his first.' },
             { fighter: 'Bob', xp: 5, takedowns: 1,
               xpFor: 'Turning up, two for putting the Section\u2019s leader out of action, and one for seriously injuring somebody else',
               note: 'Put Slippery Jack on the floor, and Slippery Jack has not got up since.' },
@@ -2100,7 +2116,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
             { fighter: 'Helga', xp: 1, xpFor: 'Turning up' }
           ] }
       ],
-      summary: 'Resource Extraction LLC walked into the shaft between their own two holdings and Mycelium Section were waiting at the bottom of it. The Section won and came out of it in pieces: four of the six went down, Slippery Jack is on a slab with a critical injury and will not see cycle three without a doctor, Puffball has a hand that no longer does what it is told, and Reishi will not walk at speed again. Death Cap was set alight twice and got up twice. What they were standing on turned out to be a gambling den \u2014 the Long Odds \u2014 which is fifteen a cycle and a point of reputation to whoever ends up holding it, and a Voidshell Harness came out of a locker behind the wheel. The company did not come out of it clean either: Norn is in critical condition on the same terms as Slippery Jack, and Nate took eight experience off the fight, which is the most anybody in the Reach has had out of one game. Nobody holds the ground.' }
+      summary: 'Resource Extraction LLC walked into the shaft between their own two holdings and Mycelium Section were waiting at the bottom of it. The Section won and came out of it in pieces: four of the six went down, Slippery Jack is on a slab with a critical injury and will not see cycle three without a doctor, Puffball has a hand that no longer does what it is told, and Reishi will not walk at speed again. Death Cap was set alight twice and got up twice. What they were standing on turned out to be a gambling den \u2014 the Long Odds \u2014 which is fifteen a cycle and a point of reputation to whoever ends up holding it, and a Voidshell Harness came out of a locker behind the wheel. The company did not come out of it clean either: Norn is in critical condition on the same terms as Slippery Jack, and Nate took eight experience off the fight, one short of what the Destroying Angel had off the Hollowbore and the most any Prospect has had out of one game. Nobody holds the ground.' }
 ,
 
     { id: 'b14-mess-shack',
@@ -2249,12 +2265,35 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       winner: 'resource-extraction',
       played: true,
       rewards: [
-        /* Still half a record, but the other half now. Sola Dosis have
-           filed everything — credits, experience, and seven fighters
-           one by one. The company have filed a point of reputation and
-           nothing else, so their crew is still a blank. */
-        { gang: 'resource-extraction', rep: 1,
-          notes: 'A point of reputation for the win. The company have not sent their credits or their experience through yet, and the five Escher they carried off are on the Cult\u2019s side of the record only.' },
+        /* Both sides now. Sola Dosis filed on the night; Resource
+           Extraction LLC sent the point of reputation first and the
+           rest of it on the eleventh. */
+        { gang: 'resource-extraction', primary: 50, sidejob: 10, rep: 1, xp: 29,
+          takedowns: 5, outOfAction: 1,
+          notes: 'Fifty for the win, ten for the side job and the point of reputation that came through on its own, and then the experience: twenty-nine across seven fighters, which is more than any gang in the Reach has taken off a single game. Eleven of it went to a Brute. The company carried five Escher off the condensers and lost one body of their own to it \u2014 Helga, who went down to Claire\u2019s decision and came up with a critical injury on the sheet.',
+          fighters: [
+            { fighter: 'Bob', xp: 11, objective: true, takedowns: 2,
+              xpFor: 'Turning up, an objective, four for seriously injuring theirs, three for putting their leader out of action, and two for another',
+              note: 'Eleven experience out of one fight, which beats the Destroying Angel\u2019s nine at the Hollowbore and is the most anybody in the Reach has taken off a floor. The Vartijan Exo-Driller put the Chem Mother down \u2014 Carmine has now been carried off three games running \u2014 and a second of them after her. A Brute with no skills and no advances did more on the condensers than either of the champions standing next to it.' },
+            { fighter: 'Nate', xp: 4, objective: true, takedowns: 1,
+              xpFor: 'Turning up, an objective, and two for putting one of theirs out of action',
+              note: 'Six injury dice at once and he got up from all of them. The Prospect who held three of Mycelium Section off with a hand flamer at the Long Odds has now been shot at harder than anybody in the campaign and has still never been carried off a floor. Four experience and another one of theirs down.' },
+            { fighter: 'Jack', xp: 4, takedowns: 1,
+              xpFor: 'Turning up, and three for putting a champion out of action',
+              note: 'The Ammo-Jack, who is a hanger-on and is not supposed to be the one doing this, put an Escher champion on the floor and took four experience off a game he was brought along to carry ammunition for.' },
+            { fighter: 'Helga', xp: 3, takedowns: 1, outOfAction: true,
+              injury: 'Critical injury',
+              xpFor: 'Turning up, and two for putting one of theirs out of action',
+              note: 'Charged Claire down across the condenser floor in the exo-rig and put the Gun Maiden out of action with it. Claire set off whatever she was still carrying on the way down and the Exo Master went out of action in the blast: a critical injury, and in recovery until somebody sees to it. The only body the company lost all night, and the only thing any Escher did to an Ironhead.' },
+            { fighter: 'Alric', xp: 3,
+              xpFor: 'Turning up, and two for seriously injuring theirs',
+              note: 'Taken off the condensers by the Cult and did not stay taken: the Drill-Kyn got himself out and walked back to the company ground on his own, which is the first escape of the campaign and the second capture in two cycles. In recovery for it. Three experience and a Specialist who has now been worth having twice.' },
+            { fighter: 'Karl', xp: 2,
+              xpFor: 'Turning up, and one for seriously injuring one of theirs',
+              note: 'The Charter Master seriously injured one of theirs and was otherwise the quietest fighter the company fielded, which on a floor where a Brute took eleven is no complaint.' },
+            { fighter: 'Daedra', xp: 2, objective: true,
+              xpFor: 'Turning up, and an objective' }
+          ] },
         { gang: 'chymist-cult', primary: 20, sidejob: 30, xp: 19, takedowns: 1, outOfAction: 5,
           notes: 'Twenty for the loss and thirty for the side job, which is fifty credits out of a fight they did not win. The experience is the real figure: nineteen across seven fighters, the most Sola Dosis have taken off any game, and they paid for it — five of the seven were carried off and two of them will not get the toughness back.',
           fighters: [
@@ -2284,7 +2323,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
               note: 'Came off the condensers unhurt and better at the job than she went on. Both of the Cult\u2019s Mentors were working on her — Carmine and Jean, who were between them carried off the floor and left Fearsome for it — and that is a point apiece. She still has no sheet in this record.' }
           ] }
       ],
-      summary: 'The first call of the cycle that was not underground, and the only one of the two gangs’ four fights apiece that either of them could reach on foot. The Weeping Still sits between Quarantine’s End and the Brass Stair, and both of them wanted the condensers: Sola Dosis had the better claim on paper, two stills already and a trade in medicine, and Resource Extraction LLC had the shorter walk. The walk won, and the ground changed hands with it: the condensers are the company’s, which is the first thing above ground anybody has taken off a played game this cycle rather than off a concession. It also leaves Sola Dosis the only gang in the Reach to have gone into four fights and come out of all of them with nothing but credits. What the Cult will tell it by is Claire: charged down by Helga in the exo-rig, going out of action, and taking the Exo Master with her on the way by setting off whatever she had left.' },
+      summary: 'The first call of the cycle that was not underground, and the only one of the two gangs’ four fights apiece that either of them could reach on foot. The Weeping Still sits between Quarantine’s End and the Brass Stair, and both of them wanted the condensers: Sola Dosis had the better claim on paper, two stills already and a trade in medicine, and Resource Extraction LLC had the shorter walk. The walk won, and the ground changed hands with it: the condensers are the company’s, which is the first thing above ground anybody has taken off a played game this cycle rather than off a concession. It also leaves Sola Dosis the only gang in the Reach to have gone into four fights and come out of all of them with nothing but credits. What the Cult will tell it by is Claire: charged down by Helga in the exo-rig, going out of action, and taking the Exo Master with her on the way by setting off whatever she had left \u2014 the Exo Master went out of action in the blast and has a critical injury on the sheet for it, which is the only body the company lost. Resource Extraction LLC filed the rest of their night on the eleventh and it is the heaviest sheet anybody has turned in: fifty for the win, ten for the side job and twenty-nine experience across seven fighters, eleven of it to a Brute. Bob put the Chem Mother down and one more after her, Jack took an Escher champion off the floor, and Alric was carried off by the Cult and got himself back out again, which is the first escape of the campaign. Nate stood up from six injury dice at once.' },
     { id: 'b19-powder-room',
       date: '2026-12-05',
       cycle: 2,
@@ -2319,17 +2358,17 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
         /* And Sumptown Industries', four days later. The loss roll, the
            side job Runt-biter did, and the fighter they did not bring
            home. */
-        { gang: 'sumptown', primary: 30, sidejob: 30, xp: 15, takedowns: 2, outOfAction: 1,
+        { gang: 'sumptown', primary: 30, sidejob: 30, xp: 14, takedowns: 2, outOfAction: 1,
           gear: [
             { item: 'Cleaver', note: 'Billy-fo-finger\u2019s, handed on once already and now back on the shelf. Nobody has ever written a price on it' },
             { item: 'Combat shotgun', value: 35 },
             { item: 'Dirtbike', value: 35 }
           ],
-          notes: 'Thirty for the loss roll and thirty for the side job, which Runt-biter did: the evidence Precinct 22 planted down there came up out of the Powder Room in his hands and went to the Delaque. Fifteen experience across four fighters and nine of it to Drak. The company also came back one body short \u2014 SlugHead Krell went down and stayed down \u2014 and his cleaver, his combat shotgun and the only bike in Sumptown are back in the lockup, which is the whole of what the night paid them in kit.',
+          notes: 'Thirty for the loss roll and thirty for the side job, which Runt-biter did: the evidence Precinct 22 planted down there came up out of the Powder Room in his hands and went to the Delaque. Fourteen experience across four fighters and eight of it to Drak. The company also came back one body short \u2014 SlugHead Krell went down and stayed down \u2014 and his cleaver, his combat shotgun and the only bike in Sumptown are back in the lockup, which is the whole of what the night paid them in kit.',
           fighters: [
-            { fighter: 'Drak', xp: 9, objective: true, takedowns: 2,
-              xpFor: 'Turning up, an objective, two for seriously injuring a champion, three for putting a champion out of action, and two for the beast',
-              note: 'Nine experience off one floor. Only the Destroying Angel has ever beaten that in a single game \u2014 ten at the Hollowbore \u2014 and she is the fighter Drak put down here. Ergot went down with her and has had Hatred (Drak) on its card ever since.' },
+            { fighter: 'Drak', xp: 8, objective: true, takedowns: 2,
+              xpFor: 'Turning up, an objective, one for seriously injuring a champion, three for putting a champion out of action, and two for the beast',
+              note: 'Eight experience off one floor, which puts Drak level with Fly Agaric at the Last Round and with Nate at the Long Odds, and behind only the Destroying Angel\u2019s nine at the Hollowbore and Bob\u2019s eleven on the condensers. She is the fighter Drak put down here. Ergot went down with her and has had Hatred (Drak) on its card ever since.' },
             { fighter: 'Chain-tooth Dax', xp: 2, objective: true,
               xpFor: 'Turning up, and an objective' },
             { fighter: 'Grub Knuckle', xp: 2, objective: true,
@@ -2342,7 +2381,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
               note: 'Tried to get off the floor and did not. A one on the attempt, then sixty-six on what came after, and the lead slug in his head went off where he stood \u2014 dead on the spot, with nothing to carry to a doctor. The third death of the campaign, the second name Sumptown have lost in two cycles, and the first that Mycelium Section can claim.' }
           ] }
       ],
-      summary: 'The first call in this campaign to reach past the first rank of the deep, and Mycelium Section made it with four fit bodies and a beast. I-13 touches nothing on the surface at all, so the Section went through the second rank to get to it and Sumptown Industries came down after them. The Section held the room. Fly Agaric took six experience out of it, two of those for a fighter she put out of action and two for dragging people back onto their feet. Drak put the Destroying Angel down and left her with Horrid Scars, which makes the Nacht-Ghul Fearsome, and Ergot went down a second floor running and came up hating him personally. What was in the room was ammunition \u2014 a Bullet Den, fifteen a cycle \u2014 and the Witchseed was in the racks with it. Nobody holds the ground. Sumptown Industries filed on the tenth and the other half of the night reads worse for them than the first: thirty for the loss, thirty for the side job \u2014 Runt-biter came up out of the Powder Room with the evidence Precinct 22 had planted down there and handed it to the Delaque \u2014 nine experience to Drak, and SlugHead Krell dead on the floor. He tried to get clear, the rolls went against him twice, and the lead slug in his head went off: the third death of the campaign, the first Mycelium Section have caused, and the second name off the Goliath sheet in two cycles. His cleaver, his combat shotgun and the only bike the company owned are back in the lockup.' }
+      summary: 'The first call in this campaign to reach past the first rank of the deep, and Mycelium Section made it with four fit bodies and a beast. I-13 touches nothing on the surface at all, so the Section went through the second rank to get to it and Sumptown Industries came down after them. The Section held the room. Fly Agaric took six experience out of it, two of those for a fighter she put out of action and two for dragging people back onto their feet. Drak put the Destroying Angel down and left her with Horrid Scars, which makes the Nacht-Ghul Fearsome, and Ergot went down a second floor running and came up hating him personally. What was in the room was ammunition \u2014 a Bullet Den, fifteen a cycle \u2014 and the Witchseed was in the racks with it. Nobody holds the ground. Sumptown Industries filed on the tenth and the other half of the night reads worse for them than the first: thirty for the loss, thirty for the side job \u2014 Runt-biter came up out of the Powder Room with the evidence Precinct 22 had planted down there and handed it to the Delaque \u2014 eight experience to Drak, and SlugHead Krell dead on the floor. He tried to get clear, the rolls went against him twice, and the lead slug in his head went off: the third death of the campaign, the first Mycelium Section have caused, and the second name off the Goliath sheet in two cycles. His cleaver, his combat shotgun and the only bike the company owned are back in the lockup.' }
   ]
 };
 
