@@ -1862,7 +1862,7 @@
       "boon": null,
       "standing": "+1 Reputation",
       "rep": 1,
-      "contested": false,
+      "contested": true,
       "labelX": 1124.03,
       "labelY": 631.73,
       "polygon": [
@@ -2841,6 +2841,16 @@
       "status": "settled",
       "battle": "b16-relumen",
       "notes": "Archeo-Acquisitions Team 3 filed on the generatorium they lit themselves. Relumen has been burning on its own governors since cycle one and nobody holds it, which is fifteen a cycle and a point of reputation sitting in a tunnel that opens straight onto Reclaimers’ Breach, the Team’s own ground. The call went in on Precinct 22, who have a call of their own out on Team 3 this cycle for the Writ Room — the room the Van Saar came up out of Relumen to take off them in cycle one, and the fight that cost Team 3 the first death of the campaign. So the two of them are filed against each other in both directions at once, each standing on ground the other wants. It is Team 3’s fourth fight of the cycle and the Enforcers’ fourth as well."
+    },
+    {
+      "id": "c2-resource-odds",
+      "cycle": 2,
+      "kind": "challenge",
+      "challenger": "resource-extraction",
+      "territory": "i-08",
+      "defender": "mycelium",
+      "status": "open",
+      "notes": "The company filed on the gambling house they found and could not keep. Resource Extraction LLC walked the Deadfall down to I-08 in this same cycle, Mycelium Section were waiting at the bottom of it, and the Section held the floor — four of their six came out on stretchers doing it, Slippery Jack on a slab and Puffball with a hand that no longer answers, and the company left Norn down there in the same condition. What neither of them did was claim the place. It is still unheld, still fifteen a cycle, and still a point of reputation to whoever writes their name on it, which makes it the richest unclaimed thing in the deep after the Writ Room. What has changed since is the ground around it. Six tunnels open onto the Long Odds and the company now hold three: the Brass Stair above it, the Scrap Shoals beside it, and Hollowbore, which they took off Bjorn H.C.L.F one wall over three weeks ago. Mycelium Section hold nothing that touches it at all — the Black Ledger, the Sunken Nave and the Ratgut Tunnels are all the far side of the sector — and the whole of their claim is that they won the fight for the floor and then walked out of it. That is the Section’s habit: they charted Hollowbore in cycle one, beat Bjorn to it by a day, left four Squats on the ground and claimed nothing, and the company are holding that seam now. It is also the third call Resource Extraction LLC have made this cycle, which nobody in the Reach has done: every other gang has had two and so had they — the expedition down to the Long Odds and the challenge for Hollowbore. It puts the company in six fights and Mycelium Section in four, and the company have just come off the Weeping Still with twenty-nine experience and the heaviest sheet anybody has turned in. Mycelium Section have fought three times this cycle and been carried off a floor in every one of them."
     }
   ],
   "ledger": [
