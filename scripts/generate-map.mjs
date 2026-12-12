@@ -730,6 +730,13 @@ const WALKED = {
     notes: 'The Chymist Cult filed on this one for the air and found a bar: a drinking hole one wall over from the Hollowbore, still stocked, still standing, and nobody behind the counter for a very long time. Mycelium Section held the room and left in a hurry. Nobody holds the ground.'
   },
 
+  'I-02': {
+    name: 'The Undercroft',
+    type: 'Old Ruins',
+    owner: null,
+    income: 20,
+    notes: 'A collapsed block under the Enforcers\u2019 own front step. Four of the six tunnels out of I-02 come up inside Precinct 22\u2019s block \u2014 the precinct house itself, the Writ Room, Rustfall Row and the Pit Market \u2014 which makes it the only charted cell in the deep that opens straight into a stronghold. The Enforcers filed their own call on it and Resource Extraction LLC came the length of the sector and held the floor. Nobody holds the ground.'
+  },
   'I-13': {
     name: 'The Powder Room',
     type: 'Bullet Den',
@@ -978,7 +985,11 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       foundBy: 'mycelium', holder: 'bjorn-prospectors', value: 140,
       effect: 'Fitted to one fighter, once, and never taken back out. That fighter gains the Wyrd keyword and one Wyrd power of the player\u2019s choice. Nothing is added to them. Something that was always in there is simply no longer shut.' },
 
-    { id: 'archaeotoaster', roll: 7, name: 'Archaeotoaster', kind: 'Curio', holder: null, value: 125,
+    /* The only piece in the table that pays its holder a standing point
+       of reputation, which is the whole of what it is for: it does not
+       do anything, and being the gang that has one is the point. */
+    { id: 'archaeotoaster', roll: 7, name: 'Archaeotoaster', kind: 'Curio',
+      foundBy: 'resource-extraction', holder: 'resource-extraction', value: 125, rep: 1,
       effect: 'A genuine bread-toasting machine out of the Dark Age of Technology. It does nothing of any value, and everybody wants one. Gain +1 reputation.' }
   ],
 
@@ -1019,7 +1030,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       notes: 'I-15 is the one square of the deep that touches both tunnels Team 3 have already walked: Relumen, which they called and won, and the Writ Room, which they held when Precinct 22 came down after them. It also touches the Last Round, which puts every call this cycle \u2014 I-08, I-13, I-15 and I-18 \u2014 in the same ring of tunnels. Four gangs underground at once, and every one of them now has somebody waiting in the dark except Mycelium Section at I-13. Sola Dosis go down against Team 3, which puts the Cult in two tunnels this cycle: their own call at I-18 and this one, three walls over.' },
     { id: 'c2-bjorn-deep', cycle: 2, kind: 'expedition', challenger: 'bjorn-prospectors', target: 'i-16', defender: 'precinct-22', status: 'settled', battle: 'b14-mess-shack',
       notes: 'I-16 is the hub of the deep: five charted tunnels touch it \u2014 Relumen, the Rendering, the Blind Magazine, Hollowbore and the Last Round \u2014 and two of those are ones the Prospectors have already walked. They took the Blind Magazine shaft in cycle one and found the other Ironhead company coming the other way, and they were the ones holding Hollowbore when Mycelium Section came down it. Both ways in are therefore known ground and neither went their way. Precinct 22 are the ones going down after them, which is the longest reach the Enforcers have made: every square of the deep they touch is at the far end of the sector by their own holdings, and the hub is as deep in as anybody goes. Precinct 22 and the Prospectors have never met.' },
-    { id: 'c2-precinct-deep', cycle: 2, kind: 'expedition', challenger: 'precinct-22', target: 'i-02', defender: 'resource-extraction', status: 'settled', battle: 'b22-i-02',
+    { id: 'c2-precinct-deep', cycle: 2, kind: 'expedition', challenger: 'precinct-22', target: 'i-02', defender: 'resource-extraction', status: 'settled', battle: 'b22-undercroft',
       notes: 'I-02 is the one square of the deep that touches all three Enforcer holdings at once: Precinct House 22, Rustfall Row and the Pit Market all open onto it. Whatever is down there is under their own feet, which is a different kind of reason for going than anybody else has this cycle \u2014 every other call is in the ring of tunnels around the Last Round, and this one is at the far end of the sector. It also touches the Brood Vats, which are Sumptown\u2019s, and the Writ Room, where Team 3 turned the Enforcers back in cycle one. Resource Extraction LLC go down against them, which is the longest walk anybody makes this cycle: every piece of ground the company holds is at the opposite end of the Reach, and I-02 opens onto nothing but Enforcer holdings, the Brood Vats and the Writ Room. The company and the Enforcers have never met either.' },
     { id: 'c2-bjorn-magazine', cycle: 2, kind: 'challenge', challenger: 'bjorn-prospectors', territory: 'i-06', defender: 'resource-extraction', status: 'settled', battle: 'b12-blind-magazine',
       notes: 'The first challenge in this campaign for ground in the deep rather than on the surface. Nobody formally holds the Blind Magazine \u2014 no inner cell has an owner \u2014 but Resource Extraction LLC were the ones left standing in it when the lamps came up in cycle one, and they have been spending its Ammo-Jack discount since, so Bjorn are calling them for it. It is also Bjorn\u2019s second call this cycle, after the expedition to I-16 one wall over: the same shaft, approached twice.' },
@@ -2396,11 +2407,12 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       winner: 'sumptown',
       played: true,
       rewards: [
-        { gang: 'sumptown' },
+        { gang: 'sumptown', rep: 1,
+          notes: 'A point of reputation for the win. The credits and the experience have not come through.' },
         { gang: 'bjorn-prospectors' }
       ],
-      summary: 'Sumptown Industries filed on ground they do not touch for the second time in two cycles and won it on the second try. The Cog Market is a Tech Bazaar, fifteen a cycle, and it is four territories west of everything the company owns \u2014 every holding they have is at the far end of the sector by the Brood Vats. What does open onto the stalls is Bjorn\u2019s Cinder Yard, so the Prospectors answered, and the Prospectors lost. It is the first thing Sumptown Industries have taken off a played game since the Harvest Yard in cycle one, it comes a week after they left SlugHead Krell dead on the floor of the Powder Room, and it is the only holding in the Reach that touches nothing else its owner has. Nothing else about the night has been filed: no credits, no experience, and no word on who was carried off.' },
-    { id: 'b22-i-02',
+      summary: 'Sumptown Industries filed on ground they do not touch for the second time in two cycles and won it on the second try. The Cog Market is a Tech Bazaar, fifteen a cycle, and it is four territories west of everything the company owns \u2014 every holding they have is at the far end of the sector by the Brood Vats. What does open onto the stalls is Bjorn\u2019s Cinder Yard, so the Prospectors answered, and the Prospectors lost. It is the first thing Sumptown Industries have taken off a played game since the Harvest Yard in cycle one, it comes a week after they left SlugHead Krell dead on the floor of the Powder Room, and it is the only holding in the Reach that touches nothing else its owner has. A point of reputation came with it. Nothing else about the night has been filed: no credits, no experience, and no word on who was carried off.' },
+    { id: 'b22-undercroft',
       cycle: 2,
       scenario: 'Expedition',
       territory: 'i-02',
@@ -2408,10 +2420,12 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       winner: 'resource-extraction',
       played: true,
       rewards: [
-        { gang: 'resource-extraction' },
+        { gang: 'resource-extraction', primary: 50, credits: 20, rep: 1,
+          gear: [{ piece: 'archaeotoaster' }],
+          notes: 'Fifty for the job, a point of reputation for the win, and twenty for putting a block of Old Ruins on the map. What came up out of the rubble with it was the Archaeotoaster, which does nothing whatsoever and pays its holder a standing point of reputation for having one, so the night was worth two points of name to the company and seventy credits. The experience has not been filed.' },
         { gang: 'precinct-22' }
       ],
-      summary: 'Precinct 22 walked their own call down into I-02 and Resource Extraction LLC came down after them and held it. The Enforcers have now been into the deep three times this cycle and have come out of it with the Writ Room and nothing else; this one was their own choosing and the company took the floor off them. For Resource Extraction LLC it is the fifth fight of the cycle and the second they have won in a week, after the Weeping Still \u2014 and they have a sixth still to come, the call they filed on Mycelium Section for the Long Odds. An expedition surveys the ground whoever wins it, so there is a room down there with a use, but the discovery has not been filed and I-02 is still a blank on the map. No credits, no experience and no casualties either.' },
+      summary: 'Precinct 22 walked their own call down into I-02 and Resource Extraction LLC came down after them and held it. The Enforcers have now been into the deep three times this cycle and have come out of it with the Writ Room and nothing else; this one was their own choosing and the company took the floor off them. For Resource Extraction LLC it is the fifth fight of the cycle and the second they have won in a week, after the Weeping Still \u2014 and they have a sixth still to come, the call they filed on Mycelium Section for the Long Odds. What they found is a collapsed block of old habs, Old Ruins worth twenty a cycle, and the joke of it is where: four of the six tunnels out of I-02 come up inside the Enforcers\u2019 own block, the precinct house among them. It is the only charted cell in the deep that opens straight into somebody\u2019s stronghold, Precinct 22 went down one flight of their own stairs to reach it, and they still did not come up holding it. The company came out of it with seventy credits, a point of reputation, and the Archaeotoaster \u2014 a working bread-toasting machine out of the Dark Age of Technology that does nothing of any value and pays a standing point of reputation to whoever owns one, which is the second piece of archeotech in the Reach worth more as a thing to have than a thing to use. Their experience has not been filed, nor any casualties on either side, and nobody holds the ground.' },
     { id: 'b23-i-18',
       cycle: 2,
       scenario: 'Expedition',
@@ -2420,10 +2434,11 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       winner: 'bjorn-prospectors',
       played: true,
       rewards: [
-        { gang: 'bjorn-prospectors' },
+        { gang: 'bjorn-prospectors', rep: 1,
+          notes: 'A point of reputation for the win. The credits, the experience and the discovery roll have not come through.' },
         { gang: 'chymist-cult' }
       ],
-      summary: 'Sola Dosis went down to I-18 on their own call and Bjorn H.C.L.F met them there and won. It is the fifth fight of the cycle for the Cult, which is more than anybody in the Reach has been in, and the fifth of five they have come out of without taking any ground: four fights for credits only before this and now a fifth. They have lost the Weeping Still, the Black Ledger and the Dust Quarter in the same cycle and been carried off a floor in numbers every time. For Bjorn H.C.L.F it is the second floor they have held in the deep after the Blind Magazine, and it comes the same week they lost the Cog Market to a gang that does not live anywhere near it. The discovery roll for I-18 has not been filed, so the cell is still unsurveyed, and nothing else about the fight has come through either.' },
+      summary: 'Sola Dosis went down to I-18 on their own call and Bjorn H.C.L.F met them there and won. It is the fifth fight of the cycle for the Cult, which is more than anybody in the Reach has been in, and the fifth of five they have come out of without taking any ground: four fights for credits only before this and now a fifth. They have lost the Weeping Still, the Black Ledger and the Dust Quarter in the same cycle and been carried off a floor in numbers every time. For Bjorn H.C.L.F it is the second floor they have held in the deep after the Blind Magazine, and it comes the same week they lost the Cog Market to a gang that does not live anywhere near it. A point of reputation came with the floor. The discovery roll for I-18 has not been filed, so the cell is still unsurveyed, and nothing else about the fight has come through either.' },
   ]
 };
 

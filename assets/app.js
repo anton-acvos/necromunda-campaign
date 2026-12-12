@@ -1478,10 +1478,15 @@
 
      The Reach pays for being close together. A charted holding within two
      steps of its gang's stronghold — every step over ground that same gang
-     holds — shares roads, power and water with it and pays 5 more a cycle
-     than the book says. A holding with no unbroken run of held ground back
-     to the stronghold at all pays 5 less: everything it needs is hauled in
-     past somebody else.
+     holds, on the surface or in the deep — shares roads, power and water
+     with it and pays 5 more a cycle than the book says. A holding with no
+     unbroken run of held ground back to the stronghold at all pays 5 less:
+     everything it needs is hauled in past somebody else.
+
+     A deep cell is a holding like any other here. It opens onto whatever
+     is above it, and if that is the gang's own ground then the shaft is
+     part of their block and gets the five; a cell reached only across
+     somebody else's territory does not.
 
      Between the two, three or more held steps out, it pays what the book
      says. Growing the block outwards is worth money; a holding taken on
@@ -1500,8 +1505,14 @@
     var terr = state.data.territories || [];
 
     (state.data.gangs || []).forEach(function (g) {
+      /* Deep ground counts, both as a holding that gets adjusted and as a
+         step the walk can run over. A cell at the bottom of a shaft off
+         the gang's own block shares the same roads and water as the
+         territory it opens onto, and the walk out used to stop dead at
+         the edge of the surface, which left every deep holding in the
+         Reach paying the bare number on its card. */
       var mine = terr.filter(function (t) {
-        return t.owner === g.id && t.section === 'outer';
+        return t.owner === g.id;
       });
 
       var seat = null;
@@ -1521,7 +1532,7 @@
         edge.forEach(function (id) {
           ((state.byId[id] || {}).links || []).forEach(function (nid) {
             var t = state.byId[nid];
-            if (!t || t.owner !== g.id || t.section !== 'outer') return;
+            if (!t || t.owner !== g.id) return;
             if (step[nid] != null) return;
             step[nid] = depth;
             next.push(nid);
@@ -2013,6 +2024,16 @@
       out.push({ amount: t.rep, what: displayName(t) + ', while it is held', held: true });
     });
 
+    /* Ground is not the only thing that carries a standing name. A piece
+       of archeotech can pay its holder a point for as long as they have
+       it, and the Archaeotoaster pays nothing else at all: it is the
+       whole of what the thing is worth. It moves with the piece, so it
+       is read off the holder rather than written into the gang. */
+    (state.data.archeotech || []).forEach(function (p) {
+      if (p.holder !== gang.id || !p.rep) return;
+      out.push({ amount: p.rep, what: p.name + ', while they have it', held: true });
+    });
+
     return out;
   }
 
@@ -2020,9 +2041,9 @@
     return repLines(gang).reduce(function (n, e) { return n + (e.amount || 0); }, 0);
   }
 
-  /* A walked holding in the deep pays like any other. It takes no
-     infrastructure adjustment: it is not part of the charted block, and
-     there is no road back to the seat worth the name. */
+  /* A walked holding in the deep pays like any other, infrastructure
+     adjustment included: a cell that opens onto the gang's own block
+     shares its roads and water the same way a surface holding does. */
   function surveyedDeepOf(g) {
     return (state.data.territories || []).filter(function (t) {
       return t.owner === g.id && t.section === 'inner' && t.surveyed;
@@ -2705,6 +2726,13 @@
       row.appendChild(link);
       row.appendChild(h('span', 'tag deep-tag', 'In the deep'));
       row.appendChild(h('span', 'holding-income', (incomeOn(t) || 0) + ' cr'));
+      /* Same marker the surface holdings get: a deep cell is adjusted on
+         the same terms, so the five has to be explained here too. */
+      if (adjustOf(t)) {
+        var dmark = h('span', 'holding-adjust', adjustOf(t) > 0 ? '+5' : '−5');
+        dmark.title = t.income + ' on the card, ' + adjustWhy(t);
+        row.appendChild(dmark);
+      }
       li.appendChild(row);
       li.appendChild(h('p', 'holding-type', t.type || 'Unknown type'));
       if (t.boon) li.appendChild(h('p', 'holding-boon', t.boon));
