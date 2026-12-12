@@ -821,10 +821,10 @@
       "ring": "ring",
       "type": "Tech Bazaar",
       "settlement": false,
-      "owner": null,
+      "owner": "sumptown",
       "income": 15,
       "rep": null,
-      "contested": true,
+      "contested": false,
       "bordersInner": true,
       "labelX": 445.4,
       "labelY": 300.68,
@@ -2721,7 +2721,8 @@
       "challenger": "chymist-cult",
       "target": "i-18",
       "defender": "bjorn-prospectors",
-      "status": "open",
+      "status": "settled",
+      "battle": "b23-i-18",
       "notes": "Sola Dosis can reach I-18 two ways: through I-09 off Quarantine’s End and the Still Rows, or back through the Last Round, which they walked and won in cycle one. That makes all three of this cycle’s calls — I-08, I-13 and I-18 — the same cluster of tunnels around the Last Round, and the three gangs calling them may well hear each other down there. Bjorn H.C.L.F go down against the Cult, which is a long way from Grudgehold and reached the way the Prospectors reach anything down there — through the Last Round, which touches I-18 on one side and I-16, their own call, on the other. Two Bjorn crews either side of the same drinking hole. The Squats and the Escher have never met."
     },
     {
@@ -2753,7 +2754,8 @@
       "challenger": "precinct-22",
       "target": "i-02",
       "defender": "resource-extraction",
-      "status": "open",
+      "status": "settled",
+      "battle": "b22-i-02",
       "notes": "I-02 is the one square of the deep that touches all three Enforcer holdings at once: Precinct House 22, Rustfall Row and the Pit Market all open onto it. Whatever is down there is under their own feet, which is a different kind of reason for going than anybody else has this cycle — every other call is in the ring of tunnels around the Last Round, and this one is at the far end of the sector. It also touches the Brood Vats, which are Sumptown’s, and the Writ Room, where Team 3 turned the Enforcers back in cycle one. Resource Extraction LLC go down against them, which is the longest walk anybody makes this cycle: every piece of ground the company holds is at the opposite end of the Reach, and I-02 opens onto nothing but Enforcer holdings, the Brood Vats and the Writ Room. The company and the Enforcers have never met either."
     },
     {
@@ -2795,7 +2797,8 @@
       "challenger": "sumptown",
       "territory": "cog-market",
       "defender": "bjorn-prospectors",
-      "status": "open",
+      "status": "settled",
+      "battle": "b21-cog-market",
       "notes": "The second time Sumptown Industries have filed on ground they do not touch, and they lost the first one. The Cog Market is unheld and it is nowhere near them — every holding the company has is at the far end of the sector by the Brood Vats, and the stalls are four territories west of that. What does touch the Cog Market is Bjorn’s Cinder Yard, which opens straight onto it, so the Prospectors are the ones answering. Team 3 have two holdings on it as well, the Generatorium and Reclaimers’ Breach, and are staying out of it. It puts Bjorn H.C.L.F in four fights this cycle and Sumptown in three."
     },
     {
@@ -5868,6 +5871,69 @@
         }
       ],
       "summary": "The first call in this campaign to reach past the first rank of the deep, and Mycelium Section made it with four fit bodies and a beast. I-13 touches nothing on the surface at all, so the Section went through the second rank to get to it and Sumptown Industries came down after them. The Section held the room. Fly Agaric took six experience out of it, two of those for a fighter she put out of action and two for dragging people back onto their feet. Drak put the Destroying Angel down and left her with Horrid Scars, which makes the Nacht-Ghul Fearsome, and Ergot went down a second floor running and came up hating him personally. What was in the room was ammunition — a Bullet Den, fifteen a cycle — and the Witchseed was in the racks with it. Nobody holds the ground. Sumptown Industries filed on the tenth and the other half of the night reads worse for them than the first: thirty for the loss, thirty for the side job — Runt-biter came up out of the Powder Room with the evidence Precinct 22 had planted down there and handed it to the Delaque — eight experience to Drak, and SlugHead Krell dead on the floor. He tried to get clear, the rolls went against him twice, and the lead slug in his head went off: the third death of the campaign, the first Mycelium Section have caused, and the second name off the Goliath sheet in two cycles. His cleaver, his combat shotgun and the only bike the company owned are back in the lockup."
+    },
+    {
+      "id": "b21-cog-market",
+      "cycle": 2,
+      "scenario": "Challenge",
+      "territory": "cog-market",
+      "participants": [
+        "sumptown",
+        "bjorn-prospectors"
+      ],
+      "winner": "sumptown",
+      "played": true,
+      "rewards": [
+        {
+          "gang": "sumptown"
+        },
+        {
+          "gang": "bjorn-prospectors"
+        }
+      ],
+      "summary": "Sumptown Industries filed on ground they do not touch for the second time in two cycles and won it on the second try. The Cog Market is a Tech Bazaar, fifteen a cycle, and it is four territories west of everything the company owns — every holding they have is at the far end of the sector by the Brood Vats. What does open onto the stalls is Bjorn’s Cinder Yard, so the Prospectors answered, and the Prospectors lost. It is the first thing Sumptown Industries have taken off a played game since the Harvest Yard in cycle one, it comes a week after they left SlugHead Krell dead on the floor of the Powder Room, and it is the only holding in the Reach that touches nothing else its owner has. Nothing else about the night has been filed: no credits, no experience, and no word on who was carried off."
+    },
+    {
+      "id": "b22-i-02",
+      "cycle": 2,
+      "scenario": "Expedition",
+      "territory": "i-02",
+      "participants": [
+        "precinct-22",
+        "resource-extraction"
+      ],
+      "winner": "resource-extraction",
+      "played": true,
+      "rewards": [
+        {
+          "gang": "resource-extraction"
+        },
+        {
+          "gang": "precinct-22"
+        }
+      ],
+      "summary": "Precinct 22 walked their own call down into I-02 and Resource Extraction LLC came down after them and held it. The Enforcers have now been into the deep three times this cycle and have come out of it with the Writ Room and nothing else; this one was their own choosing and the company took the floor off them. For Resource Extraction LLC it is the fifth fight of the cycle and the second they have won in a week, after the Weeping Still — and they have a sixth still to come, the call they filed on Mycelium Section for the Long Odds. An expedition surveys the ground whoever wins it, so there is a room down there with a use, but the discovery has not been filed and I-02 is still a blank on the map. No credits, no experience and no casualties either."
+    },
+    {
+      "id": "b23-i-18",
+      "cycle": 2,
+      "scenario": "Expedition",
+      "territory": "i-18",
+      "participants": [
+        "chymist-cult",
+        "bjorn-prospectors"
+      ],
+      "winner": "bjorn-prospectors",
+      "played": true,
+      "rewards": [
+        {
+          "gang": "bjorn-prospectors"
+        },
+        {
+          "gang": "chymist-cult"
+        }
+      ],
+      "summary": "Sola Dosis went down to I-18 on their own call and Bjorn H.C.L.F met them there and won. It is the fifth fight of the cycle for the Cult, which is more than anybody in the Reach has been in, and the fifth of five they have come out of without taking any ground: four fights for credits only before this and now a fifth. They have lost the Weeping Still, the Black Ledger and the Dust Quarter in the same cycle and been carried off a floor in numbers every time. For Bjorn H.C.L.F it is the second floor they have held in the deep after the Blind Magazine, and it comes the same week they lost the Cog Market to a gang that does not live anywhere near it. The discovery roll for I-18 has not been filed, so the cell is still unsurveyed, and nothing else about the fight has come through either."
     }
   ]
 }
