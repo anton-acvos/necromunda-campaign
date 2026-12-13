@@ -1305,10 +1305,10 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
        these ones are owed back: the term is in the words, because a
        debt nobody has repaid yet is not a number in anybody\u2019s stash.
        When it comes back it goes in as its own pair. */
-    { id: 'l2-mycelium-loan-out', cycle: 2, gang: 'mycelium', amount: -20,
-      what: 'Lent to Sola Dosis for one cycle \u2014 twenty credits out of the Section\u2019s stash, due back in cycle three. The two of them have been called out against each other twice and Mycelium Section took the Black Ledger off them without a shot being fired; this is the first time anybody in the Reach has lent anybody anything rather than paid them' },
-    { id: 'l2-chymist-loan-in', cycle: 2, gang: 'chymist-cult', amount: 20,
-      what: 'Borrowed from Mycelium Section for one cycle \u2014 twenty credits in, due back in cycle three. Sola Dosis have been in more fights this cycle than anybody in the Reach and have taken no ground out of any of them' }
+    { id: 'l2-mycelium-loan-out', cycle: 2, gang: 'mycelium', amount: -35,
+      what: 'Lent to Sola Dosis for one cycle \u2014 thirty-five credits out of the Section\u2019s stash, due back in cycle three. The two of them have been called out against each other twice and Mycelium Section took the Black Ledger off them without a shot being fired; this is the first time anybody in the Reach has lent anybody anything rather than paid them, and the Section have said they will be coming to collect it' },
+    { id: 'l2-chymist-loan-in', cycle: 2, gang: 'chymist-cult', amount: 35,
+      what: 'Borrowed from Mycelium Section for one cycle \u2014 thirty-five credits in, due back in cycle three. Sola Dosis have been in more fights this cycle than anybody in the Reach and have taken no ground out of any of them, and the gang that lent it to them keeps a gambling den where the debts are written down in a real book' }
   ],
 
   /* What the Reach remembers a fighter for. Experience and takedowns
