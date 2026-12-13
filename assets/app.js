@@ -2109,6 +2109,8 @@
         var t = b.territory ? state.byId[b.territory] : null;
         out.push({
           date: b.date,
+          cycle: b.cycle,
+          battle: b.id,
           amount: r.rep,
           what: (b.scenario || 'Battle') + (t ? ' \u2014 ' + displayName(t) : '')
         });
@@ -2136,6 +2138,95 @@
   function repOf(gang) {
     return repLines(gang).reduce(function (n, e) { return n + (e.amount || 0); }, 0);
   }
+
+  /* ---------- the reputation fold ----------
+
+     Reputation is the one figure on a gang card nobody can check by
+     looking at it. A stash has a ledger behind it and a rating has a
+     roster; a standing is worked out from the whole log and three
+     different kinds of thing at once, and the card shows the answer
+     without the working. So it gets the same treatment the stash got:
+     one row per point, and a player can argue with any of them.
+
+     Standing rows come first because they are the ones that can go. A
+     point off a game is banked and nobody takes it back; a point off
+     ground or off a piece of archeotech is paid for exactly as long as
+     the gang holds the thing, and the row says so rather than leaving
+     a player to find out when the number drops. */
+  function repFold(gang) {
+    var lines = repLines(gang);
+    var total = repOf(gang);
+
+    var box = h('details', 'fold is-ledger');
+    box.appendChild(h('summary', 'fold-summary',
+      'Reputation \u2014 ' + total + (total === 1 ? ' point' : ' points') +
+      ', worth ' + (total * REP_RATE) + ' credits a cycle'));
+
+    var body = h('div', 'fold-body');
+    var tbl = h('table', 'ledger-table');
+    var head = h('tr');
+    ['When', 'What for', 'Rep'].forEach(function (k) { head.appendChild(h('th', null, k)); });
+    var thead = h('thead'); thead.appendChild(head);
+    var tb = h('tbody');
+
+    /* Standing first, then what has been banked, newest cycle first the
+       way the stash reads, and the point everybody opened on last. */
+    var standing = lines.filter(function (e) { return e.held; });
+    var banked = lines.filter(function (e) { return !e.held && e.battle; })
+      .sort(function (x, y) {
+        return ((y.cycle || 0) - (x.cycle || 0)) ||
+               String(y.date || '').localeCompare(String(x.date || ''));
+      });
+    var opening = lines.filter(function (e) { return !e.held && !e.battle; });
+
+    standing.concat(banked).concat(opening).forEach(function (e) {
+      var tr = h('tr');
+
+      var td1 = h('td', 'led-when');
+      if (e.held) {
+        td1.appendChild(h('span', 'led-cycle', 'Standing'));
+        td1.appendChild(h('span', 'led-phase', 'while it is theirs'));
+      } else {
+        var when = whenOf(e.cycle);
+        td1.appendChild(h('span', 'led-cycle',
+          when.cycle != null ? 'Cycle ' + when.cycle : '\u2013'));
+        if (when.phase) td1.appendChild(h('span', 'led-phase', when.phase));
+      }
+      tr.appendChild(td1);
+
+      /* A battle points back at itself. The link already says which
+         scenario and which ground, so the line is not written twice. */
+      var td2 = h('td', 'led-what');
+      var b = e.battle ? battleOf(e.battle) : null;
+      if (b) td2.appendChild(logLink(b));
+      else td2.appendChild(document.createTextNode(e.what || '\u2013'));
+      tr.appendChild(td2);
+
+      tr.appendChild(h('td', 'led-amt' + (e.amount < 0 ? ' is-out' : ''),
+        (e.amount > 0 ? '+' : '') + e.amount));
+      tb.appendChild(tr);
+    });
+
+    var foot = h('tr', 'led-total');
+    foot.appendChild(h('td', 'led-when', ''));
+    foot.appendChild(h('td', 'led-what', 'Reputation'));
+    foot.appendChild(h('td', 'led-amt', String(total)));
+    var tfoot = h('tfoot'); tfoot.appendChild(foot);
+    tbl.appendChild(thead); tbl.appendChild(tb); tbl.appendChild(tfoot);
+    body.appendChild(tbl);
+
+    body.appendChild(h('p', 'fold-note',
+      'Nothing in the data stores a reputation total: this table is where ' +
+      'the number on the card comes from. A point off a game is banked and ' +
+      'stays. A point off ground or off a piece of archeotech is paid for as ' +
+      'long as the gang holds the thing and goes the day they lose it, which ' +
+      'is why those rows are at the top. Every point is worth ' + REP_RATE +
+      ' credits a cycle on top of what the ground pays.'));
+
+    box.appendChild(body);
+    return box;
+  }
+
 
   /* A walked holding in the deep pays like any other, infrastructure
      adjustment included: a cell that opens onto the gang's own block
@@ -2894,6 +2985,7 @@
       card.appendChild(box);
     }
 
+    card.appendChild(repFold(g));
     card.appendChild(stashFold(g));
     var lock = lockupFold(g);
     if (lock) card.appendChild(lock);

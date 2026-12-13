@@ -1723,9 +1723,21 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
                              or a champion. This is the only place
                              rank is worth anything
 
-     The Iron Bowling Ball's three at the Blind Magazine is the one
-     line that does not follow it: two for seriously injuring a
-     champion, let stand by the arbitrator rather than corrected. */
+     Three lines in the log do not follow it, all three let stand by
+     the arbitrator rather than corrected:
+
+       the Iron Bowling Ball\u2019s three at the Blind Magazine, which is
+       two for seriously injuring a champion;
+
+       Bob\u2019s two for putting Mycelium Section\u2019s leader out of action
+       at the Long Odds;
+
+       Claire\u2019s two for putting an Exo Master out of action on the
+       condensers.
+
+     The last two were filed before the table was corrected and the
+     reports stand as their players wrote them. They have been found
+     by audit once already. They are not errors. Leave them. */
 
   battles: [
     { id: 'b1-bonepipe',
