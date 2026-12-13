@@ -1,6 +1,6 @@
 {
   "gang": "chymist-cult",
-  "updated": "2026-12-09",
+  "updated": "2026-12-12",
   "note": "Hand-kept, off the player's own sheet. The generator does not touch this file.",
   "fighters": [
     {
@@ -198,9 +198,7 @@
           "str": "3",
           "ap": "-",
           "l": "1",
-          "traits": [
-            "Plentiful"
-          ]
+          "traits": []
         }
       ],
       "skills": [
@@ -324,9 +322,7 @@
           "str": "3",
           "ap": "-",
           "l": "1",
-          "traits": [
-            "Plentiful"
-          ]
+          "traits": []
         }
       ],
       "skills": [
