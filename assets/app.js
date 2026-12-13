@@ -1137,9 +1137,20 @@
       'Nothing says which holding any of it is under \u2014 ' +
       'nobody knows until somebody walks the ground.'));
 
+    /* Three bands, because a player reading this page wants one thing
+       first: what is still down there to be rolled for. After that
+       comes what the arbitrator is sitting on, which is off the table
+       but still in play. Everything already in somebody\u2019s hands is a
+       record rather than a prospect, so it goes last. Roll order inside
+       each band, and a piece with no number sorts to the back of its
+       own band. */
+    function band(r) {
+      if (!r.holder) return r.roll == null ? 1 : 0;
+      return 2;
+    }
     var grid = h('div', 'relic-grid');
     pool.slice().sort(function (x, y) {
-      return (x.roll || 99) - (y.roll || 99);
+      return band(x) - band(y) || (x.roll || 99) - (y.roll || 99);
     }).forEach(function (r) {
       var held = r.holder ? gangOf(r.holder) : null;
       /* No holder and no result on the table: nobody can roll for it,
