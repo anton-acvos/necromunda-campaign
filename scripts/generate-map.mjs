@@ -2300,9 +2300,9 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       summary: 'The other half of the same settlement. Archeo-Acquisitions Team 3 filed on the generatorium they lit themselves and Precinct 22 stood out of it rather than send a patrol to the far end of the sector a second time in a cycle. Relumen is Team 3\u2019s \u2014 fifteen a cycle and a point of reputation standing, on a stack they fixed in cycle one and then had to fight Mycelium Section for. Each half paid out like the concession it was \u2014 sixty credits and a point of reputation to Precinct 22 for the Writ Room, twenty credits and a point of reputation to Team 3 for Relumen, and the going rate to whoever stood out of each \u2014 and Precinct 22 paid forty credits on top to get the deal signed. Two gangs swapped the ground they each already had a claim on, and the Enforcers came out of it forty credits lighter and holding the better room.' }
 ,
 
-    /* Declined. The point of reputation is in, and so is the ten credits
-       Bjorn H.C.L.F took for standing out of it. The company's own credits
-       off the seam are not rolled yet. */
+    /* Declined, and now settled on both sides: forty credits and a point
+       of reputation to the company for the seam, ten to Bjorn H.C.L.F for
+       standing out of it. */
     { id: 'b17-hollowbore',
       date: '2026-12-04',
       cycle: 2,
@@ -2312,11 +2312,12 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       winner: 'resource-extraction',
       played: false,
       rewards: [
-        { gang: 'resource-extraction', rep: 1 },
+        { gang: 'resource-extraction', rep: 1, credits: 40,
+          notes: 'Forty credits for a seam taken without a shot fired, which is twice what Bjorn H.C.L.F were paid for standing out of it and twice what the company took for standing out of the Blind Magazine the week before. The Reach pays better for the handshake than for the concession.' },
         { gang: 'bjorn-prospectors', credits: 10,
           notes: 'Ten credits for conceding the seam, which is what the Reach pays a gang that stands out of a call rather than come down and answer it. It is the whole of what Bjorn H.C.L.F got out of ground they lost the race to by a day in cycle one.' }
       ],
-      summary: 'The third time the two Ironhead companies have been pointed at the same ground and the second in two cycles at the bottom of the same shaft, and this one did not get played either. Bjorn H.C.L.F declined, so Hollowbore is Resource Extraction LLC\u2019s: Mine Workings, twenty a cycle or two respirators out of the stores, on a seam Bjorn lost the race to by a day in cycle one and then gave up without coming down for it. It is the company\u2019s first ground in the deep, and it squares the ledger between them \u2014 Bjorn took the Blind Magazine when the company stood out of that one last week, and the company take the seam one wall over when Bjorn stand out of this. Bjorn H.C.L.F took ten credits for conceding, which is the going rate and the only thing they got off the seam; the company’s own credits have not been rolled yet.' }
+      summary: 'The third time the two Ironhead companies have been pointed at the same ground and the second in two cycles at the bottom of the same shaft, and this one did not get played either. Bjorn H.C.L.F declined, so Hollowbore is Resource Extraction LLC\u2019s: Mine Workings, twenty a cycle or two respirators out of the stores, on a seam Bjorn lost the race to by a day in cycle one and then gave up without coming down for it. It is the company\u2019s first ground in the deep, and it squares the ledger between them \u2014 Bjorn took the Blind Magazine when the company stood out of that one last week, and the company take the seam one wall over when Bjorn stand out of this. Bjorn H.C.L.F took ten credits for conceding, which is the going rate and the only thing they got off the seam. The company rolled forty for it, which is twice that, out of a fight neither of them turned up to.' }
 ,
 
     { id: 'b18-dust-quarter',
@@ -2558,11 +2559,30 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       winner: 'resource-extraction',
       played: true,
       rewards: [
-        { gang: 'resource-extraction', primary: 50, credits: 20, rep: 1,
+        { gang: 'resource-extraction', primary: 50, credits: 20, rep: 1, xp: 11,
           gear: [{ piece: 'archaeotoaster' }],
-          outOfAction: 1,
-          notes: 'Fifty for the job, a point of reputation for the win, and twenty for putting a block of Old Ruins on the map. What came up out of the rubble with it was the Archaeotoaster, which does nothing whatsoever and pays its holder a standing point of reputation for having one, so the night was worth two points of name to the company and seventy credits. Nate went down to choke gas.',
-          audit: 'Resource Extraction LLC have not filed their own experience for this game.' },
+          takedowns: 1, outOfAction: 1,
+          notes: 'Fifty for the job, a point of reputation for the win, and twenty for putting a block of Old Ruins on the map. What came up out of the rubble with it was the Archaeotoaster, which does nothing whatsoever and pays its holder a standing point of reputation for having one, so the night was worth two points of name to the company and seventy credits. Eleven experience across the five who went down, six of it to a Brute. Nate went down to choke gas and the side job went down with him.',
+          audit: 'The player filed this as a battle at the Dust Quarter. The Dust Quarter is I-15 and this was I-02, the Undercroft; everything else on the sheet — fifty for the win, the point of reputation, the Old Ruins survey, the toaster and Nate on the floor — matches this game and no other.',
+          fighters: [
+            { fighter: 'Bob', xp: 6, takedowns: 1,
+              tookOut: ['Precinct Captain Uriel'],
+              xpFor: 'Turning up, one for each of two serious injuries, and three for putting the Captain out of action',
+              note: 'Six off the Undercroft a week after eleven off the condensers, which is seventeen experience out of two games from a Brute with no skills and no advances on it. The Vartijan Exo-Driller put two Enforcers down hurt and then took Lady Haera’s own appointment off the floor — the second leader the machine has carried out in a week, after the Chem Mother at the Weeping Still.' },
+            { fighter: 'Daedra', xp: 2,
+              xpFor: 'Turning up, and one for seriously injuring one of theirs',
+              note: 'The Drill Master has yet to take anybody off a floor in this campaign and put one of the Enforcers down hard enough to count instead.' },
+            { fighter: 'Nate', xp: 1, outOfAction: true,
+              injury: 'Grievous wound',
+              xpFor: 'Turning up',
+              note: 'The first time anybody in the Reach has put Nate on the floor. He held three of Mycelium Section off on his own with a hand flamer at the Long Odds and stood up from six injury dice at once on the condensers; a gas cloud under a collapsed hab did what none of that could. Grievous, and in recovery with the company’s sixth fight of the cycle still to come.' },
+            { fighter: 'Karl', xp: 1,
+              xpFor: 'Turning up',
+              note: 'The quietest thing the company fielded for the second game running, which on a floor where the Brute took six is not a complaint anybody is making.' },
+            { fighter: 'Jack', xp: 1,
+              xpFor: 'Turning up',
+              note: 'The Ammo-Jack put an Escher champion on the floor at the Weeping Still. Under the precinct house he carried ammunition and nothing else.' }
+          ] },
         { gang: 'precinct-22', primary: 20, xp: 8,
           takedowns: 1, outOfAction: 1,
           notes: 'Twenty credits for the loss and eight experience across the five who were on the sheet. The Captain was carried out of it.',
@@ -2582,7 +2602,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
               note: 'Did not hit anything all night.' }
           ] }
       ],
-      summary: 'Precinct 22 walked their own call down into I-02 and Resource Extraction LLC came down after them and held it. The Enforcers have now been into the deep three times this cycle and have come out of it with the Writ Room and nothing else; this one was their own choosing and the company took the floor off them. For Resource Extraction LLC it is the fifth fight of the cycle and the second they have won in a week, after the Weeping Still \u2014 and they have a sixth still to come, the call they filed on Mycelium Section for the Long Odds. What they found is a collapsed block of old habs, Old Ruins worth twenty a cycle, and the joke of it is where: four of the six tunnels out of I-02 come up inside the Enforcers\u2019 own block, the precinct house among them. It is the only charted cell in the deep that opens straight into somebody\u2019s stronghold, Precinct 22 went down one flight of their own stairs to reach it, and they still did not come up holding it. The company came out of it with seventy credits, a point of reputation, and the Archaeotoaster \u2014 a working bread-toasting machine out of the Dark Age of Technology that does nothing of any value and pays a standing point of reputation to whoever owns one, which is the second piece of archeotech in the Reach worth more as a thing to have than a thing to use. Captain Uriel was carried off the floor and into recovery, and Sergeant Heemeyer put Nate out of action with choke gas out of the Subjugator launcher — the Prospect who walked off the Weeping Still having survived six injury dice at once went down to a gas cloud under a collapsed hab. Nobody holds the ground.' },
+      summary: 'Precinct 22 walked their own call down into I-02 and Resource Extraction LLC came down after them and held it. The Enforcers have now been into the deep three times this cycle and have come out of it with the Writ Room and nothing else; this one was their own choosing and the company took the floor off them. For Resource Extraction LLC it is the fifth fight of the cycle and the second they have won in a week, after the Weeping Still \u2014 and they have a sixth still to come, the call they filed on Mycelium Section for the Long Odds. What they found is a collapsed block of old habs, Old Ruins worth twenty a cycle, and the joke of it is where: four of the six tunnels out of I-02 come up inside the Enforcers\u2019 own block, the precinct house among them. It is the only charted cell in the deep that opens straight into somebody\u2019s stronghold, Precinct 22 went down one flight of their own stairs to reach it, and they still did not come up holding it. The company came out of it with seventy credits, a point of reputation, and the Archaeotoaster \u2014 a working bread-toasting machine out of the Dark Age of Technology that does nothing of any value and pays a standing point of reputation to whoever owns one, which is the second piece of archeotech in the Reach worth more as a thing to have than a thing to use. Captain Uriel was carried off the floor and into recovery, and Sergeant Heemeyer put Nate out of action with choke gas out of the Subjugator launcher — the Prospect who walked off the Weeping Still having survived six injury dice at once went down to a gas cloud under a collapsed hab, and the side job went with him. The company turned in eleven experience across the five they brought, and six of it went to Bob again: two Enforcers down seriously hurt and then the Captain off the floor, which is seventeen experience out of two games from a Brute that started the cycle with no advances on it and has now carried out the leader of one gang and the captain of another in the space of a week. Three of the eight stayed home, all three of them hurt — Helga and Norn in critical condition and Alric still in recovery from getting himself out of an Escher sack. Nobody holds the ground.' },
     { id: 'b23-i-18',
       cycle: 2,
       scenario: 'Expedition',

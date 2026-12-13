@@ -1,6 +1,6 @@
 {
   "gang": "resource-extraction",
-  "updated": "2026-12-05",
+  "updated": "2026-12-13",
   "note": "Hand-kept, off the player's own sheet. The generator does not touch this file.",
   "fighters": [
     {
@@ -385,7 +385,7 @@
         "Drop rig",
         "Medicae kit"
       ],
-      "status": null
+      "status": "Carried off the floor of the Undercroft with a grievous wound, in recovery until somebody sees to it. The first time anybody in the Reach has put him down, after the Long Odds and six injury dice at the Weeping Still."
     },
     {
       "id": 7,
