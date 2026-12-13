@@ -481,6 +481,98 @@
         "Medicae kit"
       ],
       "status": null
+    },
+    {
+      "id": 9,
+      "name": "Paracelsis",
+      "archetype": "Shivver",
+      "keywords": [
+        "Hanger-on",
+        "Wyrd"
+      ],
+      "rating": 50,
+      "xp": 13,
+      "stats": [
+        "5\"",
+        "5+",
+        "5+",
+        "2",
+        "3",
+        "1",
+        "3",
+        "1",
+        "6+",
+        "6",
+        "5",
+        "8",
+        "7"
+      ],
+      "weapons": [],
+      "skills": [
+        "Weapon Jinx",
+        "Terrify",
+        "Fearsome"
+      ],
+      "rules": [],
+      "wargear": [],
+      "status": "Carried off both floors she has stood on — the Dust Quarter and then the Weeping Still, where the grievous wound was. Carries nothing at all: the Shivver is the weapon."
+    },
+    {
+      "id": 10,
+      "name": "Caterina",
+      "archetype": "Apprentice Chem Wytch",
+      "keywords": [
+        "Prospect"
+      ],
+      "rating": 70,
+      "xp": 8,
+      "stats": [
+        "6\"",
+        "4+",
+        "5+",
+        "3",
+        "3",
+        "1",
+        "4",
+        "1",
+        "6+",
+        "5",
+        "6",
+        "5",
+        "6"
+      ],
+      "weapons": [
+        {
+          "name": "Stiletto knife",
+          "sr": "E",
+          "lr": "-",
+          "str": "-",
+          "ap": "-",
+          "l": "1",
+          "traits": [
+            "Melee",
+            "Toxin (3+)"
+          ]
+        },
+        {
+          "name": "Throwing knives",
+          "sr": "6\"",
+          "lr": "12\"",
+          "str": "-",
+          "ap": "-",
+          "l": "1",
+          "traits": [
+            "Ammo (3+)",
+            "Toxin (4+)"
+          ]
+        }
+      ],
+      "skills": [
+        "Acrobatic"
+      ],
+      "rules": [],
+      "wargear": [],
+      "status": "First game was the Weeping Still, where five of the seven Sola Dosis took to it were carried off and she was not one of them. Two advancements waiting and nothing spent on them yet."
     }
   ]
 }
