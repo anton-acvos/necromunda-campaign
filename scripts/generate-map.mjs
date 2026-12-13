@@ -762,6 +762,12 @@ const WALKED = {
     notes: 'Five charted tunnels meet at I-16 and what sits in the middle of them is a mess shack: long tables, a cold range, and stores that somebody has been keeping stocked. Bjorn H.C.L.F walked the hub and Precinct 22 came down the length of the sector after them. The Enforcers held the room. Nobody holds the ground.'
   },
 
+  'I-18': {
+    name: 'The Fallen Dome',
+    type: 'Collapsed Dome',
+    owner: null,
+    notes: 'A dome at the bottom of the second rank of the deep that came down on itself a long time ago and has been lying in its own pieces ever since. Sola Dosis filed on it and Bjorn \u201cH.C.L.F\u201d came down and held the floor, and what the Squats found under the fallen panelling was the Obscuroptikon. Nobody holds the ground.'
+  },
   'I-07': {
     name: 'Hollowbore',
     type: 'Mine Workings',
@@ -969,7 +975,8 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
     /* Took the Servo-arc Claw's slot the cycle Team 3 carried that one out
        of the deep. A piece drops off the table when somebody holds it, and
        whatever is waiting moves up. */
-    { id: 'obscuroptikon', roll: 11, name: 'The Obscuroptikon', kind: 'Wargear', holder: null, value: 120,
+    { id: 'obscuroptikon', roll: 11, name: 'The Obscuroptikon', kind: 'Wargear',
+      foundBy: 'bjorn-prospectors', holder: 'bjorn-prospectors', value: 120,
       effect: 'Ranged attacks targeting the bearer suffer \u22121 to hit. The field shows a shooter a corridor that is not there, and a fighter who walked out of it an hour ago.' },
 
     { id: 'grav-cannon', name: 'Grav Cannon', kind: 'Weapon', holder: null, value: 145,
@@ -2522,8 +2529,8 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       played: true,
       rewards: [
         { gang: 'bjorn-prospectors', rep: 1,
-          outOfAction: 1,
-          notes: 'A point of reputation for the win, and the Charter Master carried off it. The credits, the experience and the discovery roll have not come through.' },
+          outOfAction: 1, gear: [{ piece: 'obscuroptikon' }],
+          notes: 'A point of reputation for the win, the Obscuroptikon out of the rubble, and the Charter Master carried off it. The credits and the experience have not come through.' },
         { gang: 'chymist-cult', primary: 30, sidejob: 10, xp: 18,
           takedowns: 1, outOfAction: 3,
           notes: 'Thirty for the loss and ten for the side job, and eighteen experience across five — which is a strange sheet for a gang that lost. Three of the five were carried off on a grievous wound and all three came off the same number on the table. The one who was not hurt had the best night anybody in Escher colours has had.',
@@ -2549,7 +2556,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
               note: 'The Gun Maiden came off I-18 unhurt, which after the condensers is twice in a row she has been in the thick of it and twice in a row she has walked. Her player wrote the total as one and then listed two; the two is what the lines add up to.' }
           ] }
       ],
-      summary: 'Sola Dosis went down to I-18 on their own call and Bjorn H.C.L.F met them there and won. It is the fifth fight of the cycle for the Cult, which is more than anybody in the Reach has been in, and the fifth of five they have come out of without taking any ground: four fights for credits only before this and now a fifth. They have lost the Weeping Still, the Black Ledger and the Dust Quarter in the same cycle and been carried off a floor in numbers every time. For Bjorn H.C.L.F it is the second floor they have held in the deep after the Blind Magazine, and it comes the same week they lost the Cog Market to a gang that does not live anywhere near it. A point of reputation came with the floor. Sola Dosis have filed their half of it and it is a strange sheet for a gang that lost: thirty credits for the loss, ten for a side job, eighteen experience across five, and three of the five carried off on a grievous wound — Curie, Kizzmekia and Caterina, all three on the same number off the injury table. The night belonged to Jean. The Clan Chymist put four Squats down seriously hurt and then put Bjorn Ironbeard out of action after seriously injuring him first, which is ten experience off one game, the second-best night anybody in the Reach has had and behind only Bob on the condensers, and she came off the floor without a scratch. Only one other fighter in the Reach has ever had the Charter Master on his back. Bjorn H.C.L.F have not filed their own credits or experience, and the discovery roll for I-18 has not been filed either, so the cell is still unsurveyed.' },
+      summary: 'Sola Dosis went down to I-18 on their own call and Bjorn H.C.L.F met them there and won. It is the fifth fight of the cycle for the Cult, which is more than anybody in the Reach has been in, and the fifth of five they have come out of without taking any ground: four fights for credits only before this and now a fifth. They have lost the Weeping Still, the Black Ledger and the Dust Quarter in the same cycle and been carried off a floor in numbers every time. For Bjorn H.C.L.F it is the second floor they have held in the deep after the Blind Magazine, and it comes the same week they lost the Cog Market to a gang that does not live anywhere near it. A point of reputation came with the floor. Sola Dosis have filed their half of it and it is a strange sheet for a gang that lost: thirty credits for the loss, ten for a side job, eighteen experience across five, and three of the five carried off on a grievous wound — Curie, Kizzmekia and Caterina, all three on the same number off the injury table. The night belonged to Jean. The Clan Chymist put four Squats down seriously hurt and then put Bjorn Ironbeard out of action after seriously injuring him first, which is ten experience off one game, the second-best night anybody in the Reach has had and behind only Bob on the condensers, and she came off the floor without a scratch. Only one other fighter in the Reach has ever had the Charter Master on his back. The discovery roll has come in and I-18 is a collapsed dome, charted now as the Fallen Dome, and what Bjorn H.C.L.F came up with out of the rubble is the Obscuroptikon \u2014 a field that shows a shooter a corridor that is not there, and a fighter who walked out of it an hour ago. It is the fourth piece of archeotech to come up out of the deep and the second the Squats hold, after the Witchseed they took off Mycelium Section in ransom. Their own credits and experience have still not been filed.' },
   ]
 };
 
