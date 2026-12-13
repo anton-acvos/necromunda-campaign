@@ -1698,7 +1698,11 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
                     kit, or { piece } naming an archeotech id, whose
                     name, holder and value stay on the piece instead of
                     being written down twice. value is credits apiece
-       notes        anything else worth reading back
+       notes        anything else worth reading back, in the Reach’s own
+                    voice
+       unnamed      casualties this report counted and never named
+       audit        bookkeeping about the record rather than about the
+                    fight. Nothing renders it. See below
 
      Money is three fields rather than one total because the two missions
      pay separately and the arbitrator is told them separately. Everything
@@ -1727,7 +1731,19 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
                     that: something that is still on the sheet next
                     cycle. Out Cold, In Recovery and going down at all
                     are states, not conditions, and belong in note
-       note         anything else worth reading back
+       note         anything else worth reading back, in the Reach’s own
+                    voice
+       audit        bookkeeping about the record rather than about the
+                    fight. Nothing renders it
+
+     The page is read in the Reach’s own voice and the prose stays in
+     it. Who filed what and when, whose player wrote which number, what
+     the record used to say before somebody corrected it, which logs no
+     longer exist: all of that is about the running of the campaign and
+     not about the fight, and nobody opening the log came to read it.
+     It goes in `audit`, which is kept in the data and never drawn, so
+     nothing is lost and nothing out of character reaches the page.
+     When a note mixes the two, split it rather than choosing.
 
      The gang's own xp on the record above is the total, not a sum the
      site works out, because a gang can earn experience no fighter is
@@ -1926,7 +1942,8 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
             { fighter: 'Destroying Angel', xp: 1, xpFor: 'Turning up',
               outOfAction: true, note: 'Out cold, and came up with nothing lasting.' },
             { fighter: 'Amanita', xp: 1, xpFor: 'Turning up',
-              note: 'Bottled out and ran, which is not the same as being carried off: she left the board on her own legs with nothing on her. Team 3 claimed no experience for her, and they would have taken two had they put her down. The gang record counted her as a casualty for a cycle and a half and she never was one: the third body was Puffball.' },
+              note: 'Bottled out and ran, which is not the same as being carried off: she left the board on her own legs with nothing on her.',
+              audit: 'Team 3 claimed no experience for her and would have taken two had they put her down, which is what settles it. The gang record counted her as the third casualty from cycle one until cycle two, when the arbitrator placed that body on Puffball instead.' },
             { fighter: 'Galerina', xp: 2, objective: true, xpFor: 'An objective, and the point for turning up' },
             { fighter: 'Puffball', xp: 1, xpFor: 'Turning up',
               outOfAction: true, note: 'Out cold, and came up with nothing lasting. He is the third of the three Mycelium Section counted off the floor at Relumen, and for a cycle and a half the record had the body against Amanita instead.' }
@@ -2009,7 +2026,8 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
            `unnamed` is for. Do not guess one. */
         { gang: 'chymist-cult', primary: 30, sidejob: 0, credits: 0, xp: 7, takedowns: 0, outOfAction: 4,
           unnamed: 1,
-          notes: 'Thirty credits for the loss, nothing for the side job and nothing for the ground. The Chem Mother emptied both poisons and two of the Wytches burned a Blood Stimm each getting the crew out. Four of the five were carried off and the report names three of them: the fourth was Marie or Curie and no log of this game survives to say which.',
+          notes: 'Thirty credits for the loss, nothing for the side job and nothing for the ground. The Chem Mother emptied both poisons and two of the Wytches burned a Blood Stimm each getting the crew out. Four of the five were carried off.',
+          audit: 'Four out of action, three named. The fourth is Marie or Curie and no log of this game survives to say which, so the body is counted and the name is not. Do not guess one.',
           fighters: [
             { fighter: 'Carmine',    xp: 2, objective: true, xpFor: 'Turning up, and an objective',
               outOfAction: true,
@@ -2085,7 +2103,8 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
            survives either. Counted, not named. */
         { gang: 'chymist-cult', primary: 20, sidejob: 20, credits: 20, rep: 1, xp: 10, takedowns: 2, outOfAction: 3,
           unnamed: 2,
-          notes: 'The last twenty came off the find itself: a working corpse farm, which pays whoever is standing in it. Carmine was still in recovery from the Last Round and Rosalyn was still waiting on a doc, so the Cult went down a leader and a ganger short and won anyway. Three of the five they did take were carried off and only Jean is named: the other two are among Marie, Curie, Kizzmekia and Claire, and no log of this game survives to say which.',
+          notes: 'The last twenty came off the find itself: a working corpse farm, which pays whoever is standing in it. Carmine was still in recovery from the Last Round and Rosalyn was still waiting on a doc, so the Cult went down a leader and a ganger short and won anyway. Three of the five they did take were carried off.',
+          audit: 'Three out of action, one named. Sumptown Industries claim three with both of their scalps credited, so it is the Escher sheet that was short. The other two are among Marie, Curie, Kizzmekia and Claire and no log of this game survives to say which.',
           fighters: [
             { fighter: 'Jean', xp: 1, xpFor: 'Turning up',
               outOfAction: true, injury: 'Hand Injury (-1 Weapon Skill)',
@@ -2343,7 +2362,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
               note: 'Got off the ruins on her own feet.' },
             { fighter: 'Paracelsis', xp: 1, xpFor: 'Turning up',
               outOfAction: true,
-              note: 'Out cold, with nothing lasting on it. Her first game, and she still has no sheet in this record \u2014 the fifty credits that bought her are in the cycle-one ledger and nothing else.' }
+              note: 'Out cold, with nothing lasting on it. Her first game.' }
           ] }
       ],
       summary: 'Archeo-Acquisitions Team 3 filed on the one square of the deep that touches both rooms they already had a claim on, and Sola Dosis went down to meet them. The Van Saar held the ruins. Krell \u201cCrackles\u201d Rache put the Chem Mother out of action, Gristel \u201cSkarper II\u201d Kabel put a ganger down, and when the Cult fled the Team carried Marie off with them \u2014 the first capture of the campaign, bought back for ten credits and out until cycle three. Three of the five Escher went down and none of them came up with anything lasting. Ninety credits and a point of reputation to Team 3 across the fight, the side job and the find, which was a block of Old Ruins worth twenty a cycle; fifty to the Cult for the loss and a side job they finished anyway. A vial of Psychofamile Pheromones came out of the rubble. Nobody holds the ground.' }
@@ -2409,14 +2428,14 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
             { fighter: 'Paracelsis', xp: 2, objective: true, outOfAction: true,
               injury: 'Grievous wound',
               xpFor: 'Turning up, and an objective',
-              note: 'Grievous, and in recovery until somebody sees to the wound. Her second game, her second time carried off, and she still has no sheet in this record.' },
+              note: 'Grievous, and in recovery until somebody sees to the wound. Her second game and her second time carried off.' },
             { fighter: 'Carmine', xp: 1, outOfAction: true,
               injury: 'Enfeebled (-1 Toughness)',
               xpFor: 'Turning up',
               note: 'The Chem Mother has now been carried off two games running, and this one cost her a point of toughness she does not get back. Out cold in the Dust Quarter was luck; the Weeping Still was not.' },
             { fighter: 'Caterina', xp: 2,
               xpFor: 'A point from each of two mentors',
-              note: 'Came off the condensers unhurt and better at the job than she went on. Both of the Cult\u2019s Mentors were working on her — Carmine and Jean, who were between them carried off the floor and left Fearsome for it — and that is a point apiece. She still has no sheet in this record.' }
+              note: 'Came off the condensers unhurt and better at the job than she went on. Both of the Cult\u2019s Mentors were working on her — Carmine and Jean, who were between them carried off the floor and left Fearsome for it — and that is a point apiece.' }
           ] }
       ],
       summary: 'The first call of the cycle that was not underground, and the only one of the two gangs’ four fights apiece that either of them could reach on foot. The Weeping Still sits between Quarantine’s End and the Brass Stair, and both of them wanted the condensers: Sola Dosis had the better claim on paper, two stills already and a trade in medicine, and Resource Extraction LLC had the shorter walk. The walk won, and the ground changed hands with it: the condensers are the company’s, which is the first thing above ground anybody has taken off a played game this cycle rather than off a concession. It also leaves Sola Dosis the only gang in the Reach to have gone into four fights and come out of all of them with nothing but credits. What the Cult will tell it by is Claire: charged down by Helga in the exo-rig, going out of action, and taking the Exo Master with her on the way by setting off whatever she had left \u2014 the Exo Master went out of action in the blast and has a critical injury on the sheet for it, which is the only body the company lost. Resource Extraction LLC filed the rest of their night on the eleventh and it is the heaviest sheet anybody has turned in: fifty for the win, ten for the side job and twenty-nine experience across seven fighters, eleven of it to a Brute. Bob put the Chem Mother down and one more after her, Jack took an Escher champion off the floor, and Alric was carried off by the Cult and got himself back out again, which is the first escape of the campaign. Nate stood up from six injury dice at once.' },
@@ -2504,10 +2523,33 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
             { fighter: 'Wally Sump-Sucker', xp: 2, xpFor: 'Turning up, and one for a serious injury',
               note: 'The first time Wally Sump-Sucker has appeared on a sheet with any experience next to the name.' }
           ] },
-        { gang: 'bjorn-prospectors', outOfAction: 2,
-          notes: 'Two of the company went down and Okri Goldhands was one of them, seriously injured and then put out by Drak in the same breath. Nothing from their own side has been filed: no credits, no experience, and no word on what the night left on the sheets.' }
+        { gang: 'bjorn-prospectors', xp: 7, takedowns: 0, outOfAction: 5,
+          notes: 'Seven experience, one apiece, and not another point on the sheet: the whole company turned out and none of them laid a hand on a Goliath. Five of the seven were carried off the stalls. Sumptown Industries claimed two of those and nobody claimed the other three, which is three Squats left seriously injured on a floor they had already lost.',
+          audit: 'Bjorn H.C.L.F have filed experience and casualties for this one. The credits have not come through.',
+          fighters: [
+            { fighter: 'Okri Goldhands', xp: 1, outOfAction: true,
+              xpFor: 'Turning up',
+              note: 'Seriously injured by Drak and then put out by him in the same breath, and what it left was a critical injury: the Drill Master needs a doctor. The champion has not been on a sheet since.' },
+            { fighter: 'Alaric Drenger', xp: 1, outOfAction: true,
+              injury: 'Head Injury (-1 Leadership)',
+              xpFor: 'Turning up',
+              note: 'Carried off and into recovery with a head injury on him. He was back on the floor at I-18 a week later and he is the one who came out of the panelling with the Obscuroptikon, a point of leadership short.' },
+            { fighter: 'Sven Silverhorn', xp: 1, outOfAction: true,
+              injury: 'Eye Injury (-1 Ballistic Skill)',
+              xpFor: 'Turning up',
+              note: 'An eye gone and a point of ballistic skill with it. The Medic was shooting worse at I-18 and finished one of the Cult there anyway.' },
+            { fighter: 'Kadri Cromson', xp: 1, outOfAction: true,
+              xpFor: 'Turning up',
+              note: 'In recovery, and this is the second time this cycle: she was still carrying the grievous wound off the Five Ways Mess when the stalls went.' },
+            { fighter: 'Vikram Azril', xp: 1, outOfAction: true,
+              xpFor: 'Turning up',
+              note: 'Out cold, and came up with nothing lasting.' },
+            { fighter: 'Dorin Fyrskyr', xp: 1, xpFor: 'Turning up' },
+            { fighter: 'The Iron Bowling Ball', xp: 1, xpFor: 'Turning up',
+              note: 'One of two who came off the stalls standing. A week later the Exo-Driller put three of Sola Dosis on the floor of I-18 on its own.' }
+          ] }
       ],
-      summary: 'Sumptown Industries filed on ground they do not touch for the second time in two cycles and won it on the second try. The Cog Market is a Tech Bazaar, fifteen a cycle, and it is four territories west of everything the company owns \u2014 every holding they have is at the far end of the sector by the Brood Vats. What does open onto the stalls is Bjorn\u2019s Cinder Yard, so the Prospectors answered, and the Prospectors lost. It is the first thing Sumptown Industries have taken off a played game since the Harvest Yard in cycle one, it comes a week after they left SlugHead Krell dead on the floor of the Powder Room, and it is the only holding in the Reach that touches nothing else its owner has. Thirty credits and a point of reputation came with it, and fifteen experience across all seven Goliaths, which is the first time the whole company has been on one sheet. Seven of that went to Drak, who seriously injured Okri Goldhands and then put the champion out of action, and put a second Squat out after him — eight off the Powder Room one week and seven off the stalls the next, from a leader who had a single point of experience to his name when the cycle opened. Nothing from Bjorn H.C.L.F has been filed at all.' },
+      summary: 'Sumptown Industries filed on ground they do not touch for the second time in two cycles and won it on the second try. The Cog Market is a Tech Bazaar, fifteen a cycle, and it is four territories west of everything the company owns \u2014 every holding they have is at the far end of the sector by the Brood Vats. What does open onto the stalls is Bjorn\u2019s Cinder Yard, so the Prospectors answered, and the Prospectors lost. It is the first thing Sumptown Industries have taken off a played game since the Harvest Yard in cycle one, it comes a week after they left SlugHead Krell dead on the floor of the Powder Room, and it is the only holding in the Reach that touches nothing else its owner has. Thirty credits and a point of reputation came with it, and fifteen experience across all seven Goliaths, which is the first time the whole company has been on one sheet. Seven of that went to Drak, who seriously injured Okri Goldhands and then put the champion out of action, and put a second Squat out after him — eight off the Powder Room one week and seven off the stalls the next, from a leader who had a single point of experience to his name when the cycle opened. It was worse for Bjorn H.C.L.F than it looked. The whole company turned out and not one of them touched a Goliath. Five of the seven were carried off \u2014 Okri Goldhands with a critical injury that needs a doctor, Sven Silverhorn an eye and a point of ballistic skill, Alaric Drenger a head injury and a point of leadership, Kadri Cromson into recovery for the second time this cycle, and Vikram Azril out cold with nothing lasting. Only Dorin Fyrskyr and the Iron Bowling Ball came off the stalls standing. Sumptown Industries claimed two of the five and nobody claimed the other three, which is three Squats left seriously injured on ground they had already lost.' },
     { id: 'b22-undercroft',
       cycle: 2,
       scenario: 'Expedition',
@@ -2519,7 +2561,8 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
         { gang: 'resource-extraction', primary: 50, credits: 20, rep: 1,
           gear: [{ piece: 'archaeotoaster' }],
           outOfAction: 1,
-          notes: 'Fifty for the job, a point of reputation for the win, and twenty for putting a block of Old Ruins on the map. What came up out of the rubble with it was the Archaeotoaster, which does nothing whatsoever and pays its holder a standing point of reputation for having one, so the night was worth two points of name to the company and seventy credits. Nate went down to choke gas and the experience has not been filed.' },
+          notes: 'Fifty for the job, a point of reputation for the win, and twenty for putting a block of Old Ruins on the map. What came up out of the rubble with it was the Archaeotoaster, which does nothing whatsoever and pays its holder a standing point of reputation for having one, so the night was worth two points of name to the company and seventy credits. Nate went down to choke gas.',
+          audit: 'Resource Extraction LLC have not filed their own experience for this game.' },
         { gang: 'precinct-22', primary: 20, xp: 8,
           takedowns: 1, outOfAction: 1,
           notes: 'Twenty credits for the loss and eight experience across the five who were on the sheet. The Captain was carried out of it.',
@@ -2539,7 +2582,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
               note: 'Did not hit anything all night.' }
           ] }
       ],
-      summary: 'Precinct 22 walked their own call down into I-02 and Resource Extraction LLC came down after them and held it. The Enforcers have now been into the deep three times this cycle and have come out of it with the Writ Room and nothing else; this one was their own choosing and the company took the floor off them. For Resource Extraction LLC it is the fifth fight of the cycle and the second they have won in a week, after the Weeping Still \u2014 and they have a sixth still to come, the call they filed on Mycelium Section for the Long Odds. What they found is a collapsed block of old habs, Old Ruins worth twenty a cycle, and the joke of it is where: four of the six tunnels out of I-02 come up inside the Enforcers\u2019 own block, the precinct house among them. It is the only charted cell in the deep that opens straight into somebody\u2019s stronghold, Precinct 22 went down one flight of their own stairs to reach it, and they still did not come up holding it. The company came out of it with seventy credits, a point of reputation, and the Archaeotoaster \u2014 a working bread-toasting machine out of the Dark Age of Technology that does nothing of any value and pays a standing point of reputation to whoever owns one, which is the second piece of archeotech in the Reach worth more as a thing to have than a thing to use. Precinct 22 have filed their half of it: twenty credits for the loss, eight experience across five, Captain Uriel carried off the floor and into recovery, and Sergeant Heemeyer putting Nate out of action with choke gas out of the Subjugator launcher — the Prospect who walked off the Weeping Still having survived six injury dice at once went down to a gas cloud under a collapsed hab. The company’s own experience has not been filed, and nobody holds the ground.' },
+      summary: 'Precinct 22 walked their own call down into I-02 and Resource Extraction LLC came down after them and held it. The Enforcers have now been into the deep three times this cycle and have come out of it with the Writ Room and nothing else; this one was their own choosing and the company took the floor off them. For Resource Extraction LLC it is the fifth fight of the cycle and the second they have won in a week, after the Weeping Still \u2014 and they have a sixth still to come, the call they filed on Mycelium Section for the Long Odds. What they found is a collapsed block of old habs, Old Ruins worth twenty a cycle, and the joke of it is where: four of the six tunnels out of I-02 come up inside the Enforcers\u2019 own block, the precinct house among them. It is the only charted cell in the deep that opens straight into somebody\u2019s stronghold, Precinct 22 went down one flight of their own stairs to reach it, and they still did not come up holding it. The company came out of it with seventy credits, a point of reputation, and the Archaeotoaster \u2014 a working bread-toasting machine out of the Dark Age of Technology that does nothing of any value and pays a standing point of reputation to whoever owns one, which is the second piece of archeotech in the Reach worth more as a thing to have than a thing to use. Captain Uriel was carried off the floor and into recovery, and Sergeant Heemeyer put Nate out of action with choke gas out of the Subjugator launcher — the Prospect who walked off the Weeping Still having survived six injury dice at once went down to a gas cloud under a collapsed hab. Nobody holds the ground.' },
     { id: 'b23-i-18',
       cycle: 2,
       scenario: 'Expedition',
@@ -2582,17 +2625,18 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
             { fighter: 'Kizzmekia', xp: 1,
               outOfAction: true, injury: 'Grievous wound',
               xpFor: 'Turning up',
-              note: 'A point for turning up and a grievous wound for the trouble. The Blade Maiden has now been carried off two of her four, and her player calls this one bad luck rather than anything the Squats did well.' },
+              note: 'A point for turning up and a grievous wound for the trouble. The Blade Maiden has now been carried off two of her four.' },
+
             { fighter: 'Caterina', xp: 3, objective: true,
               outOfAction: true, injury: 'Grievous wound',
               xpFor: 'Turning up, an objective, and a point from a mentor',
               note: 'Her second game and the first that hurt. The mentor point is Jean’s, who was the only Mentor on the floor and who had the night of her life ten feet away while the Prospect was being carried off it.' },
             { fighter: 'Claire', xp: 2,
               xpFor: 'Turning up, and one for seriously injuring one of theirs',
-              note: 'The Gun Maiden came off I-18 unhurt, which after the condensers is twice in a row she has been in the thick of it and twice in a row she has walked. Her player wrote the total as one and then listed two; the two is what the lines add up to.' }
+              note: 'The Gun Maiden came off I-18 unhurt, which after the condensers is twice in a row she has been in the thick of it and twice in a row she has walked.' }
           ] }
       ],
-      summary: 'Sola Dosis went down to I-18 on their own call and Bjorn H.C.L.F met them there and won. It is the fifth fight of the cycle for the Cult, which is more than anybody in the Reach has been in, and the fifth of five they have come out of without taking any ground: four fights for credits only before this and now a fifth. They have lost the Weeping Still, the Black Ledger and the Dust Quarter in the same cycle and been carried off a floor in numbers every time. For Bjorn H.C.L.F it is the second floor they have held in the deep after the Blind Magazine, and it comes the same week they lost the Cog Market to a gang that does not live anywhere near it. A point of reputation came with the floor. Sola Dosis have filed their half of it and it is a strange sheet for a gang that lost: thirty credits for the loss, ten for a side job, eighteen experience across five, and three of the five carried off on a grievous wound — Curie, Kizzmekia and Caterina, all three on the same number off the injury table. The night belonged to Jean. The Clan Chymist put four Squats down seriously hurt and then put Bjorn Ironbeard out of action after seriously injuring him first, which is ten experience off one game, the second-best night anybody in the Reach has had and behind only Bob on the condensers, and she came off the floor without a scratch. Only one other fighter in the Reach has ever had the Charter Master on his back. The discovery roll has come in and I-18 is a collapsed dome, charted now as the Fallen Dome, and what Bjorn H.C.L.F came up with out of the rubble is the Obscuroptikon \u2014 a field that shows a shooter a corridor that is not there, and a fighter who walked out of it an hour ago. It is the fourth piece of archeotech to come up out of the deep and the second the Squats hold, after the Witchseed they took off Mycelium Section in ransom. Bjorn H.C.L.F have now filed their own half too, on a sheet of paper with five columns on it: eighty credits in all \u2014 fifty for the win, ten for the side job and twenty off the ground \u2014 and eleven experience across five. The Iron Bowling Ball took five of it, putting two Escher down seriously hurt and a third out of action, and Sven Silverhorn finished one of the Cult where she lay. The Charter Master himself went down to Jean and his gang won the ground over the top of him. The Digger, Alaric Drenger, is the one who went into the panelling and came out with the Obscuroptikon. Three of Sola Dosis were carried off and only two have a name against them: nobody claimed the third, which is what happens when a fighter is left seriously injured and does not come up again.' },
+      summary: 'Sola Dosis went down to I-18 on their own call and Bjorn H.C.L.F met them there and won. It is the fifth fight of the cycle for the Cult, which is more than anybody in the Reach has been in, and the fifth of five they have come out of without taking any ground: four fights for credits only before this and now a fifth. They have lost the Weeping Still, the Black Ledger and the Dust Quarter in the same cycle and been carried off a floor in numbers every time. For Bjorn H.C.L.F it is the second floor they have held in the deep after the Blind Magazine, and it comes the same week they lost the Cog Market to a gang that does not live anywhere near it. A point of reputation came with the floor. It was a strange night for a gang that lost. Three of the five Sola Dosis took down were carried off on a grievous wound — Curie, Kizzmekia and Caterina, all three on the same number off the injury table. The night belonged to Jean. The Clan Chymist put four Squats down seriously hurt and then put Bjorn Ironbeard out of action after seriously injuring him first, which is ten experience off one game, the second-best night anybody in the Reach has had and behind only Bob on the condensers, and she came off the floor without a scratch. Only one other fighter in the Reach has ever had the Charter Master on his back. The discovery roll has come in and I-18 is a collapsed dome, charted now as the Fallen Dome, and what Bjorn H.C.L.F came up with out of the rubble is the Obscuroptikon \u2014 a field that shows a shooter a corridor that is not there, and a fighter who walked out of it an hour ago. It is the fourth piece of archeotech to come up out of the deep and the second the Squats hold, after the Witchseed they took off Mycelium Section in ransom. The Iron Bowling Ball put two Escher down seriously hurt and a third out of action on its own, and Sven Silverhorn finished one of the Cult where she lay. The Charter Master himself went down to Jean and his gang won the ground over the top of him. The Digger, Alaric Drenger, is the one who went into the panelling and came out with the Obscuroptikon. Three of Sola Dosis were carried off and the Squats can only account for two of them. The third was left seriously injured on the floor and did not come up again.' },
   ]
 };
 
