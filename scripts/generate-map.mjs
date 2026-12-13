@@ -766,6 +766,7 @@ const WALKED = {
     name: 'The Fallen Dome',
     type: 'Collapsed Dome',
     owner: null,
+    income: 20,
     notes: 'A dome at the bottom of the second rank of the deep that came down on itself a long time ago and has been lying in its own pieces ever since. Sola Dosis filed on it and Bjorn \u201cH.C.L.F\u201d came down and held the floor, and what the Squats found under the fallen panelling was the Obscuroptikon. Nobody holds the ground.'
   },
   'I-07': {
@@ -2001,11 +2002,14 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
             { fighter: 'Puffball',         xp: 1, xpFor: 'Turning up' },
             { fighter: 'Ergot', xp: 1, xpFor: 'Turning up' }
           ] },
-        /* Four Escher went down and three of them came up with something
-           lasting. The fourth is Marie or Curie and the report does not
-           say which, so only three carry the mark. */
+        /* Four Escher went down and the report names three. The fourth is
+           Marie or Curie and nothing anywhere says which: the arbitrator
+           went looking in cycle two and there is no log left for this
+           game. So the body is counted and the name is not, which is what
+           `unnamed` is for. Do not guess one. */
         { gang: 'chymist-cult', primary: 30, sidejob: 0, credits: 0, xp: 7, takedowns: 0, outOfAction: 4,
-          notes: 'Thirty credits for the loss, nothing for the side job and nothing for the ground. The Chem Mother emptied both poisons and two of the Wytches burned a Blood Stimm each getting the crew out.',
+          unnamed: 1,
+          notes: 'Thirty credits for the loss, nothing for the side job and nothing for the ground. The Chem Mother emptied both poisons and two of the Wytches burned a Blood Stimm each getting the crew out. Four of the five were carried off and the report names three of them: the fourth was Marie or Curie and no log of this game survives to say which.',
           fighters: [
             { fighter: 'Carmine',    xp: 2, objective: true, xpFor: 'Turning up, and an objective',
               outOfAction: true,
@@ -2073,8 +2077,15 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       winner: 'chymist-cult',
       played: true,
       rewards: [
-        { gang: 'chymist-cult', primary: 20, sidejob: 20, credits: 20, rep: 1, xp: 10, takedowns: 2, outOfAction: 1,
-          notes: 'The last twenty came off the find itself: a working corpse farm, which pays whoever is standing in it. Carmine was still in recovery from the Last Round and Rosalyn was still waiting on a doc, so the Cult went down a leader and a ganger short and won anyway.',
+        /* The Cult filed one casualty and Sumptown Industries claim three,
+           with both of their scalps named and credited, so it is the
+           Escher sheet that is short. Three went down; Jean is the only
+           one the record names, and the other two are somewhere among
+           Marie, Curie, Kizzmekia and Claire. No log of this game
+           survives either. Counted, not named. */
+        { gang: 'chymist-cult', primary: 20, sidejob: 20, credits: 20, rep: 1, xp: 10, takedowns: 2, outOfAction: 3,
+          unnamed: 2,
+          notes: 'The last twenty came off the find itself: a working corpse farm, which pays whoever is standing in it. Carmine was still in recovery from the Last Round and Rosalyn was still waiting on a doc, so the Cult went down a leader and a ganger short and won anyway. Three of the five they did take were carried off and only Jean is named: the other two are among Marie, Curie, Kizzmekia and Claire, and no log of this game survives to say which.',
           fighters: [
             { fighter: 'Jean', xp: 1, xpFor: 'Turning up',
               outOfAction: true, injury: 'Hand Injury (-1 Weapon Skill)',
@@ -2537,9 +2548,25 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       winner: 'bjorn-prospectors',
       played: true,
       rewards: [
-        { gang: 'bjorn-prospectors', rep: 1,
-          outOfAction: 1, gear: [{ piece: 'obscuroptikon' }],
-          notes: 'A point of reputation for the win, the Obscuroptikon out of the rubble, and the Charter Master carried off it. The credits and the experience have not come through.' },
+        { gang: 'bjorn-prospectors', primary: 50, sidejob: 10, credits: 20, rep: 1, xp: 11,
+          takedowns: 2, outOfAction: 1, gear: [{ piece: 'obscuroptikon' }],
+          notes: 'Fifty for the win, ten for the side job and twenty off the ground itself, which is eighty credits and the best night anybody has had in the deep this cycle. Eleven experience across five. Two of the three Escher carried off the floor have a name against them and the third does not \u2014 nobody claimed her, which happens when a fighter is left seriously injured and does not come up again.',
+          fighters: [
+            { fighter: 'The Iron Bowling Ball', xp: 5, takedowns: 1,
+              xpFor: 'Turning up, one for each of two serious injuries, and two for putting a fighter out of action',
+              note: 'Five off one game, which is the most the Exo-Driller has ever taken and the second time the Brute has been the best thing Bjorn H.C.L.F put on a floor. Three Escher down to one machine.' },
+            { fighter: 'Sven Silverhorn', xp: 3, takedowns: 1,
+              xpFor: 'Turning up, and two for a coup de grace',
+              note: 'The Medic finished one of the Cult where she lay. Sola Dosis went to I-18 with five and came home with three of them in recovery.' },
+            { fighter: 'Bjorn Ironbeard', xp: 1, outOfAction: true,
+              xpFor: 'Turning up',
+              note: 'Out cold. The Charter Master took a serious injury off Jean and then went down to her, which is the second time in the campaign anybody has put him on the floor and the first since Hollowbore. His gang won the ground over the top of him.' },
+            { fighter: 'Vikram Azril', xp: 1,
+              xpFor: 'Turning up' },
+            { fighter: 'Alaric Drenger', xp: 1,
+              xpFor: 'Turning up',
+              note: 'The Digger is the one who went into the fallen panelling and came out with the Obscuroptikon. A Prospect on his way to a sheet of his own, holding the fourth piece of archeotech to come up out of the deep.' }
+          ] },
         { gang: 'chymist-cult', primary: 30, sidejob: 10, xp: 18,
           takedowns: 1, outOfAction: 3,
           notes: 'Thirty for the loss and ten for the side job, and eighteen experience across five — which is a strange sheet for a gang that lost. Three of the five were carried off on a grievous wound and all three came off the same number on the table. The one who was not hurt had the best night anybody in Escher colours has had.',
@@ -2565,7 +2592,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
               note: 'The Gun Maiden came off I-18 unhurt, which after the condensers is twice in a row she has been in the thick of it and twice in a row she has walked. Her player wrote the total as one and then listed two; the two is what the lines add up to.' }
           ] }
       ],
-      summary: 'Sola Dosis went down to I-18 on their own call and Bjorn H.C.L.F met them there and won. It is the fifth fight of the cycle for the Cult, which is more than anybody in the Reach has been in, and the fifth of five they have come out of without taking any ground: four fights for credits only before this and now a fifth. They have lost the Weeping Still, the Black Ledger and the Dust Quarter in the same cycle and been carried off a floor in numbers every time. For Bjorn H.C.L.F it is the second floor they have held in the deep after the Blind Magazine, and it comes the same week they lost the Cog Market to a gang that does not live anywhere near it. A point of reputation came with the floor. Sola Dosis have filed their half of it and it is a strange sheet for a gang that lost: thirty credits for the loss, ten for a side job, eighteen experience across five, and three of the five carried off on a grievous wound — Curie, Kizzmekia and Caterina, all three on the same number off the injury table. The night belonged to Jean. The Clan Chymist put four Squats down seriously hurt and then put Bjorn Ironbeard out of action after seriously injuring him first, which is ten experience off one game, the second-best night anybody in the Reach has had and behind only Bob on the condensers, and she came off the floor without a scratch. Only one other fighter in the Reach has ever had the Charter Master on his back. The discovery roll has come in and I-18 is a collapsed dome, charted now as the Fallen Dome, and what Bjorn H.C.L.F came up with out of the rubble is the Obscuroptikon \u2014 a field that shows a shooter a corridor that is not there, and a fighter who walked out of it an hour ago. It is the fourth piece of archeotech to come up out of the deep and the second the Squats hold, after the Witchseed they took off Mycelium Section in ransom. Their own credits and experience have still not been filed.' },
+      summary: 'Sola Dosis went down to I-18 on their own call and Bjorn H.C.L.F met them there and won. It is the fifth fight of the cycle for the Cult, which is more than anybody in the Reach has been in, and the fifth of five they have come out of without taking any ground: four fights for credits only before this and now a fifth. They have lost the Weeping Still, the Black Ledger and the Dust Quarter in the same cycle and been carried off a floor in numbers every time. For Bjorn H.C.L.F it is the second floor they have held in the deep after the Blind Magazine, and it comes the same week they lost the Cog Market to a gang that does not live anywhere near it. A point of reputation came with the floor. Sola Dosis have filed their half of it and it is a strange sheet for a gang that lost: thirty credits for the loss, ten for a side job, eighteen experience across five, and three of the five carried off on a grievous wound — Curie, Kizzmekia and Caterina, all three on the same number off the injury table. The night belonged to Jean. The Clan Chymist put four Squats down seriously hurt and then put Bjorn Ironbeard out of action after seriously injuring him first, which is ten experience off one game, the second-best night anybody in the Reach has had and behind only Bob on the condensers, and she came off the floor without a scratch. Only one other fighter in the Reach has ever had the Charter Master on his back. The discovery roll has come in and I-18 is a collapsed dome, charted now as the Fallen Dome, and what Bjorn H.C.L.F came up with out of the rubble is the Obscuroptikon \u2014 a field that shows a shooter a corridor that is not there, and a fighter who walked out of it an hour ago. It is the fourth piece of archeotech to come up out of the deep and the second the Squats hold, after the Witchseed they took off Mycelium Section in ransom. Bjorn H.C.L.F have now filed their own half too, on a sheet of paper with five columns on it: eighty credits in all \u2014 fifty for the win, ten for the side job and twenty off the ground \u2014 and eleven experience across five. The Iron Bowling Ball took five of it, putting two Escher down seriously hurt and a third out of action, and Sven Silverhorn finished one of the Cult where she lay. The Charter Master himself went down to Jean and his gang won the ground over the top of him. The Digger, Alaric Drenger, is the one who went into the panelling and came out with the Obscuroptikon. Three of Sola Dosis were carried off and only two have a name against them: nobody claimed the third, which is what happens when a fighter is left seriously injured and does not come up again.' },
   ]
 };
 

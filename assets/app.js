@@ -1411,7 +1411,13 @@
     /* A nought is a result, not a blank: a gang that came through a game
        without losing anybody wants that written down. */
     if (r.takedowns != null) bits.push(r.takedowns ? r.takedowns + ' taken out' : 'none taken out');
-    if (r.outOfAction != null) bits.push(r.outOfAction ? r.outOfAction + ' lost' : 'none lost');
+    if (r.outOfAction != null) {
+      /* An unnamed casualty is still a casualty. The count says so and
+         the line admits the record cannot say who. */
+      bits.push(r.outOfAction
+        ? r.outOfAction + ' lost' + (r.unnamed ? ' (' + r.unnamed + ' never named)' : '')
+        : 'none lost');
+    }
 
     if (!bits.length) {
       side.appendChild(h('span', 'log-paid-none',

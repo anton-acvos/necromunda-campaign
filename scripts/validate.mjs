@@ -712,9 +712,20 @@ function checkCrew(b, rosters) {
     if (r.xp != null && xp !== r.xp) {
       warn(`${b.id}: ${r.gang} is down for ${r.xp} XP but the fighters add up to ${xp}`);
     }
+    /* A report can count a body without naming it. The oldest games in
+       the log came in as totals, the logs behind them are gone, and a
+       name invented now would be worse than the gap: so a reward may say
+       how many casualties it never named, and that closes the sum
+       without putting the mark on anybody. It is a gap on the record,
+       not a gap in the record. */
     const down = crew.filter((f) => f.outOfAction).length;
-    if (r.outOfAction != null && down !== r.outOfAction) {
-      warn(`${b.id}: ${r.gang} is down for ${r.outOfAction} out of action but ${down} marked`);
+    const nameless = r.unnamed ?? 0;
+    if (!Number.isInteger(nameless) || nameless < 0) {
+      err(`${b.id}: ${r.gang}.unnamed: expected a whole count of casualties nobody named`);
+    }
+    if (r.outOfAction != null && down + nameless !== r.outOfAction) {
+      warn(`${b.id}: ${r.gang} is down for ${r.outOfAction} out of action but ` +
+           `${down} marked` + (nameless ? ` and ${nameless} unnamed` : ''));
     }
 
     /* The gang's takedowns are the total; the fighters' are who did it.
