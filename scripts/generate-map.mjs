@@ -941,14 +941,22 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
      with one of these, and "holder" names the gang that took it — null
      while it is still down there waiting to be found.
 
-     Eleven pieces, one per result on 2d6. The curve does the work: the
-     tails are the prizes nobody expects to see, and a 7 is a toaster.
+     The table is only what is left. It began as eleven pieces on 2d6,
+     where the curve did the work and a 7 was a toaster, and it filled
+     with holes as fast as gangs took things out of it: a piece kept its
+     number after somebody carried it off, and a player rolling that
+     number rolled again. Six of the eleven results were dead by the end
+     of cycle two.
 
-     The table has holes in it now, because a piece keeps its number
-     after somebody takes it and the player rolls again on a number
-     already spoken for. The validator says so every run. It is known:
-     the arbitrator is renumbering the whole table at the top of cycle
-     three, so do not patch the gaps by inventing pieces to fill them.
+     So the arbitrator renumbered it. A piece comes off the table the day
+     somebody takes it, what is left is numbered from one with no gaps,
+     and the die is however many are left \u2014 three now, so a D3. Nobody
+     rolls a dead number again, and the die shrinks as the deep empties.
+
+     What that costs is the curve: every piece left is equally likely,
+     so the Time Sink is no longer a once-a-campaign prize. Renumber
+     again whenever one is found, and keep the remaining rolls
+     contiguous from one \u2014 the validator insists on it.
 
      A weapon carries its profile; everything else carries its rule in
      plain words, because a curio that does nothing is still worth having
@@ -957,10 +965,10 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
     { id: 'voidshell-harness', name: 'The Voidshell Harness', kind: 'Wargear', holder: 'mycelium', value: 150,
       effect: 'Once per battle, take a 2+ save against a single attack. This save takes priority over the core rules for saves.' },
 
-    { id: 'time-sink', roll: 4, name: 'The Time Sink', kind: 'Wargear', holder: null, value: 90,
+    { id: 'time-sink', roll: 1, name: 'The Time Sink', kind: 'Wargear', holder: null, value: 90,
       effect: 'Any enemy fighter within Engagement range suffers \u22121 WS. Time runs slow around the bearer, and it is not pleasant to stand near.' },
 
-    { id: 'conversion-eradicator', roll: 10, name: 'Conversion Eradicator', kind: 'Wargear', holder: null, value: 110,
+    { id: 'conversion-eradicator', roll: 3, name: 'Conversion Eradicator', kind: 'Wargear', holder: null, value: 110,
       effect: 'Every ranged weapon carried by this fighter gains +1 Strength and +1 AP, and becomes unstable.' },
 
     /* Set aside by the arbitrator rather than left on the table: this
@@ -975,14 +983,14 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
     /* Took the Servo-arc Claw's slot the cycle Team 3 carried that one out
        of the deep. A piece drops off the table when somebody holds it, and
        whatever is waiting moves up. */
-    { id: 'obscuroptikon', roll: 11, name: 'The Obscuroptikon', kind: 'Wargear',
+    { id: 'obscuroptikon', name: 'The Obscuroptikon', kind: 'Wargear',
       foundBy: 'bjorn-prospectors', holder: 'bjorn-prospectors', value: 120,
       effect: 'Ranged attacks targeting the bearer suffer \u22121 to hit. The field shows a shooter a corridor that is not there, and a fighter who walked out of it an hour ago.' },
 
     { id: 'grav-cannon', name: 'Grav Cannon', kind: 'Weapon', holder: null, value: 145,
       profile: { range: '12"/24"', lethality: 3, traits: ['Heavy', 'Ammo(5+)', 'Blast(5")', 'Graviton Pulse'] } },
 
-    { id: 'taser-goad', roll: 8, name: 'Taser Goad', kind: 'Weapon', holder: null, value: 55,
+    { id: 'taser-goad', roll: 2, name: 'Taser Goad', kind: 'Weapon', holder: null, value: 55,
       profile: { range: 'E', str: 'S+1', lethality: 1, traits: ['Melee', 'Shock(5+)', 'Concussive(5+)'] } },
 
     { id: 'servo-arc-claw', name: 'Servo-arc Claw', kind: 'Weapon', holder: 'archeo-3',
@@ -1001,7 +1009,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
     /* The only piece in the table that pays its holder a standing point
        of reputation, which is the whole of what it is for: it does not
        do anything, and being the gang that has one is the point. */
-    { id: 'archaeotoaster', roll: 7, name: 'Archaeotoaster', kind: 'Curio',
+    { id: 'archaeotoaster', name: 'Archaeotoaster', kind: 'Curio',
       foundBy: 'resource-extraction', holder: 'resource-extraction', value: 125, rep: 1,
       effect: 'A genuine bread-toasting machine out of the Dark Age of Technology. It does nothing of any value, and everybody wants one. Gain +1 reputation.' }
   ],

@@ -2452,7 +2452,7 @@
     },
     {
       "id": "time-sink",
-      "roll": 4,
+      "roll": 1,
       "name": "The Time Sink",
       "kind": "Wargear",
       "holder": null,
@@ -2461,7 +2461,7 @@
     },
     {
       "id": "conversion-eradicator",
-      "roll": 10,
+      "roll": 3,
       "name": "Conversion Eradicator",
       "kind": "Wargear",
       "holder": null,
@@ -2486,7 +2486,6 @@
     },
     {
       "id": "obscuroptikon",
-      "roll": 11,
       "name": "The Obscuroptikon",
       "kind": "Wargear",
       "foundBy": "bjorn-prospectors",
@@ -2513,7 +2512,7 @@
     },
     {
       "id": "taser-goad",
-      "roll": 8,
+      "roll": 2,
       "name": "Taser Goad",
       "kind": "Weapon",
       "holder": null,
@@ -2578,7 +2577,6 @@
     },
     {
       "id": "archaeotoaster",
-      "roll": 7,
       "name": "Archaeotoaster",
       "kind": "Curio",
       "foundBy": "resource-extraction",

@@ -1113,14 +1113,20 @@
     head.appendChild(h('h2', null, 'Archeotech of the deep'));
     var found = pool.filter(function (r) { return r.holder; }).length;
     var onTable = pool.filter(function (r) { return r.roll != null; }).length;
+    var kept = pool.filter(function (r) { return r.roll == null && !r.holder; }).length;
     var worth = pool.reduce(function (n, r) { return n + (r.value || 0); }, 0);
+    /* The die is however many are still on the table, so nothing has to
+       be told what to call it: three left is a D3, and it will say D2 the
+       day somebody takes one. */
+    var die = onTable > 1 ? 'D' + onTable : null;
     head.appendChild(h('p', 'plan-where',
-      pool.length + ' pieces catalogued, ' + onTable + ' of them on a 2d6 table \u2014 ' +
-      (found ? found + ' recovered, ' + (pool.length - found) + ' still down there'
-             : 'none recovered yet') +
-      (worth ? '. ' + worth + ' credits of it in all.' : '') +
-      ' A piece keeps its result once it is taken: roll one that somebody ' +
-      'already holds and you roll again.'));
+      pool.length + ' pieces catalogued. ' +
+      (found ? found + ' recovered, ' : 'None recovered yet, ') +
+      (onTable ? onTable + ' still down there' +
+                 (die ? ' on a ' + die : ', and only the one')
+               : 'nothing left on the table') +
+      (kept ? ', ' + kept + ' held back' : '') +
+      (worth ? '. ' + worth + ' credits of it in all.' : '.')));
     host.appendChild(head);
 
     var wrap = h('section', 'relics');
@@ -1130,12 +1136,17 @@
     }
 
     wrap.appendChild(h('p', 'relics-intro',
-      'An expedition that wins its fight rolls 2d6 and comes back up with ' +
-      'what the dice say. The curve is the point: a 7 is common and a 2 is ' +
-      'once a campaign. A number with nothing against it is a piece the ' +
-      'arbitrator is holding back for something: roll it and roll again. ' +
-      'Nothing says which holding any of it is under \u2014 ' +
-      'nobody knows until somebody walks the ground.'));
+      'An expedition that wins its fight rolls' + (die ? ' a ' + die : '') +
+      ' and comes back up with what the die says. The table is only what ' +
+      'is left: a piece comes off it the day somebody carries it out of ' +
+      'the deep, and the rest are renumbered from one, so the die shrinks ' +
+      'as the deep empties and nobody rolls a dead number. It began as ' +
+      'eleven pieces on 2d6 and the curve went with the renumbering \u2014 ' +
+      'every piece still down there is now equally likely, and the Time ' +
+      'Sink is no longer a once-a-campaign prize. A piece with no number ' +
+      'against it is one the arbitrator is holding back, and it is not ' +
+      'coming up on a die at all. Nothing says which holding any of it is ' +
+      'under \u2014 nobody knows until somebody walks the ground.'));
 
     /* Three bands, because a player reading this page wants one thing
        first: what is still down there to be rolled for. After that
@@ -1155,23 +1166,23 @@
       var held = r.holder ? gangOf(r.holder) : null;
       /* No holder and no result on the table: nobody can roll for it,
          so it is neither held nor out there to be found. */
-      var aside = !held && r.roll == null;
+      var shelved = !held && r.roll == null;
       var card = h('article', 'relic' + (held ? ' is-held' : '')
-                              + (aside ? ' is-aside' : ''));
+                              + (shelved ? ' is-aside' : ''));
 
       var head = h('div', 'relic-head');
       var pip = h('span', 'relic-roll' + (r.roll == null ? ' is-off' : ''),
                    r.roll == null ? '\u2014' : String(r.roll));
-      pip.title = r.roll == null
-        ? 'Not on the table \u2014 the arbitrator\u2019s to give'
-        : held ? 'Rolled on 2d6, and already held \u2014 roll again'
-               : 'Rolled on 2d6';
+      pip.title = r.roll != null
+        ? 'Still down there' + (die ? ', and comes up on a ' + die + ' of ' + r.roll : '')
+        : held ? 'Taken. A piece comes off the table the day somebody carries it out'
+               : 'Not on the table \u2014 the arbitrator\u2019s to give';
       head.appendChild(pip);
       head.appendChild(h('h4', 'relic-name', r.name));
       if (r.kind) head.appendChild(h('span', 'tag relic-kind', r.kind));
-      if (aside) {
+      if (shelved) {
         var flag = h('span', 'tag relic-aside', 'Unavailable');
-        flag.title = 'Off the 2d6 table. This one is not coming up out of the ' +
+        flag.title = 'Off the table. This one is not coming up out of the ' +
                      'deep: the arbitrator has it, and will say what it takes to win it.';
         head.appendChild(flag);
       }
@@ -1194,7 +1205,7 @@
         /* Who is actually carrying it. A gang can hold a piece without
            anybody having it strapped on. */
         if (r.bearer) who.appendChild(h('span', 'relic-bearer', r.bearer));
-      } else if (aside) {
+      } else if (shelved) {
         who.classList.add('is-aside');
         who.appendChild(document.createTextNode('Set aside \u2014 not on the table'));
       } else {

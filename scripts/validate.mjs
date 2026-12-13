@@ -263,8 +263,15 @@ for (const [i, r] of (data.archeotech ?? []).entries()) {
   if (r.holder != null && !gangIds.has(r.holder)) {
     err(`${at} (${r.id}).holder: unknown gang id "${r.holder}"`);
   }
-  if (r.roll != null && (typeof r.roll !== 'number' || r.roll < 2 || r.roll > 12)) {
-    err(`${at} (${r.id}).roll: expected a 2d6 result between 2 and 12`);
+  if (r.roll != null && (!Number.isInteger(r.roll) || r.roll < 1)) {
+    err(`${at} (${r.id}).roll: expected a whole number from 1 up`);
+  }
+  /* A piece comes off the table the day somebody carries it out of the
+     deep, so a holder and a roll together is a piece that was never
+     struck off. */
+  if (r.roll != null && r.holder != null) {
+    err(`${at} (${r.id}): held by ${r.holder} but still on the table ` +
+        `— a piece that has been taken has no roll`);
   }
   if (r.value == null) {
     warn(`${at} (${r.id}): no value \u2014 nobody can trade or rate a piece worth nothing`);
@@ -277,9 +284,13 @@ for (const [i, r] of (data.archeotech ?? []).entries()) {
   }
 }
 
-/* Eleven results on 2d6, so a full table has one piece on each. A short
-   table is fine while the pool is being written; two pieces on one result
-   is not, because the roll would be ambiguous. */
+/* The table is exactly what is still down there, numbered from one with
+   no gaps, and the die is however many that is. It used to be eleven
+   pieces on 2d6 with a dead number left behind every time a gang took
+   something, which is why this check used to tolerate holes and count
+   them against the pieces held back. It does not any more: the
+   arbitrator renumbers after every find, so a gap is a mistake and two
+   pieces on one number is a roll nobody can settle. */
 {
   const seen = new Map();
   for (const r of data.archeotech ?? []) {
@@ -287,18 +298,12 @@ for (const [i, r] of (data.archeotech ?? []).entries()) {
     if (seen.has(r.roll)) err(`archeotech: "${r.id}" and "${seen.get(r.roll)}" both sit on a roll of ${r.roll}`);
     else seen.set(r.roll, r.id);
   }
-  /* A piece keeps its result after somebody takes it: a roll that lands
-     on one already held is rolled again. A hole in the table is only
-     allowed when the arbitrator has deliberately held a piece back,
-     which is a piece with no roll and no holder: those read as the
-     arbitrator's to give, and the player rolls again on that number.
-     More holes than held-back pieces means one has gone missing. */
   const missing = [];
-  for (let n = 2; n <= 12; n++) if (!seen.has(n)) missing.push(n);
-  const reserved = (data.archeotech ?? []).filter((r) => r.roll == null && r.holder == null);
-  if (seen.size && missing.length > reserved.length) {
-    warn(`archeotech: ${missing.length} holes in the table (${missing.join(', ')}) ` +
-         `but only ${reserved.length} piece(s) held back`);
+  for (let n = 1; n <= seen.size; n++) if (!seen.has(n)) missing.push(n);
+  if (missing.length) {
+    warn(`archeotech: ${seen.size} piece(s) on the table but ` +
+         `${missing.join(', ')} unaccounted for ` +
+         `— renumber what is left from 1 to ${seen.size}`);
   }
 }
 
