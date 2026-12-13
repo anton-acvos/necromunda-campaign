@@ -734,8 +734,19 @@ function checkBodies(b) {
   const rs = (b.rewards ?? []).filter((r) => r.takedowns != null || r.outOfAction != null);
   if ((b.participants ?? []).length !== 2 || rs.length !== 2) return;
   const [x, y] = rs;
+  /* Only one direction of this is wrong. A gang cannot take out more
+     fighters than the other gang lost, so takedowns above the other
+     side's casualties is an error in one report or the other.
+
+     Fewer is ordinary, and it is the N26 core rules that make it so,
+     not a house call: a fighter can be seriously injured, stay on the
+     board, and then bleed out or fail to recover. They are out of
+     action and nobody is credited with putting them there, because
+     nobody did. The gang that lost them counts the body; the gang
+     across the table counts no scalp. That is not a hole in the
+     record, so it no longer warns. */
   for (const [p, q] of [[x, y], [y, x]]) {
-    if (p.takedowns != null && q.outOfAction != null && p.takedowns !== q.outOfAction) {
+    if (p.takedowns != null && q.outOfAction != null && p.takedowns > q.outOfAction) {
       warn(`${b.id}: ${p.gang} took out ${p.takedowns} but ${q.gang} only lost ${q.outOfAction}`);
     }
   }

@@ -938,6 +938,12 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
      Eleven pieces, one per result on 2d6. The curve does the work: the
      tails are the prizes nobody expects to see, and a 7 is a toaster.
 
+     The table has holes in it now, because a piece keeps its number
+     after somebody takes it and the player rolls again on a number
+     already spoken for. The validator says so every run. It is known:
+     the arbitrator is renumbering the whole table at the top of cycle
+     three, so do not patch the gaps by inventing pieces to fill them.
+
      A weapon carries its profile; everything else carries its rule in
      plain words, because a curio that does nothing is still worth having
      if everyone wants one. */
@@ -1723,7 +1729,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
                              or a champion. This is the only place
                              rank is worth anything
 
-     Three lines in the log do not follow it, all three let stand by
+     Four lines in the log do not follow it, all four let stand by
      the arbitrator rather than corrected:
 
        the Iron Bowling Ball\u2019s three at the Blind Magazine, which is
@@ -1733,11 +1739,17 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
        at the Long Odds;
 
        Claire\u2019s two for putting an Exo Master out of action on the
-       condensers.
+       condensers;
 
-     The last two were filed before the table was corrected and the
-     reports stand as their players wrote them. They have been found
-     by audit once already. They are not errors. Leave them. */
+       Jean\u2019s two for seriously injuring Bjorn Ironbeard at I-18.
+
+     The middle two were filed before the table was corrected. Jean\u2019s
+     was filed after it, audited, and allowed anyway \u2014 the arbitrator
+     let the Escher player keep the point because that gang has lost
+     five fights out of five this cycle and been carried off the floor
+     in numbers every time. All four reports stand as their players
+     wrote them. They have been found by audit once already. They are
+     not errors. Leave them. */
 
   battles: [
     { id: 'b1-bonepipe',
@@ -1891,14 +1903,14 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
             { fighter: 'Kirsche "Deathwish" Pashkel', xp: 1, xpFor: 'Turning up',
               note: 'Ran out of ammunition while missing exclusively.' }
           ] },
-        { gang: 'mycelium', primary: 10, xp: 7, takedowns: 0, outOfAction: 3,
+        { gang: 'mycelium', primary: 10, xp: 7, takedowns: 0, outOfAction: 2,
           fighters: [
             { fighter: 'Slippery Jack', xp: 2, objective: true, xpFor: 'An objective, and the point for turning up',
               outOfAction: true, injury: 'Enfeebled (-1 Toughness)' },
             { fighter: 'Destroying Angel', xp: 1, xpFor: 'Turning up',
               outOfAction: true, note: 'Out cold, and came up with nothing lasting.' },
             { fighter: 'Amanita', xp: 1, xpFor: 'Turning up',
-              note: 'Bottled out. No lasting injuries.' },
+              note: 'Bottled out and ran, which is not the same as being carried off: she left the board on her own legs with nothing on her. Team 3 claimed no experience for her, and they would have taken two had they put her down. The gang record counted her as a casualty for a cycle and a half and she never was one.' },
             { fighter: 'Galerina', xp: 2, objective: true, xpFor: 'An objective, and the point for turning up' },
             { fighter: 'Puffball', xp: 1, xpFor: 'Turning up' }
           ] }
@@ -2510,10 +2522,34 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       played: true,
       rewards: [
         { gang: 'bjorn-prospectors', rep: 1,
-          notes: 'A point of reputation for the win. The credits, the experience and the discovery roll have not come through.' },
-        { gang: 'chymist-cult' }
+          outOfAction: 1,
+          notes: 'A point of reputation for the win, and the Charter Master carried off it. The credits, the experience and the discovery roll have not come through.' },
+        { gang: 'chymist-cult', primary: 30, sidejob: 10, xp: 18,
+          takedowns: 1, outOfAction: 3,
+          notes: 'Thirty for the loss and ten for the side job, and eighteen experience across five — which is a strange sheet for a gang that lost. Three of the five were carried off on a grievous wound and all three came off the same number on the table. The one who was not hurt had the best night anybody in Escher colours has had.',
+          fighters: [
+            { fighter: 'Jean', xp: 10, objective: true, takedowns: 1,
+              tookOut: ['Bjorn Ironbeard'],
+              xpFor: 'Turning up, an objective, three for seriously injuring three of theirs, two for seriously injuring Bjorn Ironbeard, and three for putting the Charter Master out of action after it',
+              note: 'Ten off one night and not a mark on her, which is the second-best game anybody in the Reach has had and behind only Bob’s eleven on the condensers. The Clan Chymist put four Squats down seriously hurt and then finished the Charter Master, which makes her the second fighter in the Reach to put Bjorn Ironbeard on the floor. She has been carried off two of her three previous games and come away from them with a hand she cannot use properly and a face that frightens people; this time she walked off it.' },
+            { fighter: 'Curie', xp: 2, objective: true, outOfAction: true,
+              injury: 'Grievous wound',
+              xpFor: 'Turning up, and an objective',
+              note: 'Three games unhurt, including the Weeping Still where five of seven went down around her, and I-18 is where it caught up with the Chem Wytch. Grievous, and in recovery until somebody sees to it.' },
+            { fighter: 'Kizzmekia', xp: 1,
+              outOfAction: true, injury: 'Grievous wound',
+              xpFor: 'Turning up',
+              note: 'A point for turning up and a grievous wound for the trouble. The Blade Maiden has now been carried off two of her four, and her player calls this one bad luck rather than anything the Squats did well.' },
+            { fighter: 'Caterina', xp: 3, objective: true,
+              outOfAction: true, injury: 'Grievous wound',
+              xpFor: 'Turning up, an objective, and a point from a mentor',
+              note: 'Her second game and the first that hurt. The mentor point is Jean’s, who was the only Mentor on the floor and who had the night of her life ten feet away while the Prospect was being carried off it.' },
+            { fighter: 'Claire', xp: 2,
+              xpFor: 'Turning up, and one for seriously injuring one of theirs',
+              note: 'The Gun Maiden came off I-18 unhurt, which after the condensers is twice in a row she has been in the thick of it and twice in a row she has walked. Her player wrote the total as one and then listed two; the two is what the lines add up to.' }
+          ] }
       ],
-      summary: 'Sola Dosis went down to I-18 on their own call and Bjorn H.C.L.F met them there and won. It is the fifth fight of the cycle for the Cult, which is more than anybody in the Reach has been in, and the fifth of five they have come out of without taking any ground: four fights for credits only before this and now a fifth. They have lost the Weeping Still, the Black Ledger and the Dust Quarter in the same cycle and been carried off a floor in numbers every time. For Bjorn H.C.L.F it is the second floor they have held in the deep after the Blind Magazine, and it comes the same week they lost the Cog Market to a gang that does not live anywhere near it. A point of reputation came with the floor. The discovery roll for I-18 has not been filed, so the cell is still unsurveyed, and nothing else about the fight has come through either.' },
+      summary: 'Sola Dosis went down to I-18 on their own call and Bjorn H.C.L.F met them there and won. It is the fifth fight of the cycle for the Cult, which is more than anybody in the Reach has been in, and the fifth of five they have come out of without taking any ground: four fights for credits only before this and now a fifth. They have lost the Weeping Still, the Black Ledger and the Dust Quarter in the same cycle and been carried off a floor in numbers every time. For Bjorn H.C.L.F it is the second floor they have held in the deep after the Blind Magazine, and it comes the same week they lost the Cog Market to a gang that does not live anywhere near it. A point of reputation came with the floor. Sola Dosis have filed their half of it and it is a strange sheet for a gang that lost: thirty credits for the loss, ten for a side job, eighteen experience across five, and three of the five carried off on a grievous wound — Curie, Kizzmekia and Caterina, all three on the same number off the injury table. The night belonged to Jean. The Clan Chymist put four Squats down seriously hurt and then put Bjorn Ironbeard out of action after seriously injuring him first, which is ten experience off one game, the second-best night anybody in the Reach has had and behind only Bob on the condensers, and she came off the floor without a scratch. Only one other fighter in the Reach has ever had the Charter Master on his back. Bjorn H.C.L.F have not filed their own credits or experience, and the discovery roll for I-18 has not been filed either, so the cell is still unsurveyed.' },
   ]
 };
 
