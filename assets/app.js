@@ -1637,6 +1637,7 @@
           if (f.fighter !== name) return;
           out.push({ battle: b, xp: f.xp || 0, xpFor: f.xpFor, note: f.note,
                      takedowns: f.takedowns || 0, objective: !!f.objective,
+                     tookOut: f.tookOut || [],
                      outOfAction: f.outOfAction, injury: f.injury });
         });
       });
@@ -1644,16 +1645,104 @@
     return out;
   }
 
+  /* Taking down somebody the Reach is already afraid of is worth more
+     than taking down a stranger, so a takedown of a fighter who stood
+     in the board\u2019s top three at the time pays twice.
+
+     At the time is the point of it. A scalp is worth what the victim
+     walked in with, counted off the log up to but not including that
+     game: a name that climbs or falls afterwards does not reach back
+     and change what somebody already did, and a fighter who makes
+     their name in the same game they are carried out of was nobody to
+     be afraid of when the shot was taken.
+
+     The standing is read off base renown, the plain four-part formula
+     with no doubling in it, so the rule cannot feed itself: who is in
+     the top three never depends on who has been paid for reaching it.
+
+     Only a takedown with a name against it can pay double. Most lines
+     in the log say how many a fighter put out and not who, and those
+     go on paying the flat rate; tookOut on a fighter\u2019s battle line is
+     how a victim gets named, and it may name some of a night\u2019s work
+     and not all of it. */
+  var topThreeCache = null;
+
+  function topThreeByBattle() {
+    if (topThreeCache) return topThreeCache;
+    var honoursAt = {};
+    (state.data.honours || []).forEach(function (o) {
+      (honoursAt[o.battle] = honoursAt[o.battle] || []).push(o);
+    });
+    var acc = {};
+    function cell(k) {
+      return acc[k] || (acc[k] = { fought: 0, kills: 0, hurt: 0, honours: 0, games: 0 });
+    }
+    topThreeCache = (state.data.battles || []).map(function (b) {
+      /* Read off before this game is folded in, because what a scalp is
+         worth is what the victim walked in with. A fighter who makes
+         their name in the same game they are carried out of was not
+         somebody to be afraid of when the shot was taken. */
+      var set = standing(acc);
+      (b.rewards || []).forEach(function (r) {
+        (r.fighters || []).forEach(function (f) {
+          var a = cell(r.gang + '|' + f.fighter);
+          a.fought += (f.xp || 0) - (f.objective ? 1 : 0);
+          a.kills += f.takedowns || 0;
+          if (f.injury) a.hurt += 1;
+          a.games += 1;
+        });
+      });
+      (honoursAt[b.id] || []).forEach(function (o) {
+        cell(o.gang + '|' + o.fighter).honours += 1;
+      });
+      return set;
+    });
+    return topThreeCache;
+  }
+
+  /* The three names at the top of the board, off whatever has been
+     counted so far. The same order the board itself uses, so the two
+     cannot drift apart. */
+  function standing(acc) {
+    var set = {};
+    Object.keys(acc).map(function (k) {
+      var a = acc[k];
+      return { key: k, name: k.split('|')[1], kills: a.kills, games: a.games,
+               renown: a.fought * RENOWN.xp + a.kills * RENOWN.takedown +
+                       a.hurt * RENOWN.scar + a.honours * RENOWN.honour };
+    }).filter(function (row) { return row.renown > 0; })
+      .sort(function (x, y) {
+        return (y.renown - x.renown) || (y.kills - x.kills) ||
+               (x.games - y.games) || x.name.localeCompare(y.name);
+      })
+      .slice(0, 3).forEach(function (row) { set[row.key] = true; });
+    return set;
+  }
+
+  /* Which of a night\u2019s named scalps were off the top three. The victim\u2019s
+     gang is whichever side of the battle the taker was not on. */
+  function fearedIn(gangId, battle, tookOut) {
+    var names = tookOut || [];
+    if (!names.length || !battle) return [];
+    var i = (state.data.battles || []).indexOf(battle);
+    if (i < 0) return [];
+    var top = topThreeByBattle()[i] || {};
+    var foes = (battle.participants || []).filter(function (g) { return g !== gangId; });
+    return names.filter(function (n) {
+      return foes.some(function (g) { return top[g + '|' + n]; });
+    });
+  }
   /* The four things renown is made of, for one fighter. The Heroes board
      and the roster card both read this, so neither can drift away from
      the other, and the weights live in RENOWN in one place. */
   function renownParts(gangId, name) {
-    var p = { earned: 0, parked: 0, kills: 0, hurt: [], honours: [] };
+    var p = { earned: 0, parked: 0, kills: 0, hurt: [], honours: [], feared: [] };
     logXpOf(gangId, name).forEach(function (g) {
       p.earned += g.xp || 0;
       if (g.objective) p.parked += 1;
       p.kills += g.takedowns || 0;
       if (g.injury) p.hurt.push(g.injury);
+      p.feared = p.feared.concat(fearedIn(gangId, g.battle, g.tookOut));
     });
     (state.data.honours || []).forEach(function (o) {
       if (o.gang === gangId && o.fighter === name) p.honours.push(o);
@@ -1665,6 +1754,9 @@
   function renownFrom(p) {
     return p.fought * RENOWN.xp +
            p.kills * RENOWN.takedown +
+           /* The second half of a top-three scalp. The first half is in
+              the takedown above, which every takedown gets. */
+           (p.feared || []).length * RENOWN.takedown +
            p.hurt.length * RENOWN.scar +
            p.honours.length * RENOWN.honour;
   }
@@ -1677,6 +1769,10 @@
     }
     if (p.kills) {
       parts.push((p.kills * RENOWN.takedown) + ' for ' + p.kills + ' taken out');
+    }
+    if ((p.feared || []).length) {
+      parts.push((p.feared.length * RENOWN.takedown) + ' again for ' +
+                 p.feared.join(', ') + ', off the top three');
     }
     if (p.hurt.length) {
       parts.push((p.hurt.length * RENOWN.scar) + ' for ' + p.hurt.length +
@@ -2846,6 +2942,7 @@
 
        every experience point the log has paid them     1 each
        every model they have put out of action          3 each
+       a model who stood in the top three of this board  3 more
        every lasting injury they carry out of a game    2 each
        every honour the arbitrator has written down     5 each
 
@@ -2913,7 +3010,7 @@
       if (!by[key]) {
         by[key] = { gang: gangOf(gangId), name: name, earned: 0, parked: 0,
                     kills: 0, games: 0, down: 0, hurt: [], honours: [],
-                    best: null };
+                    feared: [], best: null };
         order.push(key);
       }
       return by[key];
@@ -2927,6 +3024,7 @@
           /* Stood on a crate: the point counts, the renown does not. */
           if (f.objective) row.parked += 1;
           row.kills += f.takedowns || 0;
+          row.feared = row.feared.concat(fearedIn(r.gang, b, f.tookOut));
           row.games += 1;
           if (f.outOfAction) row.down += 1;
           if (f.injury) row.hurt.push(f.injury);
@@ -3072,6 +3170,8 @@
     host.appendChild(h('p', 'tally-foot',
       'Renown is one point per experience the log has paid them, ' +
       RENOWN.takedown + ' per model they have put out of action, ' +
+      'twice that for one who stood in this board' + '\u2019' + 's top three on the ' +
+      'night it happened, ' +
       RENOWN.scar + ' per lasting injury they carry out of a game, and ' +
       RENOWN.honour + ' per honour the arbitrator has written down. ' +
       'Experience is counted from the log only \u2014 a Leader starts with ' +

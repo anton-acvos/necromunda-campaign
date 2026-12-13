@@ -1352,7 +1352,13 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
 
     { id: 'h2-nate-flamer', gang: 'resource-extraction', fighter: 'Nate',
       title: 'Three Turns, One Flamer', cycle: 2, battle: 'b13-long-odds',
-      what: 'A Prospect on his first game, left on his own with a hand flamer, holding three of Mycelium Section off for three turns together. He went down doing it and came back up on rapid healing, and by the end of it he had seriously injured two of them and put two out of action: eight experience out of one fight, which was more than anybody else at the Long Odds managed and is still the most any Resource Extraction fighter on legs rather than tracks has taken off a game. The Section held the room. They did not get past him to do it.' }
+      what: 'A Prospect on his first game, left on his own with a hand flamer, holding three of Mycelium Section off for three turns together. He went down doing it and came back up on rapid healing, and by the end of it he had seriously injured two of them and put two out of action: eight experience out of one fight, which was more than anybody else at the Long Odds managed and is still the most any Resource Extraction fighter on legs rather than tracks has taken off a game. The Section held the room. They did not get past him to do it.' },
+    { id: 'h2-nate-dice', gang: 'resource-extraction', fighter: 'Nate',
+      title: 'Six Dice and Up Again', cycle: 2, battle: 'b20-weeping-still',
+      what: 'Sola Dosis put six injury dice on him at once on the condenser floor and he came off it with minor injuries and nothing else. The second badge the Prospect has taken in one cycle and the second for the same thing: that he will not go down and stay down. He held three of Mycelium Section off with a hand flamer at the Long Odds, went under and came back up, and has now been shot at harder than anybody in the campaign without once being carried off a floor. Sergeant Heemeyer finally managed it with choke gas under a collapsed hab two games later, which took a weapon that does not have to hit anything. Nobody has done it with a gun.' },
+    { id: 'h2-heemeyer-gas', gang: 'precinct-22', fighter: 'Sergeant Marvin Heemeyer',
+      title: 'Found What Worked', cycle: 2, battle: 'b22-undercroft',
+      what: 'Nobody in the Reach had put Nate on the floor. He held three of Mycelium Section off on his own with a hand flamer for three turns at the Long Odds, went under and came back up, and took six injury dice at once on the condenser floor at the Weeping Still and walked off it with minor injuries. Sergeant Heemeyer put him out of action under a collapsed hab with choke gas out of the Subjugator launcher, which is a weapon that does not have to hit anybody to do it: the gas went on the launcher when he was sworn in and this is what it was for. It is the sergeant\u2019s first badge, which is late for the man who killed Skarper \u201cGofer\u201d Raleski at the Writ Room and caused the first death of the campaign. Precinct 22 lost the Undercroft anyway, on their own call, one flight of stairs under their own precinct house.' }
   ],
 
   /* End-of-cycle actions. Between games a gang spends its fighters on
@@ -1773,6 +1779,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
           fighters: [
             { fighter: 'Slippery Jack',    xp: 2, takedowns: 1, xpFor: 'Turning up, and putting one of them out of action' },
             { fighter: 'Destroying Angel', xp: 9, takedowns: 3,
+              tookOut: ['Bjorn Ironbeard'],
               xpFor: 'Turning up; one for seriously injuring the Charter Master and three more for putting him out of action; two apiece for two more of them',
               note: 'Three of the four Squats who went down are on this one line. Slippery Jack had the fourth.' },
             { fighter: 'Amanita',          xp: 1, xpFor: 'Turning up' },
@@ -1854,8 +1861,10 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
           notes: 'The fifteen came with the discovery, along with the point of reputation for lighting the stack.',
           fighters: [
             { fighter: 'Skorgen "Fixer" Plasen', xp: 2, objective: true, xpFor: 'Standing on an objective, and the point for turning up' },
-            { fighter: 'Krell "Crackles" Rache', xp: 5, takedowns: 1, objective: true, xpFor: 'Three for putting the leader out of action, one for an objective, one for turning up' },
+            { fighter: 'Krell "Crackles" Rache', xp: 5, takedowns: 1, objective: true, tookOut: ['Slippery Jack'],
+              xpFor: 'Three for putting the leader out of action, one for an objective, one for turning up' },
             { fighter: 'Spydr 17', xp: 4, takedowns: 1,
+              tookOut: ['Destroying Angel'],
               xpFor: 'Three for putting Destroying Angel out of action, one for turning up' },
             { fighter: 'Skarper "Gofer" Raleski', xp: 2, objective: true, xpFor: 'Standing on an objective, and the point for turning up' },
             { fighter: 'Kirsche "Deathwish" Pashkel', xp: 1, xpFor: 'Turning up',
@@ -1896,6 +1905,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
             { fighter: 'Daedra', xp: 2, xpFor: 'Turning up, and one for seriously injuring one of their gangers' },
             { fighter: 'Alric',  xp: 2, objective: true, xpFor: 'Turning up, and standing on an objective' },
             { fighter: 'Bob',    xp: 5, takedowns: 1, objective: true,
+              tookOut: ['Okri Goldhands'],
               xpFor: 'Turning up, one for an objective, and three for putting their Drill Master out of action' }
           ] },
         /* Bjorn's side came in second-hand and was filled out afterwards from
@@ -1932,6 +1942,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
           notes: 'The fifteen came with putting a drinking hole on the map. Nothing else came up: Mycelium Section were out of the tunnels before anybody searched them, so the archeotech, if there is any, is still down there.',
           fighters: [
             { fighter: 'Fly Agaric',       xp: 8, takedowns: 2, objective: true,
+              tookOut: ['Carmine'],
               xpFor: 'Turning up, one for an objective, two for killing a ganger, one for seriously injuring the leader and three more for finishing the leader' },
             { fighter: 'Destroying Angel', xp: 4, takedowns: 1, objective: true,
               xpFor: 'Turning up, one for an objective, and two for killing a ganger' },
@@ -2122,6 +2133,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
               takedowns: 2,
               note: 'Held three of the Section off on his own with a hand flamer for three turns, went down doing it, and came back up on rapid healing. Eight experience in one fight, one short of the most anybody in the Reach had taken off a single game at that point, and it was his first.' },
             { fighter: 'Bob', xp: 5, takedowns: 1,
+              tookOut: ['Slippery Jack'],
               xpFor: 'Turning up, two for putting the Section\u2019s leader out of action, and one for seriously injuring somebody else',
               note: 'Put Slippery Jack on the floor, and Slippery Jack has not got up since.' },
             { fighter: 'Daedra', xp: 3, objective: true,
@@ -2209,8 +2221,9 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       summary: 'The other half of the same settlement. Archeo-Acquisitions Team 3 filed on the generatorium they lit themselves and Precinct 22 stood out of it rather than send a patrol to the far end of the sector a second time in a cycle. Relumen is Team 3\u2019s \u2014 fifteen a cycle and a point of reputation standing, on a stack they fixed in cycle one and then had to fight Mycelium Section for. Each half paid out like the concession it was \u2014 sixty credits and a point of reputation to Precinct 22 for the Writ Room, twenty credits and a point of reputation to Team 3 for Relumen, and the going rate to whoever stood out of each \u2014 and Precinct 22 paid forty credits on top to get the deal signed. Two gangs swapped the ground they each already had a claim on, and the Enforcers came out of it forty credits lighter and holding the better room.' }
 ,
 
-    /* Declined. The point of reputation is in; the credits either way are
-       not rolled yet. */
+    /* Declined. The point of reputation is in, and so is the ten credits
+       Bjorn H.C.L.F took for standing out of it. The company's own credits
+       off the seam are not rolled yet. */
     { id: 'b17-hollowbore',
       date: '2026-12-04',
       cycle: 2,
@@ -2220,9 +2233,11 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       winner: 'resource-extraction',
       played: false,
       rewards: [
-        { gang: 'resource-extraction', rep: 1 }
+        { gang: 'resource-extraction', rep: 1 },
+        { gang: 'bjorn-prospectors', credits: 10,
+          notes: 'Ten credits for conceding the seam, which is what the Reach pays a gang that stands out of a call rather than come down and answer it. It is the whole of what Bjorn H.C.L.F got out of ground they lost the race to by a day in cycle one.' }
       ],
-      summary: 'The third time the two Ironhead companies have been pointed at the same ground and the second in two cycles at the bottom of the same shaft, and this one did not get played either. Bjorn H.C.L.F declined, so Hollowbore is Resource Extraction LLC\u2019s: Mine Workings, twenty a cycle or two respirators out of the stores, on a seam Bjorn lost the race to by a day in cycle one and then gave up without coming down for it. It is the company\u2019s first ground in the deep, and it squares the ledger between them \u2014 Bjorn took the Blind Magazine when the company stood out of that one last week, and the company take the seam one wall over when Bjorn stand out of this. The credits have not been rolled yet.' }
+      summary: 'The third time the two Ironhead companies have been pointed at the same ground and the second in two cycles at the bottom of the same shaft, and this one did not get played either. Bjorn H.C.L.F declined, so Hollowbore is Resource Extraction LLC\u2019s: Mine Workings, twenty a cycle or two respirators out of the stores, on a seam Bjorn lost the race to by a day in cycle one and then gave up without coming down for it. It is the company\u2019s first ground in the deep, and it squares the ledger between them \u2014 Bjorn took the Blind Magazine when the company stood out of that one last week, and the company take the seam one wall over when Bjorn stand out of this. Bjorn H.C.L.F took ten credits for conceding, which is the going rate and the only thing they got off the seam; the company’s own credits have not been rolled yet.' }
 ,
 
     { id: 'b18-dust-quarter',
@@ -2239,6 +2254,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
           notes: 'Thirty for the fight and a point of reputation for winning it, twenty for the side job, and twenty for putting a block of Old Ruins on the map. The ruins also gave up a vial of Psychofamile Pheromones, which is the second piece of archeotech Team 3 have pulled out of the deep and the first one-shot anybody in the Reach has found.',
           fighters: [
             { fighter: 'Krell "Crackles" Rache', xp: 5, takedowns: 1,
+              tookOut: ['Carmine'],
               xpFor: 'Turning up, three for putting the Chem Mother out of action, and one for seriously injuring somebody else' },
             { fighter: 'Spydr 17', xp: 4,
               xpFor: 'Turning up, and seriously injuring one of theirs',
@@ -2290,6 +2306,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
           notes: 'Fifty for the win, ten for the side job and the point of reputation that came through on its own, and then the experience: twenty-nine across seven fighters, which is more than any gang in the Reach has taken off a single game. Eleven of it went to a Brute. The company carried five Escher off the condensers and lost one body of their own to it \u2014 Helga, who went down to Claire\u2019s decision and came up with a critical injury on the sheet.',
           fighters: [
             { fighter: 'Bob', xp: 11, objective: true, takedowns: 2,
+              tookOut: ['Carmine'],
               xpFor: 'Turning up, an objective, four for seriously injuring theirs, three for putting their leader out of action, and two for another',
               note: 'Eleven experience out of one fight, which beats the Destroying Angel\u2019s nine at the Hollowbore and is the most anybody in the Reach has taken off a floor. The Vartijan Exo-Driller put the Chem Mother down \u2014 Carmine has now been carried off three games running \u2014 and a second of them after her. A Brute with no skills and no advances did more on the condensers than either of the champions standing next to it.' },
             { fighter: 'Nate', xp: 4, objective: true, takedowns: 1,
@@ -2301,6 +2318,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
             { fighter: 'Helga', xp: 3, takedowns: 1, outOfAction: true,
               injury: 'Critical injury',
               xpFor: 'Turning up, and two for putting one of theirs out of action',
+              tookOut: ['Claire'],
               note: 'Charged Claire down across the condenser floor in the exo-rig and put the Gun Maiden out of action with it. Claire set off whatever she was still carrying on the way down and the Exo Master went out of action in the blast: a critical injury, and in recovery until somebody sees to it. The only body the company lost all night, and the only thing any Escher did to an Ironhead.' },
             { fighter: 'Alric', xp: 3,
               xpFor: 'Turning up, and two for seriously injuring theirs',
@@ -2322,6 +2340,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
               xpFor: 'Turning up, an objective, and two for seriously injuring two of theirs',
               note: 'The Death Maiden came off the Last Round a point tougher than the Blade Maiden who went into it, and the Weeping Still has taken that point straight back off her. She put two Squats down hard before it happened.' },
             { fighter: 'Claire', xp: 3, takedowns: 1, outOfAction: true,
+              tookOut: ['Helga'],
               xpFor: 'Turning up, and two for putting a champion out of action',
               note: 'Helga came at her across the condenser floor in the exo-rig and Claire did not get out of the way. She went down to the charge, and on the way down she took whatever she was carrying and went up with it — the Exo Master came out of the blast seriously hurt. Out cold afterwards with nothing lasting on it, which is the cheapest anybody has got off a decision like that. The only fighter in Escher colours to put an Ironhead on the floor, and a champion at that.' },
             { fighter: 'Jean', xp: 2, outOfAction: true, injury: 'Horrid Scars',
@@ -2357,6 +2376,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
           notes: 'Fifty for the mission and a point of reputation for holding the room, then fifteen for putting a Bullet Den on the map. The Witchseed came out of the same racks \u2014 the second piece of archeotech the Section have pulled out of the deep in three days, and the one nobody in the Reach wanted to be the gang to find.',
           fighters: [
             { fighter: 'Fly Agaric', xp: 6, takedowns: 1, objective: true,
+              tookOut: ['SlugHead Krell'],
               xpFor: 'Turning up, an objective, two for putting one of theirs out of action, one for seriously injuring another, and one apiece for two recovery tests she helped with',
               note: 'The fighter she put out of action was SlugHead Krell, and he did not get up: the roll that followed came up sixty-six and the lead slug in his head went off. The first death Mycelium Section have caused, and the Phantom is the one who caused it.' },
             { fighter: 'Death Cap', xp: 2, objective: true,
@@ -2384,6 +2404,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
           notes: 'Thirty for the loss roll and thirty for the side job, which Runt-biter did: the evidence Precinct 22 planted down there came up out of the Powder Room in his hands and went to the Delaque. Fourteen experience across four fighters and eight of it to Drak. The company also came back one body short \u2014 SlugHead Krell went down and stayed down \u2014 and his cleaver, his combat shotgun and the only bike in Sumptown are back in the lockup, which is the whole of what the night paid them in kit.',
           fighters: [
             { fighter: 'Drak', xp: 8, objective: true, takedowns: 2,
+              tookOut: ['Destroying Angel', 'Ergot'],
               xpFor: 'Turning up, an objective, one for seriously injuring a champion, three for putting a champion out of action, and two for the beast',
               note: 'Eight experience off one floor, which puts Drak level with Fly Agaric at the Last Round and with Nate at the Long Odds, and behind only the Destroying Angel\u2019s nine at the Hollowbore and Bob\u2019s eleven on the condensers. She is the fighter Drak put down here. Ergot went down with her and has had Hatred (Drak) on its card ever since.' },
             { fighter: 'Chain-tooth Dax', xp: 2, objective: true,
@@ -2407,11 +2428,26 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       winner: 'sumptown',
       played: true,
       rewards: [
-        { gang: 'sumptown', rep: 1,
-          notes: 'A point of reputation for the win. The credits and the experience have not come through.' },
-        { gang: 'bjorn-prospectors' }
+        { gang: 'sumptown', primary: 30, rep: 1, xp: 15,
+          takedowns: 2,
+          notes: 'Thirty credits for the win and the point of reputation with it. Fifteen experience across all seven who turned out, which is the first time the whole company has been on one sheet, and seven of it to Drak.',
+          fighters: [
+            { fighter: 'Drak', xp: 7, takedowns: 2,
+              tookOut: ['Okri Goldhands'],
+              xpFor: 'Turning up, one for seriously injuring Okri Goldhands, three for putting the champion out of action after it, and two for a second of them',
+              note: 'Seven off the stalls a week after eight off the Powder Room. The eight is still the heaviest night any Sumptown fighter has had and this ties Grub Knuckle’s seven at the Rendering behind it, which means the two biggest hauls in the company’s record both belong to a leader who had one point of experience to his name before this cycle started. Fifteen of Drak’s sixteen has come in the last two games.' },
+            { fighter: 'Chain-tooth Dax', xp: 1, xpFor: 'Turning up' },
+            { fighter: 'Dunny Smokestack', xp: 2, xpFor: 'Turning up, and one for a serious injury' },
+            { fighter: 'Grub Knuckle', xp: 1, xpFor: 'Turning up' },
+            { fighter: 'Runt-biter', xp: 1, xpFor: 'Turning up' },
+            { fighter: 'Stubs Johnson', xp: 1, xpFor: 'Turning up' },
+            { fighter: 'Wally Sump-Sucker', xp: 2, xpFor: 'Turning up, and one for a serious injury',
+              note: 'The first time Wally Sump-Sucker has appeared on a sheet with any experience next to the name.' }
+          ] },
+        { gang: 'bjorn-prospectors', outOfAction: 2,
+          notes: 'Two of the company went down and Okri Goldhands was one of them, seriously injured and then put out by Drak in the same breath. Nothing from their own side has been filed: no credits, no experience, and no word on what the night left on the sheets.' }
       ],
-      summary: 'Sumptown Industries filed on ground they do not touch for the second time in two cycles and won it on the second try. The Cog Market is a Tech Bazaar, fifteen a cycle, and it is four territories west of everything the company owns \u2014 every holding they have is at the far end of the sector by the Brood Vats. What does open onto the stalls is Bjorn\u2019s Cinder Yard, so the Prospectors answered, and the Prospectors lost. It is the first thing Sumptown Industries have taken off a played game since the Harvest Yard in cycle one, it comes a week after they left SlugHead Krell dead on the floor of the Powder Room, and it is the only holding in the Reach that touches nothing else its owner has. A point of reputation came with it. Nothing else about the night has been filed: no credits, no experience, and no word on who was carried off.' },
+      summary: 'Sumptown Industries filed on ground they do not touch for the second time in two cycles and won it on the second try. The Cog Market is a Tech Bazaar, fifteen a cycle, and it is four territories west of everything the company owns \u2014 every holding they have is at the far end of the sector by the Brood Vats. What does open onto the stalls is Bjorn\u2019s Cinder Yard, so the Prospectors answered, and the Prospectors lost. It is the first thing Sumptown Industries have taken off a played game since the Harvest Yard in cycle one, it comes a week after they left SlugHead Krell dead on the floor of the Powder Room, and it is the only holding in the Reach that touches nothing else its owner has. Thirty credits and a point of reputation came with it, and fifteen experience across all seven Goliaths, which is the first time the whole company has been on one sheet. Seven of that went to Drak, who seriously injured Okri Goldhands and then put the champion out of action, and put a second Squat out after him — eight off the Powder Room one week and seven off the stalls the next, from a leader who had a single point of experience to his name when the cycle opened. Nothing from Bjorn H.C.L.F has been filed at all.' },
     { id: 'b22-undercroft',
       cycle: 2,
       scenario: 'Expedition',
@@ -2422,10 +2458,28 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       rewards: [
         { gang: 'resource-extraction', primary: 50, credits: 20, rep: 1,
           gear: [{ piece: 'archaeotoaster' }],
-          notes: 'Fifty for the job, a point of reputation for the win, and twenty for putting a block of Old Ruins on the map. What came up out of the rubble with it was the Archaeotoaster, which does nothing whatsoever and pays its holder a standing point of reputation for having one, so the night was worth two points of name to the company and seventy credits. The experience has not been filed.' },
-        { gang: 'precinct-22' }
+          outOfAction: 1,
+          notes: 'Fifty for the job, a point of reputation for the win, and twenty for putting a block of Old Ruins on the map. What came up out of the rubble with it was the Archaeotoaster, which does nothing whatsoever and pays its holder a standing point of reputation for having one, so the night was worth two points of name to the company and seventy credits. Nate went down to choke gas and the experience has not been filed.' },
+        { gang: 'precinct-22', primary: 20, xp: 8,
+          takedowns: 1, outOfAction: 1,
+          notes: 'Twenty credits for the loss and eight experience across the five who were on the sheet. The Captain was carried out of it.',
+          fighters: [
+            { fighter: 'Precinct Captain Uriel', xp: 1, outOfAction: true, injury: 'In recovery',
+              xpFor: 'Turning up',
+              note: 'Carried off the floor of the Undercroft and into recovery, which means Lady Haera’s own appointment spends the downtime recovering and does nothing else with it. One flight of stairs under his own precinct house.' },
+            { fighter: 'Sergeant Daniel \"Backbreaker\" Jones', xp: 2,
+              xpFor: 'Turning up, and one off an out of action' },
+            { fighter: 'Sergeant Marvin Heemeyer', xp: 3, takedowns: 1,
+              tookOut: ['Nate'],
+              xpFor: 'Turning up, and two for putting Nate out of action',
+              note: 'Choke gas out of the Subjugator launcher, under a collapsed hab, on the Prospect who walked off the Weeping Still having survived six injury dice at once. Nate went down to a gas cloud.' },
+            { fighter: 'Azazel the Unbroken', xp: 1, xpFor: 'Turning up',
+              note: 'Ran.' },
+            { fighter: 'Specialist Hazzard', xp: 1, xpFor: 'Turning up',
+              note: 'Did not hit anything all night.' }
+          ] }
       ],
-      summary: 'Precinct 22 walked their own call down into I-02 and Resource Extraction LLC came down after them and held it. The Enforcers have now been into the deep three times this cycle and have come out of it with the Writ Room and nothing else; this one was their own choosing and the company took the floor off them. For Resource Extraction LLC it is the fifth fight of the cycle and the second they have won in a week, after the Weeping Still \u2014 and they have a sixth still to come, the call they filed on Mycelium Section for the Long Odds. What they found is a collapsed block of old habs, Old Ruins worth twenty a cycle, and the joke of it is where: four of the six tunnels out of I-02 come up inside the Enforcers\u2019 own block, the precinct house among them. It is the only charted cell in the deep that opens straight into somebody\u2019s stronghold, Precinct 22 went down one flight of their own stairs to reach it, and they still did not come up holding it. The company came out of it with seventy credits, a point of reputation, and the Archaeotoaster \u2014 a working bread-toasting machine out of the Dark Age of Technology that does nothing of any value and pays a standing point of reputation to whoever owns one, which is the second piece of archeotech in the Reach worth more as a thing to have than a thing to use. Their experience has not been filed, nor any casualties on either side, and nobody holds the ground.' },
+      summary: 'Precinct 22 walked their own call down into I-02 and Resource Extraction LLC came down after them and held it. The Enforcers have now been into the deep three times this cycle and have come out of it with the Writ Room and nothing else; this one was their own choosing and the company took the floor off them. For Resource Extraction LLC it is the fifth fight of the cycle and the second they have won in a week, after the Weeping Still \u2014 and they have a sixth still to come, the call they filed on Mycelium Section for the Long Odds. What they found is a collapsed block of old habs, Old Ruins worth twenty a cycle, and the joke of it is where: four of the six tunnels out of I-02 come up inside the Enforcers\u2019 own block, the precinct house among them. It is the only charted cell in the deep that opens straight into somebody\u2019s stronghold, Precinct 22 went down one flight of their own stairs to reach it, and they still did not come up holding it. The company came out of it with seventy credits, a point of reputation, and the Archaeotoaster \u2014 a working bread-toasting machine out of the Dark Age of Technology that does nothing of any value and pays a standing point of reputation to whoever owns one, which is the second piece of archeotech in the Reach worth more as a thing to have than a thing to use. Precinct 22 have filed their half of it: twenty credits for the loss, eight experience across five, Captain Uriel carried off the floor and into recovery, and Sergeant Heemeyer putting Nate out of action with choke gas out of the Subjugator launcher — the Prospect who walked off the Weeping Still having survived six injury dice at once went down to a gas cloud under a collapsed hab. The company’s own experience has not been filed, and nobody holds the ground.' },
     { id: 'b23-i-18',
       cycle: 2,
       scenario: 'Expedition',
