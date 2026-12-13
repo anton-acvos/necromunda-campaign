@@ -1299,7 +1299,16 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       gear: [{ piece: 'witchseed' }],
       what: 'The Witchseed bought off Mycelium Section for a hundred and twenty, twenty under book. Somebody in the company is going to end up with the Wyrd keyword and a power to go with it' },
     { id: 'l1-chymist-rosalyn', cycle: 1, gang: 'chymist-cult', amount: -60,
-      what: 'Totally Legal Zombification \u2014 sixty credits spent turning Rosalyn, who died of the Last Round, into a Death Maiden' }
+      what: 'Totally Legal Zombification \u2014 sixty credits spent turning Rosalyn, who died of the Last Round, into a Death Maiden' },
+    /* The first loan in the Reach. The same twenty credits written down
+       twice, like the restitution and the passage money, except that
+       these ones are owed back: the term is in the words, because a
+       debt nobody has repaid yet is not a number in anybody\u2019s stash.
+       When it comes back it goes in as its own pair. */
+    { id: 'l2-mycelium-loan-out', cycle: 2, gang: 'mycelium', amount: -20,
+      what: 'Lent to Sola Dosis for one cycle \u2014 twenty credits out of the Section\u2019s stash, due back in cycle three. The two of them have been called out against each other twice and Mycelium Section took the Black Ledger off them without a shot being fired; this is the first time anybody in the Reach has lent anybody anything rather than paid them' },
+    { id: 'l2-chymist-loan-in', cycle: 2, gang: 'chymist-cult', amount: 20,
+      what: 'Borrowed from Mycelium Section for one cycle \u2014 twenty credits in, due back in cycle three. Sola Dosis have been in more fights this cycle than anybody in the Reach and have taken no ground out of any of them' }
   ],
 
   /* What the Reach remembers a fighter for. Experience and takedowns
@@ -2028,7 +2037,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
           notes: 'The last twenty came off the find itself: a working corpse farm, which pays whoever is standing in it. Carmine was still in recovery from the Last Round and Rosalyn was still waiting on a doc, so the Cult went down a leader and a ganger short and won anyway.',
           fighters: [
             { fighter: 'Jean', xp: 1, xpFor: 'Turning up',
-              outOfAction: true, injury: 'Hand Injury (-1 Attacks)',
+              outOfAction: true, injury: 'Hand Injury (-1 Weapon Skill)',
               note: 'The only Escher to go down, and the only one to come up with something lasting. The hand does not close the way it did.' },
             { fighter: 'Marie', xp: 2,
               xpFor: 'Turning up, and one for getting somebody back on their feet' },
