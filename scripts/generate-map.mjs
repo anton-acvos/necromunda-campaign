@@ -1918,16 +1918,17 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
             { fighter: 'Kirsche "Deathwish" Pashkel', xp: 1, xpFor: 'Turning up',
               note: 'Ran out of ammunition while missing exclusively.' }
           ] },
-        { gang: 'mycelium', primary: 10, xp: 7, takedowns: 0, outOfAction: 2,
+        { gang: 'mycelium', primary: 10, xp: 7, takedowns: 0, outOfAction: 3,
           fighters: [
             { fighter: 'Slippery Jack', xp: 2, objective: true, xpFor: 'An objective, and the point for turning up',
               outOfAction: true, injury: 'Enfeebled (-1 Toughness)' },
             { fighter: 'Destroying Angel', xp: 1, xpFor: 'Turning up',
               outOfAction: true, note: 'Out cold, and came up with nothing lasting.' },
             { fighter: 'Amanita', xp: 1, xpFor: 'Turning up',
-              note: 'Bottled out and ran, which is not the same as being carried off: she left the board on her own legs with nothing on her. Team 3 claimed no experience for her, and they would have taken two had they put her down. The gang record counted her as a casualty for a cycle and a half and she never was one.' },
+              note: 'Bottled out and ran, which is not the same as being carried off: she left the board on her own legs with nothing on her. Team 3 claimed no experience for her, and they would have taken two had they put her down. The gang record counted her as a casualty for a cycle and a half and she never was one: the third body was Puffball.' },
             { fighter: 'Galerina', xp: 2, objective: true, xpFor: 'An objective, and the point for turning up' },
-            { fighter: 'Puffball', xp: 1, xpFor: 'Turning up' }
+            { fighter: 'Puffball', xp: 1, xpFor: 'Turning up',
+              outOfAction: true, note: 'Out cold, and came up with nothing lasting. He is the third of the three Mycelium Section counted off the floor at Relumen, and for a cycle and a half the record had the body against Amanita instead.' }
           ] }
       ],
       summary: 'Archeo-Acquisitions Team 3 beat Mycelium Section off the approach and then did what Van Saar do: read the fault, cleared it, and brought the stack back up. One rep for the fight and one for the light, twenty credits for the win, twenty for the side job and fifteen for lighting the place at all. The claw came out of a maintenance cradle nobody had opened.' },

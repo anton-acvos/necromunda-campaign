@@ -4736,7 +4736,7 @@
           "primary": 10,
           "xp": 7,
           "takedowns": 0,
-          "outOfAction": 2,
+          "outOfAction": 3,
           "fighters": [
             {
               "fighter": "Slippery Jack",
@@ -4757,7 +4757,7 @@
               "fighter": "Amanita",
               "xp": 1,
               "xpFor": "Turning up",
-              "note": "Bottled out and ran, which is not the same as being carried off: she left the board on her own legs with nothing on her. Team 3 claimed no experience for her, and they would have taken two had they put her down. The gang record counted her as a casualty for a cycle and a half and she never was one."
+              "note": "Bottled out and ran, which is not the same as being carried off: she left the board on her own legs with nothing on her. Team 3 claimed no experience for her, and they would have taken two had they put her down. The gang record counted her as a casualty for a cycle and a half and she never was one: the third body was Puffball."
             },
             {
               "fighter": "Galerina",
@@ -4768,7 +4768,9 @@
             {
               "fighter": "Puffball",
               "xp": 1,
-              "xpFor": "Turning up"
+              "xpFor": "Turning up",
+              "outOfAction": true,
+              "note": "Out cold, and came up with nothing lasting. He is the third of the three Mycelium Section counted off the floor at Relumen, and for a cycle and a half the record had the body against Amanita instead."
             }
           ]
         }
