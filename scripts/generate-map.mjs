@@ -119,6 +119,39 @@ const edgeKey = (a, b) => {
   return ka < kb ? `${ka}|${kb}` : `${kb}|${ka}`;
 };
 
+/* ---------- what each kind of ground does to a fight ----------
+
+   A territory card carries a battlefield effect that applies in any
+   battle where that ground is the stake. It belongs to the kind of
+   ground rather than to the holding, so it is written down once per
+   type here and hung on the territory at emit: every Mine Workings in
+   the Reach raises the same dust, and nobody has to remember to copy
+   it onto the next one somebody charts.
+
+   A Settlement has no battlefield effect printed on its card and is
+   not in this table. A holding that sets its own `effect` keeps it:
+   the house territories are not on these pages. */
+const BATTLEFIELD = {
+  'Bullet Den':       'Plentiful Ammo: once per round each gang may perform a Reload action as a free action.',
+  'Mess Shack':       'Well Fed: all models increase their Leadership characteristic by 1.',
+  'Rogue Doc Shop':   'Supplies Everywhere: when a fighter offers assistance, add two Injury dice instead of one.',
+  'Fence Hangout':    'Scrapper’s Delight: gangs gain an additional D3x10 credits for completing their side job.',
+  'Drinking Hole':    'Bar Brawl: no ranged weapons may be used during the first round.',
+  'Bounty Den':       'Bounty Board: each player generates an additional side job.',
+  'Generatorium':     'Power Glow: the Visibility (X") rule has no effect.',
+  'Corpse Farm':      'Paid in Kind: gangs earn 10 credits for each enemy model they take out of action.',
+  'Tunnels':          'Twisting Tunnels: the Tunnel Warfare rule is in effect.',
+  'Tech Bazaar':      'Mind the Merchandise: weapons with the Blast (3"/5") and Template traits may not be used during the first round.',
+  'Promethium Cache': 'Plentiful Promethium: every weapon with the Blaze (X+) trait increases X by 1, so Blaze (5+) becomes Blaze (4+).',
+  'Collapsed Dome':   'Dangerous Footing: a natural 1 on an Agility test deals the model making it an additional Str -, AP -, D1 hit that automatically wounds, with no saves allowed.',
+  'Mine Workings':    'Mine Dust Clouds: the Visibility (18") rule is in effect.',
+  'Bone Shrine':      'Revered Shrine: the defender places a marker within 6" of the centre of the battlefield. Fighters earn experience for controlling the shrine as if it were an objective.',
+  'Gambling Den':     'Fortune Favours the Bold: each player may re-roll one dice, once per player per battle.',
+  'Synth Still':      'Toxic Vats: increase the AP of every weapon with the Toxin (X+) trait by 1.',
+  'Old Ruins':        'Scattered Debris: models at a weapon’s long range and not in cover increase their Save characteristic by 1.',
+  'Fighting Pit':     'Playing to the Crowd: a model earns an additional 1 XP when a close combat attack of theirs leaves an enemy model seriously injured or damaged, or takes one out of action.'
+};
+
 /* ---------- the outer section: 22 holdings in ring order ---------- */
 
 const outer = [
@@ -130,7 +163,7 @@ const outer = [
   { id: 'coil-gardens',       name: 'The Coil Gardens',       type: 'Fence Hangout',         owner: null,                   settlement: false,  income: 15, boon: 'Or recruit a Dome Runner at a 30 credit discount, if you have none', notes: 'Pipework grown into a thicket, and a dozen quiet doors inside it. Whatever leaves the sector by the back way goes through here first.' },
   { id: 'reclaimers-breach',  name: "Reclaimers' Breach",     type: 'Settlement',            owner: 'archeo-3',             settlement: true,   income: 15, boon: 'Or recruit a ganger at a 25 credit discount', notes: 'Team 3 cut their way in here and named it for the work. The Tech-Acquisitor party staged out of this hold; their last transmission was a set of coordinates and nothing else.' },
   { id: 'generatorium',       name: 'The Generatorium',       type: 'Generatorium',          owner: 'archeo-3',             settlement: false,  income: 15, standing: '+1 Reputation', rep: 1, notes: 'Plasma conduits that have not gone cold in ten thousand years. Team 3 metered the output before they posted a single guard.' },
-  { id: 'cog-market',         name: 'The Cog Market',         type: 'Tech Bazaar',           owner: 'sumptown',                   settlement: false,  income: 15, notes: 'The up-hive draught comes down the old vent and keeps the stalls cool. Half the tech on the tables was still working when somebody pulled it out.' },
+  { id: 'cog-market',         name: 'The Cog Market',         type: 'Tech Bazaar',           owner: 'sumptown',                   settlement: false,  income: 15, standing: 'An extra Trading Post roll every post-cycle, and the stalls are always open to the holder', notes: 'The up-hive draught comes down the old vent and keeps the stalls cool. Half the tech on the tables was still working when somebody pulled it out.' },
   { id: 'cinder-yard',        name: 'Cinder Yard',            type: 'Mine Workings',         owner: 'bjorn-prospectors',    settlement: false,  income: 20, boon: 'Or take two respirators', notes: 'Ash heaps that shift without warning. Three gangs are still down there somewhere.' },
   { id: 'grudgehold',         name: 'Grudgehold',             type: 'Settlement',            owner: 'bjorn-prospectors',    settlement: true,   income: 15, boon: 'Or recruit a ganger at a 25 credit discount', notes: 'Cut into the rock and ledgered to the last slate. Bjorn filed the claim first and has the paperwork to prove it.' },
   { id: 'holestead',          name: 'Holestead',              type: 'Settlement',            owner: 'resource-extraction',  settlement: true,   income: 15, boon: 'Or recruit a ganger at a 25 credit discount', notes: 'Company housing, company store, company arbitration. Resource Extraction filed second and disputes that it matters.' },
@@ -655,7 +688,7 @@ const territories = outerSeeds.map((s) => {
     boon: t.boon,
     standing: t.standing,
     rep: t.rep || null,
-    effect: t.effect,
+    effect: t.effect || BATTLEFIELD[t.type] || null,
     /* Set below, off the open challenges. Nobody marks this by hand. */
     contested: false,
     bordersInner,
@@ -727,6 +760,7 @@ const WALKED = {
     type: 'Drinking Hole',
     owner: null,
     income: 15,
+    boon: 'Or recruit a Hive Watcher at a 30 credit discount, if you have none',
     notes: 'The Chymist Cult filed on this one for the air and found a bar: a drinking hole one wall over from the Hollowbore, still stocked, still standing, and nobody behind the counter for a very long time. Mycelium Section held the room and left in a hurry. Nobody holds the ground.'
   },
 
@@ -759,6 +793,7 @@ const WALKED = {
     type: 'Mess Shack',
     owner: null,
     income: 15,
+    boon: 'Or recruit a Slopper at a 30 credit discount, if you have none',
     notes: 'Five charted tunnels meet at I-16 and what sits in the middle of them is a mess shack: long tables, a cold range, and stores that somebody has been keeping stocked. Bjorn H.C.L.F walked the hub and Precinct 22 came down the length of the sector after them. The Enforcers held the room. Nobody holds the ground.'
   },
 
@@ -796,6 +831,7 @@ for (const s of innerSeeds) {
     boon: found ? found.boon || null : null,
     standing: found ? found.standing || null : null,
     rep: found ? found.rep || null : null,
+    effect: found ? found.effect || BATTLEFIELD[found.type] || null : null,
     contested: false,
     labelX: lx,
     labelY: ly,
