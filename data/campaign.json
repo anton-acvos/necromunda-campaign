@@ -274,7 +274,7 @@
       "roster": "data/rosters/mycelium.json"
     },
     {
-      "rating": 1365,
+      "rating": 1715,
       "motto": "",
       "id": "precinct-22",
       "name": "Precinct 22",
@@ -3757,6 +3757,34 @@
         }
       ],
       "what": "Both sets of smoke grenades sold, off Fly Agaric and Destroying Angel, and the fifteen spent on knives the same afternoon. The Section goes into cycle three with no way to make cover of its own, which is a strange thing for a Delaque gang to have chosen"
+    },
+    {
+      "id": "l2-income-precinct",
+      "cycle": 2,
+      "gang": "precinct-22",
+      "amount": 135,
+      "what": "Cycle two income — 95 off four holdings and 40 for four reputation. Rustfall Row, Precinct House 22, the Pit Market and the Writ Room are all five up for sitting in one unbroken run of Palanite ground, which is 20, 20, 25 and 30. The Precinct is the only gang in the Reach with nothing cut off from the rest of it"
+    },
+    {
+      "id": "l2-precinct-territory-work",
+      "cycle": 2,
+      "gang": "precinct-22",
+      "amount": 75,
+      "what": "Five officers put on the ground at the end of the cycle at fifteen a head — Jamie Burton, Azazel, Daniel, Cave Johnson and Specialist Ian, which is the same five-man collection detail the Precinct ran in cycle one with Specialist Ian in Jones’s place"
+    },
+    {
+      "id": "l2-precinct-sanctioner",
+      "cycle": 2,
+      "gang": "precinct-22",
+      "amount": -260,
+      "what": "An Enforcer ‘Sanctioner’ Pattern Automata sworn into the Precinct — two hundred and thirty-five off the patrol list and twenty-five to swap the heavy shock baton for a concussion cannon. Two hundred and sixty credits is the most anybody in the Reach has paid for a single body, nearly three times what the Captain paid for Ironwood, and it is the first automaton on any sheet in the campaign"
+    },
+    {
+      "id": "l2-precinct-mastiff",
+      "cycle": 2,
+      "gang": "precinct-22",
+      "amount": -75,
+      "what": "A Hardcase cyber-mastiff for Precinct Captain Uriel, seventy-five credits. The Captain spent the downtime on a slab after the Undercroft and came off it with a dog"
     }
   ],
   "honours": [
@@ -4684,6 +4712,138 @@
       "action": "Advance: Backstab (random)",
       "notes": "The second level of the cycle and a four on the table for it, which is a primary skill off a set the player does not choose. Out of the hat came Backstab: every melee weapon she carries gains a point of strength against anybody engaged with more than one model. Five credits rather than ten, because it was drawn. The Section now have three skills on a Shadow who turned up to her first three games and watched.",
       "audit": "Galerina carries a stub gun and a heavy flamer and no melee weapon at all, so Backstab does nothing until somebody buys her a knife. A fighting knife is five credits at the Trading Post and carries the trait already."
+    },
+    {
+      "id": "e2-precinct-uriel",
+      "cycle": 2,
+      "gang": "precinct-22",
+      "fighter": "Precinct Captain Uriel",
+      "action": "In recovery — no action",
+      "notes": "Carried off the floor of the Undercroft when Resource Extraction LLC took it, and the Precinct spent the downtime without its Captain. He is the only officer on the sheet who did not act, and the only one who had seventy-five credits spent on him: a Hardcase cyber-mastiff, bought for a man who was not well enough to collect it himself."
+    },
+    {
+      "id": "e2-precinct-heemeyer",
+      "cycle": 2,
+      "gang": "precinct-22",
+      "fighter": "Sergeant Marvin Heemeyer",
+      "action": "Training",
+      "xp": 2,
+      "notes": "The Sergeant who put choke gas out of a Subjugator launcher onto a Prospect under a collapsed hab, back on the range for the second cycle running."
+    },
+    {
+      "id": "e2-precinct-jones",
+      "cycle": 2,
+      "gang": "precinct-22",
+      "fighter": "Sergeant Daniel \"Backbreaker\" Jones",
+      "action": "Trading post",
+      "notes": "One of the Precinct’s two slots at the post. Jones worked a territory in cycle one and went to the counter in cycle two; the Captain, who went to the counter in cycle one, was in no condition to go anywhere."
+    },
+    {
+      "id": "e2-precinct-ironwood",
+      "cycle": 2,
+      "gang": "precinct-22",
+      "fighter": "Patrolman Sergeant Ironwood",
+      "action": "Trading post",
+      "notes": "The other slot, and the first downtime action Ironwood has taken: he was sworn in at the end of cycle one and has not been on a floor since. He turns up Connected, which is what makes a second trip to the counter worth giving a Champion to."
+    },
+    {
+      "id": "e2-precinct-hazzard",
+      "cycle": 2,
+      "gang": "precinct-22",
+      "fighter": "Specialist Hazzard",
+      "action": "Training",
+      "xp": 2,
+      "notes": "The Precinct’s sniper, trained in both cycles, and the only officer on the sheet whose advance this downtime can be read straight off his own experience."
+    },
+    {
+      "id": "e2-precinct-burton",
+      "cycle": 2,
+      "gang": "precinct-22",
+      "fighter": "Jamie Burton",
+      "action": "Working a territory",
+      "notes": "Fifteen credits. The Prospect has collected in both cycles and has not been on a floor since the Writ Room."
+    },
+    {
+      "id": "e2-precinct-azazel",
+      "cycle": 2,
+      "gang": "precinct-22",
+      "fighter": "Azazel the Unbroken",
+      "action": "Working a territory",
+      "notes": "A Sanctioned Wyrd put to work collecting for the second cycle running, and for the second cycle running the advance was paid for out of something other than this."
+    },
+    {
+      "id": "e2-precinct-daniel",
+      "cycle": 2,
+      "gang": "precinct-22",
+      "fighter": "daniel",
+      "action": "Working a territory",
+      "notes": "Fifteen credits. The juve has collected in both cycles and has still never been written onto a battle sheet — one experience at the start of the campaign and one experience now, which is the quietest card in the Reach."
+    },
+    {
+      "id": "e2-precinct-johnson",
+      "cycle": 2,
+      "gang": "precinct-22",
+      "fighter": "Cave Johnson",
+      "action": "Working a territory",
+      "notes": "Fifteen credits, and the third cycle in a row the Brawler has been put on the ground rather than on the range."
+    },
+    {
+      "id": "e2-precinct-ian",
+      "cycle": 2,
+      "gang": "precinct-22",
+      "fighter": "Specialist Ian",
+      "action": "Working a territory",
+      "notes": "Fifteen credits. The Gunner trained in cycle one and collected in cycle two, which is the reverse of what Jones did, and the two of them swapped places on the detail."
+    },
+    {
+      "id": "e2-precinct-azazel-roll",
+      "cycle": 2,
+      "gang": "precinct-22",
+      "fighter": "Azazel the Unbroken",
+      "action": "Advancement roll: 12",
+      "notes": "Twelve on two dice, which is the best roll anybody in the Reach has made in two cycles of downtime. Azazel made a ten in cycle one and a twelve in cycle two: the Sanctioned Wyrd has now had the two highest rolls in the campaign on consecutive sheets.",
+      "audit": "Precinct House 22 have not filed fighter experience for b15-writ-room or b16-relumen, both cycle two. Azazel reads eleven experience in the log, which is level four with level five at thirteen, so the level behind this roll is in one of those two unfiled games."
+    },
+    {
+      "id": "e2-precinct-azazel-advance",
+      "cycle": 2,
+      "gang": "precinct-22",
+      "fighter": "Azazel the Unbroken",
+      "action": "Advance: Paroxysm (Malstrain wyrd power)",
+      "notes": "A twelve buys something no table has a line for, and what the Wyrd came back with is a second wyrd power: Paroxysm, off the Malstrain discipline. The Precinct are the Palanite enforcers of the Reach and they now have a sanctioned psyker on the payroll carrying a power out of the thing the Palanites exist to put down."
+    },
+    {
+      "id": "e2-precinct-heemeyer-roll",
+      "cycle": 2,
+      "gang": "precinct-22",
+      "fighter": "Sergeant Marvin Heemeyer",
+      "action": "Advancement roll: 11",
+      "notes": "Eleven on two dice, the second best roll of the Precinct’s downtime and the second best in the Reach after the one Azazel made an hour earlier.",
+      "audit": "Heemeyer reads fifty experience in the log plus two for training, which is level ten with level eleven at sixty-one, so the level behind this roll is in b15-writ-room or b16-relumen — neither of which has had its fighter experience filed."
+    },
+    {
+      "id": "e2-precinct-heemeyer-advance",
+      "cycle": 2,
+      "gang": "precinct-22",
+      "fighter": "Sergeant Marvin Heemeyer",
+      "action": "Advance: Wounds +1",
+      "notes": "A wound rather than a skill, which is the rarest thing on the advance table and the first one taken in the campaign. Heemeyer is a Champion with a Subjugator launcher who has been on every floor the Precinct have stood on, and he is now harder to put off one."
+    },
+    {
+      "id": "e2-precinct-hazzard-roll",
+      "cycle": 2,
+      "gang": "precinct-22",
+      "fighter": "Specialist Hazzard",
+      "action": "Advancement roll: 9",
+      "notes": "Nine on two dice. Twenty-four experience and two off the range makes twenty-six, which clears twenty-five and buys level seven — the one advance on this sheet that the log already accounts for."
+    },
+    {
+      "id": "e2-precinct-hazzard-advance",
+      "cycle": 2,
+      "gang": "precinct-22",
+      "fighter": "Specialist Hazzard",
+      "action": "Advance: Ballistic Skill +1",
+      "notes": "The Precinct’s sniper got better at the one thing he is for. Fifteen credits on the cost, and it comes a cycle after the night at the Undercroft where he did not hit anything at all."
     }
   ],
   "battles": [
