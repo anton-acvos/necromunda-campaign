@@ -1,0 +1,4 @@
+# Printed cards are built from the data by scripts/make-cards.mjs.
+# The data is the record; the paper is a view of it, and a stale one
+# the moment anybody files a game. Build it when you need it.
+cards-*.html
