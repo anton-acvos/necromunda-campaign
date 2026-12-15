@@ -1449,7 +1449,20 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       what: 'An Enforcer ‘Sanctioner’ Pattern Automata sworn into the Precinct and called the Brick before the week was out — two hundred and thirty-five off the patrol list and twenty-five to swap the pacifier assault claw for a concussion cannon. Two hundred and sixty credits is the most anybody in the Reach has paid for a single body, nearly three times what the Captain paid for Ironwood, and it is the first automaton on any sheet in the campaign' },
 
     { id: 'l2-precinct-mastiff', cycle: 2, gang: 'precinct-22', amount: -75,
-      what: 'A Hardcase cyber-mastiff for Precinct Captain Uriel, seventy-five credits, and the Precinct christened it G.I.D.E.O.N. 22-A. The Captain spent the downtime on a slab after the Undercroft and came off it with a dog' }
+      what: 'A Hardcase cyber-mastiff for Precinct Captain Uriel, seventy-five credits, and the Precinct christened it G.I.D.E.O.N. 22-A. The Captain spent the downtime on a slab after the Undercroft and came off it with a dog' },
+
+    /* Bjorn H.C.L.F's cycle two. Three holdings in one unbroken run, so
+       every one of them is five up and none is cut off, and then the
+       doctor took back half of what the ground paid. */
+    { id: 'l2-income-bjorn', cycle: 2, gang: 'bjorn-prospectors', amount: 95,
+      what: 'Cycle two income — 65 off three holdings and 30 for three reputation. Cinder Yard, Grudgehold and the Bullet Den at I-06 all touch each other and all touch the stronghold, so every one is five up: 25, 20 and 20' },
+
+    { id: 'l2-bjorn-territory-work', cycle: 2, gang: 'bjorn-prospectors', amount: 60,
+      what: 'Four Squats put on the ground at fifteen a head — Bjorn Ironbeard, Vikram Azril, Dorin Fyrskyr and Alaric Drenger. The other four of the eight were a medic, the man he was carrying, a trainee and a Drill-Kyn in recovery',
+      audit: 'Kadri Cromson was listed for a fifth collection detail. She has been in recovery since the Five Ways Mess and the arbitrator has not yet called whether that recovery held through the Cog Market, so she is off this line until he does. If she works, this is 75.' },
+
+    { id: 'l2-bjorn-okri-doc', cycle: 2, gang: 'bjorn-prospectors', amount: -30,
+      what: 'Paid to a doc for Okri Goldhands, carried off the Cog Market in critical condition and walked there by Sven Silverhorn. Thirty credits is the common rate in the Reach and half what the company paid for Sven himself in cycle one — and it bought a stabilisation rather than a recovery: the Drill Master is still theirs and still on his back' }
   ],
 
   /* What the Reach remembers a fighter for. Experience and takedowns
@@ -1921,7 +1934,34 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       notes: 'Nine on two dice. Twenty-four experience and two off the range makes twenty-six, which clears twenty-five and buys level seven — the one advance on this sheet that the log already accounts for.' },
     { id: 'e2-precinct-hazzard-advance', cycle: 2, gang: 'precinct-22', fighter: 'Specialist Hazard',
       action: 'Advance: Ballistic Skill +1',
-      notes: 'The Precinct\u2019s sniper got better at the one thing he is for. Fifteen credits on the cost, and it comes a cycle after the night at the Undercroft where he did not hit anything at all.' }
+      notes: 'The Precinct\u2019s sniper got better at the one thing he is for. Fifteen credits on the cost, and it comes a cycle after the night at the Undercroft where he did not hit anything at all.' },
+
+    /* Bjorn H.C.L.F's cycle two, and the whole of it turns on one slab.
+       Okri Goldhands came off the Cog Market with a critical injury that
+       was never written into the log, so for three weeks nothing on the
+       board was asking for the doctor the company could not afford to
+       skip. */
+    { id: 'e2-bjorn-sven-escort', cycle: 2, gang: 'bjorn-prospectors', fighter: 'Sven Silverhorn',
+      action: 'Medical escort: Okri Goldhands',
+      notes: 'The second time these two have made this walk and the second time it has gone the other way round. Okri carried the medic to a doc at the end of cycle one; the medic carried Okri at the end of cycle two. Sven is the company’s own Medic and still could not do this one himself, which is the whole joke of the Reach’s doctors.' },
+    { id: 'e2-bjorn-okri-doc', cycle: 2, gang: 'bjorn-prospectors', fighter: 'Okri Goldhands',
+      action: 'To the doc', injury: 'Head Injury (-1 Leadership)',
+      notes: 'A three on the table: stabilised, and not recovered. The company keep their Drill Master, which is what the thirty credits bought and the only thing that mattered, but he does not walk out of it. Fifty-six on the lasting injuries put a head injury on him — a point of leadership gone and not coming back — and he is in recovery to the end of the cycle on top of it. Sven Silverhorn made the same walk in cycle one and came off the slab with nothing at all. Okri has now paid for both of them.' },
+    { id: 'e2-bjorn-bowling-ball', cycle: 2, gang: 'bjorn-prospectors', fighter: 'The Iron Bowling Ball',
+      action: 'Training', xp: 2,
+      notes: 'Trained in both cycles and carried off nothing in either. The Exo-Driller put three of Sola Dosis on the floor of I-18 on its own and came back to the shed to practise.' },
+    { id: 'e2-bjorn-ironbeard', cycle: 2, gang: 'bjorn-prospectors', fighter: 'Bjorn Ironbeard',
+      action: 'Working a territory',
+      notes: 'Fifteen credits. The company lost the Witchseed to Mycelium Section this cycle for a hundred and twenty, and the man whose name is on the company went out collecting to make it back.' },
+    { id: 'e2-bjorn-vikram', cycle: 2, gang: 'bjorn-prospectors', fighter: 'Vikram Azril',
+      action: 'Working a territory',
+      notes: 'Fifteen credits. Out cold on the stalls at the Cog Market and up again with nothing lasting, which is the third time this campaign he has gone down and walked away from it.' },
+    { id: 'e2-bjorn-dorin', cycle: 2, gang: 'bjorn-prospectors', fighter: 'Dorin Fyrskyr',
+      action: 'Working a territory',
+      notes: 'Fifteen credits. Carried off the Five Ways Mess with a grievous wound and back on a floor inside the same cycle — one of two Squats who came off the Cog Market standing.' },
+    { id: 'e2-bjorn-alaric', cycle: 2, gang: 'bjorn-prospectors', fighter: 'Alaric Drenger',
+      action: 'Working a territory',
+      notes: 'Fifteen credits, and a point of leadership short since the Cog Market. He is also the one who came out of the panelling at I-18 with the Obscuroptikon, which is the best thing anybody in the company did all cycle.' }
   ],
 
   /* The log. Each battle carries one reward entry per gang that turned up,

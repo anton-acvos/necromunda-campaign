@@ -1746,11 +1746,18 @@
         return;
       }
       if (CLEARS_RECOVERY.some(function (k) { return a.indexOf(k) === 0; })) {
-        /* A doctor clears recovery outright. Whatever the table leaves
-           behind is permanent and belongs on the statline, not in a
-           badge: a fighter can come off the slab short an eye and go
-           straight back to work. */
-        out = null;
+        /* A doctor settles the critical injury — the fighter is not
+           lost — but settling it is not the same as being fit. A
+           declared full recovery clears everything. A trip to the doc
+           clears only the clock: what the fighter comes off the slab
+           with is whatever the entry records, and if that is a lasting
+           injury that costs them a characteristic then they are still
+           in recovery, stabilised rather than recovered. */
+        var after = conditionOf(e.act.injury);
+        out = after
+          ? { key: after.key, label: after.label,
+              why: e.act.injury + ', off the doctor’s table.' }
+          : null;
         return;
       }
       if (a.indexOf('In recovery') === 0) {
