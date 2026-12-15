@@ -1842,6 +1842,11 @@ body {
 }
 
 .led-part { color: var(--ink-faint); }
+/* A game the log paid experience for but recorded no reason against.
+   Marked rather than quietly blank: it is where a disagreement between
+   this campaign and a player’s own tracker has turned out to live
+   every time so far. */
+.led-part.is-off { color: var(--warn); }
 .led-part::before { content: '\00a0\00b7\00a0'; }
 
 .log-when { display: flex; flex-direction: column; gap: 1px; }

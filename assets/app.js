@@ -2584,6 +2584,130 @@
     return parts.join(' \u00b7 ');
   }
 
+  /* ---------- the experience fold ----------
+
+     Same treatment as the stash and the standing. Nothing in the data
+     stores a fighter's experience total: the card's number is a sheet
+     value plus everything the log has credited since, and until this
+     fold existed the only way to see the working was to read the
+     battle records one at a time.
+
+     What it is actually for is arguments. A player's own tracker and
+     this one disagree sooner or later, and the disagreement is always
+     in one row — a base taken off the wrong edition's book, or a game
+     nobody wrote a reason against. One row per source, the reason in
+     the open rather than in a tooltip, and a total at the bottom that
+     has to match the header.
+
+     A game with no xpFor says so out loud. That blank is the single
+     most useful thing in the table: it is where every gap found so far
+     has turned out to live. */
+  function xpFold(f, gang, games, acts, total) {
+    var paid = acts.filter(function (e) { return e.xp; });
+    var lv = levelOf(total);
+
+    var box = h('details', 'fold is-ledger');
+    var head = 'Experience \u2014 ' + total + ' XP';
+    if (lv) {
+      head += ', level ' + lv.level + ' ' + lv.title;
+      if (lv.next) head += ', ' + (lv.next - total) + ' more to level ' + (lv.level + 1);
+    }
+    box.appendChild(h('summary', 'fold-summary', head));
+
+    var body = h('div', 'fold-body');
+    var tbl = h('table', 'ledger-table');
+    var hr = h('tr');
+    ['When', 'What for', 'XP'].forEach(function (k) { hr.appendChild(h('th', null, k)); });
+    var thead = h('thead'); thead.appendChild(hr);
+    var tb = h('tbody');
+
+    function row(whenEl, whatEl, amount) {
+      var tr = h('tr');
+      tr.appendChild(whenEl);
+      tr.appendChild(whatEl);
+      tr.appendChild(h('td', 'led-amt', (amount > 0 ? '+' : '') + amount));
+      tb.appendChild(tr);
+    }
+
+    function whenCell(cycle, fallback) {
+      var td = h('td', 'led-when');
+      if (cycle == null) {
+        td.appendChild(h('span', 'led-cycle', fallback));
+        return td;
+      }
+      var w = whenOf(cycle);
+      td.appendChild(h('span', 'led-cycle', 'Cycle ' + w.cycle));
+      if (w.phase) td.appendChild(h('span', 'led-phase', w.phase));
+      return td;
+    }
+
+    /* The sheet's own number first, because it is where the fighter
+       started and because it is the row that is wrong when a roster was
+       built off an older edition of the book. */
+    if (f.xp != null) {
+      var w0 = h('td', 'led-when');
+      w0.appendChild(h('span', 'led-cycle', 'On the sheet'));
+      w0.appendChild(h('span', 'led-phase', 'before the log'));
+      var t0 = h('td', 'led-what');
+      t0.appendChild(document.createTextNode(
+        'Starting experience' + (f.archetype ? ' \u2014 ' + f.archetype : '')));
+      row(w0, t0, f.xp);
+    }
+
+    /* Then the games, oldest first: an experience total is a climb and
+       reads as one, which is the other way round from a stash.
+
+       Sorted on the log's own order and not on the date. Half the
+       battles carry no date at all, and an empty string sorts before
+       every real one, so comparing dates puts the undated games first
+       inside their cycle — which is backwards. The order they were
+       written down in is already the order they happened in. */
+    var order = state.data.battles || [];
+    games.slice().sort(function (x, y) {
+      return ((x.battle.cycle || 0) - (y.battle.cycle || 0)) ||
+             (order.indexOf(x.battle) - order.indexOf(y.battle));
+    }).forEach(function (g) {
+      var td = h('td', 'led-what');
+      td.appendChild(logLink(g.battle));
+      var why = g.xpFor || null;
+      var part = h('span', 'led-part' + (why ? '' : ' is-off'),
+        why || 'no reason recorded');
+      if (!why) part.title = 'The log credits the experience but records no ' +
+        'reason for it. A row like this is where a disagreement with a ' +
+        'player\u2019s own tracker usually turns out to be.';
+      td.appendChild(part);
+      row(whenCell(g.battle.cycle, '\u2013'), td, g.xp);
+    });
+
+    /* And what was earned away from a floor. */
+    paid.forEach(function (e) {
+      var td = h('td', 'led-what');
+      td.appendChild(document.createTextNode(e.action));
+      if (e.notes) td.title = e.notes;
+      row(whenCell(e.cycle, '\u2013'), td, e.xp);
+    });
+
+    var foot = h('tr', 'led-total');
+    foot.appendChild(h('td', 'led-when', ''));
+    foot.appendChild(h('td', 'led-what', 'Experience'));
+    foot.appendChild(h('td', 'led-amt', String(total)));
+    var tfoot = h('tfoot'); tfoot.appendChild(foot);
+    tbl.appendChild(thead); tbl.appendChild(tb); tbl.appendChild(tfoot);
+    body.appendChild(tbl);
+
+    var note = 'Nothing in the data stores an experience total: this table is ' +
+      'where the number at the top of the card comes from. The first row is ' +
+      'what the roster was written down with and everything under it is what ' +
+      'the campaign has credited since.';
+    if (lv && lv.next) {
+      note += ' Level ' + (lv.level + 1) + ' is at ' + lv.next + '.';
+    }
+    body.appendChild(h('p', 'fold-note', note));
+
+    box.appendChild(body);
+    return box;
+  }
+
   function fighterCard(f, gang) {
     var card = h('article', 'fighter');
 
@@ -2720,35 +2844,13 @@
       card.appendChild(p);
     });
 
-    /* What the log says this fighter did. The sheet's number is the total
-       and stays in the header; this is the part of it the campaign can
-       account for, game by game. */
-    if (games.length) {
-      var box = h('div', 'fighter-log');
-      var lead = h('p', 'fighter-extra');
-      lead.appendChild(h('span', 'fighter-extra-label', 'From the log'));
-      lead.appendChild(document.createTextNode(' ' + earned + ' XP across ' +
-        games.length + (games.length === 1 ? ' battle' : ' battles') +
-        (f.xp != null ? ', on top of ' + f.xp + ' on the sheet' : '')));
-      box.appendChild(lead);
-
-      var list = h('ul', 'flog-list');
-      games.forEach(function (g) {
-        var li = h('li', 'flog' + (g.outOfAction ? ' is-down' : ''));
-        var why = [];
-        if (g.xpFor) why.push(g.xpFor);
-        if (g.note) why.push(g.note);
-        if (why.length) li.title = why.join(' ');
-        li.appendChild(logLink(g.battle));
-        var hurt = [];
-        if (g.outOfAction) hurt.push('out of action');
-        if (g.injury) hurt.push(g.injury);
-        if (hurt.length) li.appendChild(h('span', 'flog-hurt', hurt.join(', ')));
-        li.appendChild(h('span', 'flog-xp', g.xp + ' XP'));
-        list.appendChild(li);
-      });
-      box.appendChild(list);
-      card.appendChild(box);
+    /* Where the number at the top of the card comes from, one row per
+       source and a total that has to match it. Rendered for anybody with
+       a sheet value or a single point off a floor, because "why is this
+       fighter on 37" is a fair question even when they have never
+       fought. */
+    if (f.xp != null || games.length || trained) {
+      card.appendChild(xpFold(f, gang, games, acts, total));
     }
 
     if (acts.length) {
