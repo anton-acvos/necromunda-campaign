@@ -1458,8 +1458,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       what: 'Cycle two income — 65 off three holdings and 30 for three reputation. Cinder Yard, Grudgehold and the Bullet Den at I-06 all touch each other and all touch the stronghold, so every one is five up: 25, 20 and 20' },
 
     { id: 'l2-bjorn-territory-work', cycle: 2, gang: 'bjorn-prospectors', amount: 60,
-      what: 'Four Squats put on the ground at fifteen a head — Bjorn Ironbeard, Vikram Azril, Dorin Fyrskyr and Alaric Drenger. The other four of the eight were a medic, the man he was carrying, a trainee and a Drill-Kyn in recovery',
-      audit: 'Kadri Cromson was listed for a fifth collection detail. She has been in recovery since the Five Ways Mess and the arbitrator has not yet called whether that recovery held through the Cog Market, so she is off this line until he does. If she works, this is 75.' },
+      what: 'Four Squats put on the ground at fifteen a head — Bjorn Ironbeard, Vikram Azril, Dorin Fyrskyr and Alaric Drenger. The other four of the eight were a medic, the Champion the medic was carrying to a doctor, a trainee, and Kadri Cromson, who was listed for a fifth detail and taken off it: the arbitrator called the recovery and a fighter in recovery does not work' },
 
     { id: 'l2-bjorn-okri-doc', cycle: 2, gang: 'bjorn-prospectors', amount: -30,
       what: 'Paid to a doc for Okri Goldhands, carried off the Cog Market in critical condition and walked there by Sven Silverhorn. Thirty credits is the common rate in the Reach and half what the company paid for Sven himself in cycle one — and it bought a stabilisation rather than a recovery: the Drill Master is still theirs and still on his back' }
@@ -1961,7 +1960,10 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       notes: 'Fifteen credits. Carried off the Five Ways Mess with a grievous wound and back on a floor inside the same cycle — one of two Squats who came off the Cog Market standing.' },
     { id: 'e2-bjorn-alaric', cycle: 2, gang: 'bjorn-prospectors', fighter: 'Alaric Drenger',
       action: 'Working a territory',
-      notes: 'Fifteen credits, and a point of leadership short since the Cog Market. He is also the one who came out of the panelling at I-18 with the Obscuroptikon, which is the best thing anybody in the company did all cycle.' }
+      notes: 'Fifteen credits, and a point of leadership short since the Cog Market. He is also the one who came out of the panelling at I-18 with the Obscuroptikon, which is the best thing anybody in the company did all cycle.' },
+    { id: 'e2-bjorn-kadri', cycle: 2, gang: 'bjorn-prospectors', fighter: 'Kadri Cromson',
+      action: 'In recovery — no action',
+      notes: 'Listed for a fifth collection detail and taken off it. The record says in recovery and the record wins: the grievous wound off the Five Ways Mess was still there when the Cog Market went, and the Drill-Kyn went down on the stalls as well. Two floors in one cycle and nothing to show for either. The eighth of the eight, and the only Squat in the company who did nothing with the downtime.' }
   ],
 
   /* The log. Each battle carries one reward entry per gang that turned up,
