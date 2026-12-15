@@ -1412,6 +1412,34 @@ body {
   border-color: var(--line-bright);
 }
 
+/* What is stopping this fighter, next to their name. There is no badge
+   for an active fighter: a sheet of fit bodies should read as a sheet of
+   fit bodies and not as a column of labels, so the only cards carrying
+   one are the cards somebody has to do something about. */
+.fighter-condition {
+  font-family: var(--mono);
+  font-size: 0.6rem;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  border: 1px solid currentColor;
+  border-radius: 3px;
+  padding: 1px 5px;
+  cursor: help;
+}
+
+.fighter-condition.is-recovery { color: var(--warn); }
+
+/* Critical injury and a fighter in somebody else's hands both have a
+   clock on them, and the clock runs out when the cycle does. */
+.fighter-condition.is-critical,
+.fighter-condition.is-captured { color: var(--dead); }
+
+.fighter-condition.is-dead {
+  color: var(--dead);
+  background: color-mix(in srgb, var(--dead) 14%, transparent);
+}
+
 .fighter-role {
   margin: 2px 0 8px;
   font-size: 0.76rem;

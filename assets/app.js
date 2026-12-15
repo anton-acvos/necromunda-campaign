@@ -1671,6 +1671,96 @@
     return out;
   }
 
+  /* ---------- what a fighter can do right now ----------
+
+     Active is the default and gets no badge: a roster of eleven fighters
+     with nothing wrong with them should look like eleven fighters, not
+     like eleven labels.
+
+     Being carried off a floor is not by itself a status. What decides it
+     is the roll afterwards: a fighter can go out of action and walk away
+     active, and most of them do. A lasting injury that takes a
+     characteristic off them puts them in recovery for the rest of the
+     cycle; one that only marks them — Horrid Scars, a grudge against a
+     house — is carried onto the next floor rather than away from it.
+
+     Critical injury is recovery that forces the player's hand. It is not
+     a separate state in the rules, but it is the only one with a clock
+     on it: a doctor before the cycle turns, or the fighter is gone. It
+     gets its own badge because missing it costs somebody a fighter.
+
+     Recovery runs to the end of the cycle it was taken in and no
+     further, and three things end it early: a doctor, a declared full
+     recovery, or turning up to another game, which is its own proof. */
+  var RECOVERY_INJURY = ['Enfeebled', 'Eye Injury', 'Hand Injury', 'Head Injury',
+                         'Hobbled', 'Spinal', 'Chest', 'Grievous wound',
+                         'In recovery'];
+  var CLEARS_RECOVERY = ['To the doc', 'Medical escort', 'Full recovery'];
+
+  function conditionOf(injury) {
+    if (!injury) return null;
+    if (injury === 'Captured') return { key: 'captured', label: 'Captured' };
+    if (injury.indexOf('Critical injury') === 0) {
+      return { key: 'critical', label: 'Critical injury' };
+    }
+    var hit = RECOVERY_INJURY.some(function (k) { return injury.indexOf(k) === 0; });
+    return hit ? { key: 'recovery', label: 'In recovery' } : null;
+  }
+
+  function fighterCondition(gangId, name) {
+    if ((state.data.fallen || []).some(function (f) {
+      return f.gang === gangId && f.fighter === name;
+    })) return { key: 'dead', label: 'Dead', why: 'On the memorial.' };
+
+    var now = (state.data.campaign || {}).cycle || 0;
+    var ev = [];
+    (state.data.battles || []).forEach(function (b, i) {
+      (b.rewards || []).forEach(function (r) {
+        if (r.gang !== gangId) return;
+        (r.fighters || []).forEach(function (f) {
+          if (f.fighter !== name) return;
+          ev.push({ cycle: b.cycle || 0, ord: i, battle: b, injury: f.injury });
+        });
+      });
+    });
+    (state.data.endOfCycle || []).forEach(function (e, i) {
+      if (e.gang !== gangId || e.fighter !== name) return;
+      ev.push({ cycle: e.cycle || 0, ord: 10000 + i, act: e });
+    });
+    ev.sort(function (a, b) { return (a.cycle - b.cycle) || (a.ord - b.ord); });
+
+    var out = null;
+    ev.forEach(function (e) {
+      if (e.cycle < now) out = null;
+      if (e.battle) {
+        /* Turning up is proof of being fit to. */
+        out = null;
+        var c = conditionOf(e.injury);
+        if (c) out = { key: c.key, label: c.label,
+                       why: e.injury + ', out of ' + battleName(e.battle) + '.' };
+        return;
+      }
+      var a = e.act.action || '';
+      if (a.indexOf('Died') === 0) {
+        out = { key: 'dead', label: 'Dead', why: a + '.' };
+        return;
+      }
+      if (CLEARS_RECOVERY.some(function (k) { return a.indexOf(k) === 0; })) {
+        /* A doctor clears recovery outright. Whatever the table leaves
+           behind is permanent and belongs on the statline, not in a
+           badge: a fighter can come off the slab short an eye and go
+           straight back to work. */
+        out = null;
+        return;
+      }
+      if (a.indexOf('In recovery') === 0) {
+        out = { key: 'recovery', label: 'In recovery',
+                why: 'Took no end-of-cycle action in cycle ' + e.cycle + '.' };
+      }
+    });
+    return out;
+  }
+
   /* Taking down somebody the Reach is already afraid of is worth more
      than taking down a stranger, so a takedown of a fighter who stood
      in the board\u2019s top three at the time pays twice.
@@ -2723,6 +2813,19 @@
 
     var head = h('div', 'fighter-head');
     head.appendChild(h('h4', 'fighter-name', f.name));
+
+    /* Whatever is stopping this fighter, said once and said first. An
+       active fighter gets nothing, because that is what active means. */
+    var cond = gang ? fighterCondition(gang.id, f.name) : null;
+    if (cond) {
+      var cEl = h('span', 'fighter-condition is-' + cond.key, cond.label);
+      cEl.title = cond.why + (cond.key === 'critical'
+        ? ' A doctor before the cycle turns, or the gang lose them.'
+        : cond.key === 'recovery'
+          ? ' Out until the cycle turns, or until a doctor sees them.'
+          : '');
+      head.appendChild(cEl);
+    }
     if (f.rating != null) head.appendChild(h('span', 'fighter-rating', f.rating + ' rating'));
     if (f.xp != null || earned || trained) {
       var xpEl = h('span', 'fighter-xp' + (earned || trained ? ' is-earned' : ''),
