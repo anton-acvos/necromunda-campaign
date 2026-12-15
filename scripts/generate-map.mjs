@@ -2642,6 +2642,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
               tookOut: ['Claire'],
               note: 'Charged Claire down across the condenser floor in the exo-rig and put the Gun Maiden out of action with it. Claire set off whatever she was still carrying on the way down and the Exo Master went out of action in the blast: a critical injury, and in recovery until somebody sees to it. The only body the company lost all night, and the only thing any Escher did to an Ironhead.' },
             { fighter: 'Alric', xp: 3,
+              injury: 'In recovery',
               xpFor: 'Turning up, and two for seriously injuring theirs',
               note: 'Taken off the condensers by the Cult and did not stay taken: the Drill-Kyn got himself out and walked back to the company ground on his own, which is the first escape of the campaign and the second capture in two cycles. In recovery for it. Three experience and a Specialist who has now been worth having twice.' },
             { fighter: 'Karl', xp: 2,
@@ -2770,6 +2771,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
           audit: 'Bjorn H.C.L.F have filed experience and casualties for this one. The credits have not come through.',
           fighters: [
             { fighter: 'Okri Goldhands', xp: 1, outOfAction: true,
+              injury: 'Critical injury',
               xpFor: 'Turning up',
               note: 'Seriously injured by Drak and then put out by him in the same breath, and what it left was a critical injury: the Drill Master needs a doctor. The champion has not been on a sheet since.' },
             { fighter: 'Alaric Drenger', xp: 1, outOfAction: true,
@@ -2781,6 +2783,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
               xpFor: 'Turning up',
               note: 'An eye gone and a point of ballistic skill with it. The Medic was shooting worse at I-18 and finished one of the Cult there anyway.' },
             { fighter: 'Kadri Cromson', xp: 1, outOfAction: true,
+              injury: 'In recovery',
               xpFor: 'Turning up',
               note: 'In recovery, and this is the second time this cycle: she was still carrying the grievous wound off the Five Ways Mess when the stalls went.' },
             { fighter: 'Vikram Azril', xp: 1, outOfAction: true,

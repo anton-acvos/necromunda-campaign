@@ -1,6 +1,6 @@
 {
   "gang": "bjorn-prospectors",
-  "updated": "2026-12-04",
+  "updated": "2026-12-15",
   "note": "Hand-kept, off the player's own sheet. The generator does not touch this file.",
   "fighters": [
     {
@@ -216,7 +216,7 @@
       "wargear": [
         "Photo-lumens"
       ],
-      "status": null
+      "status": "Seriously injured by Drak at the Cog Market and put out by him in the same breath, and what it left was a critical injury. Without a doctor before the cycle turns the company lose their Drill Master — the same position Resource Extraction LLC are in with Norn and Helga."
     },
     {
       "id": 4,
@@ -280,7 +280,7 @@
       "wargear": [
         "Photo-lumens"
       ],
-      "status": "Carried out of the Five Ways Mess with a grievous wound — in recovery to the end of cycle two."
+      "status": "Carried off two floors in one cycle. The Five Ways Mess left her with a grievous wound, she was still carrying it when the Cog Market went, and she went down there as well — in recovery to the end of cycle two."
     },
     {
       "id": 5,
@@ -538,7 +538,7 @@
       "wargear": [
         "Infra-sight"
       ],
-      "status": "Carried out of the Five Ways Mess with a grievous wound — in recovery to the end of cycle two."
+      "status": "Carried out of the Five Ways Mess with a grievous wound and back on a floor inside the cycle — he went to the Cog Market with the rest of them and was one of two Squats who came off the stalls standing."
     }
   ]
 }

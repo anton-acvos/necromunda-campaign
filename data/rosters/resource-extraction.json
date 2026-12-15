@@ -1,6 +1,6 @@
 {
   "gang": "resource-extraction",
-  "updated": "2026-12-13",
+  "updated": "2026-12-15",
   "note": "Hand-kept, off the player's own sheet. The generator does not touch this file.",
   "fighters": [
     {
@@ -126,7 +126,7 @@
         "Respirator",
         "Stimm-slug stash"
       ],
-      "status": null
+      "status": "Left in critical condition at the Weeping Still. Without a doctor before the cycle turns the company lose her, and she is the second of the two they are carrying — Norn has been on the same terms since the Long Odds."
     },
     {
       "id": 3,
@@ -247,7 +247,7 @@
       ],
       "rules": [],
       "wargear": [],
-      "status": null
+      "status": "Taken off the condensers at the Weeping Still by the Cult and did not stay taken: he got himself out and walked back to company ground on his own, which is the first escape of the campaign. In recovery for it."
     },
     {
       "id": 5,
