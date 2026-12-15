@@ -6723,10 +6723,10 @@
         {
           "gang": "precinct-22",
           "primary": 20,
-          "xp": 8,
+          "xp": 7,
           "takedowns": 1,
           "outOfAction": 1,
-          "notes": "Twenty credits for the loss and eight experience across the five who were on the sheet. The Captain was carried out of it.",
+          "notes": "Twenty credits for the loss and seven experience across the five who were on the sheet. The Captain was carried out of it.",
           "fighters": [
             {
               "fighter": "Precinct Captain Uriel",
@@ -6738,8 +6738,9 @@
             },
             {
               "fighter": "Sergeant Daniel \"Backbreaker\" Jones",
-              "xp": 2,
-              "xpFor": "Turning up, and one off an out of action"
+              "xp": 1,
+              "xpFor": "Turning up",
+              "note": "Filed at two for a while, with a point credited off an out of action. The Precinct took exactly one body out of the Undercroft and it was Heemeyer who took it, so there was no second out of action for the Sergeant to have a point off. The player had him at one all along."
             },
             {
               "fighter": "Sergeant Marvin Heemeyer",
