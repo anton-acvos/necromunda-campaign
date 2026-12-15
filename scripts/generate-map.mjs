@@ -748,11 +748,11 @@ const WALKED = {
   'I-08': {
     name: 'The Long Odds',
     type: 'Gambling Den',
-    owner: null,
+    owner: 'mycelium',
     income: 15,
     standing: '+1 Reputation',
     rep: 1,
-    notes: 'A gambling house at the bottom of the shaft between the Brass Stair and the Scrap Shoals: tables still set, chits still stacked, and a wheel that turns. Resource Extraction LLC filed on the tunnel and Mycelium Section went down to meet them. The Section held the floor and paid for it \u2014 four of the six came out on stretchers. Nobody holds the ground.'
+    notes: 'A gambling house at the bottom of the shaft between the Brass Stair and the Scrap Shoals: tables still set, chits still stacked, and a wheel that turns. Resource Extraction LLC filed on the tunnel and Mycelium Section went down to meet them. The Section held the floor and paid for it \u2014 four of the six came out on stretchers, and then walked out without claiming it. The company called for the room three weeks later and the Section came back and held it a second time. This time they wrote their name on it.'
   },
 
   'I-17': {
@@ -1112,7 +1112,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
     /* Filed after the Weeping Still, and the first third call anybody
        in the Reach has made. */
     { id: 'c2-resource-odds', cycle: 2, kind: 'challenge', challenger: 'resource-extraction',
-      territory: 'i-08', defender: 'mycelium', status: 'open',
+      territory: 'i-08', defender: 'mycelium', status: 'settled', battle: 'b24-long-odds',
       notes: 'The company filed on the gambling house they found and could not keep. Resource Extraction LLC walked the Deadfall down to I-08 in this same cycle, Mycelium Section were waiting at the bottom of it, and the Section held the floor \u2014 four of their six came out on stretchers doing it, Slippery Jack on a slab and Puffball with a hand that no longer answers, and the company left Norn down there in the same condition. What neither of them did was claim the place. It is still unheld, still fifteen a cycle, and still a point of reputation to whoever writes their name on it, which makes it the richest unclaimed thing in the deep after the Writ Room. What has changed since is the ground around it. Six tunnels open onto the Long Odds and the company now hold three: the Brass Stair above it, the Scrap Shoals beside it, and Hollowbore, which they took off Bjorn H.C.L.F one wall over three weeks ago. Mycelium Section hold nothing that touches it at all \u2014 the Black Ledger, the Sunken Nave and the Ratgut Tunnels are all the far side of the sector \u2014 and the whole of their claim is that they won the fight for the floor and then walked out of it. That is the Section\u2019s habit: they charted Hollowbore in cycle one, beat Bjorn to it by a day, left four Squats on the ground and claimed nothing, and the company are holding that seam now. It is also the third call Resource Extraction LLC have made this cycle, which nobody in the Reach has done: every other gang has had two and so had they \u2014 the expedition down to the Long Odds and the challenge for Hollowbore. It puts the company in six fights and Mycelium Section in four, and the company have just come off the Weeping Still with twenty-nine experience and the heaviest sheet anybody has turned in. Mycelium Section have fought three times this cycle and been carried off a floor in every one of them.' }
   ],
 
@@ -2693,6 +2693,42 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
           ] }
       ],
       summary: 'Sola Dosis went down to I-18 on their own call and Bjorn H.C.L.F met them there and won. It is the fifth fight of the cycle for the Cult, which is more than anybody in the Reach has been in, and the fifth of five they have come out of without taking any ground: four fights for credits only before this and now a fifth. They have lost the Weeping Still, the Black Ledger and the Dust Quarter in the same cycle and been carried off a floor in numbers every time. For Bjorn H.C.L.F it is the second floor they have held in the deep after the Blind Magazine, and it comes the same week they lost the Cog Market to a gang that does not live anywhere near it. A point of reputation came with the floor. It was a strange night for a gang that lost. Three of the five Sola Dosis took down were carried off on a grievous wound — Curie, Kizzmekia and Caterina, all three on the same number off the injury table. The night belonged to Jean. The Clan Chymist put four Squats down seriously hurt and then put Bjorn Ironbeard out of action after seriously injuring him first, which is ten experience off one game, the second-best night anybody in the Reach has had and behind only Bob on the condensers, and she came off the floor without a scratch. Only one other fighter in the Reach has ever had the Charter Master on his back. The discovery roll has come in and I-18 is a collapsed dome, charted now as the Fallen Dome, and what Bjorn H.C.L.F came up with out of the rubble is the Obscuroptikon \u2014 a field that shows a shooter a corridor that is not there, and a fighter who walked out of it an hour ago. It is the fourth piece of archeotech to come up out of the deep and the second the Squats hold, after the Witchseed they took off Mycelium Section in ransom. The Iron Bowling Ball put two Escher down seriously hurt and a third out of action on its own, and Sven Silverhorn finished one of the Cult where she lay. The Charter Master himself went down to Jean and his gang won the ground over the top of him. The Digger, Alaric Drenger, is the one who went into the panelling and came out with the Obscuroptikon. Three of Sola Dosis were carried off and the Squats can only account for two of them. The third was left seriously injured on the floor and did not come up again.' },
+
+    /* The first time in this campaign anybody has gone back for ground
+       they already won once and walked away from, and the first time a
+       gang has held the same floor twice. */
+    { id: 'b24-long-odds',
+      cycle: 2,
+      scenario: 'Challenge',
+      territory: 'i-08',
+      participants: ['resource-extraction', 'mycelium'],
+      winner: 'mycelium',
+      played: true,
+      rewards: [
+        { gang: 'mycelium', primary: 50, sidejob: 10, rep: 1, xp: 10,
+          takedowns: 0, outOfAction: 1,
+          notes: 'Fifty for the job, ten for the side job and a point of reputation for the win. Ten experience across six, which is the quietest sheet the Section have turned in all cycle and the one that finally bought them the ground. Three of the six stood on objectives, nobody put an Ironhead out of action, and the only body that went down was a Prospect.',
+          fighters: [
+            { fighter: 'Death Cap', xp: 3, objective: true,
+              xpFor: 'Turning up, an objective, and one for seriously injuring one of theirs',
+              note: 'The Psy-Gheist was set alight twice on this floor the first time the Section stood on it and got up from both. Back on the same boards and the best of the six, with a Squat down hurt to show for it.' },
+            { fighter: 'Destroying Angel', xp: 2, objective: true,
+              xpFor: 'Turning up, and an objective',
+              note: 'A quiet night from the Nacht-Ghul, who put a Squat out of action the last time the Section were in this room and has been Fearsome since Drak marked her in the Powder Room.' },
+            { fighter: 'Fly Agaric', xp: 2, objective: true,
+              xpFor: 'Turning up, and an objective' },
+            { fighter: 'Amanita', xp: 1, outOfAction: true,
+              injury: 'Hatred (Ironhead Squats)',
+              xpFor: 'Turning up',
+              note: 'The Prospect who bottled out and ran at Relumen in cycle one, with nothing on her, is the only Mycelium body on this floor and she has come off it hating the whole house. Not one Squat in particular: Hatred (Ironhead Squats), which is both companies, and the Section have ground against both of them now.' },
+            { fighter: 'Galerina', xp: 1, xpFor: 'Turning up' },
+            { fighter: 'Ergot', xp: 1, xpFor: 'Turning up',
+              note: 'The wyrm has Hatred (Drak) on its card and spent the night in a room with no Goliaths in it.' }
+          ] },
+        { gang: 'resource-extraction',
+          audit: 'Resource Extraction LLC have not filed their half of this game: no credits, no experience and no casualties. The Mycelium sheet claims no fighter taken out of action, so nothing on it depends on the company\u2019s half closing.' }
+      ],
+      summary: 'Resource Extraction LLC called for the gambling house they found and could not keep, and Mycelium Section held it against them a second time. The first fight for this floor was the company\u2019s own expedition three weeks ago: the Section won it and paid for it, four of their six carried off — Slippery Jack onto a slab, Puffball with a hand that no longer closes, Reishi a step slower for good — and then walked out of the room without writing their name on it. That is the Section\u2019s habit, they did the same thing at Hollowbore in cycle one, and it is the whole of what gave the company an opening to call. It did not work twice. The three the Section left on this floor last time were the three who could not come back to it: the Long Odds took Slippery Jack, Puffball and Reishi out of the gang for the rest of the cycle and the six who went down were the six who were left. Ten experience between them, three of them on objectives, not one Squat put out of action — the quietest game anybody in Mycelium colours has played this cycle, and the one that got them the room. The only body was Amanita, and she is the Prospect who bottled out and ran at Relumen in cycle one without a mark on her; she came off this floor with Hatred (Ironhead Squats) on her card, which is both companies at once. The Long Odds is Mycelium Section\u2019s: a Gambling Den, fifteen a cycle and a standing point of reputation with it, and the fifth cell of the deep to carry anybody\u2019s name. It is also the loneliest holding on the board. Three of the six tunnels out of it come up in Resource Extraction LLC ground — the Brass Stair, the Scrap Shoals and Hollowbore, which the company took off Bjorn one wall over — and everything Mycelium Section own is at the far end of the sector. They have taken a room in the middle of the company\u2019s half of the Reach and they are keeping it.' }
   ]
 };
 

@@ -1,6 +1,6 @@
 {
   "gang": "mycelium",
-  "updated": "2026-12-10",
+  "updated": "2026-12-14",
   "note": "Hand-kept, off the player’s own sheet. The generator does not touch this file. The xp values are the N26 starting baselines — the sheet never carried them, so they were filled in from the archetype.",
   "fighters": [
     {
@@ -313,7 +313,8 @@
       "name": "Amanita",
       "archetype": "Shadow",
       "keywords": [
-        "Prospect"
+        "Prospect",
+        "Hatred (Ironhead Squats)"
       ],
       "rating": 105,
       "stats": [
@@ -362,7 +363,7 @@
       ],
       "rules": [],
       "wargear": [],
-      "status": null,
+      "status": "Carried off the second fight for the Long Odds and left hating the whole house for it — Hatred (Ironhead Squats), which is both companies. She ran from Relumen in cycle one without a mark on her; this is the first time she has been put down.",
       "xp": 1
     },
     {
