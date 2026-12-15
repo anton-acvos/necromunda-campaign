@@ -1,6 +1,6 @@
 {
   "gang": "mycelium",
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "note": "Hand-kept, off the player’s own sheet. The generator does not touch this file. The xp values are the N26 starting baselines — the sheet never carried them, so they were filled in from the archetype.",
   "fighters": [
     {
@@ -80,7 +80,7 @@
         "Fighter",
         "Loner"
       ],
-      "rating": 205,
+      "rating": 355,
       "stats": [
         "6\"",
         "3+",
@@ -130,8 +130,10 @@
       "rules": [
         "From the Shadows"
       ],
-      "wargear": [],
-      "status": "Put down by Drak in the Powder Room and scarred for it — Horrid Scars, and Fearsome with them.",
+      "wargear": [
+        "The Voidshell Harness"
+      ],
+      "status": "Put down by Drak in the Powder Room and scarred for it — Horrid Scars, and Fearsome with them. Carries the Voidshell Harness out of the Long Odds, which the Section had sitting in the lockup for a cycle: once a battle, a 2+ save against a single attack, and it takes priority over everything.",
       "xp": 49
     },
     {

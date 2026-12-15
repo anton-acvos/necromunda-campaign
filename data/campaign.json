@@ -262,7 +262,7 @@
       "roster": "data/rosters/archeo-3.json"
     },
     {
-      "rating": 1860,
+      "rating": 2010,
       "motto": "",
       "id": "mycelium",
       "name": "Mycelium Section",
@@ -2488,6 +2488,7 @@
       "name": "The Voidshell Harness",
       "kind": "Wargear",
       "holder": "mycelium",
+      "bearer": "Destroying Angel",
       "value": 150,
       "effect": "Once per battle, take a 2+ save against a single attack. This save takes priority over the core rules for saves."
     },
