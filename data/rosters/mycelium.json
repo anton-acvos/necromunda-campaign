@@ -13,7 +13,7 @@
         "Fighter",
         "Wyrd"
       ],
-      "rating": 250,
+      "rating": 245,
       "stats": [
         "5\"",
         "3+",
@@ -44,15 +44,16 @@
           ]
         },
         {
-          "name": "Stiletto knife",
+          "name": "Shock baton",
           "sr": "E",
           "lr": "-",
-          "str": "-",
+          "str": "S",
           "ap": "-",
           "l": "1",
           "traits": [
             "Melee",
-            "Toxin (3+)"
+            "Parry",
+            "Shock (6+)"
           ]
         }
       ],
@@ -79,7 +80,7 @@
         "Fighter",
         "Loner"
       ],
-      "rating": 220,
+      "rating": 205,
       "stats": [
         "6\"",
         "3+",
@@ -106,20 +107,6 @@
           "traits": [
             "Melee",
             "Parry"
-          ]
-        },
-        {
-          "name": "Smoke grenades",
-          "sr": "-",
-          "lr": "9\"",
-          "str": "-",
-          "ap": "-",
-          "l": "-",
-          "traits": [
-            "Ammo (4+)",
-            "Blast (3\")",
-            "Limited",
-            "Smoke"
           ]
         },
         {
@@ -158,7 +145,7 @@
         "Tech",
         "Wyrd"
       ],
-      "rating": 225,
+      "rating": 160,
       "stats": [
         "6\"",
         "5+",
@@ -176,28 +163,28 @@
       ],
       "weapons": [
         {
-          "name": "Flamer",
+          "name": "Web gun",
           "sr": "T",
           "lr": "-",
-          "str": "4",
-          "ap": "-1",
-          "l": "1",
+          "str": "5",
+          "ap": "-",
+          "l": "-",
           "traits": [
             "Ammo (6+)",
-            "Blaze (5+)",
-            "Template"
+            "Template",
+            "Web"
           ]
         },
         {
-          "name": "Psychomantic claws",
+          "name": "Fighting knife",
           "sr": "E",
           "lr": "-",
-          "str": "S+1",
-          "ap": "-3",
+          "str": "S",
+          "ap": "-",
           "l": "1",
           "traits": [
-            "Melee",
-            "Paired (2)"
+            "Backstab",
+            "Melee"
           ]
         }
       ],
@@ -212,7 +199,7 @@
       "wargear": [
         "Psychoteric Wyrm (Ergot)"
       ],
-      "status": "Set alight twice at the Long Odds and seriously injured by it twice, and stood up both times. Promoted off the back of it: the first fighter in the Reach to make a rank, and a Tech specialist now.",
+      "status": "Handed the claws and the flamer to Skull Cap the day the Psy-Gheist arrived and took Reishi’s web gun instead. Ammo (6+) is the worst check in the gang and she is the one with Munitioneer, which is the whole point of the trade.",
       "xp": 4
     },
     {
@@ -224,7 +211,7 @@
         "Pet",
         "Hatred (Drak)"
       ],
-      "rating": 10,
+      "rating": 0,
       "stats": [
         "6\"",
         "4+",
@@ -356,14 +343,15 @@
           ]
         },
         {
-          "name": "Stub gun",
-          "sr": "6\"",
-          "lr": "12\"",
-          "str": "3",
+          "name": "Fighting knife",
+          "sr": "E",
+          "lr": "-",
+          "str": "S",
           "ap": "-",
           "l": "1",
           "traits": [
-            "Light"
+            "Backstab",
+            "Melee"
           ]
         }
       ],
@@ -386,7 +374,7 @@
         "Fighter",
         "Wyrd"
       ],
-      "rating": 240,
+      "rating": 325,
       "stats": [
         "5\"",
         "3+",
@@ -404,43 +392,40 @@
       ],
       "weapons": [
         {
-          "name": "Flechette pistol",
-          "sr": "4\"",
+          "name": "Meltagun",
+          "sr": "6\"",
           "lr": "12\"",
+          "str": "8",
+          "ap": "-4",
+          "l": "3",
+          "traits": [
+            "Ammo (6+)",
+            "Damage (3)"
+          ]
+        },
+        {
+          "name": "Stiletto knife",
+          "sr": "E",
+          "lr": "-",
           "str": "-",
           "ap": "-",
           "l": "1",
           "traits": [
-            "Light",
-            "Rapid Fire (1)",
+            "Melee",
             "Toxin (3+)"
           ]
         },
         {
-          "name": "Smoke grenades",
-          "sr": "-",
-          "lr": "9\"",
-          "str": "-",
+          "name": "Web gauntlet",
+          "sr": "E",
+          "lr": "-",
+          "str": "3",
           "ap": "-",
           "l": "-",
           "traits": [
-            "Ammo (4+)",
-            "Blast (3\")",
-            "Limited",
-            "Smoke"
-          ]
-        },
-        {
-          "name": "Power sword",
-          "sr": "E",
-          "lr": "-",
-          "str": "S",
-          "ap": "-2",
-          "l": "1",
-          "traits": [
+            "Backstab",
             "Melee",
-            "Parry",
-            "Breaching (6+)"
+            "Web"
           ]
         }
       ],
@@ -453,7 +438,7 @@
         "Master of Whispers"
       ],
       "wargear": [],
-      "status": null,
+      "status": "Carries the only meltagun in the Reach and shoots it on a two. The power sword and the flechette pistol went to Parasol the day he arrived — a straight swap of roles, the older Phantom taking the gun and the newer one the blade.",
       "xp": 37
     },
     {
@@ -481,17 +466,6 @@
       ],
       "weapons": [
         {
-          "name": "Stub gun",
-          "sr": "6\"",
-          "lr": "12\"",
-          "str": "3",
-          "ap": "-",
-          "l": "1",
-          "traits": [
-            "Light"
-          ]
-        },
-        {
           "name": "Heavy flamer",
           "sr": "T",
           "lr": "-",
@@ -503,6 +477,18 @@
             "Blaze (5+)",
             "Template"
           ]
+        },
+        {
+          "name": "Fighting knife",
+          "sr": "E",
+          "lr": "-",
+          "str": "S",
+          "ap": "-",
+          "l": "1",
+          "traits": [
+            "Backstab",
+            "Melee"
+          ]
         }
       ],
       "skills": [
@@ -512,7 +498,7 @@
       ],
       "rules": [],
       "wargear": [],
-      "status": null,
+      "status": "Bought a web gauntlet and gave it to Fly Agaric the same post-cycle, keeping a five-credit fighting knife in the hand the heavy flamer leaves free. Backstab is on the knife already, which is the second weapon running that has made her advance redundant.",
       "xp": 1
     },
     {
@@ -524,7 +510,7 @@
         "Specialist",
         "Medic"
       ],
-      "rating": 165,
+      "rating": 130,
       "stats": [
         "5\"",
         "4+",
@@ -554,27 +540,16 @@
           ]
         },
         {
-          "name": "Stub gun",
-          "sr": "6\"",
+          "name": "Flechette pistol",
+          "sr": "4\"",
           "lr": "12\"",
-          "str": "3",
+          "str": "-",
           "ap": "-",
           "l": "1",
           "traits": [
-            "Light"
-          ]
-        },
-        {
-          "name": "Web gun",
-          "sr": "T",
-          "lr": "-",
-          "str": "5",
-          "ap": "-",
-          "l": "-",
-          "traits": [
-            "Ammo (6+)",
-            "Template",
-            "Web"
+            "Light",
+            "Rapid Fire (1)",
+            "Toxin (3+)"
           ]
         }
       ],
@@ -587,6 +562,133 @@
       ],
       "status": "In recovery after the Long Odds — hobbled, and a step slower for good.",
       "xp": 13
+    },
+    {
+      "id": 10,
+      "name": "Parasol",
+      "archetype": "Phantom",
+      "keywords": [
+        "Fighter",
+        "Champion",
+        "Wyrd"
+      ],
+      "rating": 210,
+      "stats": [
+        "5\"",
+        "3+",
+        "3+",
+        "3",
+        "3",
+        "2",
+        "4",
+        "2",
+        "5+",
+        "7",
+        "7",
+        "8",
+        "7"
+      ],
+      "weapons": [
+        {
+          "name": "Flechette pistol",
+          "sr": "4\"",
+          "lr": "12\"",
+          "str": "-",
+          "ap": "-",
+          "l": "1",
+          "traits": [
+            "Light",
+            "Rapid Fire (1)",
+            "Toxin (3+)"
+          ]
+        },
+        {
+          "name": "Power sword",
+          "sr": "E",
+          "lr": "-",
+          "str": "S",
+          "ap": "-2",
+          "l": "1",
+          "traits": [
+            "Melee",
+            "Parry",
+            "Breaching (6+)"
+          ]
+        }
+      ],
+      "skills": [
+        "A Perfect Void",
+        "Connected"
+      ],
+      "rules": [
+        "Master of Whispers"
+      ],
+      "status": "Hired out of cycle two for a hundred and thirty-five, which is a Phantom and the thirty-five that buys the Wyrd subtype with it. Took A Perfect Void, the same power the boss carries, and Connected, which lets the Section work the post for two rarity instead of one without spending anybody’s downtime to do it. Fly Agaric’s power sword and flechette pistol came across on his first day.",
+      "xp": 37
+    },
+    {
+      "id": 11,
+      "name": "Skull Cap",
+      "archetype": "Psy-Gheist",
+      "keywords": [
+        "Fighter",
+        "Prospect",
+        "Wyrd"
+      ],
+      "rating": 200,
+      "stats": [
+        "6\"",
+        "5+",
+        "5+",
+        "3",
+        "3",
+        "1",
+        "4",
+        "1",
+        "6+",
+        "5",
+        "6",
+        "7",
+        "5"
+      ],
+      "weapons": [
+        {
+          "name": "Psychomantic claws",
+          "sr": "E",
+          "lr": "-",
+          "str": "S+1",
+          "ap": "-3",
+          "l": "1",
+          "traits": [
+            "Melee",
+            "Paired (2)"
+          ]
+        },
+        {
+          "name": "Flamer",
+          "sr": "T",
+          "lr": "-",
+          "str": "4",
+          "ap": "-1",
+          "l": "1",
+          "traits": [
+            "Ammo (6+)",
+            "Blaze (5+)",
+            "Template"
+          ]
+        }
+      ],
+      "skills": [
+        "A Perfect Void"
+      ],
+      "rules": [
+        "Whispers in the Dark"
+      ],
+      "wargear": [
+        "Psychomancer’s harness"
+      ],
+      "status": "Thirty credits of prospect carrying two hundred credits of gear: Death Cap’s psychomantic claws and her flamer, handed over whole, and a psychomancer’s harness bought new. The harness puts her Movement at eight inches and stops the underhive halving her climbs, which is how a weapon that good gets to where it is needed on a fighter who hits on fives.",
+      "xp": 4
     }
   ]
 }

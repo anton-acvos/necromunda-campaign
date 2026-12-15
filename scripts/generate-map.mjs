@@ -904,7 +904,7 @@ const gangs = [
   { id: 'sumptown',            name: 'Sumptown Industries',               short: 'Sumptown',      house: 'House Goliath',      color: '#e03131', player: 'C0dy', rating: 1160, roster: 'data/rosters/sumptown.json' },
   { id: 'chymist-cult',        name: "'Sola Dosis' Chymist Cult",         short: 'Sola Dosis',    house: 'House Escher',       color: '#9d7ad4', logo: 'assets/gangs/chymist-cult.webp', player: 'AmaraTheSilent', rating: 1405, roster: 'data/rosters/chymist-cult.json' },
   { id: 'archeo-3',            name: 'Archeo-Acquisitions Team 3',        short: 'Archeo-3',      house: 'House Van Saar',     color: '#35a9c0', player: 'Gawarges', rating: 1480, roster: 'data/rosters/archeo-3.json' },
-  { id: 'mycelium',            name: 'Mycelium Section',                  short: 'Mycelium',      house: 'House Delaque',      color: '#c3bdb2', player: 'Anton', rating: 1495, logo: 'assets/gangs/mycelium.svg', roster: 'data/rosters/mycelium.json' },
+  { id: 'mycelium',            name: 'Mycelium Section',                  short: 'Mycelium',      house: 'House Delaque',      color: '#c3bdb2', player: 'Anton', rating: 1860, logo: 'assets/gangs/mycelium.svg', roster: 'data/rosters/mycelium.json' },
   { id: 'precinct-22',         name: 'Precinct 22',                       short: 'Precinct 22',   house: 'Palanite Enforcers', color: '#e8c23a', rating: 1365, roster: 'data/rosters/precinct-22.json' },
   { id: 'bjorn-prospectors',   name: 'Bjorn "H.C.L.F" Prospectors Group', short: 'Bjorn H.C.L.F', house: 'Ironhead Squats',    color: '#e8822c', player: 'Maxgame107', rating: 1240, roster: 'data/rosters/bjorn-prospectors.json' },
   { id: 'resource-extraction', name: 'Resource Extraction LLC',           short: 'Resource Ext.', house: 'Ironhead Squats',    color: '#6f9c33', player: 'Almindor', rating: 1425, roster: 'data/rosters/resource-extraction.json' }
@@ -1369,8 +1369,8 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       what: 'Borrowed from Mycelium Section for one cycle \u2014 thirty-five credits in, due back in cycle three. Sola Dosis have been in more fights this cycle than anybody in the Reach and have taken no ground out of any of them, and the gang that lent it to them keeps a gambling den where the debts are written down in a real book' },
     { id: 'l2-mycelium-doctor', cycle: 2, gang: 'mycelium', amount: -30,
       what: 'The doctor’s fee for Slippery Jack, walked there by Fly Agaric at the turn of the cycle. Thirty credits is what it costs the Reach not to lose a leader, and it is the same thirty Sumptown paid for Stubs Johnson in cycle one'},
-    { id: 'l2-mycelium-territory-work', cycle: 2, gang: 'mycelium', amount: 30,
-      what: 'Two downtime actions spent earning rather than training — Destroying Angel and Death Cap, fifteen credits apiece off the Section’s own ground. It is exactly what the doctor cost, and it went out the day before it came in'},
+    { id: 'l2-mycelium-territory-work', cycle: 2, gang: 'mycelium', amount: 15,
+      what: 'One downtime action spent earning rather than training — Death Cap, fifteen credits off the Section’s own ground. Destroying Angel was going to do the same and went to the trading post instead, so the doctor is fifteen up on the ground this cycle rather than square with it'},
 
     /* How a holding is priced, which is not on the territory card and
        is worked out from the map: count the hops from the gang's own
@@ -1386,7 +1386,52 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
        day the map does, which is why it is written out per cycle here
        rather than stored anywhere. */
     { id: 'l2-income-mycelium', cycle: 2, gang: 'mycelium', amount: 180,
-      what: 'Cycle two income — 80 off four holdings and 100 for ten reputation. The Sunken Nave, the Black Ledger and Ratgut Tunnels are all five up for sitting in one unbroken run of Delaque ground, which is 20, 20 and 30. The Long Odds is five down: the Section took a gambling house in the middle of Resource Extraction LLC’s half of the Reach and there is no way home through anything of their own, so a holding worth 20 beside the Nave is worth 10 where it stands' }
+      what: 'Cycle two income — 80 off four holdings and 100 for ten reputation. The Sunken Nave, the Black Ledger and Ratgut Tunnels are all five up for sitting in one unbroken run of Delaque ground, which is 20, 20 and 30. The Long Odds is five down: the Section took a gambling house in the middle of Resource Extraction LLC’s half of the Reach and there is no way home through anything of their own, so a holding worth 20 beside the Nave is worth 10 where it stands' },
+
+    /* The post-cycle spend. Four hundred credits in the stash at the top
+       of it, two at the bottom, and almost all of the difference is one
+       gun and two people. Everything bought off House Delaque's own
+       equipment list costs no rarity at all, which is why a meltagun —
+       rarity 4 through the Trading Post and the hardest thing in the
+       Reach to find — went into the Section's hands for nothing but
+       money. One rarity was spent all cycle, on a shock baton. */
+    { id: 'l2-mycelium-parasol', cycle: 2, gang: 'mycelium', amount: -135,
+      what: 'Parasol hired — a Delaque Phantom at a hundred, and thirty-five more for the Master of Whispers option that makes him a Wyrd and hands him a Psychoteric Whispers power. He took A Perfect Void, which the boss already carries, and the Connected skill, which lets the Section work the Trading Post at two rarity rather than one and does not cost anybody their downtime to do it' },
+
+    { id: 'l2-mycelium-meltagun', cycle: 2, gang: 'mycelium', amount: -140,
+      gear: [{ item: 'Meltagun', qty: -1, value: 140 }],
+      what: 'A meltagun off the House Delaque list and straight into Fly Agaric’s hands. Strength 8, AP -4, Damage (3), and the Phantom shoots it on a two after cycle two’s advance — the single hardest shot anybody in the Reach can take. The Trading Post rates it rarity 4; the gang that makes them pays none' },
+
+    { id: 'l2-mycelium-skull-cap', cycle: 2, gang: 'mycelium', amount: -30,
+      what: 'Skull Cap hired — a Psy-Gheist, thirty credits, and a Psychoteric Whispers power with the hiring. Named for the deadly skullcap, which is the same mushroom as Galerina under a second name, and walked straight into two hundred credits of Death Cap’s gear' },
+
+    { id: 'l2-mycelium-harness', cycle: 2, gang: 'mycelium', amount: -35,
+      gear: [{ item: 'Psychomancer’s harness', qty: -1, value: 35 }],
+      what: 'A psychomancer’s harness for Skull Cap, which only a Psy-Gheist may wear. Two inches of Movement over her maximum, and climbs that are not halved — the underhive stops charging her for going up. It is what gets a prospect who hits on fives to the place where psychomantic claws matter' },
+
+    { id: 'l2-mycelium-reishi-pistol', cycle: 2, gang: 'mycelium', amount: -35,
+      gear: [{ item: 'Flechette pistol', qty: -1, value: 35 }],
+      what: 'A flechette pistol for Reishi, who gave his web gun to Death Cap and had a hand free. Light, so it pairs with his stiletto knife in close combat, and Toxin (3+), which does not care that his Strength is three' },
+
+    { id: 'l2-mycelium-shock-baton', cycle: 2, gang: 'mycelium', amount: -20,
+      gear: [{ item: 'Shock baton', qty: -1, value: 20 }],
+      what: 'A shock baton off the Trading Post for Slippery Jack, and the only rarity the Section spent all cycle — one, on Destroying Angel’s visit. The boss had handed his stiletto knife down the line and was left holding a pistol; Parry and Shock (6+) is a better answer for a leader anyway' },
+
+    { id: 'l2-mycelium-web-gauntlet', cycle: 2, gang: 'mycelium', amount: -10,
+      gear: [{ item: 'Web gauntlet', qty: -1, value: 10 }],
+      what: 'A web gauntlet, bought for Galerina and worn by Fly Agaric before the cycle turned. Ten credits off the House list for a weapon that carries Backstab, Melee and Web together' },
+
+    { id: 'l2-mycelium-knives', cycle: 2, gang: 'mycelium', amount: -15,
+      gear: [{ item: 'Fighting knife', qty: -3, value: 5 }],
+      what: 'Three fighting knives at five apiece, for Galerina, Amanita and Death Cap. Five credits is what it costs to stop a fighter standing in close combat with nothing in their hands, and it bought the Section ten fighters out of eleven with something to swing' },
+
+    { id: 'l2-mycelium-stub-guns-sold', cycle: 2, gang: 'mycelium', amount: 7,
+      gear: [{ item: 'Stub gun', qty: -3, value: 5, note: 'sold' }],
+      what: 'Every stub gun the Section owned, sold for half of nothing — three of them, fifteen credits of gun, seven back. Strength 3 and no armour penetration was never the point; the weapon slots they were sitting in were' },
+
+    { id: 'l2-mycelium-smoke-sold', cycle: 2, gang: 'mycelium', amount: 15,
+      gear: [{ item: 'Smoke grenades', qty: -2, value: 15, note: 'sold' }],
+      what: 'Both sets of smoke grenades sold, off Fly Agaric and Destroying Angel, and the fifteen spent on knives the same afternoon. The Section goes into cycle three with no way to make cover of its own, which is a strange thing for a Delaque gang to have chosen' }
   ],
 
   /* What the Reach remembers a fighter for. Experience and takedowns
@@ -1767,8 +1812,8 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       action: 'Training', xp: 2,
       notes: 'Nine to eleven, which clears ten and buys level four. The other Shadow, one point behind her all campaign and still one point behind her: they were written down together on one experience apiece, they have trained in both cycles, and there has never been more than three points between them.'},
     { id: 'e2-mycelium-destroying-angel', cycle: 2, gang: 'mycelium', fighter: 'Destroying Angel',
-      action: 'Working a territory',
-      notes: 'Fifteen credits and no experience in it, which is the trade. The Nacht-Ghul is three points off level eleven and spent the downtime earning instead, which is what a gang does when the doctor has just had thirty of its credits.' },
+      action: 'Trading post',
+      notes: 'The Section’s slot at the post, and the Nacht-Ghul walked it for the second cycle running — she fetched the power sword in cycle one and handed it to Fly Agaric. Fifteen credits of territory work given up to go, which is what the trip costs before anything is bought: the Section had the doctor’s thirty out of the stash this downtime and went to the counter anyway.' },
     { id: 'e2-mycelium-death-cap', cycle: 2, gang: 'mycelium', fighter: 'Death Cap',
       action: 'Working a territory',
       notes: 'The other fifteen. The Psy-Gheist took two levels off cycle two and was still five short of a third, so there was nothing in training for him and the Section put him to work. Every fighter who could act has now acted: five on themselves, two on the ground, and the two in recovery on nothing.'},
