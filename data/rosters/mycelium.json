@@ -153,10 +153,12 @@
       "archetype": "Psy-Gheist",
       "keywords": [
         "Fighter",
-        "Prospect",
+        "Ganger",
+        "Specialist",
+        "Tech",
         "Wyrd"
       ],
-      "rating": 220,
+      "rating": 225,
       "stats": [
         "6\"",
         "5+",
@@ -200,7 +202,9 @@
         }
       ],
       "skills": [
-        "Cacophony of Silence"
+        "Cacophony of Silence",
+        "Psychotic Lure",
+        "Munitioneer"
       ],
       "rules": [
         "Whispers in the Dark"
@@ -208,7 +212,7 @@
       "wargear": [
         "Psychoteric Wyrm (Ergot)"
       ],
-      "status": "Set alight twice at the Long Odds and seriously injured by it twice, and stood up both times.",
+      "status": "Set alight twice at the Long Odds and seriously injured by it twice, and stood up both times. Promoted off the back of it: the first fighter in the Reach to make a rank, and a Tech specialist now.",
       "xp": 4
     },
     {
@@ -220,7 +224,7 @@
         "Pet",
         "Hatred (Drak)"
       ],
-      "rating": 0,
+      "rating": 10,
       "stats": [
         "6\"",
         "4+",
@@ -250,7 +254,9 @@
           ]
         }
       ],
-      "skills": [],
+      "skills": [
+        "Sprint"
+      ],
       "rules": [
         "Psychoteric Node",
         "Leash Range (12\")",
@@ -269,7 +275,7 @@
         "Specialist",
         "Gunslinger"
       ],
-      "rating": 115,
+      "rating": 125,
       "stats": [
         "5\"",
         "4+",
@@ -301,7 +307,8 @@
         }
       ],
       "skills": [
-        "Gunfighter"
+        "Gunfighter",
+        "Overwatch"
       ],
       "rules": [],
       "wargear": [],
@@ -313,10 +320,12 @@
       "name": "Amanita",
       "archetype": "Shadow",
       "keywords": [
-        "Prospect",
-        "Hatred (Ironhead Squats)"
+        "Ganger",
+        "Gunner",
+        "Hatred (Ironhead Squats)",
+        "Specialist"
       ],
-      "rating": 105,
+      "rating": 120,
       "stats": [
         "6\"",
         "5+",
@@ -359,11 +368,13 @@
         }
       ],
       "skills": [
-        "Infiltrate"
+        "Infiltrate",
+        "Sprint",
+        "Hip Shooting"
       ],
       "rules": [],
       "wargear": [],
-      "status": "Carried off the second fight for the Long Odds and left hating the whole house for it — Hatred (Ironhead Squats), which is both companies. She ran from Relumen in cycle one without a mark on her; this is the first time she has been put down.",
+      "status": "Carried off the second fight for the Long Odds and left hating the whole house for it — Hatred (Ironhead Squats), which is both companies. She ran from Relumen in cycle one without a mark on her; that was the only time. One experience and no skills at the start of the campaign, a Ganger and a Gunner specialist at the end of cycle two.",
       "xp": 1
     },
     {
@@ -452,7 +463,7 @@
       "keywords": [
         "Prospect"
       ],
-      "rating": 125,
+      "rating": 140,
       "stats": [
         "6\"",
         "5+",
@@ -495,7 +506,9 @@
         }
       ],
       "skills": [
-        "Overwatch"
+        "Overwatch",
+        "Infiltrate",
+        "Backstab"
       ],
       "rules": [],
       "wargear": [],

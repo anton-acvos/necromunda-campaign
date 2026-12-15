@@ -904,7 +904,7 @@ const gangs = [
   { id: 'sumptown',            name: 'Sumptown Industries',               short: 'Sumptown',      house: 'House Goliath',      color: '#e03131', player: 'C0dy', rating: 1160, roster: 'data/rosters/sumptown.json' },
   { id: 'chymist-cult',        name: "'Sola Dosis' Chymist Cult",         short: 'Sola Dosis',    house: 'House Escher',       color: '#9d7ad4', logo: 'assets/gangs/chymist-cult.webp', player: 'AmaraTheSilent', rating: 1405, roster: 'data/rosters/chymist-cult.json' },
   { id: 'archeo-3',            name: 'Archeo-Acquisitions Team 3',        short: 'Archeo-3',      house: 'House Van Saar',     color: '#35a9c0', player: 'Gawarges', rating: 1480, roster: 'data/rosters/archeo-3.json' },
-  { id: 'mycelium',            name: 'Mycelium Section',                  short: 'Mycelium',      house: 'House Delaque',      color: '#c3bdb2', player: 'Anton', rating: 1440, logo: 'assets/gangs/mycelium.svg', roster: 'data/rosters/mycelium.json' },
+  { id: 'mycelium',            name: 'Mycelium Section',                  short: 'Mycelium',      house: 'House Delaque',      color: '#c3bdb2', player: 'Anton', rating: 1495, logo: 'assets/gangs/mycelium.svg', roster: 'data/rosters/mycelium.json' },
   { id: 'precinct-22',         name: 'Precinct 22',                       short: 'Precinct 22',   house: 'Palanite Enforcers', color: '#e8c23a', rating: 1365, roster: 'data/rosters/precinct-22.json' },
   { id: 'bjorn-prospectors',   name: 'Bjorn "H.C.L.F" Prospectors Group', short: 'Bjorn H.C.L.F', house: 'Ironhead Squats',    color: '#e8822c', player: 'Maxgame107', rating: 1240, roster: 'data/rosters/bjorn-prospectors.json' },
   { id: 'resource-extraction', name: 'Resource Extraction LLC',           short: 'Resource Ext.', house: 'Ironhead Squats',    color: '#6f9c33', player: 'Almindor', rating: 1425, roster: 'data/rosters/resource-extraction.json' }
@@ -1368,7 +1368,25 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
     { id: 'l2-chymist-loan-in', cycle: 2, gang: 'chymist-cult', amount: 35,
       what: 'Borrowed from Mycelium Section for one cycle \u2014 thirty-five credits in, due back in cycle three. Sola Dosis have been in more fights this cycle than anybody in the Reach and have taken no ground out of any of them, and the gang that lent it to them keeps a gambling den where the debts are written down in a real book' },
     { id: 'l2-mycelium-doctor', cycle: 2, gang: 'mycelium', amount: -30,
-      what: 'The doctor’s fee for Slippery Jack, walked there by Fly Agaric at the turn of the cycle. Thirty credits is what it costs the Reach not to lose a leader, and it is the same thirty Sumptown paid for Stubs Johnson in cycle one' }
+      what: 'The doctor’s fee for Slippery Jack, walked there by Fly Agaric at the turn of the cycle. Thirty credits is what it costs the Reach not to lose a leader, and it is the same thirty Sumptown paid for Stubs Johnson in cycle one'},
+    { id: 'l2-mycelium-territory-work', cycle: 2, gang: 'mycelium', amount: 30,
+      what: 'Two downtime actions spent earning rather than training — Destroying Angel and Death Cap, fifteen credits apiece off the Section’s own ground. It is exactly what the doctor cost, and it went out the day before it came in'},
+
+    /* How a holding is priced, which is not on the territory card and
+       is worked out from the map: count the hops from the gang's own
+       stronghold, through their own ground and nobody else's. The
+       stronghold and everything within two hops of it is worth five
+       over the card. Further out than that and still connected, the
+       card is the card. Ground with no path home at all is worth five
+       under it: a holding nobody can walk to from the gang's own
+       territory costs more to keep than it returns.
+
+       The `income` on a territory is the card value and nothing else.
+       What a gang actually collects is this sum, and it changes the
+       day the map does, which is why it is written out per cycle here
+       rather than stored anywhere. */
+    { id: 'l2-income-mycelium', cycle: 2, gang: 'mycelium', amount: 180,
+      what: 'Cycle two income — 80 off four holdings and 100 for ten reputation. The Sunken Nave, the Black Ledger and Ratgut Tunnels are all five up for sitting in one unbroken run of Delaque ground, which is 20, 20 and 30. The Long Odds is five down: the Section took a gambling house in the middle of Resource Extraction LLC’s half of the Reach and there is no way home through anything of their own, so a holding worth 20 beside the Nave is worth 10 where it stands' }
   ],
 
   /* What the Reach remembers a fighter for. Experience and takedowns
@@ -1738,7 +1756,52 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
     { id: 'e2-mycelium-slippery-jack', cycle: 2, gang: 'mycelium', fighter: 'Slippery Jack',
       action: 'To the doc',
       injury: 'Eye Injury (-1 Ballistic Skill)',
-      notes: 'Carried out of the Long Odds in critical condition and walked to a doctor by Fly Agaric at the turn of the cycle. He came off the slab, which is more than Billy-fo-finger managed in cycle one, and it cost him an eye. Thirty credits for a leader the Section would otherwise have lost, and a point of ballistic skill that does not come back.' }
+      notes: 'Carried out of the Long Odds in critical condition and walked to a doctor by Fly Agaric at the turn of the cycle. He came off the slab, which is more than Billy-fo-finger managed in cycle one, and it cost him an eye. Thirty credits for a leader the Section would otherwise have lost, and a point of ballistic skill that does not come back.' },
+    { id: 'e2-mycelium-ergot', cycle: 2, gang: 'mycelium', fighter: 'Ergot',
+      action: 'Training', xp: 2,
+      notes: 'Training is the only end-of-cycle action a beast can take, and the wyrm has now taken it in both cycles it has been alive for. Two points, nineteen to twenty-one, and no level in it: the Psychoteric Wyrm wants twenty-five and will be two cycles getting there at this rate.' },
+    { id: 'e2-mycelium-amanita', cycle: 2, gang: 'mycelium', fighter: 'Amanita',
+      action: 'Training', xp: 2,
+      notes: 'Twelve to fourteen, and the second point was the one that counted: thirteen is level five, which is where a fighter stops being a Rookie. The Shadow who was written down with a single experience at the start of the campaign is a Gang Member, and she is the first Prospect in the Reach to get there. Both Shadows needed one point and training pays two, so a point went nowhere on each of them.' },
+    { id: 'e2-mycelium-galerina', cycle: 2, gang: 'mycelium', fighter: 'Galerina',
+      action: 'Training', xp: 2,
+      notes: 'Nine to eleven, which clears ten and buys level four. The other Shadow, one point behind her all campaign and still one point behind her: they were written down together on one experience apiece, they have trained in both cycles, and there has never been more than three points between them.'},
+    { id: 'e2-mycelium-destroying-angel', cycle: 2, gang: 'mycelium', fighter: 'Destroying Angel',
+      action: 'Working a territory',
+      notes: 'Fifteen credits and no experience in it, which is the trade. The Nacht-Ghul is three points off level eleven and spent the downtime earning instead, which is what a gang does when the doctor has just had thirty of its credits.' },
+    { id: 'e2-mycelium-death-cap', cycle: 2, gang: 'mycelium', fighter: 'Death Cap',
+      action: 'Working a territory',
+      notes: 'The other fifteen. The Psy-Gheist took two levels off cycle two and was still five short of a third, so there was nothing in training for him and the Section put him to work. Every fighter who could act has now acted: five on themselves, two on the ground, and the two in recovery on nothing.'},
+    { id: 'e2-mycelium-ergot-advance', cycle: 2, gang: 'mycelium', fighter: 'Ergot',
+      action: 'Advance: Sprint',
+      notes: 'The level the training bought, and a six on the table, which buys a primary skill. The wyrm took Sprint. It already burrows and it is already the fastest thing the Section put on a floor; what it does not have is permission to go anywhere, because the leash runs twelve inches and no further. Ten credits on the cost, and the first skill on a sheet that had three special rules and nothing else.'},
+    { id: 'e2-mycelium-puffball-advance', cycle: 2, gang: 'mycelium', fighter: 'Puffball',
+      action: 'Advance: Overwatch',
+      notes: 'A level off the Long Odds and a six on the table for it, which is a primary skill, and the Ghost took Overwatch. He already has Gunfighter and a flechette pistol in each hand; what he does not have any more is the hand. The Long Odds left him a point of weapon skill short and in recovery for the rest of the cycle, and a fighter who cannot be relied on to close is a fighter who waits instead. Ten credits on the cost, and the second Overwatch in the Section after Galerina.'},
+    { id: 'e2-mycelium-death-cap-advance-1', cycle: 2, gang: 'mycelium', fighter: 'Death Cap',
+      action: 'Advance: Psychotic Lure (random)',
+      notes: 'The first of two levels the Psy-Gheist took off cycle two. A four on the table buys a primary skill off a set the player does not choose, and what came out of the hat was Psychotic Lure: a model within six inches and in sight of her goes next, whether or not its own gang wanted it to. She already carries Cacophony of Silence and Whispers in the Dark, so the Section now have a fighter who can take the quiet away and then decide whose turn it is. Five credits rather than ten, because it was drawn rather than chosen.'},
+    /* The first promotion in the Reach. Rank changes every fourth level,
+       and a fighter crossing into a new one does not roll: a Prospect
+       reaching level five trades the Prospect subtype for Ganger, keeps
+       everything else on the card, and takes a specialism with the skill
+       that comes with it. */
+    { id: 'e2-mycelium-death-cap-advance-2', cycle: 2, gang: 'mycelium', fighter: 'Death Cap',
+      action: 'Promoted: Ganger, Tech specialist (Munitioneer)',
+      notes: 'The second level, and nothing was rolled for it. Thirteen experience is level five, level five is a rank, and a rank is where a Prospect stops being one. Death Cap is a Ganger: the Prospect subtype goes and everything else stays, so the Psy-Gheist is still a Fighter and still a Wyrd. What she took with the rank is Tech, and Munitioneer with it. She is the first fighter in the Reach to be promoted — fourteen experience off a sheet that was written down with four — and she got there by being set alight twice on the floor of the Long Odds and standing up both times.'},
+    { id: 'e2-mycelium-amanita-advance-1', cycle: 2, gang: 'mycelium', fighter: 'Amanita',
+      action: 'Advance: Sprint',
+      notes: 'An eight on two dice buys a skill off a secondary set, and the Shadow took Sprint. She already starts the game somewhere nobody put her, on the Infiltrate she took in cycle one; now she gets out of there faster as well. Fifteen credits, which is what a secondary costs and half again what a primary does. The third Sprint in the Section, after the Phantom and the wyrm.' },
+    { id: 'e2-mycelium-amanita-advance-2', cycle: 2, gang: 'mycelium', fighter: 'Amanita',
+      action: 'Promoted: Ganger, Gunner specialist (Hip Shooting)',
+      notes: 'The second promotion of the downtime and the second in the campaign, an hour after the first. Amanita is a Ganger: the Prospect subtype goes, the grudge stays, and what she took with the rank is Gunner, with Hip Shooting on it — which on a Shadow carrying a grav gun means she no longer has to stand still to use it. She was written down with one experience and no skills at the start of the campaign. She finishes cycle two with fourteen, three skills, a better eye than she started with, and a standing hatred of both Ironhead companies.'},
+    { id: 'e2-mycelium-galerina-advance-1', cycle: 2, gang: 'mycelium', fighter: 'Galerina',
+      action: 'Advance: Infiltrate',
+      notes: 'A five on the table buys a primary skill, and the other Shadow took Infiltrate — the same skill Amanita took in cycle one, which is the fourth time the two of them have ended up holding the same thing. Ten credits on the cost. A Shadow with a heavy flamer who starts the game wherever she likes is a different proposition from one who has to walk there.'},
+    { id: 'e2-mycelium-galerina-advance-2', cycle: 2, gang: 'mycelium', fighter: 'Galerina',
+      action: 'Advance: Backstab (random)',
+      notes: 'The second level of the cycle and a four on the table for it, which is a primary skill off a set the player does not choose. Out of the hat came Backstab: every melee weapon she carries gains a point of strength against anybody engaged with more than one model. Five credits rather than ten, because it was drawn. The Section now have three skills on a Shadow who turned up to her first three games and watched.',
+      audit: 'Galerina carries a stub gun and a heavy flamer and no melee weapon at all, so Backstab does nothing until somebody buys her a knife. A fighting knife is five credits at the Trading Post and carries the trait already.' }
   ],
 
   /* The log. Each battle carries one reward entry per gang that turned up,
