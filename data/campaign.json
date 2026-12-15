@@ -274,7 +274,7 @@
       "roster": "data/rosters/mycelium.json"
     },
     {
-      "rating": 1785,
+      "rating": 1790,
       "motto": "",
       "id": "precinct-22",
       "name": "Precinct 22",
@@ -4866,6 +4866,22 @@
       "fighter": "Specialist Hazard",
       "action": "Advance: Ballistic Skill +1",
       "notes": "The Precinct’s sniper got better at the one thing he is for. Fifteen credits on the cost, and it comes a cycle after the night at the Undercroft where he did not hit anything at all."
+    },
+    {
+      "id": "e2-precinct-uriel-roll",
+      "cycle": 2,
+      "gang": "precinct-22",
+      "fighter": "Precinct Captain Uriel",
+      "action": "Advancement roll: 2",
+      "notes": "The lowest number on two dice, and the Captain is the highest-rated body in the Reach. A two buys a primary skill the player does not choose. He crossed the line for it at the Mess Shack — seventy-four on the sheet against a floor of seventy-three — and then spent the whole of the downtime on a slab after the Undercroft, so this is a level he has been carrying unspent since the middle of the cycle."
+    },
+    {
+      "id": "e2-precinct-uriel-advance",
+      "cycle": 2,
+      "gang": "precinct-22",
+      "fighter": "Precinct Captain Uriel",
+      "action": "Advance: Hip-shooting (random)",
+      "notes": "Out of Shooting, and drawn rather than picked, so five credits rather than ten. He may now move and fire a Basic, Special or Heavy weapon in the same activation at a penalty, which is a strange thing to hand a man who spent the cycle being carried. Specialist Ian drew the same skill in cycle one, so the Precinct now have two who can do it."
     },
     {
       "id": "e2-bjorn-sven-escort",

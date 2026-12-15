@@ -905,7 +905,7 @@ const gangs = [
   { id: 'chymist-cult',        name: "'Sola Dosis' Chymist Cult",         short: 'Sola Dosis',    house: 'House Escher',       color: '#9d7ad4', logo: 'assets/gangs/chymist-cult.webp', player: 'AmaraTheSilent', rating: 1405, roster: 'data/rosters/chymist-cult.json' },
   { id: 'archeo-3',            name: 'Archeo-Acquisitions Team 3',        short: 'Archeo-3',      house: 'House Van Saar',     color: '#35a9c0', player: 'Gawarges', rating: 1480, roster: 'data/rosters/archeo-3.json' },
   { id: 'mycelium',            name: 'Mycelium Section',                  short: 'Mycelium',      house: 'House Delaque',      color: '#c3bdb2', player: 'Anton', rating: 2045, logo: 'assets/gangs/mycelium.svg', roster: 'data/rosters/mycelium.json' },
-  { id: 'precinct-22',         name: 'Precinct 22',                       short: 'Precinct 22',   house: 'Palanite Enforcers', color: '#e8c23a', rating: 1785, roster: 'data/rosters/precinct-22.json' },
+  { id: 'precinct-22',         name: 'Precinct 22',                       short: 'Precinct 22',   house: 'Palanite Enforcers', color: '#e8c23a', rating: 1790, roster: 'data/rosters/precinct-22.json' },
   { id: 'bjorn-prospectors',   name: 'Bjorn "H.C.L.F" Prospectors Group', short: 'Bjorn H.C.L.F', house: 'Ironhead Squats',    color: '#e8822c', player: 'Maxgame107', rating: 1240, roster: 'data/rosters/bjorn-prospectors.json' },
   { id: 'resource-extraction', name: 'Resource Extraction LLC',           short: 'Resource Ext.', house: 'Ironhead Squats',    color: '#6f9c33', player: 'Almindor', rating: 1425, roster: 'data/rosters/resource-extraction.json' }
 ].map((g) => ({ rating: 1100, motto: '', ...g }));
@@ -1935,6 +1935,13 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
     { id: 'e2-precinct-hazzard-advance', cycle: 2, gang: 'precinct-22', fighter: 'Specialist Hazard',
       action: 'Advance: Ballistic Skill +1',
       notes: 'The Precinct\u2019s sniper got better at the one thing he is for. Fifteen credits on the cost, and it comes a cycle after the night at the Undercroft where he did not hit anything at all.' },
+
+    { id: 'e2-precinct-uriel-roll', cycle: 2, gang: 'precinct-22', fighter: 'Precinct Captain Uriel',
+      action: 'Advancement roll: 2',
+      notes: 'The lowest number on two dice, and the Captain is the highest-rated body in the Reach. A two buys a primary skill the player does not choose. He crossed the line for it at the Mess Shack — seventy-four on the sheet against a floor of seventy-three — and then spent the whole of the downtime on a slab after the Undercroft, so this is a level he has been carrying unspent since the middle of the cycle.' },
+    { id: 'e2-precinct-uriel-advance', cycle: 2, gang: 'precinct-22', fighter: 'Precinct Captain Uriel',
+      action: 'Advance: Hip-shooting (random)',
+      notes: 'Out of Shooting, and drawn rather than picked, so five credits rather than ten. He may now move and fire a Basic, Special or Heavy weapon in the same activation at a penalty, which is a strange thing to hand a man who spent the cycle being carried. Specialist Ian drew the same skill in cycle one, so the Precinct now have two who can do it.' },
 
     /* Bjorn H.C.L.F's cycle two, and the whole of it turns on one slab.
        Okri Goldhands came off the Cog Market with a critical injury that
