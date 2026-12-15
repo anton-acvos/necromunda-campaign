@@ -274,7 +274,7 @@
       "roster": "data/rosters/mycelium.json"
     },
     {
-      "rating": 1715,
+      "rating": 1785,
       "motto": "",
       "id": "precinct-22",
       "name": "Precinct 22",
@@ -3777,14 +3777,14 @@
       "cycle": 2,
       "gang": "precinct-22",
       "amount": -260,
-      "what": "An Enforcer ‘Sanctioner’ Pattern Automata sworn into the Precinct and called the Brick before the week was out — two hundred and thirty-five off the patrol list and twenty-five to swap the heavy shock baton for a concussion cannon. Two hundred and sixty credits is the most anybody in the Reach has paid for a single body, nearly three times what the Captain paid for Ironwood, and it is the first automaton on any sheet in the campaign"
+      "what": "An Enforcer ‘Sanctioner’ Pattern Automata sworn into the Precinct and called the Brick before the week was out — two hundred and thirty-five off the patrol list and twenty-five to swap the pacifier assault claw for a concussion cannon. Two hundred and sixty credits is the most anybody in the Reach has paid for a single body, nearly three times what the Captain paid for Ironwood, and it is the first automaton on any sheet in the campaign"
     },
     {
       "id": "l2-precinct-mastiff",
       "cycle": 2,
       "gang": "precinct-22",
       "amount": -75,
-      "what": "A Hardcase cyber-mastiff for Precinct Captain Uriel, seventy-five credits. The Captain spent the downtime on a slab after the Undercroft and came off it with a dog"
+      "what": "A Hardcase cyber-mastiff for Precinct Captain Uriel, seventy-five credits, and the Precinct christened it G.I.D.E.O.N. 22-A. The Captain spent the downtime on a slab after the Undercroft and came off it with a dog"
     }
   ],
   "honours": [
@@ -4313,7 +4313,7 @@
       "id": "e1-precinct-hazard",
       "cycle": 1,
       "gang": "precinct-22",
-      "fighter": "Specialist Hazzard",
+      "fighter": "Specialist Hazard",
       "action": "Training",
       "xp": 2,
       "notes": "Seventeen experience to nineteen, and nineteen is level six. Both Specialists trained, and both of them came out of it a level up on the same number."
@@ -4325,7 +4325,7 @@
       "fighter": "Specialist Ian",
       "action": "Training",
       "xp": 2,
-      "notes": "Seventeen to nineteen, the same as Hazzard off the same downtime. Two Patrol Officers who went into the cycle level with each other and came out of it level again."
+      "notes": "Seventeen to nineteen, the same as Hazard off the same downtime. Two Patrol Officers who went into the cycle level with each other and came out of it level again."
     },
     {
       "id": "e1-precinct-jones",
@@ -4544,7 +4544,7 @@
       "id": "e1-precinct-hazard-roll",
       "cycle": 1,
       "gang": "precinct-22",
-      "fighter": "Specialist Hazzard",
+      "fighter": "Specialist Hazard",
       "action": "Advancement roll: 7",
       "notes": "The commonest number on the table, and like Ian’s two it hands the choice to the dice rather than to the player."
     },
@@ -4552,7 +4552,7 @@
       "id": "e1-precinct-hazard-advance",
       "cycle": 1,
       "gang": "precinct-22",
-      "fighter": "Specialist Hazzard",
+      "fighter": "Specialist Hazard",
       "action": "Advance: Marksman (random)",
       "notes": "Drawn at random and it came up Marksman, which is the second one in the Precinct — the Captain has had it all along. Five credits: a hundred and fifteen to a hundred and twenty."
     },
@@ -4750,7 +4750,7 @@
       "id": "e2-precinct-hazzard",
       "cycle": 2,
       "gang": "precinct-22",
-      "fighter": "Specialist Hazzard",
+      "fighter": "Specialist Hazard",
       "action": "Training",
       "xp": 2,
       "notes": "The Precinct’s sniper, trained in both cycles, and the only officer on the sheet whose advance this downtime can be read straight off his own experience."
@@ -4833,7 +4833,7 @@
       "id": "e2-precinct-hazzard-roll",
       "cycle": 2,
       "gang": "precinct-22",
-      "fighter": "Specialist Hazzard",
+      "fighter": "Specialist Hazard",
       "action": "Advancement roll: 9",
       "notes": "Nine on two dice. Twenty-four experience and two off the range makes twenty-six, which clears twenty-five and buys level seven — the one advance on this sheet that the log already accounts for."
     },
@@ -4841,7 +4841,7 @@
       "id": "e2-precinct-hazzard-advance",
       "cycle": 2,
       "gang": "precinct-22",
-      "fighter": "Specialist Hazzard",
+      "fighter": "Specialist Hazard",
       "action": "Advance: Ballistic Skill +1",
       "notes": "The Precinct’s sniper got better at the one thing he is for. Fifteen credits on the cost, and it comes a cycle after the night at the Undercroft where he did not hit anything at all."
     }
@@ -5066,7 +5066,7 @@
               "xp": 4
             },
             {
-              "fighter": "Specialist Hazzard",
+              "fighter": "Specialist Hazard",
               "xp": 4,
               "takedowns": 1,
               "xpFor": "Turning up, a serious injury and a Sumptown fighter put down"
@@ -5907,7 +5907,7 @@
               "xpFor": "Turning up, an objective, and one for seriously injuring one of theirs"
             },
             {
-              "fighter": "Specialist Hazzard",
+              "fighter": "Specialist Hazard",
               "xp": 4,
               "takedowns": 1,
               "objective": true,
@@ -6667,7 +6667,7 @@
               "note": "Ran."
             },
             {
-              "fighter": "Specialist Hazzard",
+              "fighter": "Specialist Hazard",
               "xp": 1,
               "xpFor": "Turning up",
               "note": "Did not hit anything all night."

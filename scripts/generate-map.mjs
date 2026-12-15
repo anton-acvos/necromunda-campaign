@@ -905,7 +905,7 @@ const gangs = [
   { id: 'chymist-cult',        name: "'Sola Dosis' Chymist Cult",         short: 'Sola Dosis',    house: 'House Escher',       color: '#9d7ad4', logo: 'assets/gangs/chymist-cult.webp', player: 'AmaraTheSilent', rating: 1405, roster: 'data/rosters/chymist-cult.json' },
   { id: 'archeo-3',            name: 'Archeo-Acquisitions Team 3',        short: 'Archeo-3',      house: 'House Van Saar',     color: '#35a9c0', player: 'Gawarges', rating: 1480, roster: 'data/rosters/archeo-3.json' },
   { id: 'mycelium',            name: 'Mycelium Section',                  short: 'Mycelium',      house: 'House Delaque',      color: '#c3bdb2', player: 'Anton', rating: 1860, logo: 'assets/gangs/mycelium.svg', roster: 'data/rosters/mycelium.json' },
-  { id: 'precinct-22',         name: 'Precinct 22',                       short: 'Precinct 22',   house: 'Palanite Enforcers', color: '#e8c23a', rating: 1715, roster: 'data/rosters/precinct-22.json' },
+  { id: 'precinct-22',         name: 'Precinct 22',                       short: 'Precinct 22',   house: 'Palanite Enforcers', color: '#e8c23a', rating: 1785, roster: 'data/rosters/precinct-22.json' },
   { id: 'bjorn-prospectors',   name: 'Bjorn "H.C.L.F" Prospectors Group', short: 'Bjorn H.C.L.F', house: 'Ironhead Squats',    color: '#e8822c', player: 'Maxgame107', rating: 1240, roster: 'data/rosters/bjorn-prospectors.json' },
   { id: 'resource-extraction', name: 'Resource Extraction LLC',           short: 'Resource Ext.', house: 'Ironhead Squats',    color: '#6f9c33', player: 'Almindor', rating: 1425, roster: 'data/rosters/resource-extraction.json' }
 ].map((g) => ({ rating: 1100, motto: '', ...g }));
@@ -1446,10 +1446,10 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       what: 'Five officers put on the ground at the end of the cycle at fifteen a head — Jamie Burton, Azazel, Daniel, Cave Johnson and Specialist Ian, which is the same five-man collection detail the Precinct ran in cycle one with Specialist Ian in Jones\u2019s place' },
 
     { id: 'l2-precinct-sanctioner', cycle: 2, gang: 'precinct-22', amount: -260,
-      what: 'An Enforcer ‘Sanctioner’ Pattern Automata sworn into the Precinct and called the Brick before the week was out — two hundred and thirty-five off the patrol list and twenty-five to swap the heavy shock baton for a concussion cannon. Two hundred and sixty credits is the most anybody in the Reach has paid for a single body, nearly three times what the Captain paid for Ironwood, and it is the first automaton on any sheet in the campaign' },
+      what: 'An Enforcer ‘Sanctioner’ Pattern Automata sworn into the Precinct and called the Brick before the week was out — two hundred and thirty-five off the patrol list and twenty-five to swap the pacifier assault claw for a concussion cannon. Two hundred and sixty credits is the most anybody in the Reach has paid for a single body, nearly three times what the Captain paid for Ironwood, and it is the first automaton on any sheet in the campaign' },
 
     { id: 'l2-precinct-mastiff', cycle: 2, gang: 'precinct-22', amount: -75,
-      what: 'A Hardcase cyber-mastiff for Precinct Captain Uriel, seventy-five credits. The Captain spent the downtime on a slab after the Undercroft and came off it with a dog' }
+      what: 'A Hardcase cyber-mastiff for Precinct Captain Uriel, seventy-five credits, and the Precinct christened it G.I.D.E.O.N. 22-A. The Captain spent the downtime on a slab after the Undercroft and came off it with a dog' }
   ],
 
   /* What the Reach remembers a fighter for. Experience and takedowns
@@ -1701,12 +1701,12 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       action: 'Died, and raised as a Death Maiden',
       notes: 'Carried out of the Last Round with a critical injury and nobody got them to a doctor in time. House Escher does not always let that be the end of it: what the Cult brought back out of the downtime is a Death Maiden, and the sheet is not the one they had. Jean did the work.' },
 
-    { id: 'e1-precinct-hazard', cycle: 1, gang: 'precinct-22', fighter: 'Specialist Hazzard',
+    { id: 'e1-precinct-hazard', cycle: 1, gang: 'precinct-22', fighter: 'Specialist Hazard',
       action: 'Training', xp: 2,
       notes: 'Seventeen experience to nineteen, and nineteen is level six. Both Specialists trained, and both of them came out of it a level up on the same number.' },
     { id: 'e1-precinct-ian', cycle: 1, gang: 'precinct-22', fighter: 'Specialist Ian',
       action: 'Training', xp: 2,
-      notes: 'Seventeen to nineteen, the same as Hazzard off the same downtime. Two Patrol Officers who went into the cycle level with each other and came out of it level again.' },
+      notes: 'Seventeen to nineteen, the same as Hazard off the same downtime. Two Patrol Officers who went into the cycle level with each other and came out of it level again.' },
     { id: 'e1-precinct-jones', cycle: 1, gang: 'precinct-22', fighter: 'Sergeant Daniel "Backbreaker" Jones',
       action: 'Working a territory',
       notes: 'On the roster at Rustfall Row and in nobody’s report of it. The downtime went on the ground instead, which is the first thing the Sergeant has on the sheet.' },
@@ -1785,10 +1785,10 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
     { id: 'e1-precinct-ian-advance', cycle: 1, gang: 'precinct-22', fighter: 'Specialist Ian',
       action: 'Advance: Hip Shooting (random)',
       notes: 'Out of the hat came Hip Shooting, which on a Gunner with a concussive carbine means moving and firing in the same breath. Five credits rather than ten, because nobody chose it: sixty-five to seventy.' },
-    { id: 'e1-precinct-hazard-roll', cycle: 1, gang: 'precinct-22', fighter: 'Specialist Hazzard',
+    { id: 'e1-precinct-hazard-roll', cycle: 1, gang: 'precinct-22', fighter: 'Specialist Hazard',
       action: 'Advancement roll: 7',
       notes: 'The commonest number on the table, and like Ian\u2019s two it hands the choice to the dice rather than to the player.' },
-    { id: 'e1-precinct-hazard-advance', cycle: 1, gang: 'precinct-22', fighter: 'Specialist Hazzard',
+    { id: 'e1-precinct-hazard-advance', cycle: 1, gang: 'precinct-22', fighter: 'Specialist Hazard',
       action: 'Advance: Marksman (random)',
       notes: 'Drawn at random and it came up Marksman, which is the second one in the Precinct \u2014 the Captain has had it all along. Five credits: a hundred and fifteen to a hundred and twenty.' },
     { id: 'e1-archeo-spydr-advance', cycle: 1, gang: 'archeo-3', fighter: 'Spydr 17',
@@ -1881,7 +1881,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
     { id: 'e2-precinct-ironwood', cycle: 2, gang: 'precinct-22', fighter: 'Patrolman Sergeant Ironwood',
       action: 'Trading post',
       notes: 'The other slot, and the first downtime action Ironwood has taken: he was sworn in at the end of cycle one and has not been on a floor since. He turns up Connected, which is what makes a second trip to the counter worth giving a Champion to.' },
-    { id: 'e2-precinct-hazzard', cycle: 2, gang: 'precinct-22', fighter: 'Specialist Hazzard',
+    { id: 'e2-precinct-hazzard', cycle: 2, gang: 'precinct-22', fighter: 'Specialist Hazard',
       action: 'Training', xp: 2,
       notes: 'The Precinct\u2019s sniper, trained in both cycles, and the only officer on the sheet whose advance this downtime can be read straight off his own experience.' },
     { id: 'e2-precinct-burton', cycle: 2, gang: 'precinct-22', fighter: 'Jamie Burton',
@@ -1916,10 +1916,10 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
     { id: 'e2-precinct-heemeyer-advance', cycle: 2, gang: 'precinct-22', fighter: 'Sergeant Marvin Heemeyer',
       action: 'Advance: Wounds +1',
       notes: 'A wound rather than a skill, which is the rarest thing on the advance table and the first one taken in the campaign. Heemeyer is a Champion with a Subjugator launcher who has been on every floor the Precinct have stood on, and he is now harder to put off one.' },
-    { id: 'e2-precinct-hazzard-roll', cycle: 2, gang: 'precinct-22', fighter: 'Specialist Hazzard',
+    { id: 'e2-precinct-hazzard-roll', cycle: 2, gang: 'precinct-22', fighter: 'Specialist Hazard',
       action: 'Advancement roll: 9',
       notes: 'Nine on two dice. Twenty-four experience and two off the range makes twenty-six, which clears twenty-five and buys level seven — the one advance on this sheet that the log already accounts for.' },
-    { id: 'e2-precinct-hazzard-advance', cycle: 2, gang: 'precinct-22', fighter: 'Specialist Hazzard',
+    { id: 'e2-precinct-hazzard-advance', cycle: 2, gang: 'precinct-22', fighter: 'Specialist Hazard',
       action: 'Advance: Ballistic Skill +1',
       notes: 'The Precinct\u2019s sniper got better at the one thing he is for. Fifteen credits on the cost, and it comes a cycle after the night at the Undercroft where he did not hit anything at all.' }
   ],
@@ -2125,7 +2125,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
           fighters: [
             { fighter: 'Precinct Captain Uriel',     xp: 6 },
             { fighter: 'Sergeant Marvin Heemeyer',   xp: 4 },
-            { fighter: 'Specialist Hazzard',          xp: 4, takedowns: 1,
+            { fighter: 'Specialist Hazard',          xp: 4, takedowns: 1,
               xpFor: 'Turning up, a serious injury and a Sumptown fighter put down' },
             { fighter: 'Specialist Ian',             xp: 4 },
             { fighter: 'Cave Johnson',               xp: 1, outOfAction: true,
@@ -2488,7 +2488,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
               xpFor: 'Turning up, and an objective' },
             { fighter: 'Azazel the Unbroken', xp: 3, objective: true,
               xpFor: 'Turning up, an objective, and one for seriously injuring one of theirs' },
-            { fighter: 'Specialist Hazzard', xp: 4, takedowns: 1, objective: true,
+            { fighter: 'Specialist Hazard', xp: 4, takedowns: 1, objective: true,
               xpFor: 'Turning up, an objective, and two for putting one of theirs out of action' }
           ] },
         { gang: 'bjorn-prospectors', credits: 10, xp: 7, takedowns: 0, outOfAction: 2,
@@ -2839,7 +2839,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
               note: 'Choke gas out of the Subjugator launcher, under a collapsed hab, on the Prospect who walked off the Weeping Still having survived six injury dice at once. Nate went down to a gas cloud.' },
             { fighter: 'Azazel the Unbroken', xp: 1, xpFor: 'Turning up',
               note: 'Ran.' },
-            { fighter: 'Specialist Hazzard', xp: 1, xpFor: 'Turning up',
+            { fighter: 'Specialist Hazard', xp: 1, xpFor: 'Turning up',
               note: 'Did not hit anything all night.' }
           ] }
       ],

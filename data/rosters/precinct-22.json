@@ -10,7 +10,7 @@
       "keywords": [
         "Leader"
       ],
-      "rating": 290,
+      "rating": 365,
       "xp": 81,
       "stats": [
         "5\"",
@@ -77,6 +77,7 @@
         "Well Drilled"
       ],
       "wargear": [
+        "Hardcase Cyber-Mastiff (G.I.D.E.O.N. 22-A)",
         "Photo-goggles",
         "Refractor field",
         "Stimm-slug stash"
@@ -90,12 +91,12 @@
       "keywords": [
         "Champion"
       ],
-      "rating": 195,
+      "rating": 215,
       "xp": 37,
       "stats": [
         "5\"",
-        "3+",
-        "3+",
+        "4+",
+        "4+",
         "3",
         "3",
         "3",
@@ -240,7 +241,7 @@
     },
     {
       "id": 4,
-      "name": "Specialist Hazzard",
+      "name": "Specialist Hazard",
       "archetype": "Patrol Officer",
       "keywords": [
         "Ganger",
@@ -279,7 +280,7 @@
       ],
       "skills": [
         "Precision Shot",
-        "Marksman"
+        "Sharpshooter"
       ],
       "rules": [],
       "wargear": [
@@ -306,8 +307,8 @@
         "3",
         "3",
         "1",
-        "4",
-        "2",
+        "3",
+        "1",
         "5+",
         "6",
         "6",
@@ -404,7 +405,7 @@
       ],
       "skills": [
         "Fast Shot",
-        "Hip Shooting"
+        "Hip-shooting"
       ],
       "rules": [],
       "wargear": [],
@@ -419,7 +420,7 @@
         "Wyrd",
         "Psyrender"
       ],
-      "rating": 105,
+      "rating": 135,
       "xp": 4,
       "stats": [
         "6\"",
@@ -428,7 +429,7 @@
         "3",
         "3",
         "1",
-        "3",
+        "4",
         "1",
         "6+",
         "5",
@@ -596,19 +597,19 @@
       "keywords": [
         "Champion"
       ],
-      "rating": 155,
+      "rating": 175,
       "xp": 37,
       "stats": [
         "5\"",
         "4+",
         "3+",
         "3",
-        "4",
+        "3",
         "2",
         "4",
-        "2",
+        "1",
         "5+",
-        "8",
+        "7",
         "7",
         "7",
         "6"
@@ -640,13 +641,14 @@
         }
       ],
       "skills": [
-        "Connected"
+        "Connected",
+        "Inspiring"
       ],
       "rules": [
         "Well Drilled"
       ],
       "wargear": [
-        "Medkit"
+        "Medicae kit"
       ],
       "status": "Recruited at the end of cycle one for ninety credits. The statline was written off a Palanite Patrol Sergeant, which is not a profile in the book; the nearest champion the Enforcers actually have is an Enforcer Sergeant, and that is what is on the card now — a point of weapon skill and a point of intelligence lighter than what was here, a point of toughness and a point of leadership better."
     },
@@ -677,18 +679,6 @@
       ],
       "weapons": [
         {
-          "name": "Pacifier assault claw",
-          "sr": "E",
-          "lr": "-",
-          "str": "S",
-          "ap": "-2",
-          "l": "2",
-          "traits": [
-            "Breaching (5+)",
-            "Melee"
-          ]
-        },
-        {
           "name": "Concussion cannon",
           "sr": "9\"",
           "lr": "18\"",
@@ -702,7 +692,7 @@
           ]
         },
         {
-          "name": "Grenade launcher array (smoke grenades)",
+          "name": "Grenade launcher array — smoke grenades",
           "sr": "6\"",
           "lr": "18\"",
           "str": "-",
@@ -713,26 +703,56 @@
             "Blast (3\")",
             "Smoke"
           ]
+        },
+        {
+          "name": "Grenade launcher array — choke gas grenades",
+          "sr": "6\"",
+          "lr": "18\"",
+          "str": "-",
+          "ap": "-",
+          "l": "1",
+          "traits": [
+            "Ammo (5+)",
+            "Blast (3\")",
+            "Gas",
+            "Toxin (3+)"
+          ]
+        },
+        {
+          "name": "Heavy shock baton",
+          "sr": "E",
+          "lr": "-",
+          "str": "S+1",
+          "ap": "-",
+          "l": "1",
+          "traits": [
+            "Melee",
+            "Parry",
+            "Shock (6+)"
+          ]
         }
       ],
-      "skills": [],
+      "skills": [
+        "Juggernaut"
+      ],
       "rules": [
         "Automated Repair Systems",
         "Mobile Bulwark"
       ],
       "wargear": [],
-      "status": "Two hundred and sixty credits of walking roadblock, sworn in at the end of cycle two — the most anybody in the Reach has paid for a single body, and the first automaton in the campaign. The Precinct call it the Brick."
+      "status": "Two hundred and sixty credits of walking roadblock, sworn in at the end of cycle two — the most anybody in the Reach has paid for a single body, and the first automaton in the campaign. The concussion cannon went in where the pacifier assault claw was, so it swings a heavy shock baton and shoots a blast, and it can never be given anything else as long as it stands.",
+      "motto": "Saving you more."
     },
     {
       "id": 12,
-      "name": "Hardcase Cyber-Mastiff",
+      "name": "G.I.D.E.O.N. 22-A",
       "archetype": "Hardcase Cyber-Mastiff",
       "keywords": [
         "Fighter",
         "Beast",
         "Pet"
       ],
-      "rating": 75,
+      "rating": 0,
       "xp": 13,
       "stats": [
         "5\"",
@@ -770,7 +790,7 @@
         "Loyal Protector"
       ],
       "wargear": [],
-      "status": "Bought for Precinct Captain Uriel while he was on a slab after the Undercroft. Loyal Protector: no enemy can finish the Captain off while the dog is within three inches of him, which is the whole reason it was bought."
+      "status": "Precinct Captain Uriel's dog, bought for seventy-five credits while he was on a slab after the Undercroft. Loyal Protector: nobody can finish the Captain off while G.I.D.E.O.N. is within three inches of him, which is the whole reason it was bought. The seventy-five is on the Captain's rating, not on the dog's."
     }
   ]
 }
