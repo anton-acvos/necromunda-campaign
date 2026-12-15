@@ -1568,7 +1568,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       notes: 'One of the Section\u2019s two slots at the post. Both of them went on the same thing: a power sword, which went to Fly Agaric rather than to the Nacht-Ghul who fetched it.' },
     { id: 'e1-mycelium-destroying-angel-advance', cycle: 1, gang: 'mycelium', fighter: 'Destroying Angel',
       action: 'Advance: Initiative +1',
-      notes: 'Fifteen experience out of three games took the Nacht-Ghul to level ten, and what came back off the roll was speed. Initiative 5 to 6.' },
+      notes: 'Fifteen experience out of three games took the Nacht-Ghul from level ten to level eleven, and what came back off the roll was speed. Initiative 5 to 6.' },
     { id: 'e1-mycelium-fly-agaric', cycle: 1, gang: 'mycelium', fighter: 'Fly Agaric',
       action: 'Trading post',
       notes: 'The other slot, and the Phantom came back up with a power sword on the belt. Forty credits, and forty onto the rating.' },
