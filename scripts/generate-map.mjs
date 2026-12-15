@@ -1446,7 +1446,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       what: 'Five officers put on the ground at the end of the cycle at fifteen a head — Jamie Burton, Azazel, Daniel, Cave Johnson and Specialist Ian, which is the same five-man collection detail the Precinct ran in cycle one with Specialist Ian in Jones\u2019s place' },
 
     { id: 'l2-precinct-sanctioner', cycle: 2, gang: 'precinct-22', amount: -260,
-      what: 'An Enforcer ‘Sanctioner’ Pattern Automata sworn into the Precinct — two hundred and thirty-five off the patrol list and twenty-five to swap the heavy shock baton for a concussion cannon. Two hundred and sixty credits is the most anybody in the Reach has paid for a single body, nearly three times what the Captain paid for Ironwood, and it is the first automaton on any sheet in the campaign' },
+      what: 'An Enforcer ‘Sanctioner’ Pattern Automata sworn into the Precinct and called the Brick before the week was out — two hundred and thirty-five off the patrol list and twenty-five to swap the heavy shock baton for a concussion cannon. Two hundred and sixty credits is the most anybody in the Reach has paid for a single body, nearly three times what the Captain paid for Ironwood, and it is the first automaton on any sheet in the campaign' },
 
     { id: 'l2-precinct-mastiff', cycle: 2, gang: 'precinct-22', amount: -75,
       what: 'A Hardcase cyber-mastiff for Precinct Captain Uriel, seventy-five credits. The Captain spent the downtime on a slab after the Undercroft and came off it with a dog' }
