@@ -1404,7 +1404,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       what: 'A meltagun off the House Delaque list and straight into Fly Agaric’s hands. Strength 8, AP -4, Damage (3), and the Phantom shoots it on a two after cycle two’s advance — the single hardest shot anybody in the Reach can take. The Trading Post rates it rarity 4; the gang that makes them pays none' },
 
     { id: 'l2-mycelium-skull-cap', cycle: 2, gang: 'mycelium', amount: -30,
-      what: 'Skull Cap hired — a Psy-Gheist, thirty credits, and a Psychoteric Whispers power with the hiring. Named for the deadly skullcap, which is the same mushroom as Galerina under a second name, and walked straight into two hundred credits of Death Cap’s gear' },
+      what: 'Skull Cap hired — a Psy-Gheist, thirty credits, and a Psychoteric Whispers power with the hiring. Named for the deadly skullcap, which is the same mushroom as Galerina under a second name, and walked straight into two hundred credits of Death Cap’s gear. She took Cacophony of Silence, the same power as the fighter whose claws she is carrying, so the Section now have two Psy-Gheists who take the quiet away' },
 
     { id: 'l2-mycelium-harness', cycle: 2, gang: 'mycelium', amount: -35,
       gear: [{ item: 'Psychomancer’s harness', qty: -1, value: 35 }],
