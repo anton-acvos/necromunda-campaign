@@ -67,7 +67,7 @@
       "wargear": [
         "Respirator"
       ],
-      "status": "Carried off the floor of the Long Odds with a critical injury. Without a doctor before the cycle turns, the Section lose their leader.",
+      "status": "Walked to a doctor by Fly Agaric at the turn of cycle two and came off the slab. Thirty credits, and an eye for it — a point of ballistic skill that does not come back. The Section keep their leader.",
       "xp": 61
     },
     {
@@ -375,11 +375,11 @@
         "Fighter",
         "Wyrd"
       ],
-      "rating": 225,
+      "rating": 240,
       "stats": [
         "5\"",
         "3+",
-        "3+",
+        "2+",
         "3",
         "3",
         "2",

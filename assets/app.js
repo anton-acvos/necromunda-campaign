@@ -1834,9 +1834,13 @@
      the number the other way. */
   var TARGET_SLOT = { 1: true, 2: true, 8: true };
 
+  /* Both places a lasting injury can come from: off a floor, which is
+     the battle record, and off a doctor's table, which is a downtime
+     action. The words are the same either way and so is the arithmetic,
+     so the two lists are read as one. */
   function injuryMods(gangId, name) {
     var out = {};
-    logXpOf(gangId, name).forEach(function (g) {
+    logXpOf(gangId, name).concat(endOfCycleOf(gangId, name)).forEach(function (g) {
       if (!g.injury) return;
       var m = /\(\s*([+-]\d+)\s+([A-Za-z ]+?)\s*\)/.exec(g.injury);
       if (!m) return;

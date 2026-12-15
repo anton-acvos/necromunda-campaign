@@ -904,7 +904,7 @@ const gangs = [
   { id: 'sumptown',            name: 'Sumptown Industries',               short: 'Sumptown',      house: 'House Goliath',      color: '#e03131', player: 'C0dy', rating: 1160, roster: 'data/rosters/sumptown.json' },
   { id: 'chymist-cult',        name: "'Sola Dosis' Chymist Cult",         short: 'Sola Dosis',    house: 'House Escher',       color: '#9d7ad4', logo: 'assets/gangs/chymist-cult.webp', player: 'AmaraTheSilent', rating: 1405, roster: 'data/rosters/chymist-cult.json' },
   { id: 'archeo-3',            name: 'Archeo-Acquisitions Team 3',        short: 'Archeo-3',      house: 'House Van Saar',     color: '#35a9c0', player: 'Gawarges', rating: 1480, roster: 'data/rosters/archeo-3.json' },
-  { id: 'mycelium',            name: 'Mycelium Section',                  short: 'Mycelium',      house: 'House Delaque',      color: '#c3bdb2', player: 'Anton', rating: 1425, logo: 'assets/gangs/mycelium.svg', roster: 'data/rosters/mycelium.json' },
+  { id: 'mycelium',            name: 'Mycelium Section',                  short: 'Mycelium',      house: 'House Delaque',      color: '#c3bdb2', player: 'Anton', rating: 1440, logo: 'assets/gangs/mycelium.svg', roster: 'data/rosters/mycelium.json' },
   { id: 'precinct-22',         name: 'Precinct 22',                       short: 'Precinct 22',   house: 'Palanite Enforcers', color: '#e8c23a', rating: 1365, roster: 'data/rosters/precinct-22.json' },
   { id: 'bjorn-prospectors',   name: 'Bjorn "H.C.L.F" Prospectors Group', short: 'Bjorn H.C.L.F', house: 'Ironhead Squats',    color: '#e8822c', player: 'Maxgame107', rating: 1240, roster: 'data/rosters/bjorn-prospectors.json' },
   { id: 'resource-extraction', name: 'Resource Extraction LLC',           short: 'Resource Ext.', house: 'Ironhead Squats',    color: '#6f9c33', player: 'Almindor', rating: 1425, roster: 'data/rosters/resource-extraction.json' }
@@ -1366,7 +1366,9 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
     { id: 'l2-mycelium-loan-out', cycle: 2, gang: 'mycelium', amount: -35,
       what: 'Lent to Sola Dosis for one cycle \u2014 thirty-five credits out of the Section\u2019s stash, due back in cycle three. The two of them have been called out against each other twice and Mycelium Section took the Black Ledger off them without a shot being fired; this is the first time anybody in the Reach has lent anybody anything rather than paid them, and the Section have said they will be coming to collect it' },
     { id: 'l2-chymist-loan-in', cycle: 2, gang: 'chymist-cult', amount: 35,
-      what: 'Borrowed from Mycelium Section for one cycle \u2014 thirty-five credits in, due back in cycle three. Sola Dosis have been in more fights this cycle than anybody in the Reach and have taken no ground out of any of them, and the gang that lent it to them keeps a gambling den where the debts are written down in a real book' }
+      what: 'Borrowed from Mycelium Section for one cycle \u2014 thirty-five credits in, due back in cycle three. Sola Dosis have been in more fights this cycle than anybody in the Reach and have taken no ground out of any of them, and the gang that lent it to them keeps a gambling den where the debts are written down in a real book' },
+    { id: 'l2-mycelium-doctor', cycle: 2, gang: 'mycelium', amount: -30,
+      what: 'The doctor’s fee for Slippery Jack, walked there by Fly Agaric at the turn of the cycle. Thirty credits is what it costs the Reach not to lose a leader, and it is the same thirty Sumptown paid for Stubs Johnson in cycle one' }
   ],
 
   /* What the Reach remembers a fighter for. Experience and takedowns
@@ -1716,7 +1718,27 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       notes: 'Level two for the Subtek, bought with two points of training, and a nine on the table for it.' },
     { id: 'e1-archeo-reil-advance', cycle: 1, gang: 'archeo-3', fighter: '0 (Reil Volen)',
       action: 'Advance: Ballistic Skill +1',
-      notes: 'The nine went on the eye. 5+ to 4+, and fifteen credits on the cost.' }
+      notes: 'The nine went on the eye. 5+ to 4+, and fifteen credits on the cost.' },
+
+    /* Cycle two. Six of the nine were fit to act: Slippery Jack was on
+       a slab, and Puffball and Reishi were still in recovery off the
+       first fight for the Long Odds.
+
+       A fighter who goes to a doctor can come back marked, which is a
+       lasting injury that is on no battle record because it did not
+       happen in a battle. It goes in `injury` here, spelled the way the
+       injury table spells it, and the statline reads it exactly as it
+       reads one off a floor. */
+    { id: 'e2-mycelium-fly-agaric-advance', cycle: 2, gang: 'mycelium', fighter: 'Fly Agaric',
+      action: 'Advance: Ballistic Skill +1',
+      notes: 'The level the Phantom came out of cycle two with, and a nine on the table for it. 3+ to 2+, which is the best ballistic skill anybody in the Reach has, and fifteen credits on the cost — the same nine that bought Reil Volen an eye in cycle one.' },
+    { id: 'e2-mycelium-fly-agaric', cycle: 2, gang: 'mycelium', fighter: 'Fly Agaric',
+      action: 'Medical escort: Slippery Jack',
+      notes: 'Thirty credits and nothing in it for him. The Phantom is one of three in the Section who has never been carried off a floor, and what he did with the one action he had was walk the one who nearly did not get up at all to somebody who could do something about it.' },
+    { id: 'e2-mycelium-slippery-jack', cycle: 2, gang: 'mycelium', fighter: 'Slippery Jack',
+      action: 'To the doc',
+      injury: 'Eye Injury (-1 Ballistic Skill)',
+      notes: 'Carried out of the Long Odds in critical condition and walked to a doctor by Fly Agaric at the turn of the cycle. He came off the slab, which is more than Billy-fo-finger managed in cycle one, and it cost him an eye. Thirty credits for a leader the Section would otherwise have lost, and a point of ballistic skill that does not come back.' }
   ],
 
   /* The log. Each battle carries one reward entry per gang that turned up,

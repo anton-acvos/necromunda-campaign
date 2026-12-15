@@ -262,7 +262,7 @@
       "roster": "data/rosters/archeo-3.json"
     },
     {
-      "rating": 1425,
+      "rating": 1440,
       "motto": "",
       "id": "mycelium",
       "name": "Mycelium Section",
@@ -3608,6 +3608,13 @@
       "gang": "chymist-cult",
       "amount": 35,
       "what": "Borrowed from Mycelium Section for one cycle — thirty-five credits in, due back in cycle three. Sola Dosis have been in more fights this cycle than anybody in the Reach and have taken no ground out of any of them, and the gang that lent it to them keeps a gambling den where the debts are written down in a real book"
+    },
+    {
+      "id": "l2-mycelium-doctor",
+      "cycle": 2,
+      "gang": "mycelium",
+      "amount": -30,
+      "what": "The doctor’s fee for Slippery Jack, walked there by Fly Agaric at the turn of the cycle. Thirty credits is what it costs the Reach not to lose a leader, and it is the same thirty Sumptown paid for Stubs Johnson in cycle one"
     }
   ],
   "honours": [
@@ -4402,6 +4409,31 @@
       "fighter": "0 (Reil Volen)",
       "action": "Advance: Ballistic Skill +1",
       "notes": "The nine went on the eye. 5+ to 4+, and fifteen credits on the cost."
+    },
+    {
+      "id": "e2-mycelium-fly-agaric-advance",
+      "cycle": 2,
+      "gang": "mycelium",
+      "fighter": "Fly Agaric",
+      "action": "Advance: Ballistic Skill +1",
+      "notes": "The level the Phantom came out of cycle two with, and a nine on the table for it. 3+ to 2+, which is the best ballistic skill anybody in the Reach has, and fifteen credits on the cost — the same nine that bought Reil Volen an eye in cycle one."
+    },
+    {
+      "id": "e2-mycelium-fly-agaric",
+      "cycle": 2,
+      "gang": "mycelium",
+      "fighter": "Fly Agaric",
+      "action": "Medical escort: Slippery Jack",
+      "notes": "Thirty credits and nothing in it for him. The Phantom is one of three in the Section who has never been carried off a floor, and what he did with the one action he had was walk the one who nearly did not get up at all to somebody who could do something about it."
+    },
+    {
+      "id": "e2-mycelium-slippery-jack",
+      "cycle": 2,
+      "gang": "mycelium",
+      "fighter": "Slippery Jack",
+      "action": "To the doc",
+      "injury": "Eye Injury (-1 Ballistic Skill)",
+      "notes": "Carried out of the Long Odds in critical condition and walked to a doctor by Fly Agaric at the turn of the cycle. He came off the slab, which is more than Billy-fo-finger managed in cycle one, and it cost him an eye. Thirty credits for a leader the Section would otherwise have lost, and a point of ballistic skill that does not come back."
     }
   ],
   "battles": [
