@@ -6701,10 +6701,46 @@
         },
         {
           "gang": "resource-extraction",
-          "audit": "Resource Extraction LLC have not filed their half of this game: no credits, no experience and no casualties. The Mycelium sheet claims no fighter taken out of action, so nothing on it depends on the company’s half closing."
+          "primary": 20,
+          "xp": 9,
+          "takedowns": 1,
+          "outOfAction": 1,
+          "notes": "Twenty for the loss and nothing else: the side job was spray paint on the walls of a gambling house the company had already decided to leave, and it failed. Nine experience across four, which is the thinnest sheet Resource Extraction LLC have filed all campaign, and the room was given up on a withdrawal rather than lost in a rout.",
+          "fighters": [
+            {
+              "fighter": "Karl",
+              "xp": 3,
+              "takedowns": 1,
+              "tookOut": [
+                "Amanita"
+              ],
+              "xpFor": "Turning up, and two for putting one of theirs out of action",
+              "note": "The only Squat on either sheet with a body to his name, and the body was the Prospect who has hated the whole house ever since. Karl has been in this room twice now and come out of it without it twice."
+            },
+            {
+              "fighter": "Daedra",
+              "xp": 2,
+              "xpFor": "Turning up, and one for seriously injuring one of theirs",
+              "outOfAction": true,
+              "note": "Hurt a Delaque, then went down getting clear once the call to pull out had been made. Out cold, and came up with nothing lasting. She stood on an objective in this room three weeks ago as well: the company have lost the Long Odds twice with Daedra on the floor of it."
+            },
+            {
+              "fighter": "Bob",
+              "xp": 2,
+              "objective": true,
+              "xpFor": "Turning up, and an objective",
+              "note": "Put Slippery Jack on a slab in this room three weeks ago and did not lay a hand on anybody in it this time."
+            },
+            {
+              "fighter": "Jack",
+              "xp": 2,
+              "objective": true,
+              "xpFor": "Turning up, and an objective"
+            }
+          ]
         }
       ],
-      "summary": "Resource Extraction LLC called for the gambling house they found and could not keep, and Mycelium Section held it against them a second time. The first fight for this floor was the company’s own expedition three weeks ago: the Section won it and paid for it, four of their six carried off — Slippery Jack onto a slab, Puffball with a hand that no longer closes, Reishi a step slower for good — and then walked out of the room without writing their name on it. That is the Section’s habit, they did the same thing at Hollowbore in cycle one, and it is the whole of what gave the company an opening to call. It did not work twice. The three the Section left on this floor last time were the three who could not come back to it: the Long Odds took Slippery Jack, Puffball and Reishi out of the gang for the rest of the cycle and the six who went down were the six who were left. Ten experience between them, three of them on objectives, not one Squat put out of action — the quietest game anybody in Mycelium colours has played this cycle, and the one that got them the room. The only body was Amanita, and she is the Prospect who bottled out and ran at Relumen in cycle one without a mark on her; she came off this floor with Hatred (Ironhead Squats) on her card, which is both companies at once. The Long Odds is Mycelium Section’s: a Gambling Den, fifteen a cycle and a standing point of reputation with it, and the fifth cell of the deep to carry anybody’s name. It is also the loneliest holding on the board. Three of the six tunnels out of it come up in Resource Extraction LLC ground — the Brass Stair, the Scrap Shoals and Hollowbore, which the company took off Bjorn one wall over — and everything Mycelium Section own is at the far end of the sector. They have taken a room in the middle of the company’s half of the Reach and they are keeping it."
+      "summary": "Resource Extraction LLC called for the gambling house they found and could not keep, and Mycelium Section held it against them a second time. The first fight for this floor was the company’s own expedition three weeks ago: the Section won it and paid for it, four of their six carried off — Slippery Jack onto a slab, Puffball with a hand that no longer closes, Reishi a step slower for good — and then walked out of the room without writing their name on it. That is the Section’s habit, they did the same thing at Hollowbore in cycle one, and it is the whole of what gave the company an opening to call. It did not work twice. The three the Section left on this floor last time were the three who could not come back to it: the Long Odds took Slippery Jack, Puffball and Reishi out of the gang for the rest of the cycle and the six who went down were the six who were left. Ten experience between them, three of them on objectives, not one Squat put out of action — the quietest game anybody in Mycelium colours has played this cycle, and the one that got them the room. The only body was Amanita, and she is the Prospect who bottled out and ran at Relumen in cycle one without a mark on her; she came off this floor with Hatred (Ironhead Squats) on her card, which is both companies at once. The Long Odds is Mycelium Section’s: a Gambling Den, fifteen a cycle and a standing point of reputation with it, and the fifth cell of the deep to carry anybody’s name. It is also the loneliest holding on the board. Three of the six tunnels out of it come up in Resource Extraction LLC ground — the Brass Stair, the Scrap Shoals and Hollowbore, which the company took off Bjorn one wall over — and everything Mycelium Section own is at the far end of the sector. They have taken a room in the middle of the company’s half of the Reach and they are keeping it. The company filed late and filed thin: twenty credits for the loss, a side job that was paint on a wall and did not come off, nine experience between the four who walked out, and Daedra out cold on the way to the door. Karl is the only Squat on either sheet with a body to his name, and the body was Amanita."
     }
   ]
 }
