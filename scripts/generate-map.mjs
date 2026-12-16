@@ -1473,7 +1473,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
        every one of them is five up and none is cut off, and then the
        doctor took back half of what the ground paid. */
     { id: 'l2-income-bjorn', cycle: 2, gang: 'bjorn-prospectors', amount: 95,
-      what: 'Cycle two income — 65 off three holdings and 30 for three reputation. Cinder Yard, Grudgehold and the Bullet Den at I-06 all touch each other and all touch the stronghold, so every one is five up: 25, 20 and 20' },
+      what: 'Cycle two income — 65 off three holdings and 30 for three reputation. Cinder Yard, Grudgehold and the Bullet Den at I-06 all touch each other and all touch the stronghold, so every one is five up: 25, 20 and 20. The company collected it and spent none of it: no hires and no purchases in cycle two beyond the Witchseed, which was bought before the collection. A hundred and twenty-five credits carry into cycle three, which is the deepest any Ironhead company has gone into a cycle with money still in the box' },
 
     { id: 'l2-bjorn-territory-work', cycle: 2, gang: 'bjorn-prospectors', amount: 75,
       what: 'Five Squats put on the ground at fifteen a head — Bjorn Ironbeard, Vikram Azril, Dorin Fyrskyr, Alaric Drenger and Kadri Cromson. The other three of the eight were a medic, the Champion the medic was carrying to a doctor, and a trainee. Kadri was first filed as being in recovery and taken off the detail; her player corrected it to out cold, which is not the same thing, and she went back on' },
