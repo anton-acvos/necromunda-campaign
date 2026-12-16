@@ -336,7 +336,8 @@
       "name": "Kizzmekia",
       "archetype": "Blade Maiden",
       "keywords": [
-        "Ganger"
+        "Ganger",
+        "Bitter Enmity (Mycelium Section)"
       ],
       "rating": 180,
       "xp": 19,
@@ -374,14 +375,13 @@
       "skills": [
         "Deadly Blows",
         "Fearsome",
-        "Hit & Run",
-        "Fearsome"
+        "Hit & Run"
       ],
       "rules": [],
       "wargear": [
         "Mesh armour"
       ],
-      "status": null
+      "status": "Came out of the drinking hole at the Last Round hating the Delaque by name — Bitter Enmity (Mycelium Section), and permanent. Spent the whole of cycle two in recovery after the Fallen Dome and bought Fearsome off it, which she had already found a way to be."
     },
     {
       "id": 7,

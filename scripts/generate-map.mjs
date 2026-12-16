@@ -2049,7 +2049,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       audit: 'Our sheet had her base at 7, which would make this a 6. Marie is the Cult’s other Chem Wytch and is also down as 7. If the archetype is really a 6 then both are a point out and the House Escher equipment and gang list pages would settle it — the same photograph that would price the two poisons.' },
     { id: 'e2-chymist-kizzmekia-advance', cycle: 2, gang: 'chymist-cult', fighter: 'Kizzmekia',
       action: 'Advance: Fearsome',
-      notes: 'Fifteen credits. A Blade Maiden who spent the cycle in recovery came out of it frightening to stand near.' },
+      notes: 'Fifteen credits. A Blade Maiden who spent the cycle in recovery came out of it frightening to stand near — which she already was: Fearsome has been on her sheet since the start and the advance put it there twice. Listed once.' },
     { id: 'e2-chymist-claire-advance', cycle: 2, gang: 'chymist-cult', fighter: 'Claire',
       action: 'Advance: Sharpshooter (random)',
       notes: 'Drawn rather than chosen, so five credits rather than ten. The Gun Maiden got the one skill on the sheet that is entirely about shooting things a long way off.' },
@@ -2421,11 +2421,11 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
               outOfAction: true, injury: 'Critical injury',
               note: 'Will not last the week unless the Chymists do something about it.' },
             { fighter: 'Kizzmekia',  xp: 1, xpFor: 'Turning up',
-              outOfAction: true, injury: 'Hatred (Mycelium Section)',
-              note: 'Came out of the drinking hole hating the Delaque by name, which is now a permanent fixture of the sheet.' }
+              outOfAction: true, injury: 'Bitter Enmity (Mycelium Section)',
+              note: 'Came out of the drinking hole hating the Delaque by name — Bitter Enmity (Mycelium Section), and a permanent fixture of the sheet.' }
           ] }
       ],
-      summary: 'The Chymist Cult went down the Deadfall after the air and Mycelium Section were waiting one wall over from the seam they charted last time. What was down there was a drinking hole, still stocked, and the Delaque held the room: four Escher went out of action and Mycelium Section lost nobody. The leader was seriously injured and then finished by the same hand. Fly Agaric did most of it and came back up worth eight experience. Nobody searched the place: the Delaque were out of the tunnels before the idea came up, so whatever archeotech is in there is still in there. Forty for the mission, twenty for the side job, fifteen for the discovery, and the ground stays unheld. The Chymist Cult took thirty for the loss and very little else: Rosalyn will not survive the week without a doctor, and Kizzmekia came back up hating Mycelium Section specifically and permanently.' },
+      summary: 'The Chymist Cult went down the Deadfall after the air and Mycelium Section were waiting one wall over from the seam they charted last time. What was down there was a drinking hole, still stocked, and the Delaque held the room: four Escher went out of action and Mycelium Section lost nobody. The leader was seriously injured and then finished by the same hand. Fly Agaric did most of it and came back up worth eight experience. Nobody searched the place: the Delaque were out of the tunnels before the idea came up, so whatever archeotech is in there is still in there. Forty for the mission, twenty for the side job, fifteen for the discovery, and the ground stays unheld. The Chymist Cult took thirty for the loss and very little else: Rosalyn will not survive the week without a doctor, and Kizzmekia came back up with Bitter Enmity against Mycelium Section specifically and permanently.' },
 
     { id: 'b9-writ-room',
       cycle: 1,
