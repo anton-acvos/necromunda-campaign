@@ -16,7 +16,7 @@
       "keywords": [
         "Leader"
       ],
-      "rating": 275,
+      "rating": 240,
       "xp": 73,
       "stats": [
         "5\"",
@@ -219,13 +219,13 @@
     {
       "id": 4,
       "name": "Rosalyn",
-      "archetype": "Blade Maiden",
+      "archetype": "Death-Maiden",
       "keywords": [
         "Champion",
         "Ganger",
         "Loner"
       ],
-      "rating": 150,
+      "rating": 170,
       "xp": 19,
       "stats": [
         "5\"",
@@ -269,7 +269,7 @@
         "Mesh armour",
         "Irradiating"
       ],
-      "status": "Carries the Irradiating off the Chem Mother’s belt, on a Khimerix sting that is already Toxin (3+) and Shred (6+). Enfeebled off the Weeping Still the same night as Carmine, and the only difference between them is that one of them had a doctor spend his downtime on her."
+      "status": "Died at the Last Round in cycle one and was raised as a Death-Maiden, which is why she is a point of Toughness above a Blade Maiden. Carries the Irradiating off the Chem Mother’s belt, on a Khimerix sting already Toxin (3+) and Shred (6+) by the Cult’s own Deadly Poisons rule. Enfeebled off the Weeping Still the same night as Carmine, and the only difference between them is that one of them had a doctor spend his downtime on her."
     },
     {
       "id": 5,
@@ -339,7 +339,7 @@
         "Ganger",
         "Hatred (Mycelium Section)"
       ],
-      "rating": 180,
+      "rating": 175,
       "xp": 19,
       "stats": [
         "5\"",
@@ -391,7 +391,7 @@
       "keywords": [
         "Ganger"
       ],
-      "rating": 115,
+      "rating": 130,
       "xp": 19,
       "stats": [
         "5\"",
@@ -526,7 +526,7 @@
         "Prospect"
       ],
       "rating": 90,
-      "xp": 8,
+      "xp": 4,
       "stats": [
         "6\"",
         "4+",
@@ -575,7 +575,7 @@
       ],
       "rules": [],
       "wargear": [],
-      "status": "First game was the Weeping Still, where five of the seven Sola Dosis took to it were carried off and she was not one of them. Two advancements waiting and nothing spent on them yet."
+      "status": "Recruited in cycle one for thirty-five and carried off the Fallen Dome with a grievous wound in her first full cycle, which did not stop her taking two levels off it. Base experience corrected from 8 to the book’s 4 — the sheet had been carrying part of what the log already credits."
     },
     {
       "id": 11,

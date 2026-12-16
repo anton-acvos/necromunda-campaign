@@ -916,7 +916,7 @@ function allianceOf(rosterPath) {
 
 const gangs = [
   { id: 'sumptown',            name: 'Sumptown Industries',               short: 'Sumptown',      house: 'House Goliath',      color: '#e03131', player: 'C0dy', rating: 1160, roster: 'data/rosters/sumptown.json' },
-  { id: 'chymist-cult',        name: "'Sola Dosis' Chymist Cult",         short: 'Sola Dosis',    house: 'House Escher',       color: '#9d7ad4', logo: 'assets/gangs/chymist-cult.webp', player: 'AmaraTheSilent', rating: 1765, roster: 'data/rosters/chymist-cult.json' },
+  { id: 'chymist-cult',        name: "'Sola Dosis' Chymist Cult",         short: 'Sola Dosis',    house: 'House Escher',       color: '#9d7ad4', logo: 'assets/gangs/chymist-cult.webp', player: 'AmaraTheSilent', rating: 1760, roster: 'data/rosters/chymist-cult.json' },
   { id: 'archeo-3',            name: 'Archeo-Acquisitions Team 3',        short: 'Archeo-3',      house: 'House Van Saar',     color: '#35a9c0', player: 'Gawarges', rating: 1480, roster: 'data/rosters/archeo-3.json' },
   { id: 'mycelium',            name: 'Mycelium Section',                  short: 'Mycelium',      house: 'House Delaque',      color: '#c3bdb2', player: 'Anton', rating: 2045, logo: 'assets/gangs/mycelium.svg', roster: 'data/rosters/mycelium.json' },
   { id: 'precinct-22',         name: 'Precinct 22',                       short: 'Precinct 22',   house: 'Palanite Enforcers', color: '#e8c23a', rating: 1790, roster: 'data/rosters/precinct-22.json' },
@@ -2046,10 +2046,10 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
     { id: 'e2-chymist-curie-advance', cycle: 2, gang: 'chymist-cult', fighter: 'Curie',
       action: 'Advance: Intelligence +1',
       notes: 'Five credits, bought off a floor in the Fallen Dome. Intelligence is rolled against rather than counted up, so the advance takes the number down: the player has her on 5.',
-      audit: 'Our sheet had her base at 7, which would make this a 6. Marie is the Cult’s other Chem Wytch and is also down as 7. If the archetype is really a 6 then both are a point out and the House Escher equipment and gang list pages would settle it — the same photograph that would price the two poisons.' },
+      audit: 'The book gives an Escher Chem Wytch a base Intelligence of 7, so our sheet was right and one advance takes her to 6. The player asked for 5, which is two advances’ worth, and only one is filed. Left at the player’s 5 pending a word from them about the second.' },
     { id: 'e2-chymist-kizzmekia-advance', cycle: 2, gang: 'chymist-cult', fighter: 'Kizzmekia',
       action: 'Advance: Acrobatic',
-      notes: 'Fifteen credits. Filed as Fearsome first, which bought her nothing — she took Fearsome (Brawn) in cycle one and the sheet would have carried it twice. The player spent it again out of the Escher book and took Acrobatic instead, so a Blade Maiden who spent the whole cycle on her back comes out of it harder to pin down.' },
+      notes: 'Ten credits. Acrobatic is a Finesse skill, and the House of Blades makes Finesse a Primary set for every fighter in an Escher gang, so a chosen one is ten rather than the fifteen a Blade Maiden pays for Agility. Filed as Fearsome first, which bought her nothing — she took Fearsome (Brawn) in cycle one and the sheet would have carried it twice. The player spent it again out of the Escher book and took Acrobatic instead, so a Blade Maiden who spent the whole cycle on her back comes out of it harder to pin down.' },
     { id: 'e2-chymist-claire-advance', cycle: 2, gang: 'chymist-cult', fighter: 'Claire',
       action: 'Advance: Sharpshooter (random)',
       notes: 'Drawn rather than chosen, so five credits rather than ten. The Gun Maiden got the one skill on the sheet that is entirely about shooting things a long way off.' },
