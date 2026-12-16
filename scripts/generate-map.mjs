@@ -1161,12 +1161,12 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
     { id: 'l1-magazine-restitution-paid', cycle: 1, gang: 'resource-extraction', amount: -20,
       what: 'Paid across to Bjorn H.C.L.F after the Blind Magazine \u2014 restitution for a fight neither company meant to start' },
     { id: 'l1-magazine-restitution-taken', cycle: 1, gang: 'bjorn-prospectors', amount: 20,
-      what: 'Taken from Resource Extraction LLC after the Blind Magazine \u2014 restitution for a fight neither company meant to start' },
+      what: 'Restitution from Resource Extraction LLC after the Blind Magazine' },
 
     { id: 'l1-bjorn-sven-doc', cycle: 1, gang: 'bjorn-prospectors', amount: -30,
-      what: 'Paid to a doc at the end of the cycle for Sven Silverhorn, who came out of the Hollowbore critically injured and would not have seen the next cycle without it. Thirty credits, filed at fifty until his player caught it — the same thirty Okri Goldhands cost a cycle later and the same thirty Mycelium paid for Slippery Jack, which is what the Reach charges for taking anybody off a slab' },
+      what: 'Doctor’s visit for Sven Silverhorn, critical after the Hollowbore' },
     { id: 'l1-bjorn-territory-work', cycle: 1, gang: 'bjorn-prospectors', amount: 30,
-      what: 'Worked out of the company ground at the end of the cycle \u2014 Kadri Cromson and Alaric Drenger at fifteen credits a head' },
+      what: 'Territory work — Kadri Cromson and Alaric Drenger at 15 a head' },
 
     /* The cycle's income, collected. The Income figure on a gang is a
        rate worked out from the ground they hold and the standing they
@@ -1232,26 +1232,26 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       what: 'Mesh armour for Helga, forty credits, which is exactly the forty off the Brass Stair the company turned out to have been sitting on all cycle' },
 
     { id: 'l1-income-bjorn', cycle: 1, gang: 'bjorn-prospectors', amount: 55,
-      what: 'Cycle one income \u2014 45 off Grudgehold and the Cinder Yard, and 10 for the one reputation the company has to its name' },
+      what: 'Cycle one income — Grudgehold and the Cinder Yard 45, one reputation 10' },
 
     /* One hire, written down five times, because the Drill-Kyn and the
        things he carries are bought separately and the company paid for
        each of them. A hundred and thirty out of a hundred and thirty-five,
        which leaves Bjorn H.C.L.F five credits and a sniper. */
     { id: 'l1-bjorn-dorin', cycle: 1, gang: 'bjorn-prospectors', amount: -45,
-      what: 'Dorin Fyrskyr signed on as a Drill-Kyn Specialist \u2014 the Sniper the company has wanted since the Hollowbore, and the body on its own before anything was hung off it' },
+      what: 'Dorin Fyrskyr recruited, Drill-Kyn Specialist' },
     { id: 'l1-bjorn-dorin-rifle', cycle: 1, gang: 'bjorn-prospectors', amount: -55,
       gear: [{ item: 'Long rifle', qty: -1, value: 55 }],
-      what: 'A long rifle for Dorin Fyrskyr \u2014 forty-eight inches of reach, which is more than anything else in the company has ever had' },
+      what: 'Long rifle for Dorin Fyrskyr' },
     { id: 'l1-bjorn-dorin-stub', cycle: 1, gang: 'bjorn-prospectors', amount: -15,
       gear: [{ item: 'Ironhead stub gun', qty: -1, value: 15 }],
-      what: 'An Ironhead stub gun for Dorin Fyrskyr, for anything that gets inside the rifle' },
+      what: 'Ironhead stub gun for Dorin Fyrskyr' },
     { id: 'l1-bjorn-dorin-infra', cycle: 1, gang: 'bjorn-prospectors', amount: -10,
       gear: [{ item: 'Infra-sight', qty: -1, value: 10 }],
-      what: 'An infra-sight on the long rifle. The Squats work in the dark and the rifle is no use in it without one' },
+      what: 'Infra-sight for Dorin Fyrskyr’s long rifle' },
     { id: 'l1-bjorn-dorin-knife', cycle: 1, gang: 'bjorn-prospectors', amount: -5,
       gear: [{ item: 'Fighting knife', qty: -1, value: 5 }],
-      what: 'A fighting knife for Dorin Fyrskyr, which is the cheapest thing on the sheet and the last one he wants to use' },
+      what: 'Fighting knife for Dorin Fyrskyr' },
 
     { id: 'l1-mycelium-reishi', cycle: 1, gang: 'mycelium', amount: -45,
       what: 'Spent on Reishi, a Ghost hired out of the post-cycle with Medicate on the sheet \u2014 the Section came out of the Hollowbore and the Last Round without anybody who could stop a bleed' },
@@ -1373,7 +1373,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       what: 'The Witchseed sold to Bjorn H.C.L.F for a hundred and twenty \u2014 found in the Powder Room on Saturday and out of the lockup before the cycle turned, which is the Section declining to be the gang that fits it' },
     { id: 'l2-bjorn-witchseed', cycle: 2, gang: 'bjorn-prospectors', amount: -120,
       gear: [{ piece: 'witchseed' }],
-      what: 'The Witchseed bought off Mycelium Section for a hundred and twenty, twenty under book. Somebody in the company is going to end up with the Wyrd keyword and a power to go with it' },
+      what: 'The Witchseed bought from Mycelium Section — 120, twenty under the book price' },
     { id: 'l1-chymist-rosalyn', cycle: 1, gang: 'chymist-cult', amount: -60,
       what: 'Totally Legal Zombification \u2014 sixty credits spent turning Rosalyn, who died of the Last Round, into a Death Maiden' },
     /* The first loan in the Reach. The same twenty credits written down
@@ -1452,10 +1452,10 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       what: 'Both sets of smoke grenades sold, off Fly Agaric and Destroying Angel, and the fifteen spent on knives the same afternoon. The Section goes into cycle three with no way to make cover of its own, which is a strange thing for a Delaque gang to have chosen' },
 
     { id: 'l2-bjorn-stub-gun-sold', cycle: 2, gang: 'bjorn-prospectors', amount: 8,
-      what: 'Dorin Fyrskyr’s Ironhead stub gun sold on at the close of the cycle. Used goods go for half their market price, and fifteen credits of hold-out halves to seven and a half, which rounds up to eight — the same eight Mycelium Section got for three of them, the two sales being the only odd halves in the Reach so far' },
+      what: 'Dorin Fyrskyr’s Ironhead stub gun sold — half of 15, rounded up' },
 
     { id: 'l2-bjorn-bolt-pistol', cycle: 2, gang: 'bjorn-prospectors', amount: -55,
-      what: 'An Ironhead bolt pistol for Dorin Fyrskyr at the close of the cycle, replacing the stub gun he was bought in cycle one for anything that got inside the long rifle. Fifteen credits of hold-out swapped for fifty-five of sidearm, which says the company expects more of what got inside at the Cog Market',
+      what: 'Ironhead bolt pistol for Dorin Fyrskyr, replacing the stub gun',
       audit: 'The pistol is filed on the generic bolt pistol profile — 6"/12", Str 4, AP -1, L2, Ammo (3+), Light, Rapid Fire (1). The Ironhead arsenal is in a book nobody has transcribed and the Ironhead stub gun does not match its generic, so this one probably does not either. Seven kinds of Ironhead kit are on sheets across two companies and all of them want checking against it: autogun (Norn), bolt pistol (Dorin Fyrskyr), boltgun (Karl), combat shotgun (Helga), grenade launcher (Kadri Cromson and Daedra), hand flamer (Nate), stub gun (Bjorn Ironbeard, Sven Silverhorn, Vikram Azril, Alric).' },
 
     /* Precinct House 22's cycle two, filed after Mycelium's. Four
@@ -1480,13 +1480,13 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
        every one of them is five up and none is cut off, and then the
        doctor took back half of what the ground paid. */
     { id: 'l2-income-bjorn', cycle: 2, gang: 'bjorn-prospectors', amount: 95,
-      what: 'Cycle two income — 65 off three holdings and 30 for three reputation. Cinder Yard, Grudgehold and the Bullet Den at I-06 all touch each other and all touch the stronghold, so every one is five up: 25, 20 and 20. The company collected it and spent none of it: no hires and no purchases in cycle two beyond the Witchseed, which was bought before the collection. A hundred and twenty-five credits carry into cycle three, which is the deepest any Ironhead company has gone into a cycle with money still in the box' },
+      what: 'Cycle two income — Cinder Yard 25, Grudgehold 20, Bullet Den at I-06 20, three reputation 30. All three holdings adjoin the stronghold, so each pays five over the card' },
 
     { id: 'l2-bjorn-territory-work', cycle: 2, gang: 'bjorn-prospectors', amount: 75,
-      what: 'Five Squats put on the ground at fifteen a head — Bjorn Ironbeard, Vikram Azril, Dorin Fyrskyr, Alaric Drenger and Kadri Cromson. The other three of the eight were a medic, the Champion the medic was carrying to a doctor, and a trainee. Kadri was first filed as being in recovery and taken off the detail; her player corrected it to out cold, which is not the same thing, and she went back on' },
+      what: 'Territory work — Bjorn Ironbeard, Vikram Azril, Dorin Fyrskyr, Alaric Drenger and Kadri Cromson at 15 a head' },
 
     { id: 'l2-bjorn-okri-doc', cycle: 2, gang: 'bjorn-prospectors', amount: -30,
-      what: 'Paid to a doc for Okri Goldhands, carried off the Cog Market in critical condition and walked there by Sven Silverhorn. Thirty credits is the common rate in the Reach and the same the company paid for Sven himself in cycle one — and it bought a stabilisation rather than a recovery: the Drill Master is still theirs and still on his back' },
+      what: 'Doctor’s visit for Okri Goldhands, critical after the Cog Market — stabilised, not recovered' },
 
     /* 'Sola Dosis' Chymist Cult's cycle two. Every credit they had and
        thirty-five they did not went on one signature. */
