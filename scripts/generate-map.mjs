@@ -2046,7 +2046,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
     { id: 'e2-chymist-curie-advance', cycle: 2, gang: 'chymist-cult', fighter: 'Curie',
       action: 'Advance: Intelligence +1',
       notes: 'Five credits, bought off a floor in the Fallen Dome. Intelligence is rolled against rather than counted up, so the advance takes the number down: the player has her on 5.',
-      audit: 'The book gives an Escher Chem Wytch a base Intelligence of 7, so our sheet was right and one advance takes her to 6. The player asked for 5, which is two advances’ worth, and only one is filed. Left at the player’s 5 pending a word from them about the second.' },
+      audit: 'Intelligence is written without a plus, so it is counted up rather than rolled against and an advance raises it. The book gives an Escher Chem Wytch a base of 7, so this takes Curie to 8. The player asked for 5, which does not fall out of 7 in either direction — most likely their sheet prints Intelligence as a target number. Filed at 8 on the arbitrator' + String.fromCharCode(8217) + 's rule; say the word and it goes back.' },
     { id: 'e2-chymist-kizzmekia-advance', cycle: 2, gang: 'chymist-cult', fighter: 'Kizzmekia',
       action: 'Advance: Acrobatic',
       notes: 'Ten credits. Acrobatic is a Finesse skill, and the House of Blades makes Finesse a Primary set for every fighter in an Escher gang, so a chosen one is ten rather than the fifteen a Blade Maiden pays for Agility. Filed as Fearsome first, which bought her nothing — she took Fearsome (Brawn) in cycle one and the sheet would have carried it twice. The player spent it again out of the Escher book and took Acrobatic instead, so a Blade Maiden who spent the whole cycle on her back comes out of it harder to pin down.' },

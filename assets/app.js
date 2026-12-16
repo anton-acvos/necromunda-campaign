@@ -1927,10 +1927,14 @@
     leadership: 9, cool: 10, willpower: 11, intelligence: 12
   };
 
-  /* The three slots that are rolled against rather than counted up.
-     A 3+ fighter is better than a 4+ one, so a penalty on these walks
-     the number the other way. */
-  var TARGET_SLOT = { 1: true, 2: true, 8: true };
+  /* A stat written with a plus is rolled against, and a 3+ fighter is
+     better than a 4+ one, so an advance walks it down and a penalty walks
+     it up. Everything else is counted up and moves the obvious way. The
+     plus is already in the statline, so the rule reads it off the value
+     rather than keeping a second list of which columns are which. */
+  function isTargetStat(value) {
+    return String(value).indexOf("+") !== -1;
+  }
 
   /* Both places a lasting injury can come from: off a floor, which is
      the battle record, and off a doctor's table, which is a downtime
@@ -2901,7 +2905,7 @@
         var base = n === 9 ? 'is-split' : null;
         var list = mods[n];
         var by = (list || []).reduce(function (t, x) { return t + x.by; }, 0);
-        var shown = by ? shiftStat(v, by, !!TARGET_SLOT[n]) : null;
+        var shown = by ? shiftStat(v, by, isTargetStat(v)) : null;
         if (shown == null || shown === String(v)) {
           br.appendChild(h('td', base, String(v)));
           return;

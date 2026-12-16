@@ -5071,7 +5071,7 @@
       "fighter": "Curie",
       "action": "Advance: Intelligence +1",
       "notes": "Five credits, bought off a floor in the Fallen Dome. Intelligence is rolled against rather than counted up, so the advance takes the number down: the player has her on 5.",
-      "audit": "The book gives an Escher Chem Wytch a base Intelligence of 7, so our sheet was right and one advance takes her to 6. The player asked for 5, which is two advances’ worth, and only one is filed. Left at the player’s 5 pending a word from them about the second."
+      "audit": "Intelligence is written without a plus, so it is counted up rather than rolled against and an advance raises it. The book gives an Escher Chem Wytch a base of 7, so this takes Curie to 8. The player asked for 5, which does not fall out of 7 in either direction — most likely their sheet prints Intelligence as a target number. Filed at 8 on the arbitrator’s rule; say the word and it goes back."
     },
     {
       "id": "e2-chymist-kizzmekia-advance",
