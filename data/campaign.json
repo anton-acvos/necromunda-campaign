@@ -6002,6 +6002,7 @@
       "rewards": [
         {
           "gang": "bjorn-prospectors",
+          "credits": 40,
           "rep": 1
         },
         {
@@ -6790,6 +6791,7 @@
         },
         {
           "gang": "bjorn-prospectors",
+          "credits": 10,
           "xp": 7,
           "takedowns": 0,
           "outOfAction": 5,

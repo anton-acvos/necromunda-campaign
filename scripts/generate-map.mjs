@@ -2553,7 +2553,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       winner: 'bjorn-prospectors',
       played: false,
       rewards: [
-        { gang: 'bjorn-prospectors', rep: 1 },
+        { gang: 'bjorn-prospectors', credits: 40, rep: 1 },
         { gang: 'resource-extraction', credits: 20 }
       ],
       summary: 'The two Ironhead companies shot at each other in the dark over this store in cycle one and neither of them knew who they were shooting at. Bjorn called for it properly this time and Resource Extraction LLC did not come down to argue, which is the second concession of the cycle and the first the company has ever made. The Blind Magazine is Bjorn\u2019s: a Bullet Den at the bottom of the Deadfall, fifteen a cycle or an Ammo-Jack at thirty off, and a point of reputation for taking it. It is also the first cell of the deep that anybody owns. Every other holding down there has been walked, fought over and left; this one has a name on it. The company took twenty credits for the loss, which is the going rate for standing down and rather less than the Bullet Den pays a year.' },
@@ -2915,7 +2915,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
             { fighter: 'Wally Sump-Sucker', xp: 2, xpFor: 'Turning up, and one for a serious injury',
               note: 'The first time Wally Sump-Sucker has appeared on a sheet with any experience next to the name.' }
           ] },
-        { gang: 'bjorn-prospectors', xp: 7, takedowns: 0, outOfAction: 5,
+        { gang: 'bjorn-prospectors', credits: 10, xp: 7, takedowns: 0, outOfAction: 5,
           notes: 'Seven experience, one apiece, and not another point on the sheet: the whole company turned out and none of them laid a hand on a Goliath. Five of the seven were carried off the stalls. Sumptown Industries claimed two of those and nobody claimed the other three, which is three Squats left seriously injured on a floor they had already lost.',
           audit: 'Bjorn H.C.L.F have filed experience and casualties for this one. The credits have not come through.',
           fighters: [
