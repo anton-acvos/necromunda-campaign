@@ -1695,7 +1695,8 @@
   var RECOVERY_INJURY = ['Enfeebled', 'Eye Injury', 'Hand Injury', 'Head Injury',
                          'Hobbled', 'Spinal', 'Chest', 'Grievous wound',
                          'In recovery'];
-  var CLEARS_RECOVERY = ['To the doc', 'Medical escort', 'Full recovery'];
+  var CLEARS_RECOVERY = ['To the doc', 'Medical escort', 'Full recovery',
+                         'Bionics fitted', 'Ransomed'];
 
   function conditionOf(injury) {
     if (!injury) return null;

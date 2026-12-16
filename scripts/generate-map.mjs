@@ -902,7 +902,7 @@ const gateways = [
 
 const gangs = [
   { id: 'sumptown',            name: 'Sumptown Industries',               short: 'Sumptown',      house: 'House Goliath',      color: '#e03131', player: 'C0dy', rating: 1160, roster: 'data/rosters/sumptown.json' },
-  { id: 'chymist-cult',        name: "'Sola Dosis' Chymist Cult",         short: 'Sola Dosis',    house: 'House Escher',       color: '#9d7ad4', logo: 'assets/gangs/chymist-cult.webp', player: 'AmaraTheSilent', rating: 1405, roster: 'data/rosters/chymist-cult.json' },
+  { id: 'chymist-cult',        name: "'Sola Dosis' Chymist Cult",         short: 'Sola Dosis',    house: 'House Escher',       color: '#9d7ad4', logo: 'assets/gangs/chymist-cult.webp', player: 'AmaraTheSilent', rating: 1505, roster: 'data/rosters/chymist-cult.json' },
   { id: 'archeo-3',            name: 'Archeo-Acquisitions Team 3',        short: 'Archeo-3',      house: 'House Van Saar',     color: '#35a9c0', player: 'Gawarges', rating: 1480, roster: 'data/rosters/archeo-3.json' },
   { id: 'mycelium',            name: 'Mycelium Section',                  short: 'Mycelium',      house: 'House Delaque',      color: '#c3bdb2', player: 'Anton', rating: 2045, logo: 'assets/gangs/mycelium.svg', roster: 'data/rosters/mycelium.json' },
   { id: 'precinct-22',         name: 'Precinct 22',                       short: 'Precinct 22',   house: 'Palanite Enforcers', color: '#e8c23a', rating: 1790, roster: 'data/rosters/precinct-22.json' },
@@ -1462,7 +1462,23 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       what: 'Four Squats put on the ground at fifteen a head — Bjorn Ironbeard, Vikram Azril, Dorin Fyrskyr and Alaric Drenger. The other four of the eight were a medic, the Champion the medic was carrying to a doctor, a trainee, and Kadri Cromson, who was listed for a fifth detail and taken off it: the arbitrator called the recovery and a fighter in recovery does not work' },
 
     { id: 'l2-bjorn-okri-doc', cycle: 2, gang: 'bjorn-prospectors', amount: -30,
-      what: 'Paid to a doc for Okri Goldhands, carried off the Cog Market in critical condition and walked there by Sven Silverhorn. Thirty credits is the common rate in the Reach and half what the company paid for Sven himself in cycle one — and it bought a stabilisation rather than a recovery: the Drill Master is still theirs and still on his back' }
+      what: 'Paid to a doc for Okri Goldhands, carried off the Cog Market in critical condition and walked there by Sven Silverhorn. Thirty credits is the common rate in the Reach and half what the company paid for Sven himself in cycle one — and it bought a stabilisation rather than a recovery: the Drill Master is still theirs and still on his back' },
+
+    /* 'Sola Dosis' Chymist Cult's cycle two. Every credit they had and
+       thirty-five they did not went on one signature. */
+    { id: 'l2-income-chymist', cycle: 2, gang: 'chymist-cult', amount: 85,
+      what: 'Cycle two income — 55 off three holdings and 30 for three reputation. Quarantine’s End is the stronghold and takes the five, the Still Rows is one step off it and takes the five, and the Bonepipe has no run of held ground back to either, so it pays five under the card',
+      audit: 'The player filed the Still Rows at 20, the bare card. It is one step from the stronghold over their own ground, so by the infrastructure rule it pays 25. Their own total of 260 is right and agrees with this line; it is the itemisation that is five light.' },
+
+    { id: 'l2-chymist-territory-work', cycle: 2, gang: 'chymist-cult', amount: 30,
+      what: 'Jean and Claire put on the ground at fifteen a head. They were two of the three Cultists who could stand: six were in recovery, Marie was in a cell, and the Bonepipe spent his downtime cutting' },
+
+    { id: 'l2-chymist-nautica', cycle: 2, gang: 'chymist-cult', amount: -260,
+      what: 'The tithe to the Mercator Nautica, paid from stash to form the alliance. Two hundred and sixty credits is the price in the book to form it and the same price to break it, and it is every credit the Cult had' },
+
+    { id: 'l2-chymist-apprentice', cycle: 2, gang: 'chymist-cult', amount: -35,
+      what: 'A second Apprentice Chem Wytch, thirty-five credits, the same price they paid for Caterina a cycle ago. Bought with borrowed money: the thirty-five from Mycelium Section is still owed',
+      audit: 'The player did not give her a name.' }
   ],
 
   /* What the Reach remembers a fighter for. Experience and takedowns
@@ -1969,6 +1985,62 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
     { id: 'e2-bjorn-alaric', cycle: 2, gang: 'bjorn-prospectors', fighter: 'Alaric Drenger',
       action: 'Working a territory',
       notes: 'Fifteen credits, and a point of leadership short since the Cog Market. He is also the one who came out of the panelling at I-18 with the Obscuroptikon, which is the best thing anybody in the company did all cycle.' },
+
+    /* 'Sola Dosis' Chymist Cult's cycle two. Seven of the ten could not
+       take an action at all — six in recovery and one in a cell — and the
+       three who could spent the whole of what the ground paid, and more,
+       on buying their way out of exactly that problem. */
+    { id: 'e2-chymist-carmine', cycle: 2, gang: 'chymist-cult', fighter: 'Carmine',
+      action: 'Bionics fitted', injury: 'Bionics fitted (+1 Toughness)',
+      notes: 'Enfeebled off the Weeping Still, a point of Toughness gone, and the Chem Mother spent the downtime recovering while her own Rogue Doc cut the weakness out and put machinery in its place. The Toughness comes back. The plus one here is not an injury: it is the minus one from the Weeping Still being cancelled, written the same way so the sheet does the arithmetic instead of somebody retyping a statline.' },
+    { id: 'e2-chymist-bonepipe', cycle: 2, gang: 'chymist-cult', fighter: 'Dr. The Bonepipe',
+      action: 'Fitting bionics: Carmine',
+      notes: 'The Cult bought the Bonepipe in cycle one for sixty credits and named a territory after him. This is the cycle he paid for himself: a Rogue Doc spending his own downtime on the only fighter in the Cult who cannot be replaced.' },
+    { id: 'e2-chymist-jean', cycle: 2, gang: 'chymist-cult', fighter: 'Jean',
+      action: 'Working a territory',
+      notes: 'Fifteen credits, and one of only two in the Cult standing well enough to go out and collect it.' },
+    { id: 'e2-chymist-claire', cycle: 2, gang: 'chymist-cult', fighter: 'Claire',
+      action: 'Working a territory',
+      notes: 'Fifteen credits. The other one.' },
+    { id: 'e2-chymist-marie', cycle: 2, gang: 'chymist-cult', fighter: 'Marie',
+      action: 'Ransomed out of captivity',
+      notes: 'Taken at the Dust Quarter and bought back for ten credits, which is the cheapest thing that happened to the Cult all cycle. A Chem Wytch worth a hundred and sixty went for the price of a stiletto knife and change.' },
+    { id: 'e2-chymist-rosalyn', cycle: 2, gang: 'chymist-cult', fighter: 'Rosalyn',
+      action: 'In recovery — no action',
+      notes: 'Enfeebled off the Weeping Still, the same night as the Chem Mother. Only one of them had a doctor spend his downtime on her.' },
+    { id: 'e2-chymist-curie', cycle: 2, gang: 'chymist-cult', fighter: 'Curie',
+      action: 'In recovery — no action',
+      notes: 'Carried off the Fallen Dome with a grievous wound.' },
+    { id: 'e2-chymist-kizzmekia', cycle: 2, gang: 'chymist-cult', fighter: 'Kizzmekia',
+      action: 'In recovery — no action',
+      notes: 'Carried off the Fallen Dome with a grievous wound, alongside Curie and Caterina. Three of the Cult went down on one floor.' },
+    { id: 'e2-chymist-paracelsis', cycle: 2, gang: 'chymist-cult', fighter: 'Paracelsis',
+      action: 'In recovery — no action',
+      notes: 'Carried off the Weeping Still with a grievous wound. Fifty credits of Shivver, and the cheapest body in the Cult is the one they could least afford to leave on a floor.' },
+    { id: 'e2-chymist-caterina', cycle: 2, gang: 'chymist-cult', fighter: 'Caterina',
+      action: 'In recovery — no action',
+      notes: 'Carried off the Fallen Dome with a grievous wound, in her first cycle on the roster, and still took two levels off it.' },
+
+    /* Six advances across five fighters, bought by a gang that had three
+       fighters able to stand. */
+    { id: 'e2-chymist-jean-advance', cycle: 2, gang: 'chymist-cult', fighter: 'Jean',
+      action: 'Advance: Save +1',
+      notes: 'Twenty credits, the dearest single advance anybody in the Reach has taken this campaign. The Clan Chymist is now the hardest thing in the Cult to put down that is not the Chem Mother herself.' },
+    { id: 'e2-chymist-curie-advance', cycle: 2, gang: 'chymist-cult', fighter: 'Curie',
+      action: 'Advance: Intelligence +1',
+      notes: 'Five credits, bought off a floor in the Fallen Dome.' },
+    { id: 'e2-chymist-kizzmekia-advance', cycle: 2, gang: 'chymist-cult', fighter: 'Kizzmekia',
+      action: 'Advance: Fearsome',
+      notes: 'Fifteen credits. A Blade Maiden who spent the cycle in recovery came out of it frightening to stand near.' },
+    { id: 'e2-chymist-claire-advance', cycle: 2, gang: 'chymist-cult', fighter: 'Claire',
+      action: 'Advance: Sharpshooter (random)',
+      notes: 'Drawn rather than chosen, so five credits rather than ten. The Gun Maiden got the one skill on the sheet that is entirely about shooting things a long way off.' },
+    { id: 'e2-chymist-caterina-perfect-strike', cycle: 2, gang: 'chymist-cult', fighter: 'Caterina',
+      action: 'Advance: Perfect Strike',
+      notes: 'Ten credits, chosen. The first of two levels the Apprentice took off a cycle she spent on her back.' },
+    { id: 'e2-chymist-caterina-sprint', cycle: 2, gang: 'chymist-cult', fighter: 'Caterina',
+      action: 'Advance: Sprint',
+      notes: 'Ten credits, chosen. The second. Thirty-five credits of Prospect now carries seventy credits of advances on top of what she was bought for.' },
     { id: 'e2-bjorn-kadri', cycle: 2, gang: 'bjorn-prospectors', fighter: 'Kadri Cromson',
       action: 'In recovery — no action',
       notes: 'Listed for a fifth collection detail and taken off it. The record says in recovery and the record wins: the grievous wound off the Five Ways Mess was still there when the Cog Market went, and the Drill-Kyn went down on the stalls as well. Two floors in one cycle and nothing to show for either. The eighth of the eight, and the only Squat in the company who did nothing with the downtime.' }

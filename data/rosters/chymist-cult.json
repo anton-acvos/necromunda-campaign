@@ -1,6 +1,6 @@
 {
   "gang": "chymist-cult",
-  "updated": "2026-12-12",
+  "updated": "2026-12-15",
   "note": "Hand-kept, off the player's own sheet. The generator does not touch this file.",
   "fighters": [
     {
@@ -77,7 +77,7 @@
         "Mesh armour",
         "Paralysing"
       ],
-      "status": "Carried off the Weeping Still enfeebled and in recovery — a point of toughness gone for good. Two games running the Chem Mother has been the one they picked up off the floor."
+      "status": "Enfeebled off the Weeping Still and a point of Toughness with it, and her own Rogue Doc spent the whole downtime cutting it out and putting machinery in. The Chem Mother walks into cycle three whole. Nobody else in the Cult who went down got that."
     },
     {
       "id": 2,
@@ -86,7 +86,7 @@
       "keywords": [
         "Champion"
       ],
-      "rating": 185,
+      "rating": 205,
       "xp": 49,
       "stats": [
         "5\"",
@@ -97,7 +97,7 @@
         "2",
         "5",
         "2",
-        "5+",
+        "4+",
         "7",
         "7",
         "6",
@@ -273,7 +273,7 @@
       "keywords": [
         "Ganger"
       ],
-      "rating": 150,
+      "rating": 155,
       "xp": 19,
       "stats": [
         "5\"",
@@ -288,7 +288,7 @@
         "6",
         "6",
         "6",
-        "7"
+        "8"
       ],
       "weapons": [
         {
@@ -342,7 +342,7 @@
       "keywords": [
         "Ganger"
       ],
-      "rating": 165,
+      "rating": 180,
       "xp": 19,
       "stats": [
         "5\"",
@@ -378,7 +378,8 @@
       "skills": [
         "Deadly Blows",
         "Fearsome",
-        "Hit & Run"
+        "Hit & Run",
+        "Fearsome"
       ],
       "rules": [],
       "wargear": [
@@ -393,7 +394,7 @@
       "keywords": [
         "Ganger"
       ],
-      "rating": 110,
+      "rating": 115,
       "xp": 19,
       "stats": [
         "5\"",
@@ -427,7 +428,8 @@
       ],
       "skills": [
         "Hip-shooting",
-        "Lightning Reflexes"
+        "Lightning Reflexes",
+        "Sharpshooter"
       ],
       "rules": [],
       "wargear": [],
@@ -524,7 +526,7 @@
       "keywords": [
         "Prospect"
       ],
-      "rating": 70,
+      "rating": 90,
       "xp": 8,
       "stats": [
         "6\"",
@@ -568,11 +570,220 @@
         }
       ],
       "skills": [
-        "Acrobatic"
+        "Acrobatic",
+        "Perfect Strike",
+        "Sprint"
       ],
       "rules": [],
       "wargear": [],
       "status": "First game was the Weeping Still, where five of the seven Sola Dosis took to it were carried off and she was not one of them. Two advancements waiting and nothing spent on them yet."
+    },
+    {
+      "id": 11,
+      "name": "Apprentice Chem Wytch",
+      "archetype": "Apprentice Chem Wytch",
+      "keywords": [
+        "Fighter",
+        "Prospect"
+      ],
+      "rating": 35,
+      "stats": [
+        "6\"",
+        "4+",
+        "5+",
+        "3",
+        "3",
+        "1",
+        "4",
+        "1",
+        "6+",
+        "5",
+        "6",
+        "5",
+        "6"
+      ],
+      "weapons": [],
+      "skills": [],
+      "rules": [],
+      "wargear": [],
+      "status": "Thirty-five credits of Prospect, bought with money the Cult did not have — the thirty-five borrowed off Mycelium Section, which is still owed. The player has not named her yet. She walks onto a roster where six of the ten spent the cycle in recovery, which is presumably the point of her.",
+      "xp": 8
+    },
+    {
+      "id": 101,
+      "name": "Master Nautican",
+      "archetype": "Nautican Syphoning Delegation",
+      "keywords": [
+        "Fighter",
+        "Champion",
+        "Alliance"
+      ],
+      "rating": 0,
+      "stats": [
+        "4\"",
+        "4+",
+        "4+",
+        "3",
+        "3",
+        "2",
+        "3",
+        "1",
+        "5+",
+        "7",
+        "7",
+        "8",
+        "7"
+      ],
+      "weapons": [
+        {
+          "name": "Needle pistol",
+          "sr": "4\"",
+          "lr": "9\"",
+          "str": "-",
+          "ap": "-",
+          "l": "1",
+          "traits": [
+            "Light",
+            "Toxin (3+)"
+          ]
+        },
+        {
+          "name": "Stiletto knife",
+          "sr": "E",
+          "lr": "-",
+          "str": "-",
+          "ap": "-",
+          "l": "1",
+          "traits": [
+            "Melee",
+            "Toxin (3+)"
+          ]
+        }
+      ],
+      "skills": [
+        "Dodge"
+      ],
+      "rules": [
+        "A Band Apart"
+      ],
+      "wargear": [],
+      "status": "Sent by the Mercator Nautica when the Cult paid the tithe. Costs no credits and carries no rating, because the Cult did not buy him — the two hundred and sixty bought the alliance and he came with it. He and his two will not group-activate with anybody from the Cult, and the Cult will not group-activate with them.",
+      "xp": 0
+    },
+    {
+      "id": 102,
+      "name": "Syphonite",
+      "archetype": "Nautican Syphoning Delegation",
+      "keywords": [
+        "Fighter",
+        "Champion",
+        "Alliance"
+      ],
+      "rating": 0,
+      "stats": [
+        "4\"",
+        "5+",
+        "4+",
+        "2",
+        "3",
+        "1",
+        "3",
+        "1",
+        "5+",
+        "6",
+        "6",
+        "7",
+        "7"
+      ],
+      "weapons": [
+        {
+          "name": "Needle rifle",
+          "sr": "9\"",
+          "lr": "18\"",
+          "str": "-",
+          "ap": "-1",
+          "l": "1",
+          "traits": [
+            "Toxin (3+)"
+          ]
+        },
+        {
+          "name": "Stiletto knife",
+          "sr": "E",
+          "lr": "-",
+          "str": "-",
+          "ap": "-",
+          "l": "1",
+          "traits": [
+            "Melee",
+            "Toxin (3+)"
+          ]
+        }
+      ],
+      "skills": [
+        "Dodge"
+      ],
+      "rules": [
+        "A Band Apart"
+      ],
+      "wargear": [
+        "Cult icon"
+      ],
+      "status": "Carries the cult icon, which lets a Leader or Champion re-roll the Leadership check on a Group Activation — and the Nauticans will not group-activate with the Cult, so the icon works for the delegation and nobody else.",
+      "xp": 0
+    },
+    {
+      "id": 103,
+      "name": "Subnautican",
+      "archetype": "Nautican Syphoning Delegation",
+      "keywords": [
+        "Fighter",
+        "Brute",
+        "Alliance"
+      ],
+      "rating": 0,
+      "stats": [
+        "4\"",
+        "4+",
+        "5+",
+        "5",
+        "5",
+        "3",
+        "3",
+        "2",
+        "4+",
+        "6",
+        "7",
+        "6",
+        "6"
+      ],
+      "weapons": [
+        {
+          "name": "Open fists",
+          "sr": "E",
+          "lr": "-",
+          "str": "S",
+          "ap": "-",
+          "l": "1",
+          "traits": [
+            "Melee"
+          ]
+        }
+      ],
+      "skills": [
+        "Berserker"
+      ],
+      "rules": [
+        "Bodyguard",
+        "Retainers",
+        "Indentured Fighter",
+        "A Band Apart"
+      ],
+      "wargear": [
+        "Hazard suit"
+      ],
+      "status": "Strength five, Toughness five, three wounds and two attacks, for nothing. The biggest body in the Cult by a long way and the only one that costs them no rating at all. He will take a ranged hit meant for the Master Nautican, and he runs if both the others are off the board.",
+      "xp": 0
     }
   ]
 }
