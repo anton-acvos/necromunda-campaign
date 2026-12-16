@@ -3120,6 +3120,24 @@
     }
     if (g.rules) side.appendChild(h('p', 'gang-card-rules', g.rules));
 
+    /* An alliance is the one thing on a tile that can be gone next cycle
+       without anybody losing a fighter or a holding, so it says what it
+       cost as well as who it is with: that is the number that leaves the
+       rating the day the alliance breaks. */
+    if (g.alliance) {
+      var ally = h('p', 'gang-card-alliance');
+      ally.appendChild(h('span', 'alliance-tag', 'Allied'));
+      ally.appendChild(h('span', 'alliance-name', g.alliance.name));
+      if (g.alliance.value) {
+        ally.appendChild(h('span', 'alliance-worth',
+          g.alliance.value + ' of the rating'));
+      }
+      ally.title = 'Allied with the ' + g.alliance.name + '. The ' +
+        g.alliance.value + ' credits it cost count toward the gang rating ' +
+        'for as long as the alliance holds, and come off it the day it breaks.';
+      side.appendChild(ally);
+    }
+
     var stats = h('div', 'gang-stats');
     [
       ['Rating', g.rating != null ? g.rating : '\u2014'],

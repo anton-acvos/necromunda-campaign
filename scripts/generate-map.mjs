@@ -900,6 +900,20 @@ const gateways = [
 
 /* ---------- gangs ---------- */
 
+/* An alliance is written down once, on the gang's own roster, because
+   that is where the credits and the delegation already live. The tile on
+   the gangs page needs it before anybody opens a roster fold, so it is
+   lifted onto the gang record here rather than typed out a second time:
+   change the roster and the tile follows on the next run. */
+function allianceOf(rosterPath) {
+  try {
+    const r = JSON.parse(readFileSync(rosterPath, 'utf8'));
+    return r.alliance ? { name: r.alliance.name, value: r.alliance.value || 0 } : null;
+  } catch (e) {
+    return null;
+  }
+}
+
 const gangs = [
   { id: 'sumptown',            name: 'Sumptown Industries',               short: 'Sumptown',      house: 'House Goliath',      color: '#e03131', player: 'C0dy', rating: 1160, roster: 'data/rosters/sumptown.json' },
   { id: 'chymist-cult',        name: "'Sola Dosis' Chymist Cult",         short: 'Sola Dosis',    house: 'House Escher',       color: '#9d7ad4', logo: 'assets/gangs/chymist-cult.webp', player: 'AmaraTheSilent', rating: 1780, roster: 'data/rosters/chymist-cult.json' },
@@ -956,7 +970,10 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       labelY: deepCentre[1]
     }
   },
-  gangs,
+  gangs: gangs.map((g) => {
+    const a = g.roster ? allianceOf(g.roster) : null;
+    return a ? { ...g, alliance: a } : g;
+  }),
   gateways,
   tunnels: tunnels.map((t) => ({
     id: t.id,

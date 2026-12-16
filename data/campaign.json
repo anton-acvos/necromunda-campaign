@@ -248,7 +248,11 @@
       "color": "#9d7ad4",
       "logo": "assets/gangs/chymist-cult.webp",
       "player": "AmaraTheSilent",
-      "roster": "data/rosters/chymist-cult.json"
+      "roster": "data/rosters/chymist-cult.json",
+      "alliance": {
+        "name": "Mercator Nautica",
+        "value": 260
+      }
     },
     {
       "rating": 1480,
