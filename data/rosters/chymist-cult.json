@@ -1,6 +1,12 @@
 {
   "gang": "chymist-cult",
   "updated": "2026-12-15",
+  "alliance": {
+    "name": "Mercator Nautica",
+    "value": 260,
+    "since": 2,
+    "what": "The tithe counts toward the gang rating for as long as the alliance holds. Breaking it costs another 260 and takes this line, and the three Nauticans, off the sheet together."
+  },
   "note": "Hand-kept, off the player's own sheet. The generator does not touch this file.",
   "fighters": [
     {
@@ -580,13 +586,13 @@
     },
     {
       "id": 11,
-      "name": "Apprentice Chem Wytch",
+      "name": "Pomander",
       "archetype": "Apprentice Chem Wytch",
       "keywords": [
         "Fighter",
         "Prospect"
       ],
-      "rating": 35,
+      "rating": 50,
       "stats": [
         "6\"",
         "4+",
@@ -602,16 +608,28 @@
         "5",
         "6"
       ],
-      "weapons": [],
-      "skills": [],
+      "weapons": [
+        {
+          "name": "Lasgun",
+          "sr": "16\"",
+          "lr": "24\"",
+          "str": "3",
+          "ap": "-",
+          "l": "1",
+          "traits": []
+        }
+      ],
+      "skills": [
+        "Acrobatic"
+      ],
       "rules": [],
       "wargear": [],
-      "status": "Thirty-five credits of Prospect, bought with money the Cult did not have — the thirty-five borrowed off Mycelium Section, which is still owed. The player has not named her yet. She walks onto a roster where six of the ten spent the cycle in recovery, which is presumably the point of her.",
-      "xp": 8
+      "status": "The Cult’s second Apprentice Chem Wytch, bought with money they did not have — the thirty-five borrowed off Mycelium Section is still owed. She walks onto a roster where six of the ten spent the cycle in recovery, which is presumably the point of her.",
+      "xp": 4
     },
     {
       "id": 101,
-      "name": "Master Nautican",
+      "name": "Lexmechanicus Aquas",
       "archetype": "Nautican Syphoning Delegation",
       "keywords": [
         "Fighter",
@@ -661,7 +679,8 @@
         }
       ],
       "skills": [
-        "Dodge"
+        "Dodge",
+        "Inspiring"
       ],
       "rules": [
         "A Band Apart"
@@ -672,7 +691,7 @@
     },
     {
       "id": 102,
-      "name": "Syphonite",
+      "name": "Magos Omnis-Flow",
       "archetype": "Nautican Syphoning Delegation",
       "keywords": [
         "Fighter",
@@ -721,7 +740,8 @@
         }
       ],
       "skills": [
-        "Dodge"
+        "Dodge",
+        "Inspiring"
       ],
       "rules": [
         "A Band Apart"
@@ -734,7 +754,7 @@
     },
     {
       "id": 103,
-      "name": "Subnautican",
+      "name": "Bulkhead",
       "archetype": "Nautican Syphoning Delegation",
       "keywords": [
         "Fighter",
@@ -763,15 +783,17 @@
           "sr": "E",
           "lr": "-",
           "str": "S",
-          "ap": "-",
+          "ap": "-1",
           "l": "1",
           "traits": [
+            "Knockback (6+)",
             "Melee"
           ]
         }
       ],
       "skills": [
-        "Berserker"
+        "Berserker",
+        "Juggernaut"
       ],
       "rules": [
         "Bodyguard",
@@ -782,7 +804,7 @@
       "wargear": [
         "Hazard suit"
       ],
-      "status": "Strength five, Toughness five, three wounds and two attacks, for nothing. The biggest body in the Cult by a long way and the only one that costs them no rating at all. He will take a ranged hit meant for the Master Nautican, and he runs if both the others are off the board.",
+      "status": "Strength five, Toughness five, three wounds and two attacks, for nothing. The biggest body in the Cult by a long way and the only one that costs them no rating at all. He takes a ranged hit meant for Lexmechanicus Aquas, and he runs if both the others are off the board.",
       "xp": 0
     }
   ]

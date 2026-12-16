@@ -902,7 +902,7 @@ const gateways = [
 
 const gangs = [
   { id: 'sumptown',            name: 'Sumptown Industries',               short: 'Sumptown',      house: 'House Goliath',      color: '#e03131', player: 'C0dy', rating: 1160, roster: 'data/rosters/sumptown.json' },
-  { id: 'chymist-cult',        name: "'Sola Dosis' Chymist Cult",         short: 'Sola Dosis',    house: 'House Escher',       color: '#9d7ad4', logo: 'assets/gangs/chymist-cult.webp', player: 'AmaraTheSilent', rating: 1505, roster: 'data/rosters/chymist-cult.json' },
+  { id: 'chymist-cult',        name: "'Sola Dosis' Chymist Cult",         short: 'Sola Dosis',    house: 'House Escher',       color: '#9d7ad4', logo: 'assets/gangs/chymist-cult.webp', player: 'AmaraTheSilent', rating: 1780, roster: 'data/rosters/chymist-cult.json' },
   { id: 'archeo-3',            name: 'Archeo-Acquisitions Team 3',        short: 'Archeo-3',      house: 'House Van Saar',     color: '#35a9c0', player: 'Gawarges', rating: 1480, roster: 'data/rosters/archeo-3.json' },
   { id: 'mycelium',            name: 'Mycelium Section',                  short: 'Mycelium',      house: 'House Delaque',      color: '#c3bdb2', player: 'Anton', rating: 2045, logo: 'assets/gangs/mycelium.svg', roster: 'data/rosters/mycelium.json' },
   { id: 'precinct-22',         name: 'Precinct 22',                       short: 'Precinct 22',   house: 'Palanite Enforcers', color: '#e8c23a', rating: 1790, roster: 'data/rosters/precinct-22.json' },
@@ -1474,11 +1474,11 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       what: 'Jean and Claire put on the ground at fifteen a head. They were two of the three Cultists who could stand: six were in recovery, Marie was in a cell, and the Bonepipe spent his downtime cutting' },
 
     { id: 'l2-chymist-nautica', cycle: 2, gang: 'chymist-cult', amount: -260,
-      what: 'The tithe to the Mercator Nautica, paid from stash to form the alliance. Two hundred and sixty credits is the price in the book to form it and the same price to break it, and it is every credit the Cult had' },
+      what: 'The tithe to the Mercator Nautica, paid from stash to form the alliance. Two hundred and sixty credits is the price in the book to form it and the same price to break it, and it is every credit the Cult had. It bought Lexmechanicus Aquas, Magos Omnis-Flow and Bulkhead, who cost nothing themselves, and it counts toward the gang rating for as long as the alliance holds' },
 
     { id: 'l2-chymist-apprentice', cycle: 2, gang: 'chymist-cult', amount: -35,
-      what: 'A second Apprentice Chem Wytch, thirty-five credits, the same price they paid for Caterina a cycle ago. Bought with borrowed money: the thirty-five from Mycelium Section is still owed',
-      audit: 'The player did not give her a name.' }
+      what: 'Pomander, a second Apprentice Chem Wytch, thirty-five credits for the body — the same price they paid for Caterina a cycle ago. Bought with borrowed money: the thirty-five from Mycelium Section is still owed',
+      audit: 'Her card rates her at 50 and she is carrying a 15-credit lasgun, which is exactly the difference. The player listed the recruit at 35 and listed no weapon. If the lasgun was paid for, this line is −50 and the Cult end the cycle fifteen in the red rather than on nothing; if it came with her, 35 is right and the stash is zero. Filed at what the player wrote, pending the arbitrator.' }
   ],
 
   /* What the Reach remembers a fighter for. Experience and takedowns

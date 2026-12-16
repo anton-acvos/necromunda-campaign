@@ -519,8 +519,14 @@ const rosterNames = new Map();
 
     /* The sheet and the gang record are two copies of one number, so say
        when they stop agreeing rather than letting the site do it. */
+    /* An alliance is paid for out of stash and counts toward the gang
+       rating for as long as it holds, so it is part of the sum the gang
+       record has to match. It is not a fighter and does not belong on
+       one: breaking the alliance takes the whole line off at once. */
+    const allied = roster.alliance ? (roster.alliance.value || 0) : 0;
+    rating += allied;
     if (g.rating != null && fighters.length && g.rating !== rating) {
-      warn(`${g.roster}: fighters add up to ${rating}, gang record says ${g.rating}`);
+      warn(`${g.roster}: fighters` + (allied ? ` and the alliance` : '') + ` add up to ${rating}, gang record says ${g.rating}`);
     }
   }
 }

@@ -2662,6 +2662,15 @@
     return [f.archetype, kw].filter(Boolean).join(' \u2022 ');
   }
 
+  /* What an alliance adds to the gang rating. It is paid out of stash
+     and it counts for as long as the alliance holds, so it is summed
+     with the fighters rather than written onto one of them — a
+     delegation member dying must not take the tithe off the rating, and
+     breaking the alliance must take all of it off at once. */
+  function allianceWorth(r) {
+    return (r && r.alliance && r.alliance.value) || 0;
+  }
+
   function rosterSummary(r) {
     var fs_ = r.fighters || [];
     var byRank = {};
@@ -2677,7 +2686,8 @@
         var word = rank.toLowerCase();
         parts.push(n + ' ' + (n === 1 ? word : word + 's'));
       });
-    var rating = fs_.reduce(function (n, f) { return n + (f.rating || 0); }, 0);
+    var rating = fs_.reduce(function (n, f) { return n + (f.rating || 0); }, 0) +
+                 allianceWorth(r);
     parts.push(rating + ' rating');
     return parts.join(' \u00b7 ');
   }
@@ -2996,7 +3006,14 @@
       host.appendChild(h('p', 'fold-note', 'The file is there but it has nobody in it yet.'));
       return;
     }
-    var rating = fs_.reduce(function (n, f) { return n + (f.rating || 0); }, 0);
+    var rating = fs_.reduce(function (n, f) { return n + (f.rating || 0); }, 0) +
+                 allianceWorth(r);
+    if (r.alliance) {
+      host.appendChild(h('p', 'fold-note',
+        'Allied with the ' + r.alliance.name + ', which cost ' +
+        r.alliance.value + ' credits out of stash and counts toward the ' +
+        'rating for as long as the alliance holds.'));
+    }
     if (gang && gang.rating != null && gang.rating !== rating) {
       host.appendChild(h('p', 'fold-note is-off',
         'The sheet adds up to ' + rating + ' and the gang record says ' + gang.rating +
