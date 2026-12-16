@@ -1163,8 +1163,8 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
     { id: 'l1-magazine-restitution-taken', cycle: 1, gang: 'bjorn-prospectors', amount: 20,
       what: 'Taken from Resource Extraction LLC after the Blind Magazine \u2014 restitution for a fight neither company meant to start' },
 
-    { id: 'l1-bjorn-sven-doc', cycle: 1, gang: 'bjorn-prospectors', amount: -50,
-      what: 'Paid to a doc at the end of the cycle for Sven Silverhorn, who came out of the Hollowbore critically injured and would not have seen the next cycle without it. Fifty credits, which is what the Reach charges for taking a Squat off a slab' },
+    { id: 'l1-bjorn-sven-doc', cycle: 1, gang: 'bjorn-prospectors', amount: -30,
+      what: 'Paid to a doc at the end of the cycle for Sven Silverhorn, who came out of the Hollowbore critically injured and would not have seen the next cycle without it. Thirty credits, filed at fifty until his player caught it — the same thirty Okri Goldhands cost a cycle later and the same thirty Mycelium paid for Slippery Jack, which is what the Reach charges for taking anybody off a slab' },
     { id: 'l1-bjorn-territory-work', cycle: 1, gang: 'bjorn-prospectors', amount: 30,
       what: 'Worked out of the company ground at the end of the cycle \u2014 Kadri Cromson and Alaric Drenger at fifteen credits a head' },
 
