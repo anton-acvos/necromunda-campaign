@@ -35,7 +35,7 @@
       ],
       "weapons": [
         {
-          "name": "Stiletto knife (Irradiating)",
+          "name": "Stiletto knife",
           "sr": "E",
           "lr": "-",
           "str": "-",
@@ -48,7 +48,7 @@
           ]
         },
         {
-          "name": "Stiletto knife (Paralysing)",
+          "name": "Stiletto knife",
           "sr": "E",
           "lr": "-",
           "str": "-",
@@ -79,11 +79,9 @@
       ],
       "rules": [],
       "wargear": [
-        "Irradiating",
-        "Mesh armour",
-        "Paralysing"
+        "Mesh armour"
       ],
-      "status": "Enfeebled off the Weeping Still and a point of Toughness with it, and her own Rogue Doc spent the whole downtime cutting it out and putting machinery in. The Chem Mother walks into cycle three whole. Nobody else in the Cult who went down got that."
+      "status": "Enfeebled off the Weeping Still and a point of Toughness with it, and her own Rogue Doc spent the whole downtime cutting it out and putting machinery in. The Chem Mother walks into cycle three whole. Nobody else in the Cult who went down got that. Both poisons have gone off her belt and onto other people, which leaves her two plain stiletto knives and the Two-weapon Fighting to use them with — she emptied both at the Weeping Still anyway, and went down three times doing it."
     },
     {
       "id": 2,
@@ -268,9 +266,10 @@
         "Death-Maiden (Toxin: may reroll a natural 1 to wound)"
       ],
       "wargear": [
-        "Mesh armour"
+        "Mesh armour",
+        "Irradiating"
       ],
-      "status": "Died of the Last Round and was raised as a Death Maiden in the downtime, which Jean did the work for. She came back a point tougher and sixty credits cheaper than the Blade Maiden who went down, and the Weeping Still took that point straight back: enfeebled, and in recovery."
+      "status": "Carries the Irradiating off the Chem Mother’s belt, on a Khimerix sting that is already Toxin (3+) and Shred (6+). Enfeebled off the Weeping Still the same night as Carmine, and the only difference between them is that one of them had a doctor spend his downtime on her."
     },
     {
       "id": 5,
@@ -438,8 +437,10 @@
         "Sharpshooter"
       ],
       "rules": [],
-      "wargear": [],
-      "status": null
+      "wargear": [
+        "Paralysing"
+      ],
+      "status": "Carries the Paralysing off the Chem Mother’s belt, and a repeater needle rifle to put it through. One of only two Cultists standing well enough to work the ground this cycle, and she drew Sharpshooter off her level."
     },
     {
       "id": 8,
