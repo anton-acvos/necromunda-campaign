@@ -239,7 +239,7 @@
       "roster": "data/rosters/sumptown.json"
     },
     {
-      "rating": 1780,
+      "rating": 1765,
       "motto": "",
       "id": "chymist-cult",
       "name": "'Sola Dosis' Chymist Cult",
@@ -3839,8 +3839,8 @@
       "cycle": 2,
       "gang": "chymist-cult",
       "amount": -35,
-      "what": "Pomander, a second Apprentice Chem Wytch, thirty-five credits for the body — the same price they paid for Caterina a cycle ago. Bought with borrowed money: the thirty-five from Mycelium Section is still owed",
-      "audit": "Her card rates her at 50 and she is carrying a 15-credit lasgun, which is exactly the difference. The player listed the recruit at 35 and listed no weapon. If the lasgun was paid for, this line is −50 and the Cult end the cycle fifteen in the red rather than on nothing; if it came with her, 35 is right and the stash is zero. Filed at what the player wrote, pending the arbitrator."
+      "what": "Pomander, a second Apprentice Chem Wytch, thirty-five credits. Bought with borrowed money: the thirty-five from Mycelium Section is still owed. The lasgun she is carrying is Curie’s, handed over rather than bought, which is the only reason the stash lands on nothing instead of fifteen in the red",
+      "audit": "Settled. Her card rates her at 50 against a 35-credit body, and the 15 is the lasgun, which came off Curie rather than out of stash. Thirty-five is right and the stash is zero."
     }
   ],
   "honours": [
@@ -5070,7 +5070,8 @@
       "gang": "chymist-cult",
       "fighter": "Curie",
       "action": "Advance: Intelligence +1",
-      "notes": "Five credits, bought off a floor in the Fallen Dome."
+      "notes": "Five credits, bought off a floor in the Fallen Dome. Intelligence is rolled against rather than counted up, so the advance takes the number down: the player has her on 5.",
+      "audit": "Our sheet had her base at 7, which would make this a 6. Marie is the Cult’s other Chem Wytch and is also down as 7. If the archetype is really a 6 then both are a point out and the House Escher equipment and gang list pages would settle it — the same photograph that would price the two poisons."
     },
     {
       "id": "e2-chymist-kizzmekia-advance",

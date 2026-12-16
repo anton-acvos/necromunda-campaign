@@ -278,7 +278,7 @@
       "keywords": [
         "Ganger"
       ],
-      "rating": 155,
+      "rating": 140,
       "xp": 19,
       "stats": [
         "5\"",
@@ -293,7 +293,7 @@
         "6",
         "6",
         "6",
-        "8"
+        "5"
       ],
       "weapons": [
         {
@@ -319,15 +319,6 @@
           "traits": [
             "Toxin (5+)"
           ]
-        },
-        {
-          "name": "Lasgun",
-          "sr": "8\"",
-          "lr": "24\"",
-          "str": "3",
-          "ap": "-",
-          "l": "1",
-          "traits": []
         }
       ],
       "skills": [
@@ -338,7 +329,7 @@
         "Blood Rush",
         "Servo-medicae"
       ],
-      "status": null
+      "status": "Gave her lasgun to Pomander, which is how the Cult afforded a recruit at all — thirty-five bought the body and the weapon came off a sheet rather than out of a stash that had nothing left in it. Carried off the Fallen Dome with a grievous wound and bought a point of Intelligence off the cycle she spent in recovery. Keeps the stiletto, the throwing knife, the Blood Rush and the servo-medicae."
     },
     {
       "id": 6,
@@ -625,7 +616,7 @@
       ],
       "rules": [],
       "wargear": [],
-      "status": "The Cult’s second Apprentice Chem Wytch, bought with money they did not have — the thirty-five borrowed off Mycelium Section is still owed. She walks onto a roster where six of the ten spent the cycle in recovery, which is presumably the point of her.",
+      "status": "The Cult’s second Apprentice Chem Wytch, bought for thirty-five with money they did not have — the loan from Mycelium Section is still owed. The lasgun she is holding is Curie’s, handed over rather than bought, which is the only reason the stash lands on nothing instead of fifteen in the red. She walks onto a roster where six of the ten spent the cycle in recovery, which is presumably the point of her.",
       "xp": 4
     },
     {
