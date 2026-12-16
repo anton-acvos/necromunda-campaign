@@ -1443,16 +1443,16 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       gear: [{ item: 'Fighting knife', qty: -3, value: 5 }],
       what: 'Three fighting knives at five apiece, for Galerina, Amanita and Death Cap. Five credits is what it costs to stop a fighter standing in close combat with nothing in their hands, and it bought the Section ten fighters out of eleven with something to swing' },
 
-    { id: 'l2-mycelium-stub-guns-sold', cycle: 2, gang: 'mycelium', amount: 7,
+    { id: 'l2-mycelium-stub-guns-sold', cycle: 2, gang: 'mycelium', amount: 8,
       gear: [{ item: 'Stub gun', qty: -3, value: 5, note: 'sold' }],
-      what: 'Every stub gun the Section owned, sold for half of nothing — three of them, fifteen credits of gun, seven back. Strength 3 and no armour penetration was never the point; the weapon slots they were sitting in were' },
+      what: 'Every stub gun the Section owned, sold for half of nothing — three of them, fifteen credits of gun, eight back. Half of fifteen is seven and a half and the arbitrator rounds a half up, so the Section is a credit better off than the first filing had them. Strength 3 and no armour penetration was never the point; the weapon slots they were sitting in were' },
 
     { id: 'l2-mycelium-smoke-sold', cycle: 2, gang: 'mycelium', amount: 15,
       gear: [{ item: 'Smoke grenades', qty: -2, value: 15, note: 'sold' }],
       what: 'Both sets of smoke grenades sold, off Fly Agaric and Destroying Angel, and the fifteen spent on knives the same afternoon. The Section goes into cycle three with no way to make cover of its own, which is a strange thing for a Delaque gang to have chosen' },
 
-    { id: 'l2-bjorn-stub-gun-sold', cycle: 2, gang: 'bjorn-prospectors', amount: 7,
-      what: 'Dorin Fyrskyr’s Ironhead stub gun sold on at the close of the cycle. Used goods go for half their market price, and fifteen credits of hold-out halves to seven — the same seven Mycelium Section got for three of them in cycle one, which is where the rounding was settled' },
+    { id: 'l2-bjorn-stub-gun-sold', cycle: 2, gang: 'bjorn-prospectors', amount: 8,
+      what: 'Dorin Fyrskyr’s Ironhead stub gun sold on at the close of the cycle. Used goods go for half their market price, and fifteen credits of hold-out halves to seven and a half, which rounds up to eight — the same eight Mycelium Section got for three of them, the two sales being the only odd halves in the Reach so far' },
 
     { id: 'l2-bjorn-bolt-pistol', cycle: 2, gang: 'bjorn-prospectors', amount: -55,
       what: 'An Ironhead bolt pistol for Dorin Fyrskyr at the close of the cycle, replacing the stub gun he was bought in cycle one for anything that got inside the long rifle. Fifteen credits of hold-out swapped for fifty-five of sidearm, which says the company expects more of what got inside at the Cog Market',
