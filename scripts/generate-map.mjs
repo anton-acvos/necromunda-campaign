@@ -2009,10 +2009,10 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
        on buying their way out of exactly that problem. */
     { id: 'e2-chymist-carmine', cycle: 2, gang: 'chymist-cult', fighter: 'Carmine',
       action: 'Bionics fitted', injury: 'Bionics fitted (+1 Toughness)',
-      notes: 'Enfeebled off the Weeping Still, a point of Toughness gone, and the Chem Mother spent the downtime recovering while her own Rogue Doc cut the weakness out and put machinery in its place. The Toughness comes back. The plus one here is not an injury: it is the minus one from the Weeping Still being cancelled, written the same way so the sheet does the arithmetic instead of somebody retyping a statline.' },
+      notes: 'Enfeebled off the Weeping Still, a point of Toughness gone, and the Chem Mother spent the downtime recovering while her own Rogue Doc cut the weakness out and put machinery in its place. The Toughness comes back. The plus one here is not an injury: it is the minus one from the Weeping Still being cancelled, written the same way so the sheet does the arithmetic instead of somebody retyping a statline. Fitting bionics removes a lasting injury outright rather than offsetting it, and cancelling the minus one is how that reads on a sheet that derives every statline from the log.' },
     { id: 'e2-chymist-bonepipe', cycle: 2, gang: 'chymist-cult', fighter: 'Dr. The Bonepipe',
       action: 'Fitting bionics: Carmine',
-      notes: 'The Cult bought the Bonepipe in cycle one for sixty credits and named a territory after him. This is the cycle he paid for himself: a Rogue Doc spending his own downtime on the only fighter in the Cult who cannot be replaced.' },
+      notes: 'The Cult bought the Bonepipe in cycle one for sixty credits and named a territory after him. This is the cycle he paid for himself: a Rogue Doc spending his own downtime on the only fighter in the Cult who cannot be replaced. Fitting bionics is fifty credits, and a Rogue Doc on the roster takes fifty off it, so the surgery cost the Cult nothing and the stash still lands on zero. Sixty credits in cycle one, and he has now saved them sixty in one afternoon.' },
     { id: 'e2-chymist-jean', cycle: 2, gang: 'chymist-cult', fighter: 'Jean',
       action: 'Working a territory',
       notes: 'Fifteen credits, and one of only two in the Cult standing well enough to go out and collect it.' },
