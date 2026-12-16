@@ -2421,8 +2421,8 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
               outOfAction: true, injury: 'Critical injury',
               note: 'Will not last the week unless the Chymists do something about it.' },
             { fighter: 'Kizzmekia',  xp: 1, xpFor: 'Turning up',
-              outOfAction: true, injury: 'Hatred (Mycelium Section)',
-              note: 'Came out of the drinking hole hating the Delaque by name — Hatred (Mycelium Section), and a permanent fixture of the sheet.' }
+              outOfAction: true, injury: 'Bitter Enmity — Hatred (Mycelium Section)',
+              note: 'Bitter Enmity on the lasting injuries, which is the roll; Hatred (Mycelium Section) is the trait it leaves behind. She came out of the drinking hole hating the Delaque by name and it is a permanent fixture of the sheet.' }
           ] }
       ],
       summary: 'The Chymist Cult went down the Deadfall after the air and Mycelium Section were waiting one wall over from the seam they charted last time. What was down there was a drinking hole, still stocked, and the Delaque held the room: four Escher went out of action and Mycelium Section lost nobody. The leader was seriously injured and then finished by the same hand. Fly Agaric did most of it and came back up worth eight experience. Nobody searched the place: the Delaque were out of the tunnels before the idea came up, so whatever archeotech is in there is still in there. Forty for the mission, twenty for the side job, fifteen for the discovery, and the ground stays unheld. The Chymist Cult took thirty for the loss and very little else: Rosalyn will not survive the week without a doctor, and Kizzmekia came back up hating Mycelium Section specifically and permanently.' },
@@ -2852,7 +2852,8 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
               note: 'Went at Drak on the floor of the Powder Room and lost the exchange: the Goliath turned aside most of what she swung and knocked her out cold. The scars left the Nacht-Ghul Fearsome, which is on the sheet now, and anybody who has to look at her gives her a wider berth for it.' },
             { fighter: 'Ergot', xp: 1, xpFor: 'Turning up',
               outOfAction: true,
-              note: 'Went down, came up with nothing lasting on it, and will not forget who put it there: Hatred (Drak) is on the sheet. The beast has now been carried off two floors running.' }
+              injury: 'Bitter Enmity — Hatred (Drak)',
+              note: 'Went down, came up with nothing lasting on it, and will not forget who put it there: Bitter Enmity on the table and Hatred (Drak) on the sheet. The beast has now been carried off two floors running.' }
           ] },
         /* And Sumptown Industries', four days later. The loss roll, the
            side job Runt-biter did, and the fighter they did not bring
@@ -2873,7 +2874,8 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
               xpFor: 'Turning up, and an objective' },
             { fighter: 'Grub Knuckle', xp: 2, objective: true,
               xpFor: 'Turning up, and an objective',
-              note: 'Seriously injured and off the floor under his own power, with Hatred (Fly Agaric) on his card for it. The Phantom killed the man next to him in the same room.' },
+              injury: 'Bitter Enmity — Hatred (Fly Agaric)',
+              note: 'Seriously injured and off the floor under his own power, and Bitter Enmity on the table put Hatred (Fly Agaric) on his card for it. The Phantom killed the man next to him in the same room.' },
             { fighter: 'Runt-biter', xp: 2, objective: true,
               xpFor: 'Turning up, and an objective',
               note: 'The side job, and thirty credits of it: Precinct 22 planted the evidence in the deep in cycle one and Runt-biter is the one who found it again and handed it straight to the gang the Enforcers wanted it used on.' },
@@ -3067,9 +3069,9 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
             { fighter: 'Fly Agaric', xp: 2, objective: true,
               xpFor: 'Turning up, and an objective' },
             { fighter: 'Amanita', xp: 1, outOfAction: true,
-              injury: 'Hatred (Ironhead Squats)',
+              injury: 'Bitter Enmity — Hatred (Ironhead Squats)',
               xpFor: 'Turning up',
-              note: 'The Prospect who bottled out and ran at Relumen in cycle one, with nothing on her, is the only Mycelium body on this floor and she has come off it hating the whole house. Not one Squat in particular: Hatred (Ironhead Squats), which is both companies, and the Section have ground against both of them now.' },
+              note: 'The Prospect who bottled out and ran at Relumen in cycle one, with nothing on her, is the only Mycelium body on this floor and she has come off it hating the whole house. Bitter Enmity on the table, and the Hatred it leaves is not of one Squat in particular: Hatred (Ironhead Squats) is both companies, and the Section have ground against both of them now.' },
             { fighter: 'Galerina', xp: 1, xpFor: 'Turning up' },
             { fighter: 'Ergot', xp: 1, xpFor: 'Turning up',
               note: 'The wyrm has Hatred (Drak) on its card and spent the night in a room with no Goliaths in it.' }

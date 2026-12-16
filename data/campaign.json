@@ -5739,8 +5739,8 @@
               "xp": 1,
               "xpFor": "Turning up",
               "outOfAction": true,
-              "injury": "Hatred (Mycelium Section)",
-              "note": "Came out of the drinking hole hating the Delaque by name — Hatred (Mycelium Section), and a permanent fixture of the sheet."
+              "injury": "Bitter Enmity — Hatred (Mycelium Section)",
+              "note": "Bitter Enmity on the lasting injuries, which is the roll; Hatred (Mycelium Section) is the trait it leaves behind. She came out of the drinking hole hating the Delaque by name and it is a permanent fixture of the sheet."
             }
           ]
         }
@@ -6637,7 +6637,8 @@
               "xp": 1,
               "xpFor": "Turning up",
               "outOfAction": true,
-              "note": "Went down, came up with nothing lasting on it, and will not forget who put it there: Hatred (Drak) is on the sheet. The beast has now been carried off two floors running."
+              "injury": "Bitter Enmity — Hatred (Drak)",
+              "note": "Went down, came up with nothing lasting on it, and will not forget who put it there: Bitter Enmity on the table and Hatred (Drak) on the sheet. The beast has now been carried off two floors running."
             }
           ]
         },
@@ -6687,7 +6688,8 @@
               "xp": 2,
               "objective": true,
               "xpFor": "Turning up, and an objective",
-              "note": "Seriously injured and off the floor under his own power, with Hatred (Fly Agaric) on his card for it. The Phantom killed the man next to him in the same room."
+              "injury": "Bitter Enmity — Hatred (Fly Agaric)",
+              "note": "Seriously injured and off the floor under his own power, and Bitter Enmity on the table put Hatred (Fly Agaric) on his card for it. The Phantom killed the man next to him in the same room."
             },
             {
               "fighter": "Runt-biter",
@@ -7114,9 +7116,9 @@
               "fighter": "Amanita",
               "xp": 1,
               "outOfAction": true,
-              "injury": "Hatred (Ironhead Squats)",
+              "injury": "Bitter Enmity — Hatred (Ironhead Squats)",
               "xpFor": "Turning up",
-              "note": "The Prospect who bottled out and ran at Relumen in cycle one, with nothing on her, is the only Mycelium body on this floor and she has come off it hating the whole house. Not one Squat in particular: Hatred (Ironhead Squats), which is both companies, and the Section have ground against both of them now."
+              "note": "The Prospect who bottled out and ran at Relumen in cycle one, with nothing on her, is the only Mycelium body on this floor and she has come off it hating the whole house. Bitter Enmity on the table, and the Hatred it leaves is not of one Squat in particular: Hatred (Ironhead Squats) is both companies, and the Section have ground against both of them now."
             },
             {
               "fighter": "Galerina",
