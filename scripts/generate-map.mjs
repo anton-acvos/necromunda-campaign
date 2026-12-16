@@ -1475,8 +1475,8 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
     { id: 'l2-income-bjorn', cycle: 2, gang: 'bjorn-prospectors', amount: 95,
       what: 'Cycle two income — 65 off three holdings and 30 for three reputation. Cinder Yard, Grudgehold and the Bullet Den at I-06 all touch each other and all touch the stronghold, so every one is five up: 25, 20 and 20' },
 
-    { id: 'l2-bjorn-territory-work', cycle: 2, gang: 'bjorn-prospectors', amount: 60,
-      what: 'Four Squats put on the ground at fifteen a head — Bjorn Ironbeard, Vikram Azril, Dorin Fyrskyr and Alaric Drenger. The other four of the eight were a medic, the Champion the medic was carrying to a doctor, a trainee, and Kadri Cromson, who was listed for a fifth detail and taken off it: the arbitrator called the recovery and a fighter in recovery does not work' },
+    { id: 'l2-bjorn-territory-work', cycle: 2, gang: 'bjorn-prospectors', amount: 75,
+      what: 'Five Squats put on the ground at fifteen a head — Bjorn Ironbeard, Vikram Azril, Dorin Fyrskyr, Alaric Drenger and Kadri Cromson. The other three of the eight were a medic, the Champion the medic was carrying to a doctor, and a trainee. Kadri was first filed as being in recovery and taken off the detail; her player corrected it to out cold, which is not the same thing, and she went back on' },
 
     { id: 'l2-bjorn-okri-doc', cycle: 2, gang: 'bjorn-prospectors', amount: -30,
       what: 'Paid to a doc for Okri Goldhands, carried off the Cog Market in critical condition and walked there by Sven Silverhorn. Thirty credits is the common rate in the Reach and half what the company paid for Sven himself in cycle one — and it bought a stabilisation rather than a recovery: the Drill Master is still theirs and still on his back' },
@@ -2060,8 +2060,8 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       action: 'Advance: Sprint',
       notes: 'Ten credits, chosen. The second. Thirty-five credits of Prospect now carries seventy credits of advances on top of what she was bought for.' },
     { id: 'e2-bjorn-kadri', cycle: 2, gang: 'bjorn-prospectors', fighter: 'Kadri Cromson',
-      action: 'In recovery — no action',
-      notes: 'Listed for a fifth collection detail and taken off it. The record says in recovery and the record wins: the grievous wound off the Five Ways Mess was still there when the Cog Market went, and the Drill-Kyn went down on the stalls as well. Two floors in one cycle and nothing to show for either. The eighth of the eight, and the only Squat in the company who did nothing with the downtime.' }
+      action: 'Working a territory',
+      notes: 'Listed for the fifth collection detail, taken off it, and put back on. She was carried off twice in one cycle and came up from both with nothing lasting, which is not recovery — it is a Drill-Kyn having a bad fortnight. Fifteen credits for the company and no experience in it, the same trade she took in cycle one. The eighth of the eight, and the company worked every one of them.' }
   ],
 
   /* The log. Each battle carries one reward entry per gang that turned up,
@@ -2925,9 +2925,8 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
               xpFor: 'Turning up',
               note: 'An eye gone and a point of ballistic skill with it. The Medic was shooting worse at I-18 and finished one of the Cult there anyway.' },
             { fighter: 'Kadri Cromson', xp: 1, outOfAction: true,
-              injury: 'In recovery',
               xpFor: 'Turning up',
-              note: 'In recovery, and this is the second time this cycle: she was still carrying the grievous wound off the Five Ways Mess when the stalls went.' },
+              note: 'Out cold on the stalls and nothing lasting out of it — the second floor she had been carried off in a cycle, and the second she walked away from. Filed as recovery at first on the arbitrator’s read of the Five Ways Mess; her own player has the right of it.' },
             { fighter: 'Vikram Azril', xp: 1, outOfAction: true,
               xpFor: 'Turning up',
               note: 'Out cold, and came up with nothing lasting.' },
@@ -2936,7 +2935,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
               note: 'One of two who came off the stalls standing. A week later the Exo-Driller put three of Sola Dosis on the floor of I-18 on its own.' }
           ] }
       ],
-      summary: 'Sumptown Industries filed on ground they do not touch for the second time in two cycles and won it on the second try. The Cog Market is a Tech Bazaar, fifteen a cycle, and it is four territories west of everything the company owns \u2014 every holding they have is at the far end of the sector by the Brood Vats. What does open onto the stalls is Bjorn\u2019s Cinder Yard, so the Prospectors answered, and the Prospectors lost. It is the first thing Sumptown Industries have taken off a played game since the Harvest Yard in cycle one, it comes a week after they left SlugHead Krell dead on the floor of the Powder Room, and it is the only holding in the Reach that touches nothing else its owner has. Thirty credits and a point of reputation came with it, and fifteen experience across all seven Goliaths, which is the first time the whole company has been on one sheet. Seven of that went to Drak, who seriously injured Okri Goldhands and then put the champion out of action, and put a second Squat out after him — eight off the Powder Room one week and seven off the stalls the next, from a leader who had a single point of experience to his name when the cycle opened. It was worse for Bjorn H.C.L.F than it looked. The whole company turned out and not one of them touched a Goliath. Five of the seven were carried off \u2014 Okri Goldhands with a critical injury that needs a doctor, Sven Silverhorn an eye and a point of ballistic skill, Alaric Drenger a head injury and a point of leadership, Kadri Cromson into recovery for the second time this cycle, and Vikram Azril out cold with nothing lasting. Only Dorin Fyrskyr and the Iron Bowling Ball came off the stalls standing. Sumptown Industries claimed two of the five and nobody claimed the other three, which is three Squats left seriously injured on ground they had already lost.' },
+      summary: 'Sumptown Industries filed on ground they do not touch for the second time in two cycles and won it on the second try. The Cog Market is a Tech Bazaar, fifteen a cycle, and it is four territories west of everything the company owns \u2014 every holding they have is at the far end of the sector by the Brood Vats. What does open onto the stalls is Bjorn\u2019s Cinder Yard, so the Prospectors answered, and the Prospectors lost. It is the first thing Sumptown Industries have taken off a played game since the Harvest Yard in cycle one, it comes a week after they left SlugHead Krell dead on the floor of the Powder Room, and it is the only holding in the Reach that touches nothing else its owner has. Thirty credits and a point of reputation came with it, and fifteen experience across all seven Goliaths, which is the first time the whole company has been on one sheet. Seven of that went to Drak, who seriously injured Okri Goldhands and then put the champion out of action, and put a second Squat out after him — eight off the Powder Room one week and seven off the stalls the next, from a leader who had a single point of experience to his name when the cycle opened. It was worse for Bjorn H.C.L.F than it looked. The whole company turned out and not one of them touched a Goliath. Five of the seven were carried off \u2014 Okri Goldhands with a critical injury that needs a doctor, Sven Silverhorn an eye and a point of ballistic skill, Alaric Drenger a head injury and a point of leadership, Kadri Cromson out cold for the second time this cycle, and Vikram Azril out cold with nothing lasting. Only Dorin Fyrskyr and the Iron Bowling Ball came off the stalls standing. Sumptown Industries claimed two of the five and nobody claimed the other three, which is three Squats left seriously injured on ground they had already lost.' },
     { id: 'b22-undercroft',
       cycle: 2,
       scenario: 'Expedition',
