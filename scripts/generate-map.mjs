@@ -1154,19 +1154,19 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
      came from, not what it was for. */
   ledger: [
     { id: 'l1-sumptown-cache', cycle: 1, gang: 'sumptown', amount: 25,
-      what: 'Starting cache left over \u2014 Sumptown was founded for 1075 of the 1100 they were allowed, and never spent the rest' },
+      what: 'Starting cache — founded for 1075 of 1100' },
 
     /* The same twenty credits written down twice, because it left one
        stash and landed in another. */
     { id: 'l1-magazine-restitution-paid', cycle: 1, gang: 'resource-extraction', amount: -20,
-      what: 'Paid across to Bjorn H.C.L.F after the Blind Magazine \u2014 restitution for a fight neither company meant to start' },
+      what: 'Restitution to Bjorn H.C.L.F (Blind Magazine)' },
     { id: 'l1-magazine-restitution-taken', cycle: 1, gang: 'bjorn-prospectors', amount: 20,
-      what: 'Restitution from Resource Extraction LLC after the Blind Magazine' },
+      what: 'Restitution from Resource Extraction LLC (Blind Magazine)' },
 
     { id: 'l1-bjorn-sven-doc', cycle: 1, gang: 'bjorn-prospectors', amount: -30,
-      what: 'Doctor’s visit for Sven Silverhorn, critical after the Hollowbore' },
+      what: 'Doctor’s visit (Sven Silverhorn)' },
     { id: 'l1-bjorn-territory-work', cycle: 1, gang: 'bjorn-prospectors', amount: 30,
-      what: 'Territory work — Kadri Cromson and Alaric Drenger at 15 a head' },
+      what: 'Territory work — Kadri Cromson, Alaric Drenger at 15 each' },
 
     /* The cycle's income, collected. The Income figure on a gang is a
        rate worked out from the ground they hold and the standing they
@@ -1176,219 +1176,219 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
        a discount is not money until somebody spends it. The other two
        holdings and the standing are the whole of the eighty. */
     { id: 'l1-income-sumptown', cycle: 1, gang: 'sumptown', amount: 80,
-      what: 'Cycle one income \u2014 60 off the Brood Vats and the Harvest Yard at thirty apiece, and 20 for the two reputation the Reach pays them for. Sumptown itself paid nothing: the company took the stronghold\u2019s boon instead, a twenty-five credit discount on a ganger, and it went on Wally Sump-Sucker in the post-cycle' },
+      what: 'Cycle one income — Brood Vats 30, Harvest Yard 30, reputation 20. Sumptown took its stronghold boon instead of the money' },
     { id: 'l1-sumptown-territory-work', cycle: 1, gang: 'sumptown', amount: 30,
-      what: 'Worked out of the company ground at the end of the cycle \u2014 Chain-tooth Dax and Runt-biter at fifteen credits a head' },
+      what: 'Territory work — Chain-tooth Dax, Runt-biter at 15 each' },
     { id: 'l1-sumptown-doc', cycle: 1, gang: 'sumptown', amount: -30,
-      what: 'Paid to a doc for Stubs Johnson, who was carried out of the Rendering. Drak walked him there himself, which is thirty credits and a leader\u2019s whole downtime' },
+      what: 'Doctor’s visit (Stubs Johnson)' },
     { id: 'l1-sumptown-wally', cycle: 1, gang: 'sumptown', amount: -20,
-      what: 'Wally Sump-Sucker signed on as a Bruiser \u2014 forty-five credits of ganger less the twenty-five Sumptown knocks off its own hiring, which is the boon the company took in place of the stronghold\u2019s money in cycle one and has been sitting on ever since' },
+      what: 'Wally Sump-Sucker hired (Bruiser) — 45 less the 25 stronghold discount' },
     { id: 'l1-sumptown-wally-knife', cycle: 1, gang: 'sumptown', amount: -5,
       gear: [{ item: 'Fighting knife', qty: -1, value: 5 }],
-      what: 'A fighting knife for Wally Sump-Sucker. The stub cannon he carries came off Billy-fo-finger and cost the company nothing' },
+      what: 'Fighting knife (Wally Sump-Sucker)' },
     { id: 'l1-sumptown-slughead', cycle: 1, gang: 'sumptown', amount: -45,
-      what: 'SlugHead Krell signed on as a Bruiser, at the full price \u2014 the discount only came round once' },
+      what: 'SlugHead Krell hired (Bruiser), full price' },
     { id: 'l1-sumptown-slughead-shotgun', cycle: 1, gang: 'sumptown', amount: -35,
       gear: [{ item: 'Combat shotgun', value: 35, note: 'bought' },
              { item: 'Combat shotgun', qty: -1, value: 35, note: 'onto SlugHead Krell the same day' }],
-      what: 'A combat shotgun for SlugHead Krell, who was handed Billy-fo-finger\u2019s cleaver on the way in and wanted something that reaches' },
+      what: 'Combat shotgun (SlugHead Krell)' },
     { id: 'l1-sumptown-goggles', cycle: 1, gang: 'sumptown', amount: -70,
       gear: [{ item: 'Photo-goggles', qty: -2, value: 35 }],
-      what: 'Two sets of photo-goggles at thirty-five apiece, onto Drak and Chain-tooth Dax. The company fights around its leader and its champion and would rather both of them could see in the dark' },
+      what: 'Photo-goggles x2 at 35 each (Drak, Chain-tooth Dax)' },
     { id: 'l1-sumptown-goggles-dunny', cycle: 1, gang: 'sumptown', amount: -35,
       gear: [{ item: 'Photo-goggles', qty: -1, value: 35 }],
-      what: 'A third set of photo-goggles, onto Dunny Smokestack \u2014 the company found nothing for him to do with the downtime and bought him eyes instead' },
+      what: 'Photo-goggles (Dunny Smokestack)' },
     { id: 'l1-sumptown-dirtbike', cycle: 1, gang: 'sumptown', amount: -35,
       gear: [{ item: 'Dirtbike', value: 35, note: 'bought' },
              { item: 'Dirtbike', qty: -1, value: 35, note: 'under SlugHead Krell the same day' }],
-      what: 'A dirtbike under SlugHead Krell, and the last credit Sumptown had \u2014 the cycle closes on nothing in the stash' },
+      what: 'Dirtbike (SlugHead Krell)' },
 
     { id: 'l1-income-mycelium', cycle: 1, gang: 'mycelium', amount: 80,
-      what: 'Cycle one income \u2014 50 off the Sunken Nave and the Ratgut Tunnels, and 30 for three reputation the Reach is paying them for' },
+      what: 'Cycle one income — Sunken Nave + Ratgut Tunnels 50, reputation 30' },
     /* Two of the three holdings were taken as their boon rather than
        their money, which is how the company got its respirators and
        its Ammo-Jack. Only Holestead paid in credits. */
     { id: 'l1-income-resource-extraction', cycle: 1, gang: 'resource-extraction', amount: 50,
-      what: 'Cycle one income \u2014 20 off Holestead, which is 15 on the card and 5 for the block it sits in, and 30 for three reputation. The Scrap Shoals and the Brass Stair were both taken as their boon instead' },
+      what: 'Cycle one income — Holestead 20 (15 card, 5 block), reputation 30. Scrap Shoals and Brass Stair taken as boons' },
     { id: 'l1-resource-territory-work', cycle: 1, gang: 'resource-extraction', amount: 45,
-      what: 'Worked out of the company ground at the end of the cycle \u2014 Helga, Daedra and Alric at fifteen credits a head' },
+      what: 'Territory work — Helga, Daedra, Alric at 15 each' },
     { id: 'l1-resource-respirators', cycle: 1, gang: 'resource-extraction',
       gear: [{ item: 'Respirator', qty: 2, value: 15 }],
-      what: 'Two respirators out of the Scrap Shoals, taken instead of the twenty credits the seam would have paid' },
+      what: 'Respirators x2 from the Scrap Shoals, taken over its 20 credits' },
     { id: 'l1-resource-respirators-out', cycle: 1, gang: 'resource-extraction',
       gear: [{ item: 'Respirator', qty: -2, value: 15 }],
-      what: 'Both of them strapped on the same day they arrived \u2014 one to Karl, one to Helga, which is the two the company cannot work without' },
+      what: 'Respirators issued — Karl, Helga' },
     { id: 'l1-resource-jack', cycle: 1, gang: 'resource-extraction', amount: -85,
-      what: 'Jack signed on as an Ammo-Jack \u2014 a hundred and fifteen credits of him less the thirty the Brass Stair knocks off, which is the second time this cycle a holding has paid a gang in people rather than in money. He brought a boltgun, a power hammer and the only Gun-smith in the Reach with him' },
+      what: 'Jack hired (Ammo-Jack) — 115 less the 30 Brass Stair discount' },
     { id: 'l1-resource-medicae', cycle: 1, gang: 'resource-extraction', amount: -20,
       gear: [{ item: 'Medicae kit', qty: -1, value: 20 }],
-      what: 'A medicae kit for Nate, because the company has spent the whole cycle carrying people to other gangs\u2019 doctors' },
+      what: 'Medicae kit (Nate)' },
     { id: 'l1-resource-stim', cycle: 1, gang: 'resource-extraction', amount: -25,
       gear: [{ item: 'Stimm-slug stash', qty: -1, value: 25 }],
-      what: 'A stim-slug stash for Helga, who wears the exo-suit and is the one they want still moving when it matters' },
+      what: 'Stim-slug stash (Helga)' },
 
     { id: 'l1-resource-mesh', cycle: 1, gang: 'resource-extraction', amount: -40,
       gear: [{ item: 'Mesh armour', qty: -1, value: 40 }],
-      what: 'Mesh armour for Helga, forty credits, which is exactly the forty off the Brass Stair the company turned out to have been sitting on all cycle' },
+      what: 'Mesh armour (Helga)' },
 
     { id: 'l1-income-bjorn', cycle: 1, gang: 'bjorn-prospectors', amount: 55,
-      what: 'Cycle one income — Grudgehold and the Cinder Yard 45, one reputation 10' },
+      what: 'Cycle one income — Grudgehold + Cinder Yard 45, reputation 10' },
 
     /* One hire, written down five times, because the Drill-Kyn and the
        things he carries are bought separately and the company paid for
        each of them. A hundred and thirty out of a hundred and thirty-five,
        which leaves Bjorn H.C.L.F five credits and a sniper. */
     { id: 'l1-bjorn-dorin', cycle: 1, gang: 'bjorn-prospectors', amount: -45,
-      what: 'Dorin Fyrskyr recruited, Drill-Kyn Specialist' },
+      what: 'Dorin Fyrskyr hired (Drill-Kyn Specialist)' },
     { id: 'l1-bjorn-dorin-rifle', cycle: 1, gang: 'bjorn-prospectors', amount: -55,
       gear: [{ item: 'Long rifle', qty: -1, value: 55 }],
-      what: 'Long rifle for Dorin Fyrskyr' },
+      what: 'Long rifle (Dorin Fyrskyr)' },
     { id: 'l1-bjorn-dorin-stub', cycle: 1, gang: 'bjorn-prospectors', amount: -15,
       gear: [{ item: 'Ironhead stub gun', qty: -1, value: 15 }],
-      what: 'Ironhead stub gun for Dorin Fyrskyr' },
+      what: 'Ironhead stub gun (Dorin Fyrskyr)' },
     { id: 'l1-bjorn-dorin-infra', cycle: 1, gang: 'bjorn-prospectors', amount: -10,
       gear: [{ item: 'Infra-sight', qty: -1, value: 10 }],
-      what: 'Infra-sight for Dorin Fyrskyr’s long rifle' },
+      what: 'Infra-sight (Dorin Fyrskyr)' },
     { id: 'l1-bjorn-dorin-knife', cycle: 1, gang: 'bjorn-prospectors', amount: -5,
       gear: [{ item: 'Fighting knife', qty: -1, value: 5 }],
-      what: 'Fighting knife for Dorin Fyrskyr' },
+      what: 'Fighting knife (Dorin Fyrskyr)' },
 
     { id: 'l1-mycelium-reishi', cycle: 1, gang: 'mycelium', amount: -45,
-      what: 'Spent on Reishi, a Ghost hired out of the post-cycle with Medicate on the sheet \u2014 the Section came out of the Hollowbore and the Last Round without anybody who could stop a bleed' },
+      what: 'Reishi hired (Ghost), with Medicate' },
 
     { id: 'l1-mycelium-respirators-out', cycle: 1, gang: 'mycelium',
       gear: [{ item: 'Respirator', qty: -2, value: 15 }],
-      what: 'Both respirators off the Hollowbore dead taken out of the lockup and strapped on \u2014 one to Slippery Jack, one to Reishi, who are the two the Section cannot afford to lose to bad air' },
+      what: 'Respirators issued — Slippery Jack, Reishi' },
 
     { id: 'l1-mycelium-power-sword', cycle: 1, gang: 'mycelium', amount: -40,
       gear: [{ item: 'Power sword', qty: -1, value: 40 }],
-      what: 'A power sword bought at the trading post and handed straight to Fly Agaric \u2014 both of the Section\u2019s trading post slots for the cycle went on the one blade' },
+      what: 'Power sword (Fly Agaric) — both Trading Post slots for the cycle' },
 
     { id: 'l1-mycelium-claws', cycle: 1, gang: 'mycelium', amount: -65,
       gear: [{ item: 'Psychomantic claws', qty: -1, value: 65 }],
-      what: 'Psychomantic claws fitted to Death Cap \u2014 the Psy-Gheist went into the Last Round with a flamer and a stub gun and came out of it wanting something closer' },
+      what: 'Psychomantic claws (Death Cap)' },
 
     { id: 'l1-mycelium-heavy-flamer', cycle: 1, gang: 'mycelium', amount: -95,
       gear: [{ item: 'Heavy flamer', qty: -1, value: 95 }],
-      what: 'A heavy flamer for Galerina, and the last credit the Section had \u2014 the web gun it replaces went across to Reishi rather than back into the lockup' },
+      what: 'Heavy flamer (Galerina). The web gun it replaces went to Reishi' },
 
     { id: 'l1-archeo-cache', cycle: 1, gang: 'archeo-3', amount: 5,
-      what: 'Starting cache left over \u2014 five credits the Team were founded with and never spent' },
+      what: 'Starting cache' },
 
     /* The Breach is a settlement, and a settlement pays either in
        credits or in the thing it can do. Archeo-3 took the hiring
        terms instead, which is where Gristel came from, so the
        cycle's income is 70 against a rate of 90. */
     { id: 'l1-income-archeo', cycle: 1, gang: 'archeo-3', amount: 70,
-      what: 'Cycle one income \u2014 20 off the Generatorium, which is 15 on the card and 5 for sitting next to the Breach, and 50 for five reputation. Reclaimers\u2019 Breach paid nothing: the Team took its hiring terms instead and put a Munitioneer on the books for five credits' },
+      what: 'Cycle one income — Generatorium 20 (15 card, 5 adjacency), reputation 50. Reclaimers’ Breach taken as hiring terms' },
     { id: 'l1-archeo-territory-work', cycle: 1, gang: 'archeo-3', amount: 60,
-      what: 'Worked out of the Team\u2019s own ground at the end of the cycle \u2014 Skorgen, Krell, Olro and Kirsche at fifteen credits a head' },
+      what: 'Territory work — Skorgen, Krell, Olro, Kirsche at 15 each' },
     { id: 'l1-archeo-gristel', cycle: 1, gang: 'archeo-3', amount: -5,
-      what: 'Gristel \u201cSkarper II\u201d Kabel hired on as a Munitioneer \u2014 thirty credits of Tek less the twenty-five Reclaimers\u2019 Breach knocks off its own hiring, which is five' },
+      what: 'Gristel Kabel hired (Munitioneer) — 30 less the 25 Reclaimers’ Breach discount' },
     { id: 'l1-archeo-grav-cutter', cycle: 1, gang: 'archeo-3', amount: -45,
       gear: [{ item: 'Grav-cutter', qty: -1, value: 45 }],
-      what: 'A grav-cutter under the Archeotek, who now flies. The servo-arc claw bolted on with it came out of the stash and cost nothing in credits, though it puts eighty onto what Krell is worth' },
+      what: 'Grav-cutter (Krell). Servo-arc claw fitted from stash, no credits' },
     { id: 'l1-archeo-krum', cycle: 1, gang: 'archeo-3', amount: -120,
-      what: 'Krum \u201cPlinks\u201d Worstel recruited as a Sniper and kitted out of the same purchase \u2014 long las, infra-sight and a refract cloak' },
+      what: 'Krum Worstel hired (Sniper), with long las, infra-sight and refract cloak' },
     { id: 'l1-archeo-yurgen', cycle: 1, gang: 'archeo-3', amount: -115,
-      what: 'Yurgen \u201cClamps\u201d Holstien recruited as a Gunner, carrying a combi-flamer with a man-catcher on the other end of it' },
+      what: 'Yurgen Holstien hired (Gunner), with combi-flamer and man-catcher' },
 
     { id: 'l1-income-precinct', cycle: 1, gang: 'precinct-22', amount: 85,
-      what: 'Cycle one income \u2014 20 off Rustfall Row, 20 off Precinct House 22 and 25 off the Pit Market, each of them 5 up for sitting in one unbroken run of Palanite ground, and 20 for two reputation' },
+      what: 'Cycle one income — Rustfall Row 20, Precinct House 22 20, Pit Market 25, reputation 20. All three five up, one unbroken run' },
     { id: 'l1-precinct-ironwood', cycle: 1, gang: 'precinct-22', amount: -90,
-      what: 'Patrolman Sergeant Ironwood sworn in \u2014 ninety credits for a Champion who turns up Connected, with a medkit on the belt and the Captain\u2019s own boltgun handed down to him' },
+      what: 'Patrolman Sergeant Ironwood hired (Champion), with medkit. The Captain’s boltgun handed down, no credits' },
     { id: 'l1-precinct-combi', cycle: 1, gang: 'precinct-22', amount: -60,
       gear: [{ item: 'Combi-boltgun/grenade launcher', qty: -1, value: 60 }],
-      what: 'A Palanite combi-boltgun with a grenade launcher under it, straight onto the Captain' },
+      what: 'Palanite combi-boltgun with grenade launcher (Precinct Captain Uriel)' },
     { id: 'l1-precinct-hand-flamer', cycle: 1, gang: 'precinct-22', amount: -45,
       gear: [{ item: 'Hand flamer', qty: -1, value: 45 }],
-      what: 'A hand flamer, and the Precinct gave it to the Wyrd \u2014 Azazel goes into cycle two with a laspistol in one hand and fire in the other' },
+      what: 'Hand flamer (Azazel)' },
     { id: 'l1-precinct-shotgun', cycle: 1, gang: 'precinct-22', amount: -35,
       gear: [{ item: 'Combat shotgun', qty: -1, value: 35 }],
-      what: 'A combat shotgun for daniel, who has still not been fielded and is now the best armed Rookie in the Reach' },
+      what: 'Combat shotgun (daniel)' },
     { id: 'l1-precinct-autopistol', cycle: 1, gang: 'precinct-22', amount: -10,
       gear: [{ item: 'Autopistol', qty: -1, value: 10 }],
-      what: 'Ten credits of sidearm to go with Ironwood\u2019s inherited boltgun' },
+      what: 'Autopistol (Ironwood)' },
 
     { id: 'l1-precinct-territory-work', cycle: 1, gang: 'precinct-22', amount: 75,
-      what: 'Worked out of the Precinct’s three holdings at the end of the cycle — Jones, Cave Johnson, Azazel, Jamie Burton and daniel at fifteen credits a head, which is five officers across Rustfall Row, Precinct House 22 and the Pit Market' },
+      what: 'Territory work — Jones, Cave Johnson, Azazel, Jamie Burton, daniel at 15 each' },
 
     { id: 'l1-chymist-territory-work', cycle: 1, gang: 'chymist-cult', amount: 45,
-      what: 'Worked out of the Cult\u2019s ground at the end of the cycle \u2014 Curie, Kizzmekia and Claire at fifteen credits a head. Jean would have been the fourth and spent the downtime doing surgery instead' },
+      what: 'Territory work — Curie, Kizzmekia, Claire at 15 each' },
 
     /* Two of the three holdings paid in kind rather than in credits, so
        the cycle's income is 50 against a rate of 85. The rest of it is on
        the two lines below it. */
     { id: 'l1-income-chymist', cycle: 1, gang: 'chymist-cult', amount: 50,
-      what: 'Cycle one income \u2014 20 off Quarantine\u2019s End, which is 15 on the card and 5 for sitting next to the rest of the block, and 30 for three reputation. The Bonepipe and the Still Rows were both taken as their boon instead of their money' },
+      what: 'Cycle one income — Quarantine’s End 20 (15 card, 5 block), reputation 30. The Bonepipe and the Still Rows taken as boons' },
     { id: 'l1-chymist-lasguns', cycle: 1, gang: 'chymist-cult',
       gear: [{ item: 'Lasgun', qty: 2, value: 15 }],
-      what: 'Two lasguns out of the Still Rows, which is what a Rogue Las Factoria pays an Escher gang that would rather have guns than twenty credits' },
+      what: 'Lasguns x2 from the Still Rows, taken over its 20 credits' },
     { id: 'l1-chymist-bonepipe', cycle: 1, gang: 'chymist-cult', amount: -60,
-      what: 'Dr. The Bonepipe recruited \u2014 ninety credits of Rogue Doc less the thirty the Bonepipe itself knocks off, which is the whole reason the Cult took the discount over the money' },
+      what: 'Dr. The Bonepipe hired (Rogue Doc) — 90 less the 30 Bonepipe discount' },
     { id: 'l1-chymist-paracelsis', cycle: 1, gang: 'chymist-cult', amount: -50,
-      what: 'Paracelsis recruited as a Shivver \u2014 the first new name in the Cult since the campaign opened, and bought out of the same purse that paid for raising Rosalyn' },
+      what: 'Paracelsis hired (Shivver)' },
     { id: 'l1-chymist-caterina', cycle: 1, gang: 'chymist-cult', amount: -35,
-      what: 'Caterina taken on as an Apprentice Chem Wytch, which is the cheapest body on the Escher list and the one the Cult have the most use for' },
+      what: 'Caterina hired (Apprentice Chem Wytch)' },
     { id: 'l1-chymist-throwing-knives', cycle: 1, gang: 'chymist-cult', amount: -50,
       gear: [{ item: 'Throwing knife', qty: 5, value: 10 }],
-      what: 'Five throwing knives, ten credits apiece' },
+      what: 'Throwing knives x5 at 10 each' },
     { id: 'l1-chymist-stiletto', cycle: 1, gang: 'chymist-cult', amount: -25,
       gear: [{ item: 'Stiletto knife', qty: 1, value: 25 }],
-      what: 'A stiletto knife, which is what every Escher in this gang who is worth anything already carries' },
+      what: 'Stiletto knife' },
 
     /* All eight out again, which is the first time any gang in the Reach
        has emptied its lockup. */
     { id: 'l2-chymist-knives-out', cycle: 2, gang: 'chymist-cult',
       gear: [{ item: 'Throwing knife', qty: -5, value: 10 }],
-      what: 'All five throwing knives out of the lockup and onto belts, one apiece \u2014 Carmine, Jean, Marie, Curie and Caterina' },
+      what: 'Throwing knives issued — Carmine, Jean, Marie, Curie, Caterina' },
     { id: 'l2-chymist-lasguns-out', cycle: 2, gang: 'chymist-cult',
       gear: [{ item: 'Lasgun', qty: -2, value: 15 }],
-      what: 'Both lasguns off the rack \u2014 one to Marie, one to Curie, who are now the two Escher in the Cult carrying something that shoots further than a pistol' },
+      what: 'Lasguns issued — Marie, Curie' },
     { id: 'l2-chymist-stiletto-out', cycle: 2, gang: 'chymist-cult',
       gear: [{ item: 'Stiletto knife', qty: -1, value: 25 }],
-      what: 'The stiletto to Caterina, the newest name in the Cult, who walks in carrying the same thing everybody senior to her does' },
+      what: 'Stiletto knife issued — Caterina' },
 
     /* The price of the settlement itself, on top of what each half of it
        paid out. The Enforcers wanted the Writ Room more than Team 3
        wanted Relumen, and paid the difference. */
     { id: 'l2-precinct-settlement', cycle: 2, gang: 'precinct-22', amount: -40,
-      what: 'Forty credits to Archeo-Acquisitions Team 3 for the settlement over the Writ Room and Relumen \u2014 the first time in this campaign one gang has paid another not to fight' },
+      what: 'Settlement to Archeo-Acquisitions Team 3 over the Writ Room and Relumen' },
     { id: 'l2-archeo-settlement', cycle: 2, gang: 'archeo-3', amount: 40,
-      what: 'Forty credits from Precinct 22 for conceding the Writ Room \u2014 Team 3 walked out of a room they had already died holding and were paid for the privilege' },
+      what: 'Settlement from Precinct 22 for conceding the Writ Room' },
     /* The first ransom in the Reach. Ten credits, one way. */
     { id: 'l2-chymist-ransom', cycle: 2, gang: 'chymist-cult', amount: -10,
-      what: 'Ten credits to Archeo-Acquisitions Team 3 to get Marie back out of the Dust Quarter \u2014 cheaper than the Chem Wytch, and she is still out until cycle three' },
+      what: 'Ransom to Archeo-Acquisitions Team 3 for Marie' },
     { id: 'l2-archeo-ransom', cycle: 2, gang: 'archeo-3', amount: 10,
-      what: 'Ten credits from Sola Dosis for Marie, who the Team carried out of the ruins when the Cult broke' },
+      what: 'Ransom from Sola Dosis for Marie' },
     /* The toll, both halves of it. */
     { id: 'l2-mycelium-passage', cycle: 2, gang: 'mycelium', amount: -50,
-      what: 'Fifty credits to Sumptown Industries for the right of passage through their ground to the end of the Exploration phase \u2014 the only way to reach I-13 at all' },
+      what: 'Right of passage to Sumptown Industries, to the end of Exploration' },
     { id: 'l2-sumptown-passage', cycle: 2, gang: 'sumptown', amount: 50,
-      what: 'Fifty credits from Mycelium Section for crossing Goliath ground, which is the first money anybody in the Reach has made without fighting for it' },
+      what: 'Right of passage from Mycelium Section' },
     /* Sold on, not dug up: the first time a piece of archeotech in the
        Reach has changed hands for credits. A hundred and twenty against
        a hundred and forty of book value. */
     { id: 'l2-mycelium-witchseed', cycle: 2, gang: 'mycelium', amount: 120,
-      what: 'The Witchseed sold to Bjorn H.C.L.F for a hundred and twenty \u2014 found in the Powder Room on Saturday and out of the lockup before the cycle turned, which is the Section declining to be the gang that fits it' },
+      what: 'The Witchseed sold to Bjorn H.C.L.F' },
     { id: 'l2-bjorn-witchseed', cycle: 2, gang: 'bjorn-prospectors', amount: -120,
       gear: [{ piece: 'witchseed' }],
-      what: 'The Witchseed bought from Mycelium Section — 120, twenty under the book price' },
+      what: 'The Witchseed bought from Mycelium Section' },
     { id: 'l1-chymist-rosalyn', cycle: 1, gang: 'chymist-cult', amount: -60,
-      what: 'Totally Legal Zombification \u2014 sixty credits spent turning Rosalyn, who died of the Last Round, into a Death Maiden' },
+      what: 'Rosalyn raised as a Death-Maiden' },
     /* The first loan in the Reach. The same twenty credits written down
        twice, like the restitution and the passage money, except that
        these ones are owed back: the term is in the words, because a
        debt nobody has repaid yet is not a number in anybody\u2019s stash.
        When it comes back it goes in as its own pair. */
     { id: 'l2-mycelium-loan-out', cycle: 2, gang: 'mycelium', amount: -35,
-      what: 'Lent to Sola Dosis for one cycle \u2014 thirty-five credits out of the Section\u2019s stash, due back in cycle three. The two of them have been called out against each other twice and Mycelium Section took the Black Ledger off them without a shot being fired; this is the first time anybody in the Reach has lent anybody anything rather than paid them, and the Section have said they will be coming to collect it' },
+      what: 'Lent to Sola Dosis, due back cycle three' },
     { id: 'l2-chymist-loan-in', cycle: 2, gang: 'chymist-cult', amount: 35,
-      what: 'Borrowed from Mycelium Section for one cycle \u2014 thirty-five credits in, due back in cycle three. Sola Dosis have been in more fights this cycle than anybody in the Reach and have taken no ground out of any of them, and the gang that lent it to them keeps a gambling den where the debts are written down in a real book' },
+      what: 'Borrowed from Mycelium Section, due back cycle three' },
     { id: 'l2-mycelium-doctor', cycle: 2, gang: 'mycelium', amount: -30,
-      what: 'The doctor’s fee for Slippery Jack, walked there by Fly Agaric at the turn of the cycle. Thirty credits is what it costs the Reach not to lose a leader, and it is the same thirty Sumptown paid for Stubs Johnson in cycle one'},
+      what: 'Doctor’s visit (Slippery Jack)'},
     { id: 'l2-mycelium-territory-work', cycle: 2, gang: 'mycelium', amount: 15,
-      what: 'One downtime action spent earning rather than training — Death Cap, fifteen credits off the Section’s own ground. Destroying Angel was going to do the same and went to the trading post instead, so the doctor is fifteen up on the ground this cycle rather than square with it'},
+      what: 'Territory work — Death Cap at 15'},
 
     /* How a holding is priced, which is not on the territory card and
        is worked out from the map: count the hops from the gang's own
@@ -1404,7 +1404,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
        day the map does, which is why it is written out per cycle here
        rather than stored anywhere. */
     { id: 'l2-income-mycelium', cycle: 2, gang: 'mycelium', amount: 180,
-      what: 'Cycle two income — 80 off four holdings and 100 for ten reputation. The Sunken Nave, the Black Ledger and Ratgut Tunnels are all five up for sitting in one unbroken run of Delaque ground, which is 20, 20 and 30. The Long Odds is five down: the Section took a gambling house in the middle of Resource Extraction LLC’s half of the Reach and there is no way home through anything of their own, so a holding worth 20 beside the Nave is worth 10 where it stands' },
+      what: 'Cycle two income — Sunken Nave 20, Black Ledger 20, Ratgut Tunnels 30 (all five up, one unbroken run), the Long Odds 10 (five down, no run home), reputation 100' },
 
     /* The post-cycle spend. Four hundred credits in the stash at the top
        of it, two at the bottom, and almost all of the difference is one
@@ -1414,48 +1414,48 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
        Reach to find — went into the Section's hands for nothing but
        money. One rarity was spent all cycle, on a shock baton. */
     { id: 'l2-mycelium-parasol', cycle: 2, gang: 'mycelium', amount: -135,
-      what: 'Parasol hired — a Delaque Phantom at a hundred, and thirty-five more for the Master of Whispers option that makes him a Wyrd and hands him a Psychoteric Whispers power. He took A Perfect Void, which the boss already carries, and the Connected skill, which lets the Section work the Trading Post at two rarity rather than one and does not cost anybody their downtime to do it' },
+      what: 'Parasol hired (Phantom) — 100, plus 35 for the Master of Whispers option' },
 
     { id: 'l2-mycelium-meltagun', cycle: 2, gang: 'mycelium', amount: -140,
       gear: [{ item: 'Meltagun', qty: -1, value: 140 }],
-      what: 'A meltagun off the House Delaque list and straight into Fly Agaric’s hands. Strength 8, AP -4, Damage (3), and the Phantom shoots it on a two after cycle two’s advance — the single hardest shot anybody in the Reach can take. The Trading Post rates it rarity 4; the gang that makes them pays none' },
+      what: 'Meltagun (Fly Agaric), House Delaque list' },
 
     { id: 'l2-mycelium-skull-cap', cycle: 2, gang: 'mycelium', amount: -30,
-      what: 'Skull Cap hired — a Psy-Gheist, thirty credits, and a Psychoteric Whispers power with the hiring. Named for the deadly skullcap, which is the same mushroom as Galerina under a second name, and walked straight into two hundred credits of Death Cap’s gear. She took Cacophony of Silence, the same power as the fighter whose claws she is carrying, so the Section now have two Psy-Gheists who take the quiet away' },
+      what: 'Skull Cap hired (Psy-Gheist)' },
 
     { id: 'l2-mycelium-harness', cycle: 2, gang: 'mycelium', amount: -35,
       gear: [{ item: 'Psychomancer’s harness', qty: -1, value: 35 }],
-      what: 'A psychomancer’s harness for Skull Cap, which only a Psy-Gheist may wear. Two inches of Movement over her maximum, and climbs that are not halved — the underhive stops charging her for going up. It is what gets a prospect who hits on fives to the place where psychomantic claws matter' },
+      what: 'Psychomancer’s harness (Skull Cap)' },
 
     { id: 'l2-mycelium-reishi-pistol', cycle: 2, gang: 'mycelium', amount: -35,
       gear: [{ item: 'Flechette pistol', qty: -1, value: 35 }],
-      what: 'A flechette pistol for Reishi, who gave his web gun to Death Cap and had a hand free. Light, so it pairs with his stiletto knife in close combat, and Toxin (3+), which does not care that his Strength is three' },
+      what: 'Flechette pistol (Reishi)' },
 
     { id: 'l2-mycelium-shock-baton', cycle: 2, gang: 'mycelium', amount: -20,
       gear: [{ item: 'Shock baton', qty: -1, value: 20 }],
-      what: 'A shock baton off the Trading Post for Slippery Jack, and the only rarity the Section spent all cycle — one, on Destroying Angel’s visit. The boss had handed his stiletto knife down the line and was left holding a pistol; Parry and Shock (6+) is a better answer for a leader anyway' },
+      what: 'Shock baton (Slippery Jack), Trading Post — the only rarity spent this cycle' },
 
     { id: 'l2-mycelium-web-gauntlet', cycle: 2, gang: 'mycelium', amount: -10,
       gear: [{ item: 'Web gauntlet', qty: -1, value: 10 }],
-      what: 'A web gauntlet, bought for Galerina and worn by Fly Agaric before the cycle turned. Ten credits off the House list for a weapon that carries Backstab, Melee and Web together' },
+      what: 'Web gauntlet (Fly Agaric)' },
 
     { id: 'l2-mycelium-knives', cycle: 2, gang: 'mycelium', amount: -15,
       gear: [{ item: 'Fighting knife', qty: -3, value: 5 }],
-      what: 'Three fighting knives at five apiece, for Galerina, Amanita and Death Cap. Five credits is what it costs to stop a fighter standing in close combat with nothing in their hands, and it bought the Section ten fighters out of eleven with something to swing' },
+      what: 'Fighting knives x3 at 5 each — Galerina, Amanita, Death Cap' },
 
     { id: 'l2-mycelium-stub-guns-sold', cycle: 2, gang: 'mycelium', amount: 8,
       gear: [{ item: 'Stub gun', qty: -3, value: 5, note: 'sold' }],
-      what: 'Every stub gun the Section owned, sold for half of nothing — three of them, fifteen credits of gun, eight back. Half of fifteen is seven and a half and the arbitrator rounds a half up, so the Section is a credit better off than the first filing had them. Strength 3 and no armour penetration was never the point; the weapon slots they were sitting in were' },
+      what: 'Stub guns x3 sold — half of 15, rounded up' },
 
     { id: 'l2-mycelium-smoke-sold', cycle: 2, gang: 'mycelium', amount: 15,
       gear: [{ item: 'Smoke grenades', qty: -2, value: 15, note: 'sold' }],
-      what: 'Both sets of smoke grenades sold, off Fly Agaric and Destroying Angel, and the fifteen spent on knives the same afternoon. The Section goes into cycle three with no way to make cover of its own, which is a strange thing for a Delaque gang to have chosen' },
+      what: 'Smoke grenades x2 sold — Fly Agaric, Destroying Angel' },
 
     { id: 'l2-bjorn-stub-gun-sold', cycle: 2, gang: 'bjorn-prospectors', amount: 8,
-      what: 'Dorin Fyrskyr’s Ironhead stub gun sold — half of 15, rounded up' },
+      what: 'Ironhead stub gun sold (Dorin Fyrskyr) — half of 15, rounded up' },
 
     { id: 'l2-bjorn-bolt-pistol', cycle: 2, gang: 'bjorn-prospectors', amount: -55,
-      what: 'Ironhead bolt pistol for Dorin Fyrskyr, replacing the stub gun',
+      what: 'Ironhead bolt pistol (Dorin Fyrskyr), replacing the stub gun',
       audit: 'The pistol is filed on the generic bolt pistol profile — 6"/12", Str 4, AP -1, L2, Ammo (3+), Light, Rapid Fire (1). The Ironhead arsenal is in a book nobody has transcribed and the Ironhead stub gun does not match its generic, so this one probably does not either. Seven kinds of Ironhead kit are on sheets across two companies and all of them want checking against it: autogun (Norn), bolt pistol (Dorin Fyrskyr), boltgun (Karl), combat shotgun (Helga), grenade launcher (Kadri Cromson and Daedra), hand flamer (Nate), stub gun (Bjorn Ironbeard, Sven Silverhorn, Vikram Azril, Alric).' },
 
     /* Precinct House 22's cycle two, filed after Mycelium's. Four
@@ -1465,43 +1465,43 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
        at fifteen a head, and the whole of it spent the same afternoon on
        an automaton and a dog. */
     { id: 'l2-income-precinct', cycle: 2, gang: 'precinct-22', amount: 135,
-      what: 'Cycle two income — 95 off four holdings and 40 for four reputation. Rustfall Row, Precinct House 22, the Pit Market and the Writ Room are all five up for sitting in one unbroken run of Palanite ground, which is 20, 20, 25 and 30. The Precinct is the only gang in the Reach with nothing cut off from the rest of it' },
+      what: 'Cycle two income — Rustfall Row 20, Precinct House 22 20, Pit Market 25, Writ Room 30, reputation 40. All four five up, one unbroken run' },
 
     { id: 'l2-precinct-territory-work', cycle: 2, gang: 'precinct-22', amount: 75,
-      what: 'Five officers put on the ground at the end of the cycle at fifteen a head — Jamie Burton, Azazel, Daniel, Cave Johnson and Specialist Ian, which is the same five-man collection detail the Precinct ran in cycle one with Specialist Ian in Jones\u2019s place' },
+      what: 'Territory work — Jamie Burton, Azazel, Daniel, Cave Johnson, Specialist Ian at 15 each' },
 
     { id: 'l2-precinct-sanctioner', cycle: 2, gang: 'precinct-22', amount: -260,
-      what: 'An Enforcer ‘Sanctioner’ Pattern Automata sworn into the Precinct and called the Brick before the week was out — two hundred and thirty-five off the patrol list and twenty-five to swap the pacifier assault claw for a concussion cannon. Two hundred and sixty credits is the most anybody in the Reach has paid for a single body, nearly three times what the Captain paid for Ironwood, and it is the first automaton on any sheet in the campaign' },
+      what: 'Sanctioner Pattern Automata hired — 235 off the patrol list, 25 to swap the pacifier assault claw for a concussion cannon' },
 
     { id: 'l2-precinct-mastiff', cycle: 2, gang: 'precinct-22', amount: -75,
-      what: 'A Hardcase cyber-mastiff for Precinct Captain Uriel, seventy-five credits, and the Precinct christened it G.I.D.E.O.N. 22-A. The Captain spent the downtime on a slab after the Undercroft and came off it with a dog' },
+      what: 'Hardcase cyber-mastiff (Precinct Captain Uriel)' },
 
     /* Bjorn H.C.L.F's cycle two. Three holdings in one unbroken run, so
        every one of them is five up and none is cut off, and then the
        doctor took back half of what the ground paid. */
     { id: 'l2-income-bjorn', cycle: 2, gang: 'bjorn-prospectors', amount: 95,
-      what: 'Cycle two income — Cinder Yard 25, Grudgehold 20, Bullet Den at I-06 20, three reputation 30. All three holdings adjoin the stronghold, so each pays five over the card' },
+      what: 'Cycle two income — Cinder Yard 25, Grudgehold 20, Bullet Den 20, reputation 30. All three five up, adjoining the stronghold' },
 
     { id: 'l2-bjorn-territory-work', cycle: 2, gang: 'bjorn-prospectors', amount: 75,
-      what: 'Territory work — Bjorn Ironbeard, Vikram Azril, Dorin Fyrskyr, Alaric Drenger and Kadri Cromson at 15 a head' },
+      what: 'Territory work — Bjorn Ironbeard, Vikram Azril, Dorin Fyrskyr, Alaric Drenger, Kadri Cromson at 15 each' },
 
     { id: 'l2-bjorn-okri-doc', cycle: 2, gang: 'bjorn-prospectors', amount: -30,
-      what: 'Doctor’s visit for Okri Goldhands, critical after the Cog Market — stabilised, not recovered' },
+      what: 'Doctor’s visit (Okri Goldhands) — stabilised, not recovered' },
 
     /* 'Sola Dosis' Chymist Cult's cycle two. Every credit they had and
        thirty-five they did not went on one signature. */
     { id: 'l2-income-chymist', cycle: 2, gang: 'chymist-cult', amount: 85,
-      what: 'Cycle two income — 55 off three holdings and 30 for three reputation. Quarantine’s End is the stronghold and takes the five, the Still Rows is one step off it and takes the five, and the Bonepipe has no run of held ground back to either, so it pays five under the card',
+      what: 'Cycle two income — 55 off three holdings, reputation 30. Quarantine’s End (stronghold) and the Still Rows five up, the Bonepipe five down for no run home',
       audit: 'The player filed the Still Rows at 20, the bare card. It is one step from the stronghold over their own ground, so by the infrastructure rule it pays 25. Their own total of 260 is right and agrees with this line; it is the itemisation that is five light.' },
 
     { id: 'l2-chymist-territory-work', cycle: 2, gang: 'chymist-cult', amount: 30,
-      what: 'Jean and Claire put on the ground at fifteen a head. They were two of the three Cultists who could stand: six were in recovery, Marie was in a cell, and the Bonepipe spent his downtime cutting' },
+      what: 'Territory work — Jean, Claire at 15 each' },
 
     { id: 'l2-chymist-nautica', cycle: 2, gang: 'chymist-cult', amount: -260,
-      what: 'The tithe to the Mercator Nautica, paid from stash to form the alliance. Two hundred and sixty credits is the price in the book to form it and the same price to break it, and it is every credit the Cult had. It bought Lexmechanicus Aquas, Magos Omnis-Flow and Bulkhead, who cost nothing themselves, and it counts toward the gang rating for as long as the alliance holds' },
+      what: 'Mercator Nautica tithe, forming the alliance — same price to break it. Counts toward the gang rating while it holds' },
 
     { id: 'l2-chymist-apprentice', cycle: 2, gang: 'chymist-cult', amount: -35,
-      what: 'Pomander, a second Apprentice Chem Wytch, thirty-five credits. Bought with borrowed money: the thirty-five from Mycelium Section is still owed. The lasgun she is carrying is Curie’s, handed over rather than bought, which is the only reason the stash lands on nothing instead of fifteen in the red',
+      what: 'Pomander hired (Apprentice Chem Wytch)',
       audit: 'Settled. Her card rates her at 50 against a 35-credit body, and the 15 is the lasgun, which came off Curie rather than out of stash. Thirty-five is right and the stash is zero.' }
   ],
 
