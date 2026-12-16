@@ -1,6 +1,6 @@
 {
   "gang": "bjorn-prospectors",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "note": "Hand-kept, off the player's own sheet. The generator does not touch this file.",
   "fighters": [
     {
@@ -477,7 +477,7 @@
         "Specialist",
         "Sniper"
       ],
-      "rating": 130,
+      "rating": 170,
       "xp": 13,
       "stats": [
         "4\"",
@@ -508,13 +508,14 @@
           ]
         },
         {
-          "name": "Ironhead stub gun",
+          "name": "Ironhead bolt pistol",
           "sr": "6\"",
           "lr": "12\"",
-          "str": "3",
-          "ap": "-",
-          "l": "1",
+          "str": "4",
+          "ap": "-1",
+          "l": "2",
           "traits": [
+            "Ammo (3+)",
             "Light",
             "Rapid Fire (1)"
           ]

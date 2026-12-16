@@ -920,7 +920,7 @@ const gangs = [
   { id: 'archeo-3',            name: 'Archeo-Acquisitions Team 3',        short: 'Archeo-3',      house: 'House Van Saar',     color: '#35a9c0', player: 'Gawarges', rating: 1480, roster: 'data/rosters/archeo-3.json' },
   { id: 'mycelium',            name: 'Mycelium Section',                  short: 'Mycelium',      house: 'House Delaque',      color: '#c3bdb2', player: 'Anton', rating: 2045, logo: 'assets/gangs/mycelium.svg', roster: 'data/rosters/mycelium.json' },
   { id: 'precinct-22',         name: 'Precinct 22',                       short: 'Precinct 22',   house: 'Palanite Enforcers', color: '#e8c23a', rating: 1790, roster: 'data/rosters/precinct-22.json' },
-  { id: 'bjorn-prospectors',   name: 'Bjorn "H.C.L.F" Prospectors Group', short: 'Bjorn H.C.L.F', house: 'Ironhead Squats',    color: '#e8822c', player: 'Maxgame107', rating: 1240, roster: 'data/rosters/bjorn-prospectors.json' },
+  { id: 'bjorn-prospectors',   name: 'Bjorn "H.C.L.F" Prospectors Group', short: 'Bjorn H.C.L.F', house: 'Ironhead Squats',    color: '#e8822c', player: 'Maxgame107', rating: 1280, roster: 'data/rosters/bjorn-prospectors.json' },
   { id: 'resource-extraction', name: 'Resource Extraction LLC',           short: 'Resource Ext.', house: 'Ironhead Squats',    color: '#6f9c33', player: 'Almindor', rating: 1425, roster: 'data/rosters/resource-extraction.json' }
 ].map((g) => ({ rating: 1100, motto: '', ...g }));
 
@@ -1451,6 +1451,12 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       gear: [{ item: 'Smoke grenades', qty: -2, value: 15, note: 'sold' }],
       what: 'Both sets of smoke grenades sold, off Fly Agaric and Destroying Angel, and the fifteen spent on knives the same afternoon. The Section goes into cycle three with no way to make cover of its own, which is a strange thing for a Delaque gang to have chosen' },
 
+    { id: 'l2-bjorn-stub-gun-sold', cycle: 2, gang: 'bjorn-prospectors', amount: 7,
+      what: 'Dorin Fyrskyr’s Ironhead stub gun sold on at the close of the cycle. Used goods go for half their market price, and fifteen credits of hold-out halves to seven — the same seven Mycelium Section got for three of them in cycle one, which is where the rounding was settled' },
+
+    { id: 'l2-bjorn-bolt-pistol', cycle: 2, gang: 'bjorn-prospectors', amount: -55,
+      what: 'An Ironhead bolt pistol for Dorin Fyrskyr at the close of the cycle, replacing the stub gun he was bought in cycle one for anything that got inside the long rifle. Fifteen credits of hold-out swapped for fifty-five of sidearm, which says the company expects more of what got inside at the Cog Market' },
+
     /* Precinct House 22's cycle two, filed after Mycelium's. Four
        holdings in one unbroken run of Palanite ground, so every one of
        them is five up on its card and none of them is cut off: twenty,
@@ -1479,7 +1485,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       what: 'Five Squats put on the ground at fifteen a head — Bjorn Ironbeard, Vikram Azril, Dorin Fyrskyr, Alaric Drenger and Kadri Cromson. The other three of the eight were a medic, the Champion the medic was carrying to a doctor, and a trainee. Kadri was first filed as being in recovery and taken off the detail; her player corrected it to out cold, which is not the same thing, and she went back on' },
 
     { id: 'l2-bjorn-okri-doc', cycle: 2, gang: 'bjorn-prospectors', amount: -30,
-      what: 'Paid to a doc for Okri Goldhands, carried off the Cog Market in critical condition and walked there by Sven Silverhorn. Thirty credits is the common rate in the Reach and half what the company paid for Sven himself in cycle one — and it bought a stabilisation rather than a recovery: the Drill Master is still theirs and still on his back' },
+      what: 'Paid to a doc for Okri Goldhands, carried off the Cog Market in critical condition and walked there by Sven Silverhorn. Thirty credits is the common rate in the Reach and the same the company paid for Sven himself in cycle one — and it bought a stabilisation rather than a recovery: the Drill Master is still theirs and still on his back' },
 
     /* 'Sola Dosis' Chymist Cult's cycle two. Every credit they had and
        thirty-five they did not went on one signature. */

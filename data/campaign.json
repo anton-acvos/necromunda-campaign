@@ -288,7 +288,7 @@
       "roster": "data/rosters/precinct-22.json"
     },
     {
-      "rating": 1240,
+      "rating": 1280,
       "motto": "",
       "id": "bjorn-prospectors",
       "name": "Bjorn \"H.C.L.F\" Prospectors Group",
@@ -3764,6 +3764,20 @@
       "what": "Both sets of smoke grenades sold, off Fly Agaric and Destroying Angel, and the fifteen spent on knives the same afternoon. The Section goes into cycle three with no way to make cover of its own, which is a strange thing for a Delaque gang to have chosen"
     },
     {
+      "id": "l2-bjorn-stub-gun-sold",
+      "cycle": 2,
+      "gang": "bjorn-prospectors",
+      "amount": 7,
+      "what": "Dorin Fyrskyr’s Ironhead stub gun sold on at the close of the cycle. Used goods go for half their market price, and fifteen credits of hold-out halves to seven — the same seven Mycelium Section got for three of them in cycle one, which is where the rounding was settled"
+    },
+    {
+      "id": "l2-bjorn-bolt-pistol",
+      "cycle": 2,
+      "gang": "bjorn-prospectors",
+      "amount": -55,
+      "what": "An Ironhead bolt pistol for Dorin Fyrskyr at the close of the cycle, replacing the stub gun he was bought in cycle one for anything that got inside the long rifle. Fifteen credits of hold-out swapped for fifty-five of sidearm, which says the company expects more of what got inside at the Cog Market"
+    },
+    {
       "id": "l2-income-precinct",
       "cycle": 2,
       "gang": "precinct-22",
@@ -3810,7 +3824,7 @@
       "cycle": 2,
       "gang": "bjorn-prospectors",
       "amount": -30,
-      "what": "Paid to a doc for Okri Goldhands, carried off the Cog Market in critical condition and walked there by Sven Silverhorn. Thirty credits is the common rate in the Reach and half what the company paid for Sven himself in cycle one — and it bought a stabilisation rather than a recovery: the Drill Master is still theirs and still on his back"
+      "what": "Paid to a doc for Okri Goldhands, carried off the Cog Market in critical condition and walked there by Sven Silverhorn. Thirty credits is the common rate in the Reach and the same the company paid for Sven himself in cycle one — and it bought a stabilisation rather than a recovery: the Drill Master is still theirs and still on his back"
     },
     {
       "id": "l2-income-chymist",
