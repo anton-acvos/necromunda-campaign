@@ -1455,7 +1455,8 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       what: 'Dorin Fyrskyr’s Ironhead stub gun sold on at the close of the cycle. Used goods go for half their market price, and fifteen credits of hold-out halves to seven — the same seven Mycelium Section got for three of them in cycle one, which is where the rounding was settled' },
 
     { id: 'l2-bjorn-bolt-pistol', cycle: 2, gang: 'bjorn-prospectors', amount: -55,
-      what: 'An Ironhead bolt pistol for Dorin Fyrskyr at the close of the cycle, replacing the stub gun he was bought in cycle one for anything that got inside the long rifle. Fifteen credits of hold-out swapped for fifty-five of sidearm, which says the company expects more of what got inside at the Cog Market' },
+      what: 'An Ironhead bolt pistol for Dorin Fyrskyr at the close of the cycle, replacing the stub gun he was bought in cycle one for anything that got inside the long rifle. Fifteen credits of hold-out swapped for fifty-five of sidearm, which says the company expects more of what got inside at the Cog Market',
+      audit: 'The pistol is filed on the generic bolt pistol profile — 6"/12", Str 4, AP -1, L2, Ammo (3+), Light, Rapid Fire (1). The Ironhead arsenal is in a book nobody has transcribed and the Ironhead stub gun does not match its generic, so this one probably does not either. Seven kinds of Ironhead kit are on sheets across two companies and all of them want checking against it: autogun (Norn), bolt pistol (Dorin Fyrskyr), boltgun (Karl), combat shotgun (Helga), grenade launcher (Kadri Cromson and Daedra), hand flamer (Nate), stub gun (Bjorn Ironbeard, Sven Silverhorn, Vikram Azril, Alric).' },
 
     /* Precinct House 22's cycle two, filed after Mycelium's. Four
        holdings in one unbroken run of Palanite ground, so every one of
