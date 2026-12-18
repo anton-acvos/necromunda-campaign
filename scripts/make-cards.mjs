@@ -144,27 +144,18 @@ function sheetOf(data, gangId, f) {
 const esc = (s) => String(s ?? '')
   .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
-/* A row of ticks to spend a game against, with the level line drawn
-   where it actually falls. Ticking past the line is a level, so nobody
-   has to carry the ladder in their head. A climb longer than the row
-   just runs off the end and says by how much. */
-const ROW = 14;
-
-function xpBoxes(s) {
-  const climb = s.level && s.level.next ? s.level.next - s.total : 0;
-  if (!climb) return `<em>Tally</em>` + boxes(ROW);
-  const out = [];
-  for (let i = 1; i <= Math.min(climb, ROW); i++) out.push(`<i class="box"></i>`);
-  if (climb <= ROW) {
-    out.push(`<span class="lvl">L${s.level.level + 1}</span>`);
-    for (let i = climb; i < ROW; i++) out.push(`<i class="box"></i>`);
-  } else {
-    out.push(`<span class="lvl">+${climb - ROW} → L${s.level.level + 1}</span>`);
-  }
-  return out.join(``);
-}
+/* A game pays experience in four kinds, so the boxes are grouped by
+   kind rather than run together as one tally: what is ticked says
+   where the points came from, and each group is deep enough to hold a
+   good game. The climb to the next level is a number on the line
+   above, because a box here now means an event and not a rung. */
+const XP_GROUPS = [['Objective', 1], ['Assist', 3], ['SI', 4], ['OoA', 5]];
 
 const boxes = (n) => Array.from({ length: n }, () => '<i class="box"></i>').join('');
+
+const xpBoxes = () => XP_GROUPS
+  .map(([label, n]) => `<span class="t-grp"><em>${label}</em>${boxes(n)}</span>`)
+  .join('');
 
 function cardHtml(s, gang) {
   const f = s.f;
@@ -218,17 +209,17 @@ function cardHtml(s, gang) {
   }
   if (f.status) bits.push(`<p class="c-note">${esc(f.status)}</p>`);
 
-  /* The part the pencil uses: the climb to the next level, one box per
-     point, so experience is ticked off at the table and the fighter
-     levels when the row runs out. A long climb would eat the card, so
-     past a row of boxes the rest of the gap is a number. A fighter at
-     the top of the ladder has nothing to climb to and gets a plain
-     tally to keep count in. */
+  /* The part the pencil uses: what the fighter has now, how far the
+     next level is, and a box for every point a game can pay, grouped
+     by what pays it. A fighter at the top of the ladder has nothing to
+     climb to and gets the number alone. */
   const climb = s.level && s.level.next ? s.level.next - s.total : 0;
   bits.push(`<div class="scribble"></div>`);
   bits.push(`<div class="track"><span class="t-row"><em>XP now</em>` +
-    `<b class="t-num">${s.total}</b></span>` +
-    `<span class="t-row t-xp">` + xpBoxes(s) + `</span>` +
+    `<b class="t-num">${s.total}</b>` +
+    (climb > 0 ? `<span class="lvl">${climb} to L${s.level.level + 1}</span>` : '') +
+    `</span>` +
+    `<span class="t-row t-xp">` + xpBoxes() + `</span>` +
     `</div>`);
 
   bits.push(`<footer class="c-foot"><span>${esc(gang.short || gang.name)}</span>` +
@@ -323,7 +314,13 @@ table { width: 100%; border-collapse: collapse; margin-top: 1.8mm; }
 }
 .c-list.is-hurt { color: #8a2f2f; }
 .c-list.is-hurt span { color: #8a2f2f; }
-.c-note { margin: 1.4mm 0 0; font-size: 5.9pt; font-style: italic; color: #5c544c; }
+.c-note {
+  margin: 1.4mm 0 0; font-size: 5.9pt; font-style: italic; color: #5c544c;
+  /* The note is the one thing on a card that can run long, so it is the
+     one thing allowed to lose its tail. The boxes underneath are what
+     the pencil needs and they stay on the card. */
+  min-height: 0; overflow: hidden;
+}
 .track {
   margin-top: auto; padding-top: 1.6mm; border-top: 0.25mm solid #cfc8c1;
   display: flex; flex-wrap: wrap; gap: 1mm 3mm; align-items: center;
@@ -337,8 +334,10 @@ table { width: 100%; border-collapse: collapse; margin-top: 1.8mm; }
   font: 700 9pt/1 ui-monospace, "Cascadia Mono", Consolas, monospace;
   padding: 0 0.6mm; border-bottom: 0.4mm solid var(--accent);
 }
-.t-xp { flex: 1; justify-content: flex-end; }
-.t-more { font-size: 5.9pt; color: #6b625a; margin-left: 0.4mm; }
+.t-xp { flex: 1 0 100%; justify-content: space-between; flex-wrap: wrap; gap: 0.6mm 2mm; }
+.t-grp { display: inline-flex; align-items: center; gap: 0.9mm; }
+.t-grp em { text-transform: none; letter-spacing: 0.01em; }
+.t-grp .box:last-child { margin-right: 0; }
 .lvl {
   font-size: 5.6pt; letter-spacing: 0.04em; color: var(--accent);
   border-left: 0.5mm solid var(--accent); padding: 0 0.7mm 0 0.6mm;
@@ -347,7 +346,7 @@ table { width: 100%; border-collapse: collapse; margin-top: 1.8mm; }
 /* Whatever height the card has left over, ruled, for the things a game
    produces that the record has not been told about yet. */
 .scribble {
-  flex: 1; min-height: 4mm; margin-top: 1.6mm;
+  flex: 1; min-height: 0; margin-top: 1.6mm;
   background-image: repeating-linear-gradient(
     to bottom, transparent 0, transparent 5.2mm,
     #ddd7d0 5.2mm, #ddd7d0 5.45mm);
