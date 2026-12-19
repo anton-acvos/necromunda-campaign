@@ -804,6 +804,14 @@ const WALKED = {
     income: 20,
     notes: 'A dome at the bottom of the second rank of the deep that came down on itself a long time ago and has been lying in its own pieces ever since. Sola Dosis filed on it and Bjorn \u201cH.C.L.F\u201d came down and held the floor, and what the Squats found under the fallen panelling was the Obscuroptikon. Nobody holds the ground.'
   },
+  'I-14': {
+    name: 'The Lower Yard',
+    type: 'Corpse Farm',
+    owner: null,
+    income: 25,
+    notes: 'Racks, vats and a nutrient line, two walls down from the Harvest Yard and running on the same principle. I-12 opens off the Harvest Yard and I-14 opens off I-12, so Sumptown Industries walked down two flights from their own corpse farm into a second one and did not come back up holding it: Archeo-Acquisitions Team 3 were waiting and took the floor without losing a fighter. It is the second corpse farm in the deep after the Rendering, which Sumptown also filed on and also lost. Nobody holds the ground.'
+  },
+
   'I-07': {
     name: 'Hollowbore',
     type: 'Mine Workings',
@@ -933,7 +941,7 @@ const data = {
     edition: 'N26',
     arbitrator: 'Anton',
     cycle: 2,
-    lastUpdated: '2026-12-01',
+    lastUpdated: '2026-12-19',
     /* The phase a cycle falls in is worked out from this plan, so there is
        only ever one number to change when the campaign moves on. */
     phases: [
@@ -1110,7 +1118,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       notes: 'I-02 is the one square of the deep that touches all three Enforcer holdings at once: Precinct House 22, Rustfall Row and the Pit Market all open onto it. Whatever is down there is under their own feet, which is a different kind of reason for going than anybody else has this cycle \u2014 every other call is in the ring of tunnels around the Last Round, and this one is at the far end of the sector. It also touches the Brood Vats, which are Sumptown\u2019s, and the Writ Room, where Team 3 turned the Enforcers back in cycle one. Resource Extraction LLC go down against them, which is the longest walk anybody makes this cycle: every piece of ground the company holds is at the opposite end of the Reach, and I-02 opens onto nothing but Enforcer holdings, the Brood Vats and the Writ Room. The company and the Enforcers have never met either.' },
     { id: 'c2-bjorn-magazine', cycle: 2, kind: 'challenge', challenger: 'bjorn-prospectors', territory: 'i-06', defender: 'resource-extraction', status: 'settled', battle: 'b12-blind-magazine',
       notes: 'The first challenge in this campaign for ground in the deep rather than on the surface. Nobody formally holds the Blind Magazine \u2014 no inner cell has an owner \u2014 but Resource Extraction LLC were the ones left standing in it when the lamps came up in cycle one, and they have been spending its Ammo-Jack discount since, so Bjorn are calling them for it. It is also Bjorn\u2019s second call this cycle, after the expedition to I-16 one wall over: the same shaft, approached twice.' },
-    { id: 'c2-sumptown-deep', cycle: 2, kind: 'expedition', challenger: 'sumptown', target: 'i-14', defender: 'archeo-3', status: 'open',
+    { id: 'c2-sumptown-deep', cycle: 2, kind: 'expedition', challenger: 'sumptown', target: 'i-14', defender: 'archeo-3', status: 'settled', battle: 'b25-lower-yard',
       notes: 'Sumptown come in last and walk into the middle of everybody. I-14 touches nothing on the surface, so the Goliaths have to go through I-01 off any of their three holdings or through I-12 off the Harvest Yard to reach it, and what is on the other side is I-13, I-15 and the Last Round \u2014 which is to say Mycelium Section, Team 3, the Cult and Precinct 22, all in the same ring of tunnels in the same cycle. Team 3 go down against them, which puts the Van Saar in two tunnels of their own and closes the board: every call this cycle now has somebody waiting in the dark for it.' },
     { id: 'c2-chymist-still', cycle: 2, kind: 'challenge', challenger: 'chymist-cult', territory: 'weeping-still', defender: 'resource-extraction', status: 'settled', battle: 'b20-weeping-still',
       notes: 'The first call of the cycle that is not underground. The Weeping Still is unheld ground and it is wedged between the two gangs calling for it: Quarantine\u2019s End on one side is the Cult\u2019s, the Brass Stair on the other is Resource Extraction\u2019s, and both of them want the condensers. Sola Dosis have the better claim on paper \u2014 they already hold two stills and what the Weeping Still sells is medicine \u2014 but the Ironheads are the ones who can walk a crew onto it without crossing anybody. It is also the Cult\u2019s second call this cycle, after the expedition down to I-18, and the fourth fight the company is in: their own call at I-08, their challenge for Hollowbore, the walk down after the Enforcers at I-02, and this. Nobody in the Reach is in more.' },
@@ -3106,7 +3114,62 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
               xpFor: 'Turning up, and an objective' }
           ] }
       ],
-      summary: 'Resource Extraction LLC called for the gambling house they found and could not keep, and Mycelium Section held it against them a second time. The first fight for this floor was the company\u2019s own expedition three weeks ago: the Section won it and paid for it, four of their six carried off — Slippery Jack onto a slab, Puffball with a hand that no longer closes, Reishi a step slower for good — and then walked out of the room without writing their name on it. That is the Section\u2019s habit, they did the same thing at Hollowbore in cycle one, and it is the whole of what gave the company an opening to call. It did not work twice. The three the Section left on this floor last time were the three who could not come back to it: the Long Odds took Slippery Jack, Puffball and Reishi out of the gang for the rest of the cycle and the six who went down were the six who were left. Ten experience between them, three of them on objectives, not one Squat put out of action — the quietest game anybody in Mycelium colours has played this cycle, and the one that got them the room. The only body was Amanita, and she is the Prospect who bottled out and ran at Relumen in cycle one without a mark on her; she came off this floor with Hatred (Ironhead Squats) on her card, which is both companies at once. The Long Odds is Mycelium Section\u2019s: a Gambling Den, fifteen a cycle and a standing point of reputation with it, and the fifth cell of the deep to carry anybody\u2019s name. It is also the loneliest holding on the board. Three of the six tunnels out of it come up in Resource Extraction LLC ground — the Brass Stair, the Scrap Shoals and Hollowbore, which the company took off Bjorn one wall over — and everything Mycelium Section own is at the far end of the sector. They have taken a room in the middle of the company\u2019s half of the Reach and they are keeping it. The company filed late and filed thin: twenty credits for the loss, a side job that was paint on a wall and did not come off, nine experience between the four who walked out, and Daedra out cold on the way to the door. Karl is the only Squat on either sheet with a body to his name, and the body was Amanita.' }
+      summary: 'Resource Extraction LLC called for the gambling house they found and could not keep, and Mycelium Section held it against them a second time. The first fight for this floor was the company\u2019s own expedition three weeks ago: the Section won it and paid for it, four of their six carried off — Slippery Jack onto a slab, Puffball with a hand that no longer closes, Reishi a step slower for good — and then walked out of the room without writing their name on it. That is the Section\u2019s habit, they did the same thing at Hollowbore in cycle one, and it is the whole of what gave the company an opening to call. It did not work twice. The three the Section left on this floor last time were the three who could not come back to it: the Long Odds took Slippery Jack, Puffball and Reishi out of the gang for the rest of the cycle and the six who went down were the six who were left. Ten experience between them, three of them on objectives, not one Squat put out of action — the quietest game anybody in Mycelium colours has played this cycle, and the one that got them the room. The only body was Amanita, and she is the Prospect who bottled out and ran at Relumen in cycle one without a mark on her; she came off this floor with Hatred (Ironhead Squats) on her card, which is both companies at once. The Long Odds is Mycelium Section\u2019s: a Gambling Den, fifteen a cycle and a standing point of reputation with it, and the fifth cell of the deep to carry anybody\u2019s name. It is also the loneliest holding on the board. Three of the six tunnels out of it come up in Resource Extraction LLC ground — the Brass Stair, the Scrap Shoals and Hollowbore, which the company took off Bjorn one wall over — and everything Mycelium Section own is at the far end of the sector. They have taken a room in the middle of the company\u2019s half of the Reach and they are keeping it. The company filed late and filed thin: twenty credits for the loss, a side job that was paint on a wall and did not come off, nine experience between the four who walked out, and Daedra out cold on the way to the door. Karl is the only Squat on either sheet with a body to his name, and the body was Amanita.' },
+
+    /* The last call of cycle two and the last ground on the board to be
+       charted. Sumptown have now walked into two corpse farms in two
+       cycles and come back up holding neither. */
+    { id: 'b25-lower-yard',
+      cycle: 2,
+      scenario: 'Expedition',
+      territory: 'i-14',
+      participants: ['sumptown', 'archeo-3'],
+      winner: 'archeo-3',
+      played: true,
+      rewards: [
+        { gang: 'archeo-3', primary: 20, sidejob: 20, credits: 25, rep: 1, xp: 20,
+          takedowns: 3, outOfAction: 0,
+          notes: 'Twenty for the win, twenty for the side job and twenty-five off the ground itself, which is sixty-five credits and a point of reputation with it. Twenty experience across five, every one of them on an objective, three Goliaths off the floor and not a mark on a Van Saar. The search turned up nothing: whatever archeotech is in the Lower Yard is still in it.',
+          fighters: [
+            { fighter: 'Skorgen "Fixer" Plasen', xp: 3, objective: true,
+              xpFor: 'Turning up, an objective, and one for seriously injuring one of theirs' },
+            { fighter: 'Krell "Crackles" Rache', xp: 5, objective: true, takedowns: 1,
+              tookOut: ['Chain-tooth Dax'],
+              xpFor: 'Turning up, an objective, and three for putting a champion out of action',
+              note: 'Took the Forge Boss on alone and put him down. Five off one night, which is the best game the Archeotek has had and the first time Team 3 have taken a champion off a floor.' },
+            { fighter: 'Spydr 17', xp: 5, objective: true, takedowns: 1,
+              tookOut: ['Grub Knuckle'],
+              xpFor: 'Turning up, an objective, two for putting a fighter out of action, and one for seriously injuring another',
+              note: 'The Arachni-Rig put a foot through Grub Knuckle and left him in a condition a doctor has to answer for, and hurt a second Goliath on the way past.' },
+            { fighter: 'Gristel "Skarper II" Kabel', xp: 2, objective: true,
+              xpFor: 'Turning up, and an objective' },
+            { fighter: 'Yurgen "Clamps" Holstien', xp: 5, objective: true, takedowns: 1,
+              tookOut: ['Drak'],
+              xpFor: 'Turning up, an objective, and three for putting a leader out of action',
+              note: 'A Tek ganger with a gun stamped the Forge Tyrant into the floor of his own trade. Thirteen experience on the sheet before tonight and five more off one stamp.' }
+          ] },
+        { gang: 'sumptown', primary: 20, xp: 8,
+          takedowns: 0, outOfAction: 3,
+          notes: 'Twenty credits for the walk and eight experience across five, three of them on objectives. Three of the five were carried off and the Goliaths did not put a single Van Saar down. Drak came up better than he went down; Grub Knuckle came up needing a doctor to live.',
+          fighters: [
+            { fighter: 'Drak', xp: 2, objective: true,
+              outOfAction: true, injury: 'Impressive Scars (+1 Leadership)',
+              xpFor: 'Turning up, and an objective',
+              note: 'Stamped flat by a Tek ganger and up again the better for it. Impressive Scars is the one line on the injury table that leaves a fighter worth more than it found him, and the Forge Tyrant leads on nine now.' },
+            { fighter: 'Chain-tooth Dax', xp: 1,
+              outOfAction: true, injury: 'Hobbled (-1 Movement)',
+              xpFor: 'Turning up',
+              note: 'Took Krell "Crackles" Rache on alone and lost. Hobbled and in recovery, and a step slower for good \u2014 which on a Goliath who moves four inches is a quarter of everything he had.' },
+            { fighter: 'Dunny Smokestack', xp: 2, objective: true,
+              xpFor: 'Turning up, and an objective' },
+            { fighter: 'Grub Knuckle', xp: 2, objective: true,
+              outOfAction: true, injury: 'Critical injury',
+              xpFor: 'Turning up, and an objective',
+              note: 'Stood on an objective and was then stepped on by the Arachni-Rig. Critical: he dies in the post-cycle unless a doctor gets to him first.' },
+            { fighter: 'Runt-biter', xp: 1, xpFor: 'Turning up' }
+          ] }
+      ],
+      summary: 'Sumptown Industries filed the last call of cycle two and Archeo-Acquisitions Team 3 closed the board on them. What is down at I-14 is a corpse farm \u2014 racks, vats and a nutrient line, the same trade the Goliaths run on the surface \u2014 and the route to it is the joke of the night: I-12 opens off the Harvest Yard and I-14 opens off I-12, so Sumptown walked down two flights from their own corpse farm into a second one and came back up holding neither. It is the second time they have done exactly this. In cycle one they filed on the Rendering, which is also a corpse farm and also in the deep, and the Chymist Cult held the floor; this time it was the Van Saar. Team 3 took the room without losing a fighter. Three Goliaths went down and not one Van Saar did, which is the second clean sweep Team 3 have turned in after Relumen in cycle one, and the sheet is twenty experience across five \u2014 the third-heaviest anybody has turned in, behind Resource Extraction on the condensers and Precinct 22 at Rustfall Row. All five stood on an objective. Krell "Crackles" Rache took Chain-tooth Dax in single combat and put the Forge Boss down; Spydr 17 put a foot through Grub Knuckle; Yurgen "Clamps" Holstien, a Tek ganger with a gun, stamped Drak into the floor. Sixty-five credits came back up with them \u2014 twenty for the win, twenty for the side job and twenty-five for the find \u2014 and a point of reputation. They searched and found no archeotech: whatever else is in the Lower Yard is still in it. The Goliaths took twenty credits, eight experience and three injuries. Drak is the strange one: stamped flat by a ganger and up again with Impressive Scars, the only result on that table that leaves a fighter worth more than it found him, so the Forge Tyrant leads on nine Leadership from here. Chain-tooth Dax is Hobbled and in recovery, down to three inches on a fighter who had four. Grub Knuckle is in a critical condition and will not see cycle three unless a doctor reaches him in the post-cycle. Nobody holds the ground: the expedition charted the Lower Yard, it did not claim it, and it goes on the map unheld at twenty-five a cycle to whoever eventually writes their name on it.' }
   ]
 };
 

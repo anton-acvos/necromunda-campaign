@@ -49,8 +49,10 @@ const STAT_SLOT = {
   toughness: 4, wounds: 5, initiative: 6, attacks: 7, save: 8,
   leadership: 9, cool: 10, willpower: 11, intelligence: 12
 };
-/* Rolled against rather than counted up: a penalty walks these the other way. */
-const TARGET_SLOT = { 1: true, 2: true, 8: true };
+/* A stat written with a plus is rolled against, and a 3+ fighter is better
+   than a 4+ one, so an advance walks it down and a penalty walks it up.
+   Everything else is counted up and moves the obvious way. */
+const isTargetStat = (value) => String(value).indexOf('+') !== -1;
 
 function logXpOf(data, gangId, name) {
   const out = [];
@@ -128,8 +130,13 @@ function sheetOf(data, gangId, f) {
   const line = (f.stats || []).map((v, n) => {
     const list = mods[n] || [];
     const by = list.reduce((t, x) => t + x.by, 0);
-    const shown = by ? shiftStat(v, by, !!TARGET_SLOT[n]) : null;
-    return { value: shown == null ? String(v) : shown, hurt: !!by && shown !== String(v) };
+    const shown = by ? shiftStat(v, by, isTargetStat(v)) : null;
+    /* The sign on the record is how much good it did them, so a minus is a
+       worse fighter whichever way the number moved. Impressive Scars is the
+       one result that walks a stat the right way, and it should not print
+       in the colour the rest of the table gets. */
+    const moved = by && shown !== String(v) ? (by < 0 ? 'is-worse' : 'is-better') : null;
+    return { value: shown == null ? String(v) : shown, moved };
   });
 
   const wounds = parseInt(/-?\d+/.exec(line[5]?.value ?? '1')?.[0] ?? '1', 10) || 1;
@@ -179,7 +186,7 @@ function cardHtml(s, gang) {
     bits.push('<table class="stats"><thead><tr>' +
       STAT_HEAD.map((k, n) => `<th${n === 9 ? ' class="split"' : ''}>${k}</th>`).join('') +
       '</tr></thead><tbody><tr>' +
-      s.line.map((c, n) => `<td class="${n === 9 ? 'split ' : ''}${c.hurt ? 'hurt' : ''}">` +
+      s.line.map((c, n) => `<td class="${n === 9 ? 'split ' : ''}${c.moved || ''}">` +
         `${esc(c.value)}</td>`).join('') +
       '</tr></tbody></table>');
   }
@@ -296,8 +303,11 @@ table { width: 100%; border-collapse: collapse; margin-top: 1.8mm; }
 .stats th { background: #ece7e0; font-size: 6.1pt; letter-spacing: 0.02em; }
 .stats td { font-size: 8.2pt; font-weight: 700; }
 .stats .split { border-left-width: 0.6mm; }
-.stats td.hurt { background: #f2dede; }
-.stats td.hurt::after { content: "*"; font-size: 5.5pt; vertical-align: super; }
+.stats td.is-worse { background: #f2dede; }
+.stats td.is-better { background: #dcecd6; }
+.stats td.is-worse::after, .stats td.is-better::after {
+  content: "*"; font-size: 5.5pt; vertical-align: super;
+}
 .weps th, .weps td {
   border-bottom: 0.2mm solid #d4cec7; padding: 0.6mm 0.8mm;
   text-align: left; vertical-align: top;
