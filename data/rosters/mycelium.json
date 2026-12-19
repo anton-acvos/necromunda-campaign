@@ -145,7 +145,7 @@
         "Tech",
         "Wyrd"
       ],
-      "rating": 110,
+      "rating": 115,
       "stats": [
         "6\"",
         "5+",
@@ -162,6 +162,17 @@
         "5"
       ],
       "weapons": [
+        {
+          "name": "Stub gun",
+          "sr": "6\"",
+          "lr": "12\"",
+          "str": "3",
+          "ap": "-",
+          "l": "1",
+          "traits": [
+            "Light"
+          ]
+        },
         {
           "name": "Fighting knife",
           "sr": "E",
@@ -186,7 +197,7 @@
       "wargear": [
         "Psychoteric Wyrm (Ergot)"
       ],
-      "status": "Handed the web gun back to Reishi and carries a fighting knife and nothing else. The Munitioneer who took it for the Ammo (6+) check now has no gun to check — what she has is Cacophony of Silence, Psychotic Lure and a wyrm on a lead, which is either the whole point or a problem waiting for a dark room.",
+      "status": "Handed the web gun back to Reishi and kept the stub gun the Section was about to sell. Five credits of pistol on a Wyrd who seldom shoots — Munitioneer no longer has an Ammo check worth the skill, which is what it cost to put the template back in the hands of the Ghost who carried it first. What she actually brings is Cacophony of Silence, Psychotic Lure and a wyrm on a lead.",
       "xp": 4
     },
     {

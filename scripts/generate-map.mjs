@@ -926,7 +926,7 @@ const gangs = [
   { id: 'sumptown',            name: 'Sumptown Industries',               short: 'Sumptown',      house: 'House Goliath',      color: '#e03131', player: 'C0dy', rating: 1520, roster: 'data/rosters/sumptown.json' },
   { id: 'chymist-cult',        name: "'Sola Dosis' Chymist Cult",         short: 'Sola Dosis',    house: 'House Escher',       color: '#9d7ad4', logo: 'assets/gangs/chymist-cult.webp', player: 'AmaraTheSilent', rating: 1760, roster: 'data/rosters/chymist-cult.json' },
   { id: 'archeo-3',            name: 'Archeo-Acquisitions Team 3',        short: 'Archeo-3',      house: 'House Van Saar',     color: '#35a9c0', player: 'Gawarges', rating: 2000, roster: 'data/rosters/archeo-3.json' },
-  { id: 'mycelium',            name: 'Mycelium Section',                  short: 'Mycelium',      house: 'House Delaque',      color: '#c3bdb2', player: 'Anton', rating: 2075, logo: 'assets/gangs/mycelium.svg', roster: 'data/rosters/mycelium.json' },
+  { id: 'mycelium',            name: 'Mycelium Section',                  short: 'Mycelium',      house: 'House Delaque',      color: '#c3bdb2', player: 'Anton', rating: 2080, logo: 'assets/gangs/mycelium.svg', roster: 'data/rosters/mycelium.json' },
   { id: 'precinct-22',         name: 'Precinct 22',                       short: 'Precinct 22',   house: 'Palanite Enforcers', color: '#e8c23a', rating: 1790, roster: 'data/rosters/precinct-22.json' },
   { id: 'bjorn-prospectors',   name: 'Bjorn "H.C.L.F" Prospectors Group', short: 'Bjorn H.C.L.F', house: 'Ironhead Squats',    color: '#e8822c', player: 'Maxgame107', rating: 1310, roster: 'data/rosters/bjorn-prospectors.json' },
   { id: 'resource-extraction', name: 'Resource Extraction LLC',           short: 'Resource Ext.', house: 'Ironhead Squats',    color: '#6f9c33', player: 'Almindor', rating: 1425, roster: 'data/rosters/resource-extraction.json' }
@@ -1505,9 +1505,10 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       gear: [{ item: 'Fighting knife', qty: -3, value: 5 }],
       what: 'Fighting knives x3 at 5 each — Galerina, Amanita, Death Cap' },
 
-    { id: 'l2-mycelium-stub-guns-sold', cycle: 2, gang: 'mycelium', amount: 8,
-      gear: [{ item: 'Stub gun', qty: -3, value: 5, note: 'sold' }],
-      what: 'Stub guns x3 sold — half of 15, rounded up' },
+    { id: 'l2-mycelium-stub-guns-sold', cycle: 2, gang: 'mycelium', amount: 5,
+      gear: [{ item: 'Stub gun', qty: -2, value: 5, note: 'sold' }],
+      what: 'Stub guns x2 sold — half of 10',
+      audit: 'Three were going out until the web gun went back to Reishi and left Death Cap holding a knife. The third stays in the gang and goes to her. Two at five is ten, half of which is five with nothing to round — the three would have fetched eight, so keeping one costs the Section three credits.' },
 
     { id: 'l2-mycelium-smoke-sold', cycle: 2, gang: 'mycelium', amount: 15,
       gear: [{ item: 'Smoke grenades', qty: -2, value: 15, note: 'sold' }],

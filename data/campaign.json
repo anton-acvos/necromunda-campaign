@@ -266,7 +266,7 @@
       "roster": "data/rosters/archeo-3.json"
     },
     {
-      "rating": 2075,
+      "rating": 2080,
       "motto": "",
       "id": "mycelium",
       "name": "Mycelium Section",
@@ -3887,16 +3887,17 @@
       "id": "l2-mycelium-stub-guns-sold",
       "cycle": 2,
       "gang": "mycelium",
-      "amount": 8,
+      "amount": 5,
       "gear": [
         {
           "item": "Stub gun",
-          "qty": -3,
+          "qty": -2,
           "value": 5,
           "note": "sold"
         }
       ],
-      "what": "Stub guns x3 sold — half of 15, rounded up"
+      "what": "Stub guns x2 sold — half of 10",
+      "audit": "Three were going out until the web gun went back to Reishi and left Death Cap holding a knife. The third stays in the gang and goes to her. Two at five is ten, half of which is five with nothing to round — the three would have fetched eight, so keeping one costs the Section three credits."
     },
     {
       "id": "l2-mycelium-smoke-sold",
