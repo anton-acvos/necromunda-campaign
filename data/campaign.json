@@ -3728,6 +3728,28 @@
       "what": "Borrowed from Mycelium Section, due back cycle three"
     },
     {
+      "id": "l2-chymist-clan-loan",
+      "cycle": 2,
+      "gang": "chymist-cult",
+      "amount": 250,
+      "what": "Clan loan secured from the Escher clan leaders",
+      "audit": "Two hundred and fifty at twelve per cent a cycle over four cycles. Level repayments come to 82.31 a cycle, 329.23 all told, of which 79.23 is interest; the table version is 85 for three cycles and 72 on the fourth. Which schedule was agreed, and the cycle the first payment falls due, are not yet on the record — this line is the money arriving, not the debt being served."
+    },
+    {
+      "id": "l2-chymist-loan-back",
+      "cycle": 2,
+      "gang": "chymist-cult",
+      "amount": -35,
+      "what": "Repaid to Mycelium Section, early and in full"
+    },
+    {
+      "id": "l2-mycelium-loan-back",
+      "cycle": 2,
+      "gang": "mycelium",
+      "amount": 35,
+      "what": "Repaid by Sola Dosis, early and in full"
+    },
+    {
       "id": "l2-mycelium-doctor",
       "cycle": 2,
       "gang": "mycelium",

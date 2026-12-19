@@ -1431,6 +1431,18 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       what: 'Lent to Sola Dosis, due back cycle three' },
     { id: 'l2-chymist-loan-in', cycle: 2, gang: 'chymist-cult', amount: 35,
       what: 'Borrowed from Mycelium Section, due back cycle three' },
+    /* And settled inside the same cycle it was lent in. The Cult went to
+       their own clan for real money, which made the thirty-five from a
+       rival house a debt they no longer had a use for. Paid back early,
+       flat, with nothing on top \u2014 the term was in the words and the
+       words did not mention interest. */
+    { id: 'l2-chymist-clan-loan', cycle: 2, gang: 'chymist-cult', amount: 250,
+      what: 'Clan loan secured from the Escher clan leaders',
+      audit: 'Two hundred and fifty at twelve per cent a cycle over four cycles. Level repayments come to 82.31 a cycle, 329.23 all told, of which 79.23 is interest; the table version is 85 for three cycles and 72 on the fourth. Which schedule was agreed, and the cycle the first payment falls due, are not yet on the record \u2014 this line is the money arriving, not the debt being served.' },
+    { id: 'l2-chymist-loan-back', cycle: 2, gang: 'chymist-cult', amount: -35,
+      what: 'Repaid to Mycelium Section, early and in full' },
+    { id: 'l2-mycelium-loan-back', cycle: 2, gang: 'mycelium', amount: 35,
+      what: 'Repaid by Sola Dosis, early and in full' },
     { id: 'l2-mycelium-doctor', cycle: 2, gang: 'mycelium', amount: -30,
       what: 'Doctor’s visit (Slippery Jack)'},
     { id: 'l2-mycelium-territory-work', cycle: 2, gang: 'mycelium', amount: 15,
