@@ -145,7 +145,7 @@
         "Tech",
         "Wyrd"
       ],
-      "rating": 175,
+      "rating": 110,
       "stats": [
         "6\"",
         "5+",
@@ -162,19 +162,6 @@
         "5"
       ],
       "weapons": [
-        {
-          "name": "Web gun",
-          "sr": "T",
-          "lr": "-",
-          "str": "5",
-          "ap": "-",
-          "l": "-",
-          "traits": [
-            "Ammo (6+)",
-            "Template",
-            "Web"
-          ]
-        },
         {
           "name": "Fighting knife",
           "sr": "E",
@@ -199,7 +186,7 @@
       "wargear": [
         "Psychoteric Wyrm (Ergot)"
       ],
-      "status": "Handed the claws and the flamer to Skull Cap the day the Psy-Gheist arrived and took Reishi’s web gun instead. Ammo (6+) is the worst check in the gang and she is the one with Munitioneer, which is the whole point of the trade.",
+      "status": "Handed the web gun back to Reishi and carries a fighting knife and nothing else. The Munitioneer who took it for the Ammo (6+) check now has no gun to check — what she has is Cacophony of Silence, Psychotic Lure and a wyrm on a lead, which is either the whole point or a problem waiting for a dark room.",
       "xp": 4
     },
     {
@@ -378,7 +365,7 @@
         "Fighter",
         "Wyrd"
       ],
-      "rating": 335,
+      "rating": 350,
       "stats": [
         "5\"",
         "3+",
@@ -442,9 +429,10 @@
         "Master of Whispers"
       ],
       "wargear": [
-        "Infra-sight (Meltagun)"
+        "Infra-sight (Meltagun)",
+        "Respirator"
       ],
-      "status": "Carries the only meltagun in the Reach and shoots it on a two. The power sword and the flechette pistol went to Parasol the day he arrived — a straight swap of roles, the older Phantom taking the gun and the newer one the blade.",
+      "status": "Carries the only meltagun in the Reach and shoots it on a two, now with an infra-sight on it and Reishi’s respirator on his face. The power sword and the flechette pistol went to Parasol the day he arrived — a straight swap of roles, the older Phantom taking the gun and the newer one the blade.",
       "xp": 37
     },
     {
@@ -518,7 +506,7 @@
         "Specialist",
         "Medic"
       ],
-      "rating": 130,
+      "rating": 180,
       "stats": [
         "5\"",
         "4+",
@@ -559,16 +547,27 @@
             "Rapid Fire (1)",
             "Toxin (3+)"
           ]
+        },
+        {
+          "name": "Web gun",
+          "sr": "T",
+          "lr": "-",
+          "str": "5",
+          "ap": "-",
+          "l": "-",
+          "traits": [
+            "Ammo (6+)",
+            "Template",
+            "Web"
+          ]
         }
       ],
       "skills": [
         "Medicate"
       ],
       "rules": [],
-      "wargear": [
-        "Respirator"
-      ],
-      "status": "In recovery after the Long Odds — hobbled, and a step slower for good.",
+      "wargear": [],
+      "status": "In recovery after the Long Odds — hobbled, and a step slower for good. Has the web gun back, and gave up the respirator to pay for the room: a Ghost who cannot move at speed is better off with a template that stops people moving at all.",
       "xp": 13
     },
     {
