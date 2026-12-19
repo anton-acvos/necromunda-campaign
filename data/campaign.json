@@ -255,7 +255,7 @@
       }
     },
     {
-      "rating": 1480,
+      "rating": 1965,
       "motto": "",
       "id": "archeo-3",
       "name": "Archeo-Acquisitions Team 3",
@@ -2527,6 +2527,7 @@
       "name": "Psychofamile Pheromones",
       "kind": "One-shot",
       "holder": "archeo-3",
+      "bearer": "Krell \"Crackles\" Rache",
       "value": 45,
       "effect": "Pheromone Burst (Single) — once per battle, target an enemy fighter within 3\". For one round they are treated as a friendly model. The bearer has to be close enough to be breathed on."
     },
@@ -3560,6 +3561,65 @@
       "gang": "archeo-3",
       "amount": 10,
       "what": "Ransom from Sola Dosis for Marie"
+    },
+    {
+      "id": "l2-income-archeo",
+      "cycle": 2,
+      "gang": "archeo-3",
+      "amount": 150,
+      "what": "Cycle two income — Reclaimers’ Breach, the Generatorium and Relumen at 20 each (15 card, 5 adjacency), reputation 90"
+    },
+    {
+      "id": "l2-archeo-territory-work",
+      "cycle": 2,
+      "gang": "archeo-3",
+      "amount": 45,
+      "what": "Territory work — Olro, Krum, Kirsche at 15 each"
+    },
+    {
+      "id": "l2-archeo-las-cannon",
+      "cycle": 2,
+      "gang": "archeo-3",
+      "amount": -200,
+      "what": "Las cannon bought (Krum), 4 TP",
+      "audit": "The one thing the company bought that is not on the House Van Saar equipment list — it came off the Trading Post at rarity four, and the profile wants the book it is printed in. Everything else matches the list at the price paid: combi-flamer/man-catcher 85, grav-cutter 45, las-projector 20, las sub-carbine 10."
+    },
+    {
+      "id": "l2-archeo-combi",
+      "cycle": 2,
+      "gang": "archeo-3",
+      "amount": -85,
+      "what": "Combi-flamer/man-catcher bought (Yurgen)",
+      "audit": "The second. Yurgen was hired in cycle one for 115, which is a Tek at 30 and a combi-flamer/man-catcher at 85, so this is a duplicate of the gun he already carries rather than a replacement for it."
+    },
+    {
+      "id": "l2-archeo-heugh",
+      "cycle": 2,
+      "gang": "archeo-3",
+      "amount": -50,
+      "what": "Heugh “Goblin” Maan hired (Agitator, hanger-on)",
+      "audit": "The credits are spent and the hire is recorded, but he is not on the roster yet: the Agitator profile is in a book we have not transcribed. Fifty credits of rating are waiting on it — the company reads 1965 here and 2015 once he has a statline."
+    },
+    {
+      "id": "l2-archeo-grav-cutter",
+      "cycle": 2,
+      "gang": "archeo-3",
+      "amount": -45,
+      "what": "Grav-cutter bought (Skorgen)"
+    },
+    {
+      "id": "l2-archeo-las-projector",
+      "cycle": 2,
+      "gang": "archeo-3",
+      "amount": -20,
+      "what": "Las-projector fitted to the las cannon (Krum)"
+    },
+    {
+      "id": "l2-archeo-sub-carbine",
+      "cycle": 2,
+      "gang": "archeo-3",
+      "amount": -10,
+      "what": "Las sub-carbine bought (Yurgen)"
     },
     {
       "id": "l2-mycelium-passage",
@@ -5136,6 +5196,199 @@
       "fighter": "Kadri Cromson",
       "action": "Working a territory",
       "notes": "Listed for the fifth collection detail, taken off it, and put back on. She was carried off twice in one cycle and came up from both with nothing lasting, which is not recovery — it is a Drill-Kyn having a bad fortnight. Fifteen credits for the company and no experience in it, the same trade she took in cycle one. The eighth of the eight, and the company worked every one of them."
+    },
+    {
+      "id": "e2-archeo-skorgen",
+      "cycle": 2,
+      "gang": "archeo-3",
+      "fighter": "Skorgen \"Fixer\" Plasen",
+      "action": "Training",
+      "xp": 2,
+      "notes": "Seventy-one to seventy-three, and seventy-three is the twelfth rank. The Prime trained his way onto the roll rather than fighting his way onto it."
+    },
+    {
+      "id": "e2-archeo-krell",
+      "cycle": 2,
+      "gang": "archeo-3",
+      "fighter": "Krell \"Crackles\" Rache",
+      "action": "Trading Post",
+      "notes": "Four rarity rather than two: the Trading Post action pays two and Connected pays two more, and Connected is one of the two skills he took this same post-cycle. The company spent all four on a las cannon."
+    },
+    {
+      "id": "e2-archeo-spydr",
+      "cycle": 2,
+      "gang": "archeo-3",
+      "fighter": "Spydr 17",
+      "action": "Training",
+      "xp": 2,
+      "notes": "The only action an Arachni-Rig has. Forty-three to forty-five, on top of a rank it had already crossed on the floor."
+    },
+    {
+      "id": "e2-archeo-olro",
+      "cycle": 2,
+      "gang": "archeo-3",
+      "fighter": "Olro \"Needles\" Reval (aka HELP ME)",
+      "action": "Working a territory",
+      "notes": "Fifteen credits. The Medic has not been on a floor since cycle one and has thirteen experience to show for the campaign, which is exactly what he was bought with."
+    },
+    {
+      "id": "e2-archeo-gristel",
+      "cycle": 2,
+      "gang": "archeo-3",
+      "fighter": "Gristel \"Skarper II\" Kabel",
+      "action": "Training",
+      "xp": 2,
+      "notes": "Eighteen to twenty, and nineteen is the sixth rank, so the two points are the whole of the level."
+    },
+    {
+      "id": "e2-archeo-yurgen",
+      "cycle": 2,
+      "gang": "archeo-3",
+      "fighter": "Yurgen \"Clamps\" Holstien",
+      "action": "Training",
+      "xp": 2,
+      "notes": "Eighteen to twenty, the same two points and the same rank as Gristel. Both of them walked onto the Lower Yard as Teks with thirteen and came off it levelling."
+    },
+    {
+      "id": "e2-archeo-krum",
+      "cycle": 2,
+      "gang": "archeo-3",
+      "fighter": "Krum \"Plinks\" Worstel",
+      "action": "Working a territory",
+      "notes": "Fifteen credits, and the Sniper spent the money on himself: two hundred and twenty credits of las cannon and las-projector went onto his sheet in the same post-cycle."
+    },
+    {
+      "id": "e2-archeo-kirsche",
+      "cycle": 2,
+      "gang": "archeo-3",
+      "fighter": "Kirsche \"Deathwish\" Pashkel",
+      "action": "Working a territory",
+      "notes": "Fifteen credits."
+    },
+    {
+      "id": "e2-archeo-reil",
+      "cycle": 2,
+      "gang": "archeo-3",
+      "fighter": "0 (Reil Volen)",
+      "action": "Training",
+      "xp": 2,
+      "notes": "Five to seven, and seven is the third rank for the Subtek. Reil has never earned a point in a battle — both of his levels came out of the training shed."
+    },
+    {
+      "id": "e2-archeo-skorgen-roll",
+      "cycle": 2,
+      "gang": "archeo-3",
+      "fighter": "Skorgen \"Fixer\" Plasen",
+      "action": "Advancement roll: 3",
+      "notes": "A three reads Cool or Willpower, and a player may take any result they rolled high enough for, so the Prime took the two: Leadership."
+    },
+    {
+      "id": "e2-archeo-skorgen-advance",
+      "cycle": 2,
+      "gang": "archeo-3",
+      "fighter": "Skorgen \"Fixer\" Plasen",
+      "action": "Advance: Leadership +1",
+      "notes": "Five credits. Eight to nine on a Prime who already carries Inspiring, which is the best Leadership in the Reach now bar none."
+    },
+    {
+      "id": "e2-archeo-krell-roll",
+      "cycle": 2,
+      "gang": "archeo-3",
+      "fighter": "Krell \"Crackles\" Rache",
+      "action": "Advancement roll: 8"
+    },
+    {
+      "id": "e2-archeo-krell-connected",
+      "cycle": 2,
+      "gang": "archeo-3",
+      "fighter": "Krell \"Crackles\" Rache",
+      "action": "Advance: Connected",
+      "notes": "Fifteen credits, a chosen Secondary. It paid for itself in the same post-cycle: two extra rarity on the Trading Post action, which is half the las cannon."
+    },
+    {
+      "id": "e2-archeo-krell-roll-2",
+      "cycle": 2,
+      "gang": "archeo-3",
+      "fighter": "Krell \"Crackles\" Rache",
+      "action": "Advancement roll: 7",
+      "notes": "The second roll of the cycle for the Archeotek. Our ladder only has him crossing one rank — the book puts a Van Saar Archeotek at forty-nine starting experience, which is where the sheet has him, and forty-nine to sixty-six crosses sixty-one and nothing else. Filed as the player reported it and as it was witnessed; it is the one line of this post-cycle that does not reconcile."
+    },
+    {
+      "id": "e2-archeo-krell-mentor",
+      "cycle": 2,
+      "gang": "archeo-3",
+      "fighter": "Krell \"Crackles\" Rache",
+      "action": "Advance: Mentor",
+      "notes": "Fifteen credits, a chosen Secondary. A Mentor pays a point of experience to somebody standing near him, and Team 3 have two Prospects and a Subtek to spend it on."
+    },
+    {
+      "id": "e2-archeo-spydr-roll",
+      "cycle": 2,
+      "gang": "archeo-3",
+      "fighter": "Spydr 17",
+      "action": "Advancement roll: 9"
+    },
+    {
+      "id": "e2-archeo-spydr-advance",
+      "cycle": 2,
+      "gang": "archeo-3",
+      "fighter": "Spydr 17",
+      "action": "Advance: Ballistic Skill +1",
+      "notes": "Fifteen credits. 4+ to 3+ on a rig carrying a twin-linked heavy las carbine with Rapid Fire (3). It is the single most expensive dice the company has rolled."
+    },
+    {
+      "id": "e2-archeo-gristel-roll",
+      "cycle": 2,
+      "gang": "archeo-3",
+      "fighter": "Gristel \"Skarper II\" Kabel",
+      "action": "Advancement roll: 5"
+    },
+    {
+      "id": "e2-archeo-gristel-advance",
+      "cycle": 2,
+      "gang": "archeo-3",
+      "fighter": "Gristel \"Skarper II\" Kabel",
+      "action": "Advance: Fast Shot",
+      "notes": "Ten credits, a chosen Primary. Shooting is a Primary set for a Tek, which is why it is ten and not fifteen."
+    },
+    {
+      "id": "e2-archeo-yurgen-roll",
+      "cycle": 2,
+      "gang": "archeo-3",
+      "fighter": "Yurgen \"Clamps\" Holstien",
+      "action": "Advancement roll: 4",
+      "notes": "A four reads Cool or Willpower and the player took the two instead, the same way the Prime did."
+    },
+    {
+      "id": "e2-archeo-yurgen-advance",
+      "cycle": 2,
+      "gang": "archeo-3",
+      "fighter": "Yurgen \"Clamps\" Holstien",
+      "action": "Advance: Intelligence +1",
+      "notes": "Five credits. Seven to eight."
+    },
+    {
+      "id": "e2-archeo-reil-roll",
+      "cycle": 2,
+      "gang": "archeo-3",
+      "fighter": "0 (Reil Volen)",
+      "action": "Advancement roll: 8"
+    },
+    {
+      "id": "e2-archeo-reil-advance",
+      "cycle": 2,
+      "gang": "archeo-3",
+      "fighter": "0 (Reil Volen)",
+      "action": "Advance: Overwatch",
+      "notes": "Fifteen credits, a chosen Secondary. Twenty credits of Subtek now carries thirty credits of advances and a las sub-carbine, and has still never scored a point on a floor."
+    },
+    {
+      "id": "e2-archeo-krell-pheromones",
+      "cycle": 2,
+      "gang": "archeo-3",
+      "fighter": "Krell \"Crackles\" Rache",
+      "action": "Re-equipped: Psychofamile Pheromones",
+      "notes": "Forty-five credits of rating and nothing out of stash. The vial came out of the Dust Quarter in this same cycle and has been sitting in the lockup since; Krell is the one who found it and Krell is the one carrying it."
     }
   ],
   "battles": [

@@ -1,6 +1,6 @@
 {
   "gang": "archeo-3",
-  "updated": "2026-12-12",
+  "updated": "2026-12-19",
   "note": "Hand-kept, off the player's own sheet. The generator does not touch this file.",
   "fighters": [
     {
@@ -8,12 +8,15 @@
       "name": "Skorgen \"Fixer\" Plasen",
       "archetype": "Prime",
       "keywords": [
-        "Leader"
+        "Leader",
+        "Mounted",
+        "Agile",
+        "Flying"
       ],
-      "rating": 255,
+      "rating": 305,
       "xp": 61,
       "stats": [
-        "4\"",
+        "7\"",
         "3+",
         "3+",
         "3",
@@ -22,7 +25,7 @@
         "3",
         "2",
         "5+",
-        "8",
+        "9",
         "8",
         "7",
         "9"
@@ -75,9 +78,10 @@
       ],
       "rules": [],
       "wargear": [
-        "Infra-sight"
+        "Infra-sight",
+        "Grav-cutter"
       ],
-      "status": null
+      "status": "Leadership nine, which is the best in the Reach, on a Prime who already carries Inspiring. Bought a grav-cutter in the cycle-two post-cycle: Mounted, Agile and Flying, and seven inches of movement on a fighter who had four."
     },
     {
       "id": 2,
@@ -90,10 +94,10 @@
         "Agile",
         "Flying"
       ],
-      "rating": 395,
+      "rating": 470,
       "xp": 49,
       "stats": [
-        "4\"",
+        "7\"",
         "4+",
         "3+",
         "3",
@@ -166,12 +170,15 @@
         "Hip-shooting",
         "Inspiring",
         "Nerves of Steel",
-        "Hit and Run"
+        "Hit and Run",
+        "Connected",
+        "Mentor"
       ],
       "rules": [],
       "wargear": [
         "Infra-sight",
-        "Grav-cutter"
+        "Grav-cutter",
+        "Psychofamile Pheromones"
       ],
       "status": "Carries the Servo-arc Claw, which Team 3 took out of Relumen. A shield in one hand and two strength of claw in the other, on the fighter who already put a gang leader out of action with it."
     },
@@ -280,12 +287,12 @@
         "Skimmer",
         "Walker"
       ],
-      "rating": 360,
+      "rating": 375,
       "xp": 25,
       "stats": [
         "5\"",
         "4+",
-        "4+",
+        "3+",
         "5",
         "4",
         "4",
@@ -351,7 +358,7 @@
       "keywords": [
         "Prospect"
       ],
-      "rating": 45,
+      "rating": 60,
       "xp": 1,
       "stats": [
         "5\"",
@@ -382,7 +389,9 @@
           ]
         }
       ],
-      "skills": [],
+      "skills": [
+        "Overwatch"
+      ],
       "rules": [],
       "wargear": [],
       "status": null
@@ -396,7 +405,7 @@
         "Specialist",
         "Tech"
       ],
-      "rating": 60,
+      "rating": 70,
       "xp": 13,
       "stats": [
         "4\"",
@@ -427,7 +436,8 @@
         }
       ],
       "skills": [
-        "Munitioneer"
+        "Munitioneer",
+        "Fast Shot"
       ],
       "rules": [],
       "wargear": [
@@ -444,7 +454,7 @@
         "Specialist",
         "Gunner"
       ],
-      "rating": 115,
+      "rating": 215,
       "xp": 13,
       "stats": [
         "4\"",
@@ -459,21 +469,9 @@
         "6",
         "6",
         "5",
-        "7"
+        "8"
       ],
       "weapons": [
-        {
-          "name": "Combi-flamer/man-catcher — man-catcher",
-          "sr": "E",
-          "lr": "-",
-          "str": "S",
-          "ap": "-1",
-          "l": "1",
-          "traits": [
-            "Melee",
-            "Shock (6+)"
-          ]
-        },
         {
           "name": "Combi-flamer/man-catcher — flamer",
           "sr": "T",
@@ -482,10 +480,60 @@
           "ap": "-1",
           "l": "1",
           "traits": [
-            "Additional Attacks (1)",
             "Ammo (6+)",
             "Blaze (5+)",
-            "Light"
+            "Light",
+            "Template"
+          ]
+        },
+        {
+          "name": "Combi-flamer/man-catcher — man-catcher",
+          "sr": "E",
+          "lr": "-",
+          "str": "S",
+          "ap": "-",
+          "l": "1",
+          "traits": [
+            "Melee",
+            "Shock (6+)"
+          ]
+        },
+        {
+          "name": "Combi-flamer/man-catcher — flamer (second)",
+          "sr": "T",
+          "lr": "-",
+          "str": "4",
+          "ap": "-1",
+          "l": "1",
+          "traits": [
+            "Ammo (6+)",
+            "Blaze (5+)",
+            "Light",
+            "Template"
+          ]
+        },
+        {
+          "name": "Combi-flamer/man-catcher — man-catcher (second)",
+          "sr": "E",
+          "lr": "-",
+          "str": "S",
+          "ap": "-",
+          "l": "1",
+          "traits": [
+            "Melee",
+            "Shock (6+)"
+          ]
+        },
+        {
+          "name": "Las sub-carbine",
+          "sr": "5\"",
+          "lr": "12\"",
+          "str": "3",
+          "ap": "-1",
+          "l": "1",
+          "traits": [
+            "Light",
+            "Rapid Fire (1)"
           ]
         }
       ],
@@ -494,7 +542,7 @@
       ],
       "rules": [],
       "wargear": [],
-      "status": null
+      "status": "Carries two combi-flamer/man-catchers after the cycle-two post-cycle, having been hired in cycle one with the first of them. Put Drak out of action at the Lower Yard by stamping on him, which is five experience and a rank off one night."
     },
     {
       "id": 10,
@@ -505,7 +553,7 @@
         "Specialist",
         "Sniper"
       ],
-      "rating": 120,
+      "rating": 340,
       "xp": 13,
       "stats": [
         "4\"",
@@ -531,6 +579,15 @@
           "ap": "-1",
           "l": "1",
           "traits": []
+        },
+        {
+          "name": "Las cannon (las-projector)",
+          "sr": "",
+          "lr": "",
+          "str": "",
+          "ap": "",
+          "l": "",
+          "traits": []
         }
       ],
       "skills": [
@@ -539,9 +596,10 @@
       "rules": [],
       "wargear": [
         "Infra-sight",
-        "Refract cloak"
+        "Refract cloak",
+        "Las-projector"
       ],
-      "status": null
+      "status": "Two hundred and twenty credits of las cannon and las-projector on a Sniper who spent the cycle working a territory. The cannon came off the Trading Post at four rarity, which is what Krell’s Connected paid for; its profile wants the book it is printed in."
     }
   ]
 }
