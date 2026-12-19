@@ -1,6 +1,6 @@
 {
   "gang": "mycelium",
-  "updated": "2026-12-15",
+  "updated": "2026-12-19",
   "note": "Hand-kept, off the player’s own sheet. The generator does not touch this file. The xp values are the N26 starting baselines — the sheet never carried them, so they were filled in from the archetype.",
   "fighters": [
     {
@@ -80,7 +80,7 @@
         "Fighter",
         "Loner"
       ],
-      "rating": 355,
+      "rating": 205,
       "stats": [
         "6\"",
         "3+",
@@ -130,10 +130,8 @@
       "rules": [
         "From the Shadows"
       ],
-      "wargear": [
-        "The Voidshell Harness"
-      ],
-      "status": "Put down by Drak in the Powder Room and scarred for it — Horrid Scars, and Fearsome with them. Carries the Voidshell Harness out of the Long Odds, which the Section had sitting in the lockup for a cycle: once a battle, a 2+ save against a single attack, and it takes priority over everything.",
+      "wargear": [],
+      "status": "Put down by Drak in the Powder Room and scarred for it — Horrid Scars, and Fearsome with them. Carried the Voidshell Harness for a cycle and has handed it on.",
       "xp": 49
     },
     {
@@ -264,7 +262,7 @@
         "Specialist",
         "Gunslinger"
       ],
-      "rating": 125,
+      "rating": 275,
       "stats": [
         "5\"",
         "4+",
@@ -300,8 +298,10 @@
         "Overwatch"
       ],
       "rules": [],
-      "wargear": [],
-      "status": "In recovery after the Long Odds — a hand that no longer closes the way it did.",
+      "wargear": [
+        "The Voidshell Harness"
+      ],
+      "status": "In recovery after the Long Odds — a hand that no longer closes the way it did. Takes the Voidshell Harness off the Destroying Angel for cycle three: once a battle, a 2+ save against a single attack, and it takes priority over everything. The Ghost who came out of that room worst off now wears what came out of it.",
       "xp": 13
     },
     {

@@ -1025,7 +1025,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
      if everyone wants one. */
   archeotech: [
     { id: 'voidshell-harness', name: 'The Voidshell Harness', kind: 'Wargear', holder: 'mycelium',
-      bearer: 'Destroying Angel', value: 150,
+      bearer: 'Puffball', value: 150,
       effect: 'Once per battle, take a 2+ save against a single attack. This save takes priority over the core rules for saves.' },
 
     { id: 'time-sink', roll: 1, name: 'The Time Sink', kind: 'Wargear', holder: null, value: 90,
@@ -1954,6 +1954,9 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
     { id: 'e2-mycelium-amanita-advance-1', cycle: 2, gang: 'mycelium', fighter: 'Amanita',
       action: 'Advance: Sprint',
       notes: 'An eight on two dice buys a skill off a secondary set, and the Shadow took Sprint. She already starts the game somewhere nobody put her, on the Infiltrate she took in cycle one; now she gets out of there faster as well. Fifteen credits, which is what a secondary costs and half again what a primary does. The third Sprint in the Section, after the Phantom and the wyrm.' },
+    { id: 'e2-mycelium-puffball-harness', cycle: 2, gang: 'mycelium', fighter: 'Puffball',
+      action: 'Re-equipped: The Voidshell Harness',
+      notes: 'Off the Destroying Angel, who carried it for a cycle. The Ghost came out of the Long Odds with a hand that no longer closes and now wears the thing that came out of the same room \u2014 once a battle, a 2+ save against a single attack, and it takes priority over everything. A hundred and fifty of rating moves with it, so the Section is still two thousand and forty-five.' },
     { id: 'e2-mycelium-amanita-advance-2', cycle: 2, gang: 'mycelium', fighter: 'Amanita',
       action: 'Promoted: Ganger, Gunner specialist (Hip Shooting)',
       notes: 'The second promotion of the downtime and the second in the campaign, an hour after the first. Amanita is a Ganger: the Prospect subtype goes, the grudge stays, and what she took with the rank is Gunner, with Hip Shooting on it — which on a Shadow carrying a grav gun means she no longer has to stand still to use it. She was written down with one experience and no skills at the start of the campaign. She finishes cycle two with fourteen, three skills, a better eye than she started with, and a standing hatred of both Ironhead companies.'},
