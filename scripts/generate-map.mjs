@@ -923,7 +923,7 @@ function allianceOf(rosterPath) {
 }
 
 const gangs = [
-  { id: 'sumptown',            name: 'Sumptown Industries',               short: 'Sumptown',      house: 'House Goliath',      color: '#e03131', player: 'C0dy', rating: 1300, roster: 'data/rosters/sumptown.json' },
+  { id: 'sumptown',            name: 'Sumptown Industries',               short: 'Sumptown',      house: 'House Goliath',      color: '#e03131', player: 'C0dy', rating: 1520, roster: 'data/rosters/sumptown.json' },
   { id: 'chymist-cult',        name: "'Sola Dosis' Chymist Cult",         short: 'Sola Dosis',    house: 'House Escher',       color: '#9d7ad4', logo: 'assets/gangs/chymist-cult.webp', player: 'AmaraTheSilent', rating: 1760, roster: 'data/rosters/chymist-cult.json' },
   { id: 'archeo-3',            name: 'Archeo-Acquisitions Team 3',        short: 'Archeo-3',      house: 'House Van Saar',     color: '#35a9c0', player: 'Gawarges', rating: 2015, roster: 'data/rosters/archeo-3.json' },
   { id: 'mycelium',            name: 'Mycelium Section',                  short: 'Mycelium',      house: 'House Delaque',      color: '#c3bdb2', player: 'Anton', rating: 2045, logo: 'assets/gangs/mycelium.svg', roster: 'data/rosters/mycelium.json' },
@@ -1406,7 +1406,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       what: 'Krang the Iron Dome hired (Bruiser) \u2014 45 less the 25 settlement discount' },
     { id: 'l2-sumptown-mungo', cycle: 2, gang: 'sumptown', amount: -175,
       what: 'Mungo Meat-Fist hired (\u2019Zerker, Brute)',
-      audit: 'Two hundred and twenty credits with the weapon upgrade, the most expensive thing Sumptown has ever bought, and there is no sheet for him yet: nobody has transcribed a House Goliath list, so his profile and what the forty-five credit upgrade bought are both outstanding. The money is off the stash; the rating does not carry him until he has a statline.' },
+      audit: 'The forty-five was the mutated fists and bone spurs, which is one of exactly two options the book offers a \u2019Zerker and the only one that costs forty-five. Two hundred and twenty all told, and the book will not let him carry anything else for the rest of his life.' },
     { id: 'l2-sumptown-mungo-weapon', cycle: 2, gang: 'sumptown', amount: -45,
       what: 'Weapon upgrade (Mungo Meat-Fist)' },
     { id: 'l2-sumptown-monosight', cycle: 2, gang: 'sumptown', amount: -20,
@@ -2209,6 +2209,9 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
     { id: 'e2-sumptown-krang', cycle: 2, gang: 'sumptown', fighter: 'Krang the Iron Dome',
       action: 'Fresh recruit',
       notes: 'Hired on the settlement discount and handed SlugHead Krell\u2019s combat shotgun and dirt bike out of the stash, plus a cleaver. Nothing on him was bought new.' },
+    { id: 'e2-sumptown-mungo', cycle: 2, gang: 'sumptown', fighter: 'Mungo Meat-Fist',
+      action: 'Fresh recruit (Brute)',
+      notes: 'Strength six on the sheet, seven with the mutated fists, eight on a charge, and three attacks before the chems add D3 more. The gamble is in the chem die: a natural one drops him to a single attack for the round. Twenty-five experience the day he arrived and a Loner, so he fights at the edge of the crew \u2014 which is what two hundred and twenty credits buys.' },
     { id: 'e2-bjorn-alaric-roll', cycle: 2, gang: 'bjorn-prospectors', fighter: 'Alaric Drenger',
       action: 'Advancement roll: 6' },
     { id: 'e2-bjorn-alaric-advance', cycle: 2, gang: 'bjorn-prospectors', fighter: 'Alaric Drenger',

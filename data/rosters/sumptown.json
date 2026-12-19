@@ -73,7 +73,9 @@
         "Inspiring",
         "Nerves of Steel"
       ],
-      "rules": [],
+      "rules": [
+        "Furious Charge"
+      ],
       "wargear": [
         "Photo-goggles"
       ],
@@ -144,7 +146,9 @@
         "Inspiring",
         "Rain of Blows"
       ],
-      "rules": [],
+      "rules": [
+        "Furious Charge"
+      ],
       "wargear": [
         "Photo-goggles"
       ],
@@ -216,7 +220,9 @@
       "skills": [
         "Hip-shooting"
       ],
-      "rules": [],
+      "rules": [
+        "Furious Charge"
+      ],
       "wargear": [
         "Photo-goggles"
       ],
@@ -291,7 +297,9 @@
         "Hip-shooting",
         "Fast Shot"
       ],
-      "rules": [],
+      "rules": [
+        "Furious Charge"
+      ],
       "wargear": [],
       "status": "Seriously injured in the Powder Room and off the floor under his own power. Hatred (Fly Agaric) — she killed the man standing next to him in the same room."
     },
@@ -362,7 +370,9 @@
       "skills": [
         "Hip-shooting"
       ],
-      "rules": [],
+      "rules": [
+        "Furious Charge"
+      ],
       "wargear": [],
       "status": null
     },
@@ -419,7 +429,9 @@
       "skills": [
         "Hip-shooting"
       ],
-      "rules": [],
+      "rules": [
+        "Furious Charge"
+      ],
       "wargear": [],
       "status": "Carried out of the Rendering and walked to a doctor by Drak himself. Full recovery — nothing lasting, which is thirty credits well spent."
     },
@@ -431,7 +443,7 @@
         "Ganger"
       ],
       "rating": 85,
-      "xp": 0,
+      "xp": 13,
       "stats": [
         "4\"",
         "4+",
@@ -472,7 +484,9 @@
         }
       ],
       "skills": [],
-      "rules": [],
+      "rules": [
+        "Furious Charge"
+      ],
       "wargear": [],
       "status": "Hired on the company’s own discount and handed Billy-fo-finger’s stub cannon."
     },
@@ -484,7 +498,7 @@
         "Ganger"
       ],
       "rating": 140,
-      "xp": 0,
+      "xp": 13,
       "stats": [
         "4\"",
         "4+",
@@ -539,11 +553,60 @@
         }
       ],
       "skills": [],
-      "rules": [],
+      "rules": [
+        "Furious Charge"
+      ],
       "wargear": [
         "Dirt bike"
       ],
       "status": "Hired on the company’s own discount and handed a dead man’s kit — SlugHead Krell’s combat shotgun and dirt bike came straight out of the stash, so twenty credits bought a hundred and forty of fighter. What the dirt bike does to his Movement is not written down anywhere we have."
+    },
+    {
+      "id": 9,
+      "name": "Mungo Meat-Fist",
+      "archetype": "'Zerker",
+      "keywords": [
+        "Brute",
+        "Loner"
+      ],
+      "rating": 220,
+      "xp": 25,
+      "stats": [
+        "4\"",
+        "3+",
+        "6+",
+        "6",
+        "5",
+        "4",
+        "2",
+        "3",
+        "6+",
+        "6",
+        "7",
+        "6",
+        "4"
+      ],
+      "weapons": [
+        {
+          "name": "Mutated fists & bone spurs",
+          "sr": "E",
+          "lr": "-",
+          "str": "S+1",
+          "ap": "-2",
+          "l": "2",
+          "traits": [
+            "Knockback (6+)",
+            "Melee"
+          ]
+        }
+      ],
+      "skills": [],
+      "rules": [
+        "Furious Charge",
+        "Combat Chems Stash"
+      ],
+      "wargear": [],
+      "status": "Two hundred and twenty credits, which is the most Sumptown has ever spent on one body. Strength six before the fists add one and Furious Charge adds another, so he charges at eight with three attacks and D3 more if he takes the chems — unless the chem die comes up a natural one, which drops him to a single attack for the round. The book will not let him carry anything else, ever."
     }
   ]
 }
