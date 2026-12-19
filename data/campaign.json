@@ -255,7 +255,7 @@
       }
     },
     {
-      "rating": 1965,
+      "rating": 2015,
       "motto": "",
       "id": "archeo-3",
       "name": "Archeo-Acquisitions Team 3",
@@ -3598,7 +3598,7 @@
       "gang": "archeo-3",
       "amount": -50,
       "what": "Heugh “Goblin” Maan hired (Agitator, hanger-on)",
-      "audit": "The credits are spent and the hire is recorded, but he is not on the roster yet: the Agitator profile is in a book we have not transcribed. Fifty credits of rating are waiting on it — the company reads 1965 here and 2015 once he has a statline."
+      "audit": "Fifty credits, and the Agitator is out of Most Wanted rather than the Van Saar list — an unaffiliated hanger-on, which means no Van Saar gang rule reaches him, so Las Experts does not touch his laspistol. Agitate the Masses is the reason to have him: declared when the crews are chosen, D3 reputation on a win, a point given away and a point handed to the other side on a loss. He can work a territory the rest of the time, which is a hanger-on who pays for himself."
     },
     {
       "id": "l2-archeo-grav-cutter",
@@ -5373,6 +5373,14 @@
       "gang": "archeo-3",
       "fighter": "0 (Reil Volen)",
       "action": "Advancement roll: 8"
+    },
+    {
+      "id": "e2-archeo-heugh",
+      "cycle": 2,
+      "gang": "archeo-3",
+      "fighter": "Heugh “Goblin” Maan",
+      "action": "Fresh recruit",
+      "notes": "Sworn in during the post-cycle, so there was no downtime for him to spend. Thirteen experience on the sheet the day he arrived, which is more than three of the Teks who have fought all campaign."
     },
     {
       "id": "e2-archeo-reil-advance",
