@@ -421,7 +421,7 @@
       "keywords": [
         "Prospect"
       ],
-      "rating": 70,
+      "rating": 80,
       "xp": 1,
       "stats": [
         "5\"",
@@ -474,7 +474,9 @@
           ]
         }
       ],
-      "skills": [],
+      "skills": [
+        "Fast Shot"
+      ],
       "rules": [
         "Dauntless"
       ],
