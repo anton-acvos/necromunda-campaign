@@ -288,7 +288,7 @@
       "roster": "data/rosters/precinct-22.json"
     },
     {
-      "rating": 1280,
+      "rating": 1300,
       "motto": "",
       "id": "bjorn-prospectors",
       "name": "Bjorn \"H.C.L.F\" Prospectors Group",
@@ -4958,6 +4958,14 @@
       "action": "Training",
       "xp": 2,
       "notes": "Trained in both cycles and carried off nothing in either. The Exo-Driller put three of Sola Dosis on the floor of I-18 on its own and came back to the shed to practise."
+    },
+    {
+      "id": "e2-bjorn-bowling-ball-advance",
+      "cycle": 2,
+      "gang": "bjorn-prospectors",
+      "fighter": "The Iron Bowling Ball",
+      "action": "Advance: +1 Toughness",
+      "notes": "Twenty credits. The Exo-Driller crossed thirty-seven experience during the cycle, which is the ninth rank, and the rank is what buys the roll — nothing comes off the sheet for it. A ten on the Advancement table offers Strength or Toughness and the player took Toughness, so the machine fights on six. It is the only advance anybody in the company has taken all campaign, and it went to the one fighter on the roster who has never been carried off a floor."
     },
     {
       "id": "e2-bjorn-ironbeard",

@@ -928,7 +928,7 @@ const gangs = [
   { id: 'archeo-3',            name: 'Archeo-Acquisitions Team 3',        short: 'Archeo-3',      house: 'House Van Saar',     color: '#35a9c0', player: 'Gawarges', rating: 1480, roster: 'data/rosters/archeo-3.json' },
   { id: 'mycelium',            name: 'Mycelium Section',                  short: 'Mycelium',      house: 'House Delaque',      color: '#c3bdb2', player: 'Anton', rating: 2045, logo: 'assets/gangs/mycelium.svg', roster: 'data/rosters/mycelium.json' },
   { id: 'precinct-22',         name: 'Precinct 22',                       short: 'Precinct 22',   house: 'Palanite Enforcers', color: '#e8c23a', rating: 1790, roster: 'data/rosters/precinct-22.json' },
-  { id: 'bjorn-prospectors',   name: 'Bjorn "H.C.L.F" Prospectors Group', short: 'Bjorn H.C.L.F', house: 'Ironhead Squats',    color: '#e8822c', player: 'Maxgame107', rating: 1280, roster: 'data/rosters/bjorn-prospectors.json' },
+  { id: 'bjorn-prospectors',   name: 'Bjorn "H.C.L.F" Prospectors Group', short: 'Bjorn H.C.L.F', house: 'Ironhead Squats',    color: '#e8822c', player: 'Maxgame107', rating: 1300, roster: 'data/rosters/bjorn-prospectors.json' },
   { id: 'resource-extraction', name: 'Resource Extraction LLC',           short: 'Resource Ext.', house: 'Ironhead Squats',    color: '#6f9c33', player: 'Almindor', rating: 1425, roster: 'data/rosters/resource-extraction.json' }
 ].map((g) => ({ rating: 1100, motto: '', ...g }));
 
@@ -2005,6 +2005,9 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
     { id: 'e2-bjorn-bowling-ball', cycle: 2, gang: 'bjorn-prospectors', fighter: 'The Iron Bowling Ball',
       action: 'Training', xp: 2,
       notes: 'Trained in both cycles and carried off nothing in either. The Exo-Driller put three of Sola Dosis on the floor of I-18 on its own and came back to the shed to practise.' },
+    { id: 'e2-bjorn-bowling-ball-advance', cycle: 2, gang: 'bjorn-prospectors', fighter: 'The Iron Bowling Ball',
+      action: 'Advance: +1 Toughness',
+      notes: 'Twenty credits. The Exo-Driller crossed thirty-seven experience during the cycle, which is the ninth rank, and the rank is what buys the roll — nothing comes off the sheet for it. A ten on the Advancement table offers Strength or Toughness and the player took Toughness, so the machine fights on six. It is the only advance anybody in the company has taken all campaign, and it went to the one fighter on the roster who has never been carried off a floor.' },
     { id: 'e2-bjorn-ironbeard', cycle: 2, gang: 'bjorn-prospectors', fighter: 'Bjorn Ironbeard',
       action: 'Working a territory',
       notes: 'Fifteen credits. The company lost the Witchseed to Mycelium Section this cycle for a hundred and twenty, and the man whose name is on the company went out collecting to make it back.' },
