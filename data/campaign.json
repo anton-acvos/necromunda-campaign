@@ -255,7 +255,7 @@
       }
     },
     {
-      "rating": 2015,
+      "rating": 2000,
       "motto": "",
       "id": "archeo-3",
       "name": "Archeo-Acquisitions Team 3",
@@ -5356,22 +5356,6 @@
       "fighter": "Krell \"Crackles\" Rache",
       "action": "Advance: Connected",
       "notes": "Fifteen credits, a chosen Secondary. It paid for itself in the same post-cycle: two extra rarity on the Trading Post action, which is half the las cannon."
-    },
-    {
-      "id": "e2-archeo-krell-roll-2",
-      "cycle": 2,
-      "gang": "archeo-3",
-      "fighter": "Krell \"Crackles\" Rache",
-      "action": "Advancement roll: 7",
-      "notes": "The second roll of the cycle for the Archeotek. Our ladder only has him crossing one rank — the book puts a Van Saar Archeotek at forty-nine starting experience, which is where the sheet has him, and forty-nine to sixty-six crosses sixty-one and nothing else. Filed as the player reported it and as it was witnessed; it is the one line of this post-cycle that does not reconcile."
-    },
-    {
-      "id": "e2-archeo-krell-mentor",
-      "cycle": 2,
-      "gang": "archeo-3",
-      "fighter": "Krell \"Crackles\" Rache",
-      "action": "Advance: Mentor",
-      "notes": "Fifteen credits, a chosen Secondary. A Mentor pays a point of experience to somebody standing near him, and Team 3 have two Prospects and a Subtek to spend it on."
     },
     {
       "id": "e2-archeo-spydr-roll",
