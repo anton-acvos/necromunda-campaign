@@ -266,7 +266,7 @@
       "roster": "data/rosters/archeo-3.json"
     },
     {
-      "rating": 2045,
+      "rating": 2075,
       "motto": "",
       "id": "mycelium",
       "name": "Mycelium Section",
@@ -3748,6 +3748,21 @@
       "gang": "mycelium",
       "amount": 35,
       "what": "Repaid by Sola Dosis, early and in full"
+    },
+    {
+      "id": "l2-mycelium-infra-sights",
+      "cycle": 2,
+      "gang": "mycelium",
+      "amount": -30,
+      "gear": [
+        {
+          "item": "Infra-sight",
+          "qty": -3,
+          "value": 10
+        }
+      ],
+      "what": "Infra-sights x3 at 10 each (Fly Agaric, Amanita, Galerina)",
+      "audit": "Ten apiece at TP 0, so three of them cost the Section no rarity and no slot. Fitted to the meltagun, the grav gun and the heavy flamer: a sight is attached to one weapon, not to the fighter. Galerina gets the least of it — a heavy flamer is a Template weapon and will not reach for the extra nine inches of visibility the way the other two will, though it still lets her pick a target in the dark and shoot through smoke."
     },
     {
       "id": "l2-mycelium-doctor",

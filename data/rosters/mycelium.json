@@ -314,7 +314,7 @@
         "Hatred (Ironhead Squats)",
         "Specialist"
       ],
-      "rating": 140,
+      "rating": 150,
       "stats": [
         "6\"",
         "5+",
@@ -363,7 +363,9 @@
         "Hip Shooting"
       ],
       "rules": [],
-      "wargear": [],
+      "wargear": [
+        "Infra-sight (Grav gun)"
+      ],
       "status": "Carried off the second fight for the Long Odds and left hating the whole house for it — Hatred (Ironhead Squats), which is both companies. She ran from Relumen in cycle one without a mark on her; that was the only time. One experience and no skills at the start of the campaign, a Ganger and a Gunner specialist at the end of cycle two.",
       "xp": 1
     },
@@ -376,7 +378,7 @@
         "Fighter",
         "Wyrd"
       ],
-      "rating": 325,
+      "rating": 335,
       "stats": [
         "5\"",
         "3+",
@@ -439,7 +441,9 @@
       "rules": [
         "Master of Whispers"
       ],
-      "wargear": [],
+      "wargear": [
+        "Infra-sight (Meltagun)"
+      ],
       "status": "Carries the only meltagun in the Reach and shoots it on a two. The power sword and the flechette pistol went to Parasol the day he arrived — a straight swap of roles, the older Phantom taking the gun and the newer one the blade.",
       "xp": 37
     },
@@ -450,7 +454,7 @@
       "keywords": [
         "Prospect"
       ],
-      "rating": 140,
+      "rating": 150,
       "stats": [
         "6\"",
         "5+",
@@ -499,7 +503,9 @@
         "Backstab"
       ],
       "rules": [],
-      "wargear": [],
+      "wargear": [
+        "Infra-sight (Heavy flamer)"
+      ],
       "status": "Bought a web gauntlet and gave it to Fly Agaric the same post-cycle, keeping a five-credit fighting knife in the hand the heavy flamer leaves free. Backstab is on the knife already, which is the second weapon running that has made her advance redundant.",
       "xp": 1
     },
