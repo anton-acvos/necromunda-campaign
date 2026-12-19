@@ -581,13 +581,17 @@
           "traits": []
         },
         {
-          "name": "Las cannon (las-projector)",
-          "sr": "",
-          "lr": "",
-          "str": "",
-          "ap": "",
-          "l": "",
-          "traits": []
+          "name": "Lascannon (las-projector)",
+          "sr": "24\"",
+          "lr": "48\"",
+          "str": "10",
+          "ap": "-4",
+          "l": "3",
+          "traits": [
+            "Ammo (5+)",
+            "Damage (2)",
+            "Heavy"
+          ]
         }
       ],
       "skills": [
@@ -599,7 +603,7 @@
         "Refract cloak",
         "Las-projector"
       ],
-      "status": "Two hundred and twenty credits of las cannon and las-projector on a Sniper who spent the cycle working a territory. The cannon came off the Trading Post at four rarity, which is what Krell’s Connected paid for; its profile wants the book it is printed in."
+      "status": "Two hundred and twenty credits of lascannon and las-projector on a Sniper who spent the cycle working a territory to help pay for it. Four rarity off the Trading Post, which is what Krell’s Connected bought. Strength ten, three damage, and Las Experts takes the printed AP of -3 to -4: the hardest single shot in the Reach by a distance."
     },
     {
       "id": 11,

@@ -1377,7 +1377,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       what: 'Territory work \u2014 Olro, Krum, Kirsche at 15 each' },
     { id: 'l2-archeo-las-cannon', cycle: 2, gang: 'archeo-3', amount: -200,
       what: 'Las cannon bought (Krum), 4 TP',
-      audit: 'The one thing the company bought that is not on the House Van Saar equipment list \u2014 it came off the Trading Post at rarity four, and the profile wants the book it is printed in. Everything else matches the list at the price paid: combi-flamer/man-catcher 85, grav-cutter 45, las-projector 20, las sub-carbine 10.' },
+      audit: 'Two hundred credits and four rarity, which is what the Trading Post Addenda in Most Wanted prints: 24\"/48\", Strength 10, AP -3, 3 Lethality, Ammo (5+), Damage (2), Heavy. It is a las weapon, so Las Experts takes it to AP -4 in Van Saar hands. The table marks it with an asterisk and the footnote is not in the text layer of that PDF \u2014 worth checking against the printed page before anybody fires it.' },
     { id: 'l2-archeo-combi', cycle: 2, gang: 'archeo-3', amount: -85,
       what: 'Combi-flamer/man-catcher bought (Yurgen)',
       audit: 'The second. Yurgen was hired in cycle one for 115, which is a Tek at 30 and a combi-flamer/man-catcher at 85, so this is a duplicate of the gun he already carries rather than a replacement for it.' },

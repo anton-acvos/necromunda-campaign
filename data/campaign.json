@@ -3582,7 +3582,7 @@
       "gang": "archeo-3",
       "amount": -200,
       "what": "Las cannon bought (Krum), 4 TP",
-      "audit": "The one thing the company bought that is not on the House Van Saar equipment list — it came off the Trading Post at rarity four, and the profile wants the book it is printed in. Everything else matches the list at the price paid: combi-flamer/man-catcher 85, grav-cutter 45, las-projector 20, las sub-carbine 10."
+      "audit": "Two hundred credits and four rarity, which is what the Trading Post Addenda in Most Wanted prints: 24\"/48\", Strength 10, AP -3, 3 Lethality, Ammo (5+), Damage (2), Heavy. It is a las weapon, so Las Experts takes it to AP -4 in Van Saar hands. The table marks it with an asterisk and the footnote is not in the text layer of that PDF — worth checking against the printed page before anybody fires it."
     },
     {
       "id": "l2-archeo-combi",
