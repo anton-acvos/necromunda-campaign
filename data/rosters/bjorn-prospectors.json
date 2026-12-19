@@ -1,6 +1,6 @@
 {
   "gang": "bjorn-prospectors",
-  "updated": "2026-12-16",
+  "updated": "2026-12-19",
   "note": "Hand-kept, off the player's own sheet. The generator does not touch this file.",
   "fighters": [
     {
@@ -29,7 +29,7 @@
       ],
       "weapons": [
         {
-          "name": "Heavy flamer*",
+          "name": "Ironhead heavy flamer*",
           "sr": "T",
           "lr": "-",
           "str": "5",
@@ -76,6 +76,7 @@
         "Rain of Blows"
       ],
       "rules": [
+        "Dauntless",
         "Sensor Suite"
       ],
       "wargear": [],
@@ -136,7 +137,9 @@
         "Connected",
         "Inspiring"
       ],
-      "rules": [],
+      "rules": [
+        "Dauntless"
+      ],
       "wargear": [
         "Photo-lumens"
       ],
@@ -175,7 +178,7 @@
           "ap": "-1",
           "l": "1",
           "traits": [
-            "Additional Attacks (1)",
+            "Additional Attack (1)",
             "Melee",
             "Power Pack",
             "Shred (6+)"
@@ -212,7 +215,9 @@
         "Fearsome",
         "Inspiring"
       ],
-      "rules": [],
+      "rules": [
+        "Dauntless"
+      ],
       "wargear": [
         "Photo-lumens"
       ],
@@ -260,7 +265,7 @@
         {
           "name": "Ironhead grenade launcher",
           "sr": "6\"",
-          "lr": "24\"",
+          "lr": "12\"",
           "str": "3",
           "ap": "-1",
           "l": "1",
@@ -276,7 +281,9 @@
       "skills": [
         "Hip-shooting"
       ],
-      "rules": [],
+      "rules": [
+        "Dauntless"
+      ],
       "wargear": [
         "Photo-lumens"
       ],
@@ -337,7 +344,9 @@
       "skills": [
         "Medicate"
       ],
-      "rules": [],
+      "rules": [
+        "Dauntless"
+      ],
       "wargear": [
         "Medicae kit",
         "Photo-lumens"
@@ -399,7 +408,9 @@
       "skills": [
         "Hip-shooting"
       ],
-      "rules": [],
+      "rules": [
+        "Dauntless"
+      ],
       "wargear": [],
       "status": null
     },
@@ -423,7 +434,7 @@
         "1",
         "6+",
         "5",
-        "6",
+        "5",
         "5",
         "5"
       ],
@@ -464,7 +475,9 @@
         }
       ],
       "skills": [],
-      "rules": [],
+      "rules": [
+        "Dauntless"
+      ],
       "wargear": [],
       "status": null
     },
@@ -517,7 +530,8 @@
           "traits": [
             "Ammo (3+)",
             "Light",
-            "Rapid Fire (1)"
+            "Rapid Fire (1)",
+            "Reliable"
           ]
         },
         {
@@ -535,7 +549,9 @@
       "skills": [
         "Precision Shot"
       ],
-      "rules": [],
+      "rules": [
+        "Dauntless"
+      ],
       "wargear": [
         "Infra-sight"
       ],

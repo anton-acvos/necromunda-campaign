@@ -3837,7 +3837,7 @@
       "gang": "bjorn-prospectors",
       "amount": -55,
       "what": "Ironhead bolt pistol (Dorin Fyrskyr), replacing the stub gun",
-      "audit": "The pistol is filed on the generic bolt pistol profile — 6\"/12\", Str 4, AP -1, L2, Ammo (3+), Light, Rapid Fire (1). The Ironhead arsenal is in a book nobody has transcribed and the Ironhead stub gun does not match its generic, so this one probably does not either. Seven kinds of Ironhead kit are on sheets across two companies and all of them want checking against it: autogun (Norn), bolt pistol (Dorin Fyrskyr), boltgun (Karl), combat shotgun (Helga), grenade launcher (Kadri Cromson and Daedra), hand flamer (Nate), stub gun (Bjorn Ironbeard, Sven Silverhorn, Vikram Azril, Alric)."
+      "audit": "Settled 2026-12-19 against the Ironhead Squats prospectors list. The Ironhead bolt pistol is 6\"/12\", Strength 4, AP -1, 2 Lethality, Ammo (3+), Light, Rapid Fire (1) and Reliable — the Reliable was missing. Checking the rest of the arsenal at the same time moved four more profiles: the hand flamer never had Rapid Fire, the grenade launcher reaches 12\" and not 24\", and Dauntless was on nobody."
     },
     {
       "id": "l2-income-precinct",

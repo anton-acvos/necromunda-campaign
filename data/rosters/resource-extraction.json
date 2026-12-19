@@ -1,6 +1,6 @@
 {
   "gang": "resource-extraction",
-  "updated": "2026-12-15",
+  "updated": "2026-12-19",
   "note": "Hand-kept, off the player's own sheet. The generator does not touch this file.",
   "fighters": [
     {
@@ -57,7 +57,9 @@
         "Inspiring",
         "Iron Will"
       ],
-      "rules": [],
+      "rules": [
+        "Dauntless"
+      ],
       "wargear": [
         "Photo-lumens",
         "Respirator"
@@ -97,7 +99,7 @@
           "ap": "-",
           "l": "1",
           "traits": [
-            "Additional Attacks (1)",
+            "Additional Attack (1)",
             "Melee",
             "Power Pack"
           ]
@@ -119,7 +121,9 @@
         "Fearsome",
         "Inspiring"
       ],
-      "rules": [],
+      "rules": [
+        "Dauntless"
+      ],
       "wargear": [
         "Exo-Suit",
         "Mesh armour",
@@ -167,7 +171,7 @@
         {
           "name": "Ironhead grenade launcher",
           "sr": "6\"",
-          "lr": "24\"",
+          "lr": "12\"",
           "str": "3",
           "ap": "-1",
           "l": "1",
@@ -184,7 +188,9 @@
         "Inspiring",
         "Unstoppable"
       ],
-      "rules": [],
+      "rules": [
+        "Dauntless"
+      ],
       "wargear": [
         "Photo-lumens"
       ],
@@ -245,7 +251,9 @@
       "skills": [
         "Hip-shooting"
       ],
-      "rules": [],
+      "rules": [
+        "Dauntless"
+      ],
       "wargear": [],
       "status": "Taken off the condensers at the Weeping Still by the Cult and did not stay taken: he got himself out and walked back to company ground on his own, which is the first escape of the campaign. In recovery for it."
     },
@@ -275,7 +283,7 @@
       ],
       "weapons": [
         {
-          "name": "Heavy flamer*",
+          "name": "Ironhead heavy flamer*",
           "sr": "T",
           "lr": "-",
           "str": "5",
@@ -321,6 +329,7 @@
         "Juggernaut"
       ],
       "rules": [
+        "Dauntless",
         "Sensor Suite"
       ],
       "wargear": [],
@@ -346,7 +355,7 @@
         "1",
         "6+",
         "5",
-        "6",
+        "5",
         "5",
         "5"
       ],
@@ -362,7 +371,6 @@
             "Ammo (6+)",
             "Blaze (5+)",
             "Light",
-            "Rapid Fire (1)",
             "Template"
           ]
         },
@@ -380,7 +388,9 @@
         }
       ],
       "skills": [],
-      "rules": [],
+      "rules": [
+        "Dauntless"
+      ],
       "wargear": [
         "Drop rig",
         "Medicae kit"
@@ -407,7 +417,7 @@
         "1",
         "6+",
         "5",
-        "6",
+        "5",
         "5",
         "5"
       ],
@@ -426,7 +436,9 @@
         }
       ],
       "skills": [],
-      "rules": [],
+      "rules": [
+        "Dauntless"
+      ],
       "wargear": [
         "Drop rig",
         "Photo-lumens"
@@ -459,7 +471,7 @@
       ],
       "weapons": [
         {
-          "name": "Boltgun",
+          "name": "Ironhead boltgun",
           "sr": "12\"",
           "lr": "24\"",
           "str": "4",
@@ -467,7 +479,8 @@
           "l": "2",
           "traits": [
             "Ammo (3+)",
-            "Rapid Fire (1)"
+            "Rapid Fire (1)",
+            "Reliable"
           ]
         },
         {
