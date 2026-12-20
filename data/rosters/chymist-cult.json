@@ -1,6 +1,6 @@
 {
   "gang": "chymist-cult",
-  "updated": "2026-12-15",
+  "updated": "2026-12-19",
   "alliance": {
     "name": "Mercator Nautica",
     "value": 260,
@@ -16,7 +16,7 @@
       "keywords": [
         "Leader"
       ],
-      "rating": 240,
+      "rating": 190,
       "xp": 73,
       "stats": [
         "5\"",
@@ -59,17 +59,6 @@
             "Toxin (3+)",
             "Shred (6+)"
           ]
-        },
-        {
-          "name": "Throwing knife",
-          "sr": "3\"",
-          "lr": "6\"",
-          "str": "S",
-          "ap": "-1",
-          "l": "1",
-          "traits": [
-            "Toxin (5+)"
-          ]
         }
       ],
       "skills": [
@@ -78,10 +67,8 @@
         "Two-weapon Fighter"
       ],
       "rules": [],
-      "wargear": [
-        "Mesh armour"
-      ],
-      "status": "Enfeebled off the Weeping Still and a point of Toughness with it, and her own Rogue Doc spent the whole downtime cutting it out and putting machinery in. The Chem Mother walks into cycle three whole. Nobody else in the Cult who went down got that. Both poisons have gone off her belt and onto other people, which leaves her two plain stiletto knives and the Two-weapon Fighting to use them with — she emptied both at the Weeping Still anyway, and went down three times doing it."
+      "wargear": [],
+      "status": "Enfeebled off the Weeping Still and a point of Toughness with it, and her own Rogue Doc spent the whole downtime cutting it out and putting machinery in. The Chem Mother walks into cycle three whole. Nobody else in the Cult who went down got that. Both poisons have gone off her belt and onto other people, which leaves her two plain stiletto knives and the Two-weapon Fighting to use them with — she emptied both at the Weeping Still anyway, and went down three times doing it. Sold her throwing knife and handed her mesh armour to Caterina, which leaves the Chem Mother in no armour at all and two stiletto knives."
     },
     {
       "id": 2,
@@ -90,7 +77,7 @@
       "keywords": [
         "Champion"
       ],
-      "rating": 205,
+      "rating": 255,
       "xp": 49,
       "stats": [
         "5\"",
@@ -131,6 +118,40 @@
           "traits": [
             "Toxin (5+)"
           ]
+        },
+        {
+          "name": "Shotgun — scatter ammo",
+          "sr": "4\"",
+          "lr": "8\"",
+          "str": "3",
+          "ap": "-",
+          "l": "1",
+          "traits": [
+            "Rapid Fire (2)"
+          ]
+        },
+        {
+          "name": "Shotgun — solid ammo",
+          "sr": "8\"",
+          "lr": "16\"",
+          "str": "4",
+          "ap": "-",
+          "l": "1",
+          "traits": [
+            "Knockback (5+)"
+          ]
+        },
+        {
+          "name": "Shotgun — acid ammo",
+          "sr": "4\"",
+          "lr": "8\"",
+          "str": "3",
+          "ap": "-1",
+          "l": "1",
+          "traits": [
+            "Blaze (5+)",
+            "Rapid Fire (1)"
+          ]
         }
       ],
       "skills": [
@@ -153,7 +174,7 @@
       "keywords": [
         "Ganger"
       ],
-      "rating": 160,
+      "rating": 150,
       "xp": 19,
       "stats": [
         "5\"",
@@ -182,17 +203,6 @@
             "Melee",
             "Toxin (3+)",
             "Shred (6+)"
-          ]
-        },
-        {
-          "name": "Throwing knife",
-          "sr": "3\"",
-          "lr": "6\"",
-          "str": "S",
-          "ap": "-1",
-          "l": "1",
-          "traits": [
-            "Toxin (5+)"
           ]
         },
         {
@@ -225,7 +235,7 @@
         "Ganger",
         "Loner"
       ],
-      "rating": 170,
+      "rating": 220,
       "xp": 19,
       "stats": [
         "5\"",
@@ -268,7 +278,8 @@
       ],
       "wargear": [
         "Mesh armour",
-        "Irradiating"
+        "Irradiating",
+        "Refractor field"
       ],
       "status": "Died at the Last Round in cycle one and was raised as a Death-Maiden, which is why she is a point of Toughness above a Blade Maiden. Carries the Irradiating off the Chem Mother’s belt, on a Khimerix sting already Toxin (3+) and Shred (6+) by the Cult’s own Deadly Poisons rule. Enfeebled off the Weeping Still the same night as Carmine, and the only difference between them is that one of them had a doctor spend his downtime on her."
     },
@@ -279,7 +290,7 @@
       "keywords": [
         "Ganger"
       ],
-      "rating": 140,
+      "rating": 190,
       "xp": 19,
       "stats": [
         "5\"",
@@ -319,6 +330,40 @@
           "l": "1",
           "traits": [
             "Toxin (5+)"
+          ]
+        },
+        {
+          "name": "Shotgun — scatter ammo",
+          "sr": "4\"",
+          "lr": "8\"",
+          "str": "3",
+          "ap": "-",
+          "l": "1",
+          "traits": [
+            "Rapid Fire (2)"
+          ]
+        },
+        {
+          "name": "Shotgun — solid ammo",
+          "sr": "8\"",
+          "lr": "16\"",
+          "str": "4",
+          "ap": "-",
+          "l": "1",
+          "traits": [
+            "Knockback (5+)"
+          ]
+        },
+        {
+          "name": "Shotgun — acid ammo",
+          "sr": "4\"",
+          "lr": "8\"",
+          "str": "3",
+          "ap": "-1",
+          "l": "1",
+          "traits": [
+            "Blaze (5+)",
+            "Rapid Fire (1)"
           ]
         }
       ],
@@ -526,7 +571,7 @@
       "keywords": [
         "Prospect"
       ],
-      "rating": 90,
+      "rating": 185,
       "xp": 4,
       "stats": [
         "6\"",
@@ -545,27 +590,16 @@
       ],
       "weapons": [
         {
-          "name": "Stiletto knife",
+          "name": "Power sword",
           "sr": "E",
           "lr": "-",
-          "str": "-",
-          "ap": "-",
+          "str": "S",
+          "ap": "-2",
           "l": "1",
           "traits": [
+            "Breaching (6+)",
             "Melee",
-            "Toxin (3+)"
-          ]
-        },
-        {
-          "name": "Throwing knives",
-          "sr": "6\"",
-          "lr": "12\"",
-          "str": "-",
-          "ap": "-",
-          "l": "1",
-          "traits": [
-            "Ammo (3+)",
-            "Toxin (4+)"
+            "Parry"
           ]
         }
       ],
@@ -575,8 +609,11 @@
         "Sprint"
       ],
       "rules": [],
-      "wargear": [],
-      "status": "Recruited in cycle one for thirty-five and carried off the Fallen Dome with a grievous wound in her first full cycle, which did not stop her taking two levels off it. Base experience corrected from 8 to the book’s 4 — the sheet had been carrying part of what the log already credits."
+      "wargear": [
+        "Mesh armour",
+        "Refractor field"
+      ],
+      "status": "Carried a stiletto and a handful of throwing knives into cycle two and comes out of it holding a power sword, Carmine’s mesh and a refractor field. The Chem Mother gave up her own armour to dress the apprentice: ninety credits of fighter became a hundred and eighty-five in one post-cycle, which is the largest single step anybody in the Reach has taken."
     },
     {
       "id": 11,

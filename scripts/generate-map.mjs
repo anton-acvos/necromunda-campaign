@@ -924,7 +924,7 @@ function allianceOf(rosterPath) {
 
 const gangs = [
   { id: 'sumptown',            name: 'Sumptown Industries',               short: 'Sumptown',      house: 'House Goliath',      color: '#e03131', player: 'C0dy', rating: 1520, roster: 'data/rosters/sumptown.json' },
-  { id: 'chymist-cult',        name: "'Sola Dosis' Chymist Cult",         short: 'Sola Dosis',    house: 'House Escher',       color: '#9d7ad4', logo: 'assets/gangs/chymist-cult.webp', player: 'AmaraTheSilent', rating: 1760, roster: 'data/rosters/chymist-cult.json' },
+  { id: 'chymist-cult',        name: "'Sola Dosis' Chymist Cult",         short: 'Sola Dosis',    house: 'House Escher',       color: '#9d7ad4', logo: 'assets/gangs/chymist-cult.webp', player: 'AmaraTheSilent', rating: 1945, roster: 'data/rosters/chymist-cult.json' },
   { id: 'archeo-3',            name: 'Archeo-Acquisitions Team 3',        short: 'Archeo-3',      house: 'House Van Saar',     color: '#35a9c0', player: 'Gawarges', rating: 2000, roster: 'data/rosters/archeo-3.json' },
   { id: 'mycelium',            name: 'Mycelium Section',                  short: 'Mycelium',      house: 'House Delaque',      color: '#c3bdb2', player: 'Anton', rating: 2080, logo: 'assets/gangs/mycelium.svg', roster: 'data/rosters/mycelium.json' },
   { id: 'precinct-22',         name: 'Precinct 22',                       short: 'Precinct 22',   house: 'Palanite Enforcers', color: '#e8c23a', rating: 1790, roster: 'data/rosters/precinct-22.json' },
@@ -1356,6 +1356,25 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
     { id: 'l2-chymist-stiletto-out', cycle: 2, gang: 'chymist-cult',
       gear: [{ item: 'Stiletto knife', qty: -1, value: 25 }],
       what: 'Stiletto knife issued — Caterina' },
+
+    { id: 'l2-chymist-knives-sold', cycle: 2, gang: 'chymist-cult', amount: 28,
+      gear: [{ item: 'Throwing knife', qty: -3, value: 10, note: 'sold' },
+             { item: 'Stiletto knife', qty: -1, value: 25, note: 'sold' }],
+      what: 'Knives sold x4 — Carmine, Caterina x2, Marie',
+      audit: 'Three throwing knives at ten fetch five apiece. The stiletto cost twenty-five and half of twenty-five is twelve and a half, which rounds up to thirteen: twenty-eight, not the twenty-seven and a half the player reckoned. Half credits do not exist, and an odd half rounds up, so the Cult are half a credit better off than their own sheet says.' },
+    { id: 'l2-chymist-mesh-moved', cycle: 2, gang: 'chymist-cult',
+      gear: [{ item: 'Mesh armour', qty: -1, value: 40, note: 'moved' }],
+      what: 'Mesh armour moved — Carmine to Caterina. No credits changed hands; the forty travels with the plate' },
+    { id: 'l2-chymist-shotguns', cycle: 2, gang: 'chymist-cult', amount: -100,
+      gear: [{ item: 'Shotgun with solid, scatter and acid ammo', qty: -2, value: 50 }],
+      what: 'Shotguns x2 at 50 each (Curie, Jean) — 35 for the gun, 15 for the acid ammo',
+      audit: 'The shotgun is TP 0 and the acid ammo is on the House Escher list at plus fifteen, so neither costs the Cult a rarity slot. Scatter and solid are the generic post profiles and check out. The acid profile is the player’s own — four and eight inches, Strength 3, AP -1, Blaze (5+) and Rapid Fire (1) — and is not in any page we hold, so it wants checking against the book before it is fired in anger.' },
+    { id: 'l2-chymist-power-sword', cycle: 2, gang: 'chymist-cult', amount: -40,
+      what: 'Power sword (Caterina)' },
+    { id: 'l2-chymist-refractors', cycle: 2, gang: 'chymist-cult', amount: -100,
+      gear: [{ item: 'Refractor field', qty: -2, value: 50 }],
+      what: 'Refractor fields x2 at 50 each (Caterina, Rosalyn)',
+      audit: 'The player is right that a refractor field stacks: the card says it may be combined with other armour and field armour, so Caterina and Rosalyn each have mesh and a 5+ invulnerable on top. A natural 1 on the field burns it out for the rest of the battle.' },
 
     /* The price of the settlement itself, on top of what each half of it
        paid out. The Enforcers wanted the Writ Room more than Team 3
