@@ -963,6 +963,13 @@
     showTab('campaign');
     var row = document.getElementById('log-' + id);
     if (!row) return;
+    /* The row may sit in a cycle the log has folded away. Open every
+       details above it before scrolling, or we scroll to nothing. */
+    var up = row.parentNode;
+    while (up && up.nodeType === 1) {
+      if (up.tagName === 'DETAILS') up.open = true;
+      up = up.parentNode;
+    }
     if (row.scrollIntoView) row.scrollIntoView({ block: 'center' });
     row.classList.remove('is-flash');
     /* reading offsetWidth restarts the animation on a second click */
@@ -1448,8 +1455,21 @@
       return wrap;
     }
 
-    var list = h('ol', 'log-list');
-    rows.forEach(function (b) {
+    /* A cycle is the unit the table thinks in, so the log opens on the one
+       being played and folds the rest away behind a count. Nothing is
+       dropped and every row keeps its anchor, so a link from a territory or
+       a fighter still finds a game fought in the first cycle. */
+    var now = (state.data.campaign || {}).cycle;
+    var earlier = [];
+    if (now != null) {
+      rows = rows.filter(function (b) {
+        if (b.cycle == null || b.cycle >= now) return true;
+        earlier.push(b);
+        return false;
+      });
+    }
+
+    function logRow(b) {
       var row = h('li', 'log-row');
       if (b.id) row.id = 'log-' + b.id;
       var when = whenOf(b.cycle);
@@ -1493,10 +1513,25 @@
         row.appendChild(sides);
       }
 
-      list.appendChild(row);
-    });
+      return row;
+    }
 
+    var list = h('ol', 'log-list');
+    rows.forEach(function (b) { list.appendChild(logRow(b)); });
     wrap.appendChild(list);
+
+    if (earlier.length) {
+      var box = h('details', 'fold is-log');
+      box.appendChild(h('summary', 'fold-summary',
+        earlier.length + (earlier.length === 1 ? ' game' : ' games') +
+        ' from earlier cycles'));
+      var body = h('div', 'fold-body');
+      var old = h('ol', 'log-list');
+      earlier.forEach(function (b) { old.appendChild(logRow(b)); });
+      body.appendChild(old);
+      box.appendChild(body);
+      wrap.appendChild(box);
+    }
     return wrap;
   }
 
