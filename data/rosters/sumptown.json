@@ -10,11 +10,11 @@
       "keywords": [
         "Leader"
       ],
-      "rating": 290,
+      "rating": 305,
       "xp": 61,
       "stats": [
         "4\"",
-        "3+",
+        "2+",
         "3+",
         "3",
         "4",
@@ -163,10 +163,10 @@
         "Specialist",
         "Heavy"
       ],
-      "rating": 185,
+      "rating": 195,
       "xp": 13,
       "stats": [
-        "4\"",
+        "5\"",
         "4+",
         "4+",
         "3",
@@ -238,7 +238,7 @@
         "Gunner",
         "Hatred (Fly Agaric)"
       ],
-      "rating": 110,
+      "rating": 125,
       "xp": 13,
       "stats": [
         "4\"",
@@ -307,7 +307,8 @@
       ],
       "skills": [
         "Hip-shooting",
-        "Fast Shot"
+        "Fast Shot",
+        "Marksman"
       ],
       "rules": [
         "Furious Charge"
@@ -324,7 +325,7 @@
         "Specialist",
         "Gunner"
       ],
-      "rating": 105,
+      "rating": 110,
       "xp": 13,
       "stats": [
         "4\"",
@@ -380,7 +381,8 @@
         }
       ],
       "skills": [
-        "Hip-shooting"
+        "Hip-shooting",
+        "Bulging Biceps"
       ],
       "rules": [
         "Furious Charge"
