@@ -1293,7 +1293,15 @@
 
   function renderTally() {
     var wrap = h('section', 'tally');
+    /* Only the cycle being played. The tally answers one question — who
+       still owes a game before this cycle closes — and a cycle that has
+       already closed cannot answer it. What happened in an old one is in
+       the log underneath, which still carries every game. */
+    var now = (state.data.campaign || {}).cycle;
     var cycles = cyclesCalled();
+    if (now != null) {
+      cycles = cycles.filter(function (n) { return n >= now; });
+    }
     if (!cycles.length) return wrap;
 
     cycles.forEach(function (n) {
