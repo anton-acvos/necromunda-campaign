@@ -238,7 +238,7 @@
         "Gunner",
         "Hatred (Fly Agaric)"
       ],
-      "rating": 105,
+      "rating": 110,
       "xp": 13,
       "stats": [
         "4\"",
@@ -290,6 +290,18 @@
             "Rapid Fire (1)",
             "Shred (6+)",
             "Template"
+          ]
+        },
+        {
+          "name": "Fighting knife",
+          "sr": "E",
+          "lr": "-",
+          "str": "S",
+          "ap": "-",
+          "l": "1",
+          "traits": [
+            "Backstab",
+            "Melee"
           ]
         }
       ],
@@ -442,7 +454,7 @@
       "keywords": [
         "Ganger"
       ],
-      "rating": 85,
+      "rating": 105,
       "xp": 13,
       "stats": [
         "4\"",
@@ -472,12 +484,12 @@
           ]
         },
         {
-          "name": "Fighting knife",
+          "name": "Cleaver",
           "sr": "E",
           "lr": "-",
           "str": "S",
-          "ap": "-",
-          "l": "1",
+          "ap": "-1",
+          "l": "2",
           "traits": [
             "Melee"
           ]
@@ -497,7 +509,7 @@
       "keywords": [
         "Ganger"
       ],
-      "rating": 140,
+      "rating": 145,
       "xp": 13,
       "stats": [
         "4\"",
@@ -549,6 +561,18 @@
             "Rapid Fire (1)",
             "Shred (6+)",
             "Template"
+          ]
+        },
+        {
+          "name": "Fighting knife",
+          "sr": "E",
+          "lr": "-",
+          "str": "S",
+          "ap": "-",
+          "l": "1",
+          "traits": [
+            "Backstab",
+            "Melee"
           ]
         }
       ],

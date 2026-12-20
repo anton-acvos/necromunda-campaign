@@ -923,7 +923,7 @@ function allianceOf(rosterPath) {
 }
 
 const gangs = [
-  { id: 'sumptown',            name: 'Sumptown Industries',               short: 'Sumptown',      house: 'House Goliath',      color: '#e03131', player: 'C0dy', rating: 1520, roster: 'data/rosters/sumptown.json' },
+  { id: 'sumptown',            name: 'Sumptown Industries',               short: 'Sumptown',      house: 'House Goliath',      color: '#e03131', player: 'C0dy', rating: 1550, roster: 'data/rosters/sumptown.json' },
   { id: 'chymist-cult',        name: "'Sola Dosis' Chymist Cult",         short: 'Sola Dosis',    house: 'House Escher',       color: '#9d7ad4', logo: 'assets/gangs/chymist-cult.webp', player: 'AmaraTheSilent', rating: 1945, roster: 'data/rosters/chymist-cult.json' },
   { id: 'archeo-3',            name: 'Archeo-Acquisitions Team 3',        short: 'Archeo-3',      house: 'House Van Saar',     color: '#35a9c0', player: 'Gawarges', rating: 2000, roster: 'data/rosters/archeo-3.json' },
   { id: 'mycelium',            name: 'Mycelium Section',                  short: 'Mycelium',      house: 'House Delaque',      color: '#c3bdb2', player: 'Anton', rating: 2080, logo: 'assets/gangs/mycelium.svg', roster: 'data/rosters/mycelium.json' },
@@ -1431,6 +1431,16 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
     { id: 'l2-sumptown-monosight', cycle: 2, gang: 'sumptown', amount: -20,
       what: 'Mono-sight off the Trading Post, on the Cog Market\u2019s tech bazaar terms',
       audit: 'Bought but not yet assigned to a fighter, so it is money off the stash and nothing on a sheet. It wants a bearer before it counts toward the rating.' },
+    { id: 'l2-sumptown-wally-cleaver', cycle: 2, gang: 'sumptown', amount: -25,
+      gear: [{ item: 'Cleaver', qty: -1, value: 25 }],
+      what: 'Cleaver bought (Wally Sump-Sucker), fighting knife into the stash' },
+    { id: 'l2-sumptown-knife-moved', cycle: 2, gang: 'sumptown',
+      gear: [{ item: 'Fighting knife', qty: -1, value: 5, note: 'moved' }],
+      what: 'Fighting knife moved \u2014 Wally Sump-Sucker to Grub Knuckle, by way of the stash' },
+    { id: 'l2-sumptown-krang-knife', cycle: 2, gang: 'sumptown', amount: -5,
+      gear: [{ item: 'Fighting knife', qty: -1, value: 5 }],
+      what: 'Fighting knife bought (Krang the Iron Dome)',
+      audit: 'These three lines close the thirty-credit gap exactly. The company read the post-cycle as two hundred and sixty spent against an opening hundred and thirty; this ledger had a hundred and sixty and thirty left over. Two hundred and ninety against a hundred and sixty is nought, which is where the player ends too. The gap was never a missing receipt \u2014 it was the cleaver and the two knives.' },
     /* Sold on, not dug up: the first time a piece of archeotech in the
        Reach has changed hands for credits. A hundred and twenty against
        a hundred and forty of book value. */
@@ -2238,10 +2248,11 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
     { id: 'e2-sumptown-stubs', cycle: 2, gang: 'sumptown', fighter: 'Stubs Johnson',
       action: 'Post-cycle: Work territory' },
     { id: 'e2-sumptown-wally', cycle: 2, gang: 'sumptown', fighter: 'Wally Sump-Sucker',
-      action: 'Post-cycle: Work territory' },
+      action: 'Post-cycle: Work territory',
+      notes: 'Spent his own fifteen and more on a cleaver, and handed his fighting knife down to Grub Knuckle. Same strength, but a point of armour penetration and a second damage die for a man who still has no kills to his name.' },
     { id: 'e2-sumptown-krang', cycle: 2, gang: 'sumptown', fighter: 'Krang the Iron Dome',
       action: 'Fresh recruit',
-      notes: 'Hired on the settlement discount and handed SlugHead Krell\u2019s combat shotgun and dirt bike out of the stash, plus a cleaver. Nothing on him was bought new.' },
+      notes: 'Hired on the settlement discount and handed SlugHead Krell\u2019s combat shotgun and dirt bike out of the stash, plus a cleaver. The only thing bought new for him was a five-credit fighting knife.' },
     { id: 'e2-sumptown-mungo', cycle: 2, gang: 'sumptown', fighter: 'Mungo Meat-Fist',
       action: 'Fresh recruit (Brute)',
       notes: 'Strength six on the sheet, seven with the mutated fists, eight on a charge, and three attacks before the chems add D3 more. The gamble is in the chem die: a natural one drops him to a single attack for the round. Twenty-five experience the day he arrived and a Loner, so he fights at the edge of the crew \u2014 which is what two hundred and twenty credits buys.' },
