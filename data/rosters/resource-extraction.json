@@ -264,11 +264,11 @@
       "keywords": [
         "Brute"
       ],
-      "rating": 290,
+      "rating": 320,
       "xp": 25,
       "stats": [
         "5\"",
-        "4+",
+        "3+",
         "3+",
         "4",
         "5",
@@ -326,7 +326,8 @@
       ],
       "skills": [
         "Bulging Biceps",
-        "Juggernaut"
+        "Juggernaut",
+        "Fast Shot"
       ],
       "rules": [
         "Dauntless",
@@ -340,12 +341,14 @@
       "name": "Nate",
       "archetype": "Digger",
       "keywords": [
-        "Prospect"
+        "Ganger",
+        "Specialist",
+        "Scout"
       ],
-      "rating": 200,
+      "rating": 240,
       "xp": 1,
       "stats": [
-        "5\"",
+        "6\"",
         "5+",
         "5+",
         "3",
@@ -387,7 +390,11 @@
           ]
         }
       ],
-      "skills": [],
+      "skills": [
+        "Clamber",
+        "Fearsome",
+        "Iron Jaw"
+      ],
       "rules": [
         "Dauntless"
       ],
@@ -395,7 +402,7 @@
         "Drop rig",
         "Medicae kit"
       ],
-      "status": "Carried off the floor of the Undercroft with a grievous wound, in recovery until somebody sees to it. The first time anybody in the Reach has put him down, after the Long Odds and six injury dice at the Weeping Still."
+      "status": "Put on the floor for the first time in the Undercroft, holding three of Mycelium Section off on his own, and promoted out of Prospect in the downtime that followed."
     },
     {
       "id": 7,
@@ -404,7 +411,7 @@
       "keywords": [
         "Prospect"
       ],
-      "rating": 85,
+      "rating": 90,
       "xp": 1,
       "stats": [
         "5\"",
@@ -418,7 +425,7 @@
         "6+",
         "5",
         "5",
-        "5",
+        "6",
         "5"
       ],
       "weapons": [
@@ -443,7 +450,7 @@
         "Drop rig",
         "Photo-lumens"
       ],
-      "status": "Carried out of the Long Odds in critical condition. Without a doctor before the cycle turns, the company lose him."
+      "status": "Carried out of the Long Odds in critical condition and stabilised at the doctor’s for thirty credits. Hobbled for it."
     },
     {
       "id": 8,
@@ -452,7 +459,7 @@
       "keywords": [
         "Hanger-on"
       ],
-      "rating": 115,
+      "rating": 130,
       "xp": 13,
       "stats": [
         "5\"",
@@ -498,7 +505,8 @@
         }
       ],
       "skills": [
-        "Munitioneer"
+        "Munitioneer",
+        "Iron Will"
       ],
       "rules": [
         "Gun-smith"

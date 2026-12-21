@@ -299,7 +299,7 @@
       "roster": "data/rosters/bjorn-prospectors.json"
     },
     {
-      "rating": 1425,
+      "rating": 1515,
       "motto": "",
       "id": "resource-extraction",
       "name": "Resource Extraction LLC",
@@ -3823,6 +3823,29 @@
       "audit": "These three lines close the thirty-credit gap exactly. The company read the post-cycle as two hundred and sixty spent against an opening hundred and thirty; this ledger had a hundred and sixty and thirty left over. Two hundred and ninety against a hundred and sixty is nought, which is where the player ends too. The gap was never a missing receipt — it was the cleaver and the two knives."
     },
     {
+      "id": "l2-income-resource-extraction",
+      "cycle": 2,
+      "gang": "resource-extraction",
+      "amount": 160,
+      "what": "Cycle two income — 90 off the ground and 70 for seven reputation",
+      "audit": "The company hold five pieces of ground and four of them paid: the Scrap Shoals at twenty-five, Hollowbore at twenty-five, the Brass Stair at twenty and the Weeping Still at twenty. Holestead is the stronghold and would have paid twenty with it, and the company took its boon instead — a ganger at twenty-five credits off — which is why the ground reads ninety rather than a hundred and ten. The Weeping Still is the one holding that pays its bare number: three held steps out from Holestead and the infrastructure rule only reaches two. Seven reputation at ten a point is the other seventy, and that seven is the highest standing in the Reach."
+    },
+    {
+      "id": "l2-resource-doc-norn",
+      "cycle": 2,
+      "gang": "resource-extraction",
+      "amount": -30,
+      "what": "Doctor’s visit (Norn), carried in by Daedra"
+    },
+    {
+      "id": "l2-resource-doc-helga",
+      "cycle": 2,
+      "gang": "resource-extraction",
+      "amount": -80,
+      "what": "Doctor’s visit (Helga) with the fifty-credit surcharge, carried in by Karl",
+      "audit": "Thirty for the table and fifty to add one to the die. Helga rolled a three, which is the stabilised band and a lasting injury with it; the four it became is a clean recovery. The fifty bought the exo-rig out of the injury table outright. Norn went in for the bare thirty on a two, rolled a three off the fifties lines, and walks an inch slower for the rest of the campaign — which is the whole argument for the surcharge in one post-cycle."
+    },
+    {
       "id": "l2-mycelium-witchseed",
       "cycle": 2,
       "gang": "mycelium",
@@ -5729,6 +5752,134 @@
       "fighter": "Runt-biter",
       "action": "Advance: Bull Charge (random)",
       "notes": "Five credits, drawn rather than chosen. One on a D6 is the first skill in Brawn, which is Bull Charge: on a charge his close combat weapons gain Knockback (6+) and resolve at one Strength higher. A charging cleaver at Strength four with Furious Charge already on the card is the single most violent thing a Sumptown ganger can do, and the dice handed it to the man who found the evidence in the Powder Room."
+    },
+    {
+      "id": "e2-resource-karl-escort",
+      "cycle": 2,
+      "gang": "resource-extraction",
+      "fighter": "Karl",
+      "action": "Medical escort: Helga"
+    },
+    {
+      "id": "e2-resource-daedra-escort",
+      "cycle": 2,
+      "gang": "resource-extraction",
+      "fighter": "Daedra",
+      "action": "Medical escort: Norn"
+    },
+    {
+      "id": "e2-resource-helga-doc",
+      "cycle": 2,
+      "gang": "resource-extraction",
+      "fighter": "Helga",
+      "action": "Full recovery",
+      "notes": "Helga charged Claire down across the condenser floor in the exo-rig, put the Gun Maiden out of the fight and was carried off it herself in critical condition. A three on the doctor’s table is the band that stabilises and maims; the fifty-credit surcharge made it a four and she walks away clean. The Exo Master is the only fighter in the Reach to have gone in critical and come out with nothing on the card."
+    },
+    {
+      "id": "e2-resource-norn-doc",
+      "cycle": 2,
+      "gang": "resource-extraction",
+      "fighter": "Norn",
+      "action": "To the doc",
+      "injury": "Hobbled (-1 Movement)",
+      "notes": "Mycelium Section left him on the floor of the Long Odds in critical condition and the company paid the bare thirty. A two stabilises and maims, and the three off the fifties lines is Hobbled. The Digger keeps his place in the gang and loses an inch of it — the second Hobbled of the cycle, after Chain-tooth Dax in the Lower Yard, and the second argument this post-cycle made for the fifty credits Helga got and he did not."
+    },
+    {
+      "id": "e2-resource-nate-recovery",
+      "cycle": 2,
+      "gang": "resource-extraction",
+      "fighter": "Nate",
+      "action": "In recovery — no action",
+      "notes": "A grievous wound out of the Undercroft, which is not a critical injury and needs no doctor. He spends the cycle on his back and still comes out of it the most improved fighter in the Reach."
+    },
+    {
+      "id": "e2-resource-alric-recovery",
+      "cycle": 2,
+      "gang": "resource-extraction",
+      "fighter": "Alric",
+      "action": "In recovery — no action"
+    },
+    {
+      "id": "e2-resource-bob-training",
+      "cycle": 2,
+      "gang": "resource-extraction",
+      "fighter": "Bob",
+      "xp": 2,
+      "action": "Training",
+      "notes": "Fifty-six experience to fifty-eight. The Exo-Driller has trained in both cycles and is the only fighter in the Reach who has."
+    },
+    {
+      "id": "e2-resource-jack-training",
+      "cycle": 2,
+      "gang": "resource-extraction",
+      "fighter": "Jack",
+      "xp": 2,
+      "action": "Training",
+      "notes": "Twenty to twenty-two. The Ammo-Jack crossed level six on the way."
+    },
+    {
+      "id": "e2-resource-bob-advance-1",
+      "cycle": 2,
+      "gang": "resource-extraction",
+      "fighter": "Bob",
+      "action": "Advance: Fast Shot",
+      "notes": "Fifteen credits, a Secondary. Shooting is Secondary for a Vartijan Exo-Driller, so the seven or eight that buys it is the cheapest roll that reaches. Bob went from level eight to level ten inside one cycle, which is two ranks and two rolls, and nobody else in the Reach gained two this downtime except Nate on the same sheet."
+    },
+    {
+      "id": "e2-resource-bob-advance-2",
+      "cycle": 2,
+      "gang": "resource-extraction",
+      "fighter": "Bob",
+      "action": "Advance: Weapon Skill +1",
+      "notes": "Fifteen credits. 4+ to 3+ on three hundred and twenty credits of exo-rig that already carries Juggernaut and Bulging Biceps. The player rolled both of these on physical dice, which is worth recording because the two together are the heaviest downtime any single fighter has had in two cycles."
+    },
+    {
+      "id": "e2-resource-nate-advance-1",
+      "cycle": 2,
+      "gang": "resource-extraction",
+      "fighter": "Nate",
+      "action": "Advance: Movement +1",
+      "notes": "Ten credits. Five inches to six, on a Digger who already had the longest legs in the company."
+    },
+    {
+      "id": "e2-resource-nate-advance-2",
+      "cycle": 2,
+      "gang": "resource-extraction",
+      "fighter": "Nate",
+      "action": "Advance: Fearsome",
+      "notes": "Fifteen credits, a Secondary off Brawn, which is the only Secondary set a Digger has. The third Fearsome in the Reach after Kizzmekia and Helga."
+    },
+    {
+      "id": "e2-resource-nate-advance-3",
+      "cycle": 2,
+      "gang": "resource-extraction",
+      "fighter": "Nate",
+      "action": "Advance: Iron Jaw",
+      "notes": "Fifteen credits, the second Secondary off Brawn in the same downtime. Toughness counts as two higher against a close combat hit with no armour penetration, which on a three-toughness Prospect is the difference between being punched down and not."
+    },
+    {
+      "id": "e2-resource-nate-promote",
+      "cycle": 2,
+      "gang": "resource-extraction",
+      "fighter": "Nate",
+      "action": "Promoted: Ganger, Scout specialist (Clamber)",
+      "notes": "The third promotion in the Reach and the first outside Mycelium Section. Sixteen experience is level five, level five is a rank, and a rank is where a Prospect stops being one — nothing is rolled for it and the specialism brings its own skill, so Clamber comes with Scout rather than off a set a Digger can reach. Nate was written down with one experience and no skills at the start of the campaign. He finishes cycle two with sixteen, four skills, six inches of movement and two hundred and forty credits against the two hundred he was carrying, having been put on the floor for the first time in the Undercroft holding three of Mycelium Section off on his own."
+    },
+    {
+      "id": "e2-resource-norn-advance",
+      "cycle": 2,
+      "gang": "resource-extraction",
+      "fighter": "Norn",
+      "action": "Advance: Willpower +1",
+      "notes": "Five credits. Five to six on the Digger who came off the floor of the Long Odds in critical condition and lost an inch at the doctor’s. The rank and the limp came out of the same night."
+    },
+    {
+      "id": "e2-resource-jack-advance",
+      "cycle": 2,
+      "gang": "resource-extraction",
+      "fighter": "Jack",
+      "action": "Advance: Iron Will",
+      "notes": "Filed at fifteen credits, which assumes Savant is a Secondary set for an Ammo-Jack. No skill access table we hold covers the Ammo-Jack, and the roll was not reported, so if Savant is Primary for him this is ten and the company is five credits lighter. Iron Will is the second in the gang after Karl’s."
     },
     {
       "id": "e2-bjorn-alaric-roll",
