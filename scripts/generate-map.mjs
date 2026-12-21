@@ -1502,7 +1502,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
        words did not mention interest. */
     { id: 'l2-chymist-clan-loan', cycle: 2, gang: 'chymist-cult', amount: 250,
       what: 'Clan loan secured from the Escher clan leaders',
-      audit: 'Two hundred and fifty at twelve per cent a cycle over four cycles. Level repayments come to 82.31 a cycle, 329.23 all told, of which 79.23 is interest; the table version is 85 for three cycles and 72 on the fourth. Which schedule was agreed, and the cycle the first payment falls due, are not yet on the record \u2014 this line is the money arriving, not the debt being served.' },
+      audit: 'Two hundred and fifty at twelve per cent a cycle over four cycles, repaid level. The exact annuity is 82.31 a cycle and the clan rounded it to eighty-two: four payments of eighty-two, three hundred and twenty-eight all told, of which seventy-eight is interest. First payment falls due in cycle three and the last in cycle six, which is the first cycle of the Takeover Phase \u2014 Sola Dosis will still be paying for Pomander when the Reach is being decided. Each payment goes on the ledger as it is made; this line is the money arriving.' },
     { id: 'l2-chymist-loan-back', cycle: 2, gang: 'chymist-cult', amount: -35,
       what: 'Repaid to Mycelium Section, early and in full' },
     { id: 'l2-mycelium-loan-back', cycle: 2, gang: 'mycelium', amount: 35,

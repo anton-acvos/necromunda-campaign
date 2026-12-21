@@ -1745,13 +1745,13 @@
         /* Turning up is proof of being fit to. */
         out = null;
         var c = conditionOf(e.injury);
-        if (c) out = { key: c.key, label: c.label,
+        if (c) out = { key: c.key, label: c.label, at: e.cycle,
                        why: e.injury + ', out of ' + battleName(e.battle) + '.' };
         return;
       }
       var a = e.act.action || '';
       if (a.indexOf('Died') === 0) {
-        out = { key: 'dead', label: 'Dead', why: a + '.' };
+        out = { key: 'dead', label: 'Dead', at: e.cycle, why: a + '.' };
         return;
       }
       if (CLEARS_RECOVERY.some(function (k) { return a.indexOf(k) === 0; })) {
@@ -1764,16 +1764,24 @@
            in recovery, stabilised rather than recovered. */
         var after = conditionOf(e.act.injury);
         out = after
-          ? { key: after.key, label: after.label,
+          ? { key: after.key, label: after.label, at: e.cycle,
               why: e.act.injury + ', off the doctor’s table.' }
           : null;
         return;
       }
       if (a.indexOf('In recovery') === 0) {
-        out = { key: 'recovery', label: 'In recovery',
+        out = { key: 'recovery', label: 'In recovery', at: e.cycle,
                 why: 'Took no end-of-cycle action in cycle ' + e.cycle + '.' };
       }
     });
+    /* Recovery runs to the end of the cycle it was taken in, so a cycle
+       that has closed takes its invalids with it: a fighter whose last
+       word on the subject is a cycle old walks into this one fit, with
+       no entry needed to say so. The characteristic a lasting injury
+       cost them does not come back — that is read off the injury
+       itself and is permanent — only the badge goes. Death and
+       capture have no clock on them and are left where they are. */
+    if (out && out.key === 'recovery' && out.at < now) out = null;
     return out;
   }
 
