@@ -902,7 +902,7 @@ const gateways = [
     discoveredBy: 'bjorn-prospectors',
     contested: false,
     x: gw2[0], y: gw2[1],
-    notes: 'Found by Ironhead prospectors. Two companies have filed property rights over the shaft, neither claim struck out. Nobody has gone past the first chamber.'
+    notes: 'Found by Ironhead prospectors. Two companies have filed property rights over the shaft, neither claim struck out.'
   }
 ];
 
@@ -940,8 +940,8 @@ const data = {
     sector: 'Sector 7-Gamma, Hive Primus',
     edition: 'N26',
     arbitrator: 'Anton',
-    cycle: 2,
-    lastUpdated: '2026-12-19',
+    cycle: 3,
+    lastUpdated: '2026-12-20',
     /* The phase a cycle falls in is worked out from this plan, so there is
        only ever one number to change when the campaign moves on. */
     phases: [
@@ -958,7 +958,7 @@ const data = {
       { id: 'wrap-up',     name: 'Campaign Wrap-up',  cycles: 1, kind: 'finale',
         blurb: 'Final standings, the deep is tallied, and the Reach is called.' }
     ],
-    notice: 'Two ways into the deep section are known. Neither has been walked all the way in.'
+    notice: 'Cycle three closes the Exploration Phase. Thirteen of the eighteen deep holdings have been surveyed, five of those are held, and five are still dark.'
   },
   map: {
     viewBox: (() => {
@@ -972,7 +972,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
     boundary,
     inner: {
       label: 'Uncharted Deep',
-      blurb: 'Sealed until a Tech-Acquisitor party cut their way in and stopped transmitting. Only the border is mapped; what lies inside gets surveyed as gangs push into it.',
+      blurb: 'Sealed until a Tech-Acquisitor party cut their way in and stopped transmitting. Thirteen of the eighteen holdings inside have been surveyed across two cycles of pushing; the last five are still dark.',
       polygon: innerPolygon,
       labelX: deepCentre[0],
       labelY: deepCentre[1]

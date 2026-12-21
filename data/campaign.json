@@ -4,8 +4,8 @@
     "sector": "Sector 7-Gamma, Hive Primus",
     "edition": "N26",
     "arbitrator": "Anton",
-    "cycle": 2,
-    "lastUpdated": "2026-12-19",
+    "cycle": 3,
+    "lastUpdated": "2026-12-20",
     "phases": [
       {
         "id": "exploration",
@@ -47,7 +47,7 @@
         "blurb": "Final standings, the deep is tallied, and the Reach is called."
       }
     ],
-    "notice": "Two ways into the deep section are known. Neither has been walked all the way in."
+    "notice": "Cycle three closes the Exploration Phase. Thirteen of the eighteen deep holdings have been surveyed, five of those are held, and five are still dark."
   },
   "map": {
     "viewBox": "-29 68 1681 1356",
@@ -87,7 +87,7 @@
     ],
     "inner": {
       "label": "Uncharted Deep",
-      "blurb": "Sealed until a Tech-Acquisitor party cut their way in and stopped transmitting. Only the border is mapped; what lies inside gets surveyed as gangs push into it.",
+      "blurb": "Sealed until a Tech-Acquisitor party cut their way in and stopped transmitting. Thirteen of the eighteen holdings inside have been surveyed across two cycles of pushing; the last five are still dark.",
       "polygon": [
         [
           559.83,
@@ -334,7 +334,7 @@
       "contested": false,
       "x": 829.46,
       "y": 343.33,
-      "notes": "Found by Ironhead prospectors. Two companies have filed property rights over the shaft, neither claim struck out. Nobody has gone past the first chamber."
+      "notes": "Found by Ironhead prospectors. Two companies have filed property rights over the shaft, neither claim struck out."
     }
   ],
   "tunnels": [
