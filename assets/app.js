@@ -996,6 +996,16 @@
     return side;
   }
 
+  /* Not every call is answered by a gang. Something that lives down
+     there is still the other side of the fight, so it gets the same
+     slot on the slate as a gang would, without a swatch, because it
+     has no colour on the map and holds no ground. */
+  function adversarySide(name) {
+    var side = h('span', 'slate-side is-adversary');
+    side.appendChild(h('strong', null, name));
+    return side;
+  }
+
   function renderSlate() {
     var cycle = (state.data.campaign || {}).cycle;
     var called = (state.data.challenges || []).filter(function (c) {
@@ -1041,7 +1051,8 @@
       what.appendChild(gangSide(c.challenger));
       what.appendChild(h('span', 'slate-v', 'v'));
       what.appendChild(c.defender ? gangSide(c.defender)
-                                  : h('span', 'slate-side is-waiting', 'nobody yet'));
+                      : c.adversary ? adversarySide(c.adversary)
+                                    : h('span', 'slate-side is-waiting', 'nobody yet'));
 
       var stake = state.byId[c.kind === 'expedition' ? c.target : c.territory];
       what.appendChild(h('span', 'slate-at', 'at'));
@@ -1075,6 +1086,10 @@
      of the deep, or that nobody has been put opposite this one yet. */
   function standingOf(c) {
     var d = c.defender ? gangOf(c.defender) : null;
+    if (!d && c.adversary) {
+      return c.kind === 'expedition' ? c.adversary + ' is what is down there'
+                                     : c.adversary + ' hold it';
+    }
     if (!d) {
       return c.kind === 'expedition' ? 'Nobody paired with it yet'
                                      : 'Defender to be decided';

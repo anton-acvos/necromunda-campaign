@@ -245,6 +245,15 @@ for (const [i, c] of (data.challenges ?? []).entries()) {
   const at = `challenges[${i}]`;
   if (!gangIds.has(c.challenger)) err(`${at}.challenger: unknown gang id "${c.challenger}"`);
   if (c.defender != null && !gangIds.has(c.defender)) err(`${at}.defender: unknown gang id "${c.defender}"`);
+  /* An adversary is whatever is down there that is not a gang. It
+     stands in the defender's place, so having both is a contradiction
+     about who the fight is actually against. */
+  if (c.adversary != null) {
+    if (typeof c.adversary !== 'string' || !c.adversary.trim()) {
+      err(`${at}.adversary: expected a name for whatever is answering`);
+    }
+    if (c.defender) err(`${at}.adversary: set alongside a defender gang, so the other side is named twice`);
+  }
   if (c.status && c.status !== 'open' && c.status !== 'settled') {
     err(`${at}.status: expected "open" or "settled", got ${JSON.stringify(c.status)}`);
   }

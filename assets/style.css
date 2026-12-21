@@ -738,6 +738,11 @@ body {
 .slate-what { font-size: 0.95rem; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
 .slate-side { display: inline-flex; align-items: center; gap: 6px; }
 .slate-side.is-waiting { color: var(--ink-faint); font-style: italic; }
+/* Something that is not a gang gets no swatch, so it keeps the space a
+   swatch would have taken and reads in the colour the memorial uses:
+   whatever is down there is not on anybody's side. */
+.slate-side.is-adversary { color: var(--dead); }
+.slate-side.is-adversary strong { letter-spacing: 0.02em; }
 
 /* the joiners sit back; the three things they join do not */
 .slate-v,
