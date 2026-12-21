@@ -479,6 +479,7 @@
           "ap": "-1",
           "l": "1",
           "traits": [
+            "Additional Attack (1)",
             "Ammo (6+)",
             "Blaze (5+)",
             "Light",
@@ -490,7 +491,7 @@
           "sr": "E",
           "lr": "-",
           "str": "S",
-          "ap": "-",
+          "ap": "-1",
           "l": "1",
           "traits": [
             "Melee",
@@ -505,6 +506,7 @@
           "ap": "-1",
           "l": "1",
           "traits": [
+            "Additional Attack (1)",
             "Ammo (6+)",
             "Blaze (5+)",
             "Light",
@@ -516,7 +518,7 @@
           "sr": "E",
           "lr": "-",
           "str": "S",
-          "ap": "-",
+          "ap": "-1",
           "l": "1",
           "traits": [
             "Melee",
