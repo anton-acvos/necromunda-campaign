@@ -929,7 +929,7 @@ const gangs = [
   { id: 'mycelium',            name: 'Mycelium Section',                  short: 'Mycelium',      house: 'House Delaque',      color: '#c3bdb2', player: 'Anton', rating: 2080, logo: 'assets/gangs/mycelium.svg', roster: 'data/rosters/mycelium.json' },
   { id: 'precinct-22',         name: 'Precinct 22',                       short: 'Precinct 22',   house: 'Palanite Enforcers', color: '#e8c23a', rating: 1790, roster: 'data/rosters/precinct-22.json' },
   { id: 'bjorn-prospectors',   name: 'Bjorn "H.C.L.F" Prospectors Group', short: 'Bjorn H.C.L.F', house: 'Ironhead Squats',    color: '#e8822c', player: 'Maxgame107', rating: 1310, roster: 'data/rosters/bjorn-prospectors.json' },
-  { id: 'resource-extraction', name: 'Resource Extraction LLC',           short: 'Resource Ext.', house: 'Ironhead Squats',    color: '#6f9c33', player: 'Almindor', rating: 1515, roster: 'data/rosters/resource-extraction.json' }
+  { id: 'resource-extraction', name: 'Resource Extraction LLC',           short: 'Resource Ext.', house: 'Ironhead Squats',    color: '#6f9c33', player: 'Almindor', rating: 1790, roster: 'data/rosters/resource-extraction.json' }
 ].map((g) => ({ rating: 1100, motto: '', ...g }));
 
 /* ---------- emit ---------- */
@@ -1460,6 +1460,18 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
     { id: 'l2-resource-doc-helga', cycle: 2, gang: 'resource-extraction', amount: -80,
       what: 'Doctor\u2019s visit (Helga) with the fifty-credit surcharge, carried in by Karl',
       audit: 'Thirty for the table and fifty to add one to the die. Helga rolled a three, which is the stabilised band and a lasting injury with it; the four it became is a clean recovery. The fifty bought the exo-rig out of the injury table outright. Norn went in for the bare thirty on a two, rolled a three off the fifties lines, and walks an inch slower for the rest of the campaign \u2014 which is the whole argument for the surcharge in one post-cycle.' },
+    { id: 'l2-resource-nova', cycle: 2, gang: 'resource-extraction', amount: -190,
+      gear: [{ item: 'Power fist', qty: -1, value: 105 }, { item: 'Storm welder', qty: -1, value: 60 }, { item: 'Infra-sight', qty: -1, value: 10 }],
+      what: 'Nova hired (Exo-Kyn) at 15 after the Holestead discount, with a power fist, a storm welder and an infra-sight for it',
+      audit: 'Forty credits of Prospect for fifteen, which is the boon Holestead paid instead of its twenty \u2014 so the ground income and the recruit are the same decision read twice. A hundred and seventy-five of kit on top. An Exo-Kyn may take Power Pack and Exo Weapons and nothing else, and both the power fist and the storm welder are in the Exo sections, so the restriction holds; the infra-sight is equipment rather than a weapon and is read as outside it. The exo-suit comes with the fighter. She is worth two hundred and fifteen on the day she arrives, because a discount buys a fighter cheaper and does not make them worth less \u2014 the same arithmetic that put Krang on a hundred and forty for twenty credits.' },
+    { id: 'l2-resource-karl-kit', cycle: 2, gang: 'resource-extraction', amount: -111,
+      gear: [{ item: 'Ironhead heavy stubber', qty: -1, value: 80 }, { item: 'Two-handed chainaxe', qty: -1, value: 70 }, { item: 'Infra-sight', qty: -1, value: 10 }, { item: 'Ironhead boltgun', qty: 1, value: 65 }, { item: 'Axe', qty: 1, value: 15 }, { item: 'Photo-lumens', qty: 1, value: 15 }],
+      what: 'Karl re-armed \u2014 heavy stubber, two-handed chainaxe and an infra-sight bought; boltgun, axe and photo-lumens sold',
+      audit: 'A hundred and sixty out, forty-nine back. The three sales are half price rounding up, which is Anton\u2019s rule: the boltgun\u2019s sixty-five makes thirty-three and not thirty-two and a half, and the axe and the lumens make eight apiece off fifteen. The Charter Master goes from a boltgun and an axe to the longest gun in the company and the heaviest axe on the list, and gives up the lumens to do it \u2014 the infra-sight does the same job better and goes on the stubber, which is the only ranged weapon he has left.' },
+    { id: 'l2-resource-daedra-sight', cycle: 2, gang: 'resource-extraction', amount: -2,
+      gear: [{ item: 'Infra-sight', qty: -1, value: 10 }, { item: 'Photo-lumens', qty: 1, value: 15 }],
+      what: 'Daedra trades her photo-lumens for an infra-sight',
+      audit: 'Eight back for the lumens and ten out for the sight, so the whole transaction is two credits and five off the rating. It goes on the grenade launcher, which is the only thing she shoots with. Both Ironhead officers made the same swap in the same post-cycle.' },
     /* Sold on, not dug up: the first time a piece of archeotech in the
        Reach has changed hands for credits. A hundred and twenty against
        a hundred and forty of book value. */
@@ -2344,6 +2356,9 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
     { id: 'e2-resource-jack-advance', cycle: 2, gang: 'resource-extraction', fighter: 'Jack',
       action: 'Advance: Iron Will',
       notes: 'Filed at fifteen credits, which assumes Savant is a Secondary set for an Ammo-Jack. No skill access table we hold covers the Ammo-Jack, and the roll was not reported, so if Savant is Primary for him this is ten and the company is five credits lighter. Iron Will is the second in the gang after Karl\u2019s.' },
+    { id: 'e2-resource-nova', cycle: 2, gang: 'resource-extraction', fighter: 'Nova',
+      action: 'Fresh recruit',
+      notes: 'The second fighter in the Reach bought on a settlement discount this cycle, after Krang the Iron Dome, and the more expensive by a distance: fifteen credits of Prospect carrying a hundred and seventy-five of kit. A power fist is Strength plus three at minus three armour penetration with Damage (2) \u2014 the hardest single swing anybody in the company has \u2014 and the storm welder puts three Rapid Fire dice of Strength five down a template-less sixteen inches, with Unstable on it to make the point that it might go off in her hands. The exo-suit comes with her and makes her immune to Blaze and Rad-phage, which on a fighter carrying an Unstable welder is not decoration. Nerves of Steel comes with the Exo-Kyn as well.' },
     { id: 'e2-bjorn-alaric-roll', cycle: 2, gang: 'bjorn-prospectors', fighter: 'Alaric Drenger',
       action: 'Advancement roll: 6' },
     { id: 'e2-bjorn-alaric-advance', cycle: 2, gang: 'bjorn-prospectors', fighter: 'Alaric Drenger',
