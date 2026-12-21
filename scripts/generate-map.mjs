@@ -1070,7 +1070,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       profile: { range: '12"/24"', lethality: 3, traits: ['Heavy', 'Ammo(5+)', 'Blast(5")', 'Graviton Pulse'] } },
 
     { id: 'taser-goad', roll: 2, name: 'Taser Goad', kind: 'Weapon', holder: null, value: 55,
-      profile: { range: 'E', str: 'S+1', lethality: 1, traits: ['Melee', 'Shock(5+)', 'Concussive(5+)'] } },
+      profile: { range: 'E', str: 'S+1', lethality: 1, traits: ['Melee', 'Parry', 'Shock(5+)', 'Concussive(5+)'] } },
 
     { id: 'servo-arc-claw', name: 'Servo-arc Claw', kind: 'Weapon', holder: 'archeo-3',
       bearer: 'Krell "Crackles" Rache', value: 80,

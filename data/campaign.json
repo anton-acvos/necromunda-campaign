@@ -2580,6 +2580,7 @@
         "lethality": 1,
         "traits": [
           "Melee",
+          "Parry",
           "Shock(5+)",
           "Concussive(5+)"
         ]
