@@ -2402,8 +2402,27 @@
     return repOf(g) * REP_RATE;
   }
 
+  /* What a gang owes this cycle and cannot spend. An obligation runs
+     between two cycles and pays itself off when the last one passes,
+     so nobody has to remember to take it off the card. */
+  function obligationsOf(g) {
+    var now = (state.data.campaign || {}).cycle || 0;
+    return (g.obligations || []).filter(function (o) {
+      return now >= (o.from || 0) && now <= (o.to == null ? Infinity : o.to);
+    });
+  }
+
+  function owedOf(g) {
+    return obligationsOf(g).reduce(function (n, o) { return n + (o.amount || 0); }, 0);
+  }
+
+  /* Income is what a gang actually has to spend at the end of a cycle,
+     which is what the ground and the standing pay less what it owes.
+     A gang servicing a debt is poorer than one that is not, and the
+     number in the corner is the one a player plans against, so the
+     debt comes off it rather than sitting in a footnote. */
   function incomeOf(g) {
-    return groundIncomeOf(g) + repIncomeOf(g);
+    return groundIncomeOf(g) + repIncomeOf(g) - owedOf(g);
   }
 
   function deepHoldingsOf(g) {
@@ -3261,6 +3280,20 @@
         'pays while the Reach thinks well of them and stops when it does not.'));
       wrap.appendChild(repLi);
     }
+
+    /* And what comes straight back off it again. Same shape as the
+       standing line, the other way round, so the two of them and the
+       holdings add up to the figure in the corner. */
+    obligationsOf(g).forEach(function (o) {
+      var li = h('div', 'holding is-standing is-owed standing-tile');
+      var row = h('div', 'holding-row');
+      row.appendChild(h('span', 'holding-name is-plain', o.what));
+      row.appendChild(h('span', 'holding-income', '−' + o.amount + ' cr'));
+      li.appendChild(row);
+      li.appendChild(h('p', 'holding-type',
+        o.note || ('Due every cycle from ' + o.from + ' to ' + o.to + '.')));
+      wrap.appendChild(li);
+    });
 
     card.appendChild(wrap);
 

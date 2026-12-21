@@ -76,7 +76,7 @@
       "keywords": [
         "Champion"
       ],
-      "rating": 265,
+      "rating": 360,
       "xp": 49,
       "stats": [
         "4\"",
@@ -95,28 +95,31 @@
       ],
       "weapons": [
         {
-          "name": "Gem extractor",
+          "name": "Power fist",
           "sr": "E",
           "lr": "-",
-          "str": "S+1",
-          "ap": "-",
-          "l": "1",
+          "str": "S+3",
+          "ap": "-3",
+          "l": "2",
           "traits": [
-            "Additional Attack (1)",
+            "Breaching (6+)",
+            "Concussive (5+)",
+            "Damage (2)",
             "Melee",
-            "Power Pack"
+            "Unwieldy"
           ]
         },
         {
-          "name": "Ironhead combat shotgun",
+          "name": "Storm welder",
           "sr": "8\"",
           "lr": "16\"",
-          "str": "4",
+          "str": "5",
           "ap": "-",
-          "l": "2",
+          "l": "1",
           "traits": [
-            "Knockback (6+)",
-            "Rapid Fire (1)"
+            "Rapid Fire (3)",
+            "Shock (6+)",
+            "Unstable"
           ]
         }
       ],
@@ -129,6 +132,7 @@
       ],
       "wargear": [
         "Exo-Suit",
+        "Infra-sight (Storm welder)",
         "Mesh armour",
         "Respirator",
         "Stimm-slug stash"
@@ -524,7 +528,7 @@
       "keywords": [
         "Prospect"
       ],
-      "rating": 215,
+      "rating": 120,
       "xp": 4,
       "stats": [
         "4\"",
@@ -543,31 +547,28 @@
       ],
       "weapons": [
         {
-          "name": "Power fist",
+          "name": "Gem extractor",
           "sr": "E",
           "lr": "-",
-          "str": "S+3",
-          "ap": "-3",
-          "l": "2",
-          "traits": [
-            "Breaching (6+)",
-            "Concussive (5+)",
-            "Damage (2)",
-            "Melee",
-            "Unwieldy"
-          ]
-        },
-        {
-          "name": "Storm welder",
-          "sr": "8\"",
-          "lr": "16\"",
-          "str": "5",
+          "str": "S+1",
           "ap": "-",
           "l": "1",
           "traits": [
-            "Rapid Fire (3)",
-            "Shock (6+)",
-            "Unstable"
+            "Additional Attack (1)",
+            "Melee",
+            "Power Pack"
+          ]
+        },
+        {
+          "name": "Ironhead combat shotgun",
+          "sr": "8\"",
+          "lr": "16\"",
+          "str": "4",
+          "ap": "-",
+          "l": "2",
+          "traits": [
+            "Knockback (6+)",
+            "Rapid Fire (1)"
           ]
         }
       ],
@@ -578,10 +579,9 @@
         "Dauntless"
       ],
       "wargear": [
-        "Exo-Suit",
-        "Infra-sight (Storm welder)"
+        "Exo-Suit"
       ],
-      "status": "Hired on Holestead’s own discount and handed a hundred and seventy-five credits of kit on the day she arrived."
+      "status": "Hired on Holestead’s own discount and handed the Exo Master’s old kit, so that thirty-five credits of new weaponry went on the fighter who has been using it for two cycles."
     }
   ]
 }

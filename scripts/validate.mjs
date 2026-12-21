@@ -218,6 +218,27 @@ for (const [i, gw] of (data.gateways ?? []).entries()) {
   }
 }
 
+/* --- obligations: what a gang owes every cycle, before it spends --- */
+for (const g of data.gangs ?? []) {
+  const seen = new Set();
+  for (const [i, o] of (g.obligations ?? []).entries()) {
+    const at = `gangs["${g.id}"].obligations[${i}]`;
+    if (!o.id) err(`${at}.id: required`);
+    else if (seen.has(o.id)) err(`${at}.id: duplicate "${o.id}"`);
+    else seen.add(o.id);
+    if (!o.what) err(`${at}.what: required — one line saying what is owed`);
+    if (!Number.isFinite(o.amount) || o.amount <= 0) {
+      err(`${at}.amount: expected a positive number of credits a cycle`);
+    }
+    if (!Number.isInteger(o.from) || o.from < 1) {
+      err(`${at}.from: required — the first cycle it falls due`);
+    }
+    if (o.to != null && (!Number.isInteger(o.to) || o.to < o.from)) {
+      err(`${at}.to: the last cycle it falls due, and not before the first`);
+    }
+  }
+}
+
 /* --- challenges: issued, not yet settled --- */
 const innerIds = new Set(territories.filter((t) => t.section === 'inner').map((t) => t.id));
 for (const [i, c] of (data.challenges ?? []).entries()) {

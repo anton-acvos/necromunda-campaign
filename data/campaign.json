@@ -252,7 +252,17 @@
       "alliance": {
         "name": "Mercator Nautica",
         "value": 260
-      }
+      },
+      "obligations": [
+        {
+          "id": "clan-loan",
+          "what": "Clan loan repayment",
+          "amount": 82,
+          "from": 3,
+          "to": 6,
+          "note": "Two hundred and fifty borrowed from the Escher clan leaders in cycle two at twelve per cent a cycle, repaid level over four. Three hundred and twenty-eight all told. It is more than Sola Dosis draw off their own ground, and against eighty-five a cycle of income it leaves the Cult three credits."
+        }
+      ]
     },
     {
       "rating": 2000,
@@ -3877,8 +3887,8 @@
           "value": 10
         }
       ],
-      "what": "Nova hired (Exo-Kyn) at 15 after the Holestead discount, with a power fist, a storm welder and an infra-sight for it",
-      "audit": "Forty credits of Prospect for fifteen, which is the boon Holestead paid instead of its twenty — so the ground income and the recruit are the same decision read twice. A hundred and seventy-five of kit on top. An Exo-Kyn may take Power Pack and Exo Weapons and nothing else, and both the power fist and the storm welder are in the Exo sections, so the restriction holds. The arbitrator has ruled that it restricts weapons and nothing else, so the infra-sight is hers for the ordinary ten. The exo-suit comes with the fighter. She is worth two hundred and fifteen on the day she arrives, because a discount buys a fighter cheaper and does not make them worth less — the same arithmetic that put Krang on a hundred and forty for twenty credits."
+      "what": "Nova hired (Exo-Kyn) at 15 after the Holestead discount, with a power fist, a storm welder and an infra-sight bought alongside her",
+      "audit": "Forty credits of Prospect for fifteen, which is the boon Holestead paid instead of its twenty — so the ground income and the recruit are the same decision read twice. A hundred and seventy-five of kit on top. An Exo-Kyn may take Power Pack and Exo Weapons and nothing else, and both the power fist and the storm welder are in the Exo sections, so the restriction holds. The arbitrator has ruled that it restricts weapons and nothing else, so the infra-sight is hers for the ordinary ten. The exo-suit comes with the fighter. The kit went to Helga rather than to Nova: the Exo Master takes the power fist, the storm welder and the sight, and the recruit inherits the gem extractor and the Ironhead combat shotgun the Exo Master has been carrying for two cycles. Helga goes to three hundred and sixty and Nova stands up at a hundred and twenty, which is the same four hundred and eighty either way — gear carries its value with it and the company is no richer or poorer for choosing which arm it hangs on. What the choice buys is a power fist on a three-plus Weapon Skill instead of a five-plus."
     },
     {
       "id": "l2-resource-karl-kit",
@@ -5982,7 +5992,7 @@
       "gang": "resource-extraction",
       "fighter": "Nova",
       "action": "Fresh recruit",
-      "notes": "The second fighter in the Reach bought on a settlement discount this cycle, after Krang the Iron Dome, and the more expensive by a distance: fifteen credits of Prospect carrying a hundred and seventy-five of kit. A power fist is Strength plus three at minus three armour penetration with Damage (2) — the hardest single swing anybody in the company has — and the storm welder puts three Rapid Fire dice of Strength five down a template-less sixteen inches, with Unstable on it to make the point that it might go off in her hands. The exo-suit comes with her and makes her immune to Blaze and Rad-phage, which on a fighter carrying an Unstable welder is not decoration. Nerves of Steel comes with the Exo-Kyn as well."
+      "notes": "The second fighter in the Reach bought on a settlement discount this cycle, after Krang the Iron Dome. Fifteen credits of Prospect, and the company did the sensible thing with the hundred and seventy-five of weaponry they bought in the same breath: it went to Helga, who hits on a three, and Nova stands up carrying the gem extractor and the Ironhead combat shotgun the Exo Master handed down. A hundred and twenty credits of Exo-Kyn for fifteen. The exo-suit comes with her and makes her immune to Blaze and Rad-phage; Nerves of Steel comes with the Exo-Kyn as well, and she is outside nothing — Dauntless covers her too."
     },
     {
       "id": "e2-bjorn-alaric-roll",

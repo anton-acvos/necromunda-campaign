@@ -570,6 +570,11 @@ body {
 
 .holding-boon.is-standing { color: var(--warn); opacity: 0.8; }
 
+/* A standing debt reads the other way to a standing income: the number
+   is money leaving, so it takes the colour the memorial uses rather
+   than the one the ground does. */
+.holding.is-owed .holding-income { color: var(--dead); }
+
 .gang-card-rules {
   margin: 0;
   padding: 7px 9px;

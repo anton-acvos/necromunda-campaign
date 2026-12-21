@@ -932,6 +932,21 @@ const gangs = [
   { id: 'resource-extraction', name: 'Resource Extraction LLC',           short: 'Resource Ext.', house: 'Ironhead Squats',    color: '#6f9c33', player: 'Almindor', rating: 1790, roster: 'data/rosters/resource-extraction.json' }
 ].map((g) => ({ rating: 1100, motto: '', ...g }));
 
+/* What a gang owes every cycle before it spends anything.
+
+   Income on a gang card is what the ground and the standing pay, and a
+   gang serving a debt does not get to keep that. The payment is not a
+   ledger line until it is made \u2014 the ledger is money that moved \u2014 so
+   it lives here instead, with the cycles it runs between, and the card
+   works out which of them are live. It stops paying itself off the
+   moment the last cycle passes. */
+const obligations = {
+  'chymist-cult': [
+    { id: 'clan-loan', what: 'Clan loan repayment', amount: 82, from: 3, to: 6,
+      note: 'Two hundred and fifty borrowed from the Escher clan leaders in cycle two at twelve per cent a cycle, repaid level over four. Three hundred and twenty-eight all told. It is more than Sola Dosis draw off their own ground, and against eighty-five a cycle of income it leaves the Cult three credits.' }
+  ]
+};
+
 /* ---------- emit ---------- */
 
 const data = {
@@ -980,7 +995,8 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
   },
   gangs: gangs.map((g) => {
     const a = g.roster ? allianceOf(g.roster) : null;
-    return a ? { ...g, alliance: a } : g;
+    const o = obligations[g.id];
+    return { ...g, ...(a ? { alliance: a } : {}), ...(o ? { obligations: o } : {}) };
   }),
   gateways,
   tunnels: tunnels.map((t) => ({
@@ -1466,8 +1482,8 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       audit: 'Thirty for the table and fifty to add one to the die. Helga rolled a three, which is the stabilised band and a lasting injury with it; the four it became is a clean recovery. The fifty bought the exo-rig out of the injury table outright. Norn went in for the bare thirty on a two, rolled a three off the fifties lines, and walks an inch slower for the rest of the campaign \u2014 which is the whole argument for the surcharge in one post-cycle.' },
     { id: 'l2-resource-nova', cycle: 2, gang: 'resource-extraction', amount: -190,
       gear: [{ item: 'Power fist', qty: -1, value: 105 }, { item: 'Storm welder', qty: -1, value: 60 }, { item: 'Infra-sight', qty: -1, value: 10 }],
-      what: 'Nova hired (Exo-Kyn) at 15 after the Holestead discount, with a power fist, a storm welder and an infra-sight for it',
-      audit: 'Forty credits of Prospect for fifteen, which is the boon Holestead paid instead of its twenty \u2014 so the ground income and the recruit are the same decision read twice. A hundred and seventy-five of kit on top. An Exo-Kyn may take Power Pack and Exo Weapons and nothing else, and both the power fist and the storm welder are in the Exo sections, so the restriction holds. The arbitrator has ruled that it restricts weapons and nothing else, so the infra-sight is hers for the ordinary ten. The exo-suit comes with the fighter. She is worth two hundred and fifteen on the day she arrives, because a discount buys a fighter cheaper and does not make them worth less \u2014 the same arithmetic that put Krang on a hundred and forty for twenty credits.' },
+      what: 'Nova hired (Exo-Kyn) at 15 after the Holestead discount, with a power fist, a storm welder and an infra-sight bought alongside her',
+      audit: 'Forty credits of Prospect for fifteen, which is the boon Holestead paid instead of its twenty \u2014 so the ground income and the recruit are the same decision read twice. A hundred and seventy-five of kit on top. An Exo-Kyn may take Power Pack and Exo Weapons and nothing else, and both the power fist and the storm welder are in the Exo sections, so the restriction holds. The arbitrator has ruled that it restricts weapons and nothing else, so the infra-sight is hers for the ordinary ten. The exo-suit comes with the fighter. The kit went to Helga rather than to Nova: the Exo Master takes the power fist, the storm welder and the sight, and the recruit inherits the gem extractor and the Ironhead combat shotgun the Exo Master has been carrying for two cycles. Helga goes to three hundred and sixty and Nova stands up at a hundred and twenty, which is the same four hundred and eighty either way \u2014 gear carries its value with it and the company is no richer or poorer for choosing which arm it hangs on. What the choice buys is a power fist on a three-plus Weapon Skill instead of a five-plus.' },
     { id: 'l2-resource-karl-kit', cycle: 2, gang: 'resource-extraction', amount: -111,
       gear: [{ item: 'Ironhead heavy stubber', qty: -1, value: 80 }, { item: 'Two-handed chainaxe', qty: -1, value: 70 }, { item: 'Infra-sight', qty: -1, value: 10 }, { item: 'Ironhead boltgun', qty: 1, value: 65 }, { item: 'Axe', qty: 1, value: 15 }, { item: 'Photo-lumens', qty: 1, value: 15 }],
       what: 'Karl re-armed \u2014 heavy stubber, two-handed chainaxe and an infra-sight bought; boltgun, axe and photo-lumens sold',
@@ -2362,7 +2378,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       notes: 'Fifteen credits, a Secondary, settled by the arbitrator \u2014 Savant is a Secondary set for an Ammo-Jack, which no table we hold covers. Iron Will is the second in the company after Karl\u2019s, and the Ammo-Jack is outside Dauntless, so it is the only thing keeping him steady when somebody goes down beside him.' },
     { id: 'e2-resource-nova', cycle: 2, gang: 'resource-extraction', fighter: 'Nova',
       action: 'Fresh recruit',
-      notes: 'The second fighter in the Reach bought on a settlement discount this cycle, after Krang the Iron Dome, and the more expensive by a distance: fifteen credits of Prospect carrying a hundred and seventy-five of kit. A power fist is Strength plus three at minus three armour penetration with Damage (2) \u2014 the hardest single swing anybody in the company has \u2014 and the storm welder puts three Rapid Fire dice of Strength five down a template-less sixteen inches, with Unstable on it to make the point that it might go off in her hands. The exo-suit comes with her and makes her immune to Blaze and Rad-phage, which on a fighter carrying an Unstable welder is not decoration. Nerves of Steel comes with the Exo-Kyn as well.' },
+      notes: 'The second fighter in the Reach bought on a settlement discount this cycle, after Krang the Iron Dome. Fifteen credits of Prospect, and the company did the sensible thing with the hundred and seventy-five of weaponry they bought in the same breath: it went to Helga, who hits on a three, and Nova stands up carrying the gem extractor and the Ironhead combat shotgun the Exo Master handed down. A hundred and twenty credits of Exo-Kyn for fifteen. The exo-suit comes with her and makes her immune to Blaze and Rad-phage; Nerves of Steel comes with the Exo-Kyn as well, and she is outside nothing \u2014 Dauntless covers her too.' },
     { id: 'e2-bjorn-alaric-roll', cycle: 2, gang: 'bjorn-prospectors', fighter: 'Alaric Drenger',
       action: 'Advancement roll: 6' },
     { id: 'e2-bjorn-alaric-advance', cycle: 2, gang: 'bjorn-prospectors', fighter: 'Alaric Drenger',
