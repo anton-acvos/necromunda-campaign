@@ -1000,9 +1000,20 @@
      there is still the other side of the fight, so it gets the same
      slot on the slate as a gang would, without a swatch, because it
      has no colour on the map and holds no ground. */
-  function adversarySide(name) {
+  function adversaryOf(id) {
+    var all = state.data.adversaries || [];
+    for (var i = 0; i < all.length; i++) if (all[i].id === id) return all[i];
+    return null;
+  }
+
+  function adversaryName(id) {
+    var a = adversaryOf(id);
+    return a ? a.name : id;
+  }
+
+  function adversarySide(id) {
     var side = h('span', 'slate-side is-adversary');
-    side.appendChild(h('strong', null, name));
+    side.appendChild(h('strong', null, adversaryName(id)));
     return side;
   }
 
@@ -1070,6 +1081,13 @@
       if (under) body.appendChild(h('p', 'slate-who', under));
       if (c.prize) body.appendChild(h('p', 'slate-prize', c.prize));
       if (c.notes) body.appendChild(h('p', 'slate-note', c.notes));
+      /* A gang has a card of its own to hang a sheet off. Whatever is
+         down there does not, so its sheet hangs off the call. */
+      var adv = c.adversary ? adversaryOf(c.adversary) : null;
+      if (adv) {
+        if (adv.blurb) body.appendChild(h('p', 'slate-note', adv.blurb));
+        if (adv.roster) body.appendChild(rosterFold(adv, null, 'What is down there'));
+      }
 
       row.appendChild(body);
       row.appendChild(h('span', 'tag is-open', 'Outstanding'));
@@ -1087,8 +1105,8 @@
   function standingOf(c) {
     var d = c.defender ? gangOf(c.defender) : null;
     if (!d && c.adversary) {
-      return c.kind === 'expedition' ? c.adversary + ' is what is down there'
-                                     : c.adversary + ' hold it';
+      return c.kind === 'expedition' ? adversaryName(c.adversary) + ' is what is down there'
+                                     : adversaryName(c.adversary) + ' hold it';
     }
     if (!d) {
       return c.kind === 'expedition' ? 'Nobody paired with it yet'
@@ -2742,7 +2760,10 @@
       });
     var rating = fs_.reduce(function (n, f) { return n + (f.rating || 0); }, 0) +
                  allianceWorth(r);
-    parts.push(rating + ' rating');
+    /* A sheet of things nobody bought has no rating, and a nought is a
+       worse answer than saying nothing: it reads as a gang worth
+       nothing rather than as a thing with no price. */
+    if (rating) parts.push(rating + ' rating');
     return parts.join(' \u00b7 ');
   }
 
@@ -3099,9 +3120,10 @@
   }
 
   /* The fold does the fetching, once, the first time it is opened. */
-  function rosterFold(g) {
+  function rosterFold(g, owner, label) {
+    if (owner === undefined) owner = g;
     var box = h('details', 'fold is-roster');
-    var sum = h('summary', 'fold-summary', 'Roster');
+    var sum = h('summary', 'fold-summary', label || 'Roster');
     box.appendChild(sum);
     var host = h('div', 'fold-body');
     host.appendChild(h('p', 'fold-note', 'Reading the sheet\u2026'));
@@ -3111,7 +3133,7 @@
     box.addEventListener('toggle', function () {
       if (!box.open || loaded) return;
       loaded = true;
-      if (rosterCache[g.id]) { fillRoster(host, rosterCache[g.id], g); return; }
+      if (rosterCache[g.id]) { fillRoster(host, rosterCache[g.id], owner); return; }
       fetch(g.roster, { cache: 'no-cache' })
         .then(function (res) {
           if (!res.ok) throw new Error('HTTP ' + res.status);
@@ -3119,8 +3141,8 @@
         })
         .then(function (r) {
           rosterCache[g.id] = r;
-          sum.textContent = 'Roster \u2014 ' + rosterSummary(r);
-          fillRoster(host, r, g);
+          sum.textContent = (label || 'Roster') + ' \u2014 ' + rosterSummary(r);
+          fillRoster(host, r, owner);
         })
         .catch(function (e) {
           loaded = false;

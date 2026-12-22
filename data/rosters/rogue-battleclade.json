@@ -1,0 +1,238 @@
+{
+  "adversary": "rogue-battleclade",
+  "updated": "2026-12-21",
+  "note": "Arbitrator's own, not a gang roster. The arbitrator supplied Movement, Strength, Toughness, Wounds, Attacks, Initiative and Willpower for every model, along with each one's rules; Weapon Skill, Ballistic Skill, Save, Leadership, Cool and Intelligence were filled in to match. Servitors are mindless, so Leadership and Intelligence sit at the bottom of anything on a gang sheet and nothing frightens them, so Cool sits near the top — the auto-proxy is the exception on both counts, because it is the thing doing the thinking. The heavy arc rifle has no profile anywhere in the campaign's records and the one below is a proposal.",
+  "fighters": [
+    {
+      "id": 1,
+      "name": "Kataphron Destroyer",
+      "archetype": "Battle Servitor",
+      "keywords": [
+        "Battleclade",
+        "Heavy"
+      ],
+      "stats": [
+        "4\"",
+        "5+",
+        "4+",
+        "3",
+        "5",
+        "3",
+        "3",
+        "2",
+        "4+",
+        "4",
+        "8",
+        "9",
+        "4"
+      ],
+      "weapons": [
+        {
+          "name": "Grav cannon",
+          "sr": "12\"",
+          "lr": "24\"",
+          "str": "-",
+          "ap": "-",
+          "l": "3",
+          "traits": [
+            "Ammo (5+)",
+            "Blast (5\")",
+            "Graviton Pulse",
+            "Heavy"
+          ]
+        },
+        {
+          "name": "Flamer",
+          "sr": "T",
+          "lr": "-",
+          "str": "4",
+          "ap": "-1",
+          "l": "1",
+          "traits": [
+            "Ammo (6+)",
+            "Blaze (5+)",
+            "Template"
+          ]
+        }
+      ],
+      "rules": [
+        "Juggernaut",
+        "Overwatch"
+      ],
+      "status": "The siege chassis, and the reason the clade is worth the walk. Three wounds, Toughness five and the heaviest save on the board — nothing in the Reach has a 4+ except this. The grav cannon is the piece a gang comes up with."
+    },
+    {
+      "id": 2,
+      "name": "Gun Servitor (heavy bolter)",
+      "archetype": "Gun Servitor",
+      "keywords": [
+        "Battleclade"
+      ],
+      "stats": [
+        "4\"",
+        "5+",
+        "4+",
+        "4",
+        "4",
+        "2",
+        "3",
+        "1",
+        "5+",
+        "4",
+        "8",
+        "8",
+        "4"
+      ],
+      "weapons": [
+        {
+          "name": "Heavy bolter",
+          "sr": "18\"",
+          "lr": "36\"",
+          "str": "5",
+          "ap": "-2",
+          "l": "2",
+          "traits": [
+            "Ammo (3+)",
+            "Heavy",
+            "Rapid Fire (2)"
+          ]
+        }
+      ],
+      "skills": [
+        "Bulging Biceps"
+      ],
+      "status": "Built around the gun. Bulging Biceps is what lets it brace and what lets it keep the thing in hand when something closes."
+    },
+    {
+      "id": 3,
+      "name": "Gun Servitor (heavy arc rifle)",
+      "archetype": "Gun Servitor",
+      "keywords": [
+        "Battleclade"
+      ],
+      "stats": [
+        "4\"",
+        "5+",
+        "4+",
+        "4",
+        "4",
+        "2",
+        "3",
+        "1",
+        "5+",
+        "4",
+        "8",
+        "8",
+        "4"
+      ],
+      "weapons": [
+        {
+          "name": "Heavy arc rifle",
+          "sr": "12\"",
+          "lr": "24\"",
+          "str": "5",
+          "ap": "-2",
+          "l": "2",
+          "traits": [
+            "Ammo (4+)",
+            "Heavy",
+            "Shock (4+)"
+          ]
+        }
+      ],
+      "skills": [
+        "Bulging Biceps"
+      ],
+      "status": "The arc rifle has no profile in the campaign's records. The one above is a proposal: the same reach and weight as the heavy bolter cut down, trading Rapid Fire for the arc, which is Shock on a four."
+    },
+    {
+      "id": 4,
+      "name": "Battle Servitor",
+      "archetype": "Battle Servitor",
+      "keywords": [
+        "Battleclade"
+      ],
+      "stats": [
+        "5\"",
+        "5+",
+        "5+",
+        "3",
+        "3",
+        "1",
+        "3",
+        "1",
+        "6+",
+        "4",
+        "8",
+        "8",
+        "4"
+      ],
+      "weapons": [
+        {
+          "name": "Flamer",
+          "sr": "T",
+          "lr": "-",
+          "str": "4",
+          "ap": "-1",
+          "l": "1",
+          "traits": [
+            "Ammo (6+)",
+            "Blaze (5+)",
+            "Template"
+          ]
+        }
+      ],
+      "skills": [
+        "Hip Shooting"
+      ],
+      "status": "One wound and a 6+, which makes it the cheapest thing in the clade to put down — but Hip Shooting lets it move and burn in the same action, so it has to be put down early."
+    },
+    {
+      "id": 5,
+      "name": "Auto-proxy Servitor",
+      "archetype": "Auto-proxy",
+      "keywords": [
+        "Battleclade",
+        "Proxy"
+      ],
+      "stats": [
+        "5\"",
+        "4+",
+        "6+",
+        "3",
+        "3",
+        "1",
+        "3",
+        "2",
+        "6+",
+        "6",
+        "8",
+        "9",
+        "9"
+      ],
+      "weapons": [
+        {
+          "name": "Taser goad",
+          "sr": "E",
+          "lr": "-",
+          "str": "S+1",
+          "ap": "-",
+          "l": "1",
+          "traits": [
+            "Melee",
+            "Parry",
+            "Shock (5+)",
+            "Concussive (5+)"
+          ]
+        }
+      ],
+      "wargear": [
+        "Hagioscope"
+      ],
+      "rules": [
+        "Network Override (Single) — take control of another Battleclade servitor within 6\" that is not engaged or seriously injured. That servitor immediately performs a single action. If it has a ready marker, the marker is not lost."
+      ],
+      "status": "The one that thinks. Intelligence nine and Willpower nine, which is leader-grade and the only thing on the sheet that is, because Network Override is the clade acting twice in a turn and this is where it comes from. One wound, a 6+ and two attacks with a goad that parries. Kill it and the rest are four mindless machines."
+    }
+  ]
+}

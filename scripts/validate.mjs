@@ -239,6 +239,65 @@ for (const g of data.gangs ?? []) {
   }
 }
 
+/* --- adversaries ---
+
+   What is down there that is not a gang. It holds no ground and earns
+   nothing, so almost none of the gang checks apply; what it does have
+   is a name, a sheet and the pieces that come off it, and those pieces
+   are held out of the archeotech roll so the dice cannot hand them out
+   as well. --- */
+const adversaryIds = new Set();
+for (const [i, a] of (data.adversaries ?? []).entries()) {
+  const at = `adversaries[${i}]`;
+  if (!a.id) err(`${at}.id: required`);
+  else if (adversaryIds.has(a.id)) err(`${at}.id: duplicate "${a.id}"`);
+  else adversaryIds.add(a.id);
+  if (gangIds.has(a.id)) err(`${at}.id: "${a.id}" is already a gang`);
+  if (!a.name) err(`${at}.name: required`);
+  for (const p of a.prize ?? []) {
+    const piece = (data.archeotech ?? []).find((x) => x.id === p);
+    if (!piece) err(`${at}.prize: no archeotech with id "${p}"`);
+    else if (piece.roll != null) {
+      err(`${at}.prize: "${p}" is also on the archeotech roll as ${piece.roll}, so it can be found twice`);
+    }
+  }
+  if (a.roster) {
+    let roster;
+    try {
+      roster = JSON.parse(readFileSync(a.roster, 'utf8'));
+    } catch (e) {
+      err(`${at}.roster: cannot read ${a.roster} — ${e.message}`);
+      roster = null;
+    }
+    if (roster) {
+      if (roster.adversary !== a.id) {
+        err(`${a.roster}: says it belongs to "${roster.adversary}", but ${a.id} points at it`);
+      }
+      if (roster.gang != null) err(`${a.roster}.gang: an adversary sheet is not a gang sheet`);
+      const models = roster.fighters ?? [];
+      if (!Array.isArray(models)) err(`${a.roster}.fighters: expected an array`);
+      else {
+        const seen = new Set();
+        for (const [j, m] of models.entries()) {
+          const mt = `${a.roster}.fighters[${j}]`;
+          if (!m.name) err(`${mt}.name: required`);
+          if (m.id == null) err(`${mt}.id: required`);
+          else if (seen.has(m.id)) err(`${mt}.id: duplicate "${m.id}"`);
+          else seen.add(m.id);
+          if (!Array.isArray(m.stats) || m.stats.length !== 13) {
+            err(`${mt}.stats: expected 13 characteristics, got ${Array.isArray(m.stats) ? m.stats.length : typeof m.stats}`);
+          }
+          /* Nothing down there is bought, so a price on one is a
+             category error rather than a number that is wrong. */
+          if (m.rating != null) err(`${mt}.rating: whatever is down there was not bought`);
+          if (m.xp != null) err(`${mt}.xp: whatever is down there does not advance`);
+        }
+        if (!models.length) warn(`${a.roster}: no models on the sheet`);
+      }
+    }
+  }
+}
+
 /* --- challenges: issued, not yet settled --- */
 const innerIds = new Set(territories.filter((t) => t.section === 'inner').map((t) => t.id));
 for (const [i, c] of (data.challenges ?? []).entries()) {
@@ -251,6 +310,8 @@ for (const [i, c] of (data.challenges ?? []).entries()) {
   if (c.adversary != null) {
     if (typeof c.adversary !== 'string' || !c.adversary.trim()) {
       err(`${at}.adversary: expected a name for whatever is answering`);
+    } else if (!adversaryIds.has(c.adversary)) {
+      err(`${at}.adversary: unknown adversary id "${c.adversary}"`);
     }
     if (c.defender) err(`${at}.adversary: set alongside a defender gang, so the other side is named twice`);
   }

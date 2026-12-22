@@ -947,6 +947,17 @@ const obligations = {
   ]
 };
 
+/* Things in the deep that are not gangs. Each one carries its own
+   roster file, kept by hand the way a gang roster is, and the pieces
+   a gang can take off it, which are held out of the archeotech dice
+   so they cannot be found any other way. */
+const adversaries = [
+  { id: 'rogue-battleclade', name: 'The Rogue Battleclade', short: 'Battleclade',
+    roster: 'data/rosters/rogue-battleclade.json',
+    prize: ['hagioscope', 'grav-cannon'],
+    blurb: 'Five servitors off a clade that lost whoever was giving it orders and did not stop. Four of them are mindless and the fifth does the thinking for all of them \u2014 kill the auto-proxy and the rest are machines. Nobody in the Reach has fought it. The Hagioscope and the Grav Cannon come off it and cannot be found any other way.' }
+];
+
 /* ---------- emit ---------- */
 
 const data = {
@@ -1102,6 +1113,12 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
      into, the other players do not, and the tab prints "into the deep". The
      designation is here because the data has to resolve to a real tile for
      the validator; the page never shows it. */
+  /* Not a gang. It holds no ground, earns nothing, fields no roster of
+     its own choosing and never appears in the standings \u2014 it is what
+     is down there. A call answered by one of these carries its id in
+     `adversary` where a gang would have gone in `defender`. */
+  adversaries: adversaries,
+
   challenges: [
     { id: 'c1-escher-pipe',  cycle: 1, kind: 'challenge',  challenger: 'chymist-cult',      territory: 'the-bonepipe', defender: 'mycelium', status: 'settled', battle: 'b1-bonepipe' },
     { id: 'c1-bjorn-deep',   cycle: 1, kind: 'expedition', challenger: 'bjorn-prospectors', target: 'i-06',         defender: 'resource-extraction', status: 'settled', battle: 'b7-blind-magazine',
@@ -1176,7 +1193,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       notes: 'Sola Dosis go down the hole under their own back door. I-09 has eight walls, which is more than any other square in the deep, and two of them are the Cult\u2019s own ground \u2014 Quarantine\u2019s End and the Still Rows both open onto it. It is the only dark cell in the Reach that any gang can reach off two of its own holdings without crossing anybody, and the Cult only hold three. The accord with Mycelium Section from cycle one said as much in advance: it opened every approach to I-09, I-10 and I-11 to both of them, and this is the first time either has used it. The timing is not an accident. The Cult owe their clan eighty-two a cycle against eighty-five of income, which leaves them three credits to their name until cycle six; ground that pays for itself is the only kind of purchase they can still make, and they hold no deep ground at all \u2014 they and Sumptown are the only two companies in the Reach who do not. Four of I-09\u2019s other walls are the two gangs who have taken the most off them: Mycelium Section hold the Black Ledger and the Long Odds, Resource Extraction LLC the Brass Stair and the Weeping Still, and the Cult have been called by one or the other in both cycles. Archeo-Acquisitions Team 3 answer it, and they have no business being there at all: not one of I-09\u2019s eight walls is theirs, the nearest Van Saar ground is Relumen four walls off, and every deep square Team 3 have touched so far \u2014 Relumen, the Dust Quarter, the Lower Yard \u2014 has been within two of their own door. This is the longest reach they have made. It is also the first time Team 3 and Sola Dosis have been pointed at each other in three cycles, which leaves the Cult facing the best record in the Reach, five wins from six, with three credits to their name. The passage accord with Mycelium Section that named I-09 in cycle one is untouched by it: the Section are not the ones coming down the shaft, and the Van Saar never signed anything.' },
 
     { id: 'c3-precinct-deep', cycle: 3, kind: 'expedition', challenger: 'precinct-22',
-      target: 'i-11', adversary: 'The Rogue Battleclade', status: 'open',
+      target: 'i-11', adversary: 'rogue-battleclade', status: 'open',
       prize: 'The Hagioscope and the Grav Cannon come off the Battleclade, not out of the archeotech dice.',
       notes: 'Precinct 22 file on the far corner of the Reach. I-11 is the deepest of the five cells still dark and the one furthest from the gang walking into it: four walls from the Precinct House, three from the Writ Room, and the Enforcers hold nothing within two walls of it. Three of its six walls are owned and all three belong to the same two gangs \u2014 the Sunken Nave and the Ratgut Tunnels are Mycelium Section\u2019s, the Bonepipe is the Cult\u2019s \u2014 and those are the two who signed the passage accord in cycle one that named I-11 in writing, opening every approach to it to each other and to nobody else. Precinct 22 are not party to it and do not need to be: the Undercroft, I-01 and I-12 run from their own door to the cell without crossing a soul. What that route crosses instead is the other expedition filed this cycle. I-01 is where Bjorn H.C.L.F are going, the Enforcers own a wall of it themselves in the Writ Room, and the two forces are walking down the same corridor in opposite directions. The Enforcers have been into the deep once before and it went the way it goes for everybody: they took the Five Ways Mess off Bjorn H.C.L.F in cycle two, held the floor, and walked out without writing their name on it. I-16 is still unheld. So are I-10, I-11 and I-12, and the Exploration Phase has this cycle to run. What is down there has since answered for itself: the Rogue Battleclade has been sighted in I-11, and the Enforcers are the ones who have to go through it. Nobody in the Reach has fought the thing yet. The two pieces that come off it have been held out of the archeotech dice since the campaign opened and cannot be found any other way \u2014 the Hagioscope, which marks a fighter and makes them easier to hit all battle, and the Grav Cannon, the heaviest gun on the table at a hundred and forty-five. The gang walking into it is the one that has twice taken the richest room in the deep off somebody and is carrying the joint-heaviest rating in the Reach at seventeen hundred and ninety. It is also the expedition with the longest walk and no wall of its own to start from.' },
 
