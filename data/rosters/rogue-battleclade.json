@@ -245,7 +245,10 @@
       "rules": [
         "Network Override (Single) — take control of another Battleclade servitor within 6\" that is not engaged or seriously injured. That servitor immediately performs a single action. If it has a ready marker, the marker is not lost."
       ],
-      "status": "The one that thinks. Intelligence nine and Willpower nine, which is leader-grade and the only thing on the sheet that is, because Network Override is the clade acting twice in a turn and this is where it comes from. One wound, a 6+ and two attacks with a goad that parries. Kill it and the rest are four mindless machines. It is the only one of the five with no sight, because it is the only one with nothing to point."
+      "status": "The one that thinks. Intelligence nine and Willpower nine, which is leader-grade and the only thing on the sheet that is, because Network Override is the clade acting twice in a turn and this is where it comes from. Munitioneer is the other half of the same job: every gun in the clade checks its ammo — the heavy bolter on a three, the arc rifle on a four, the grav cannon on a five, both flamers on a six — and this is the model that keeps them firing. It carries no gun of its own. One wound, a 6+ and two attacks with a goad that parries. Kill it and the rest are four mindless machines that act once each and run dry on their own.",
+      "skills": [
+        "Munitioneer"
+      ]
     }
   ]
 }
