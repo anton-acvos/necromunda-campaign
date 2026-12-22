@@ -55,13 +55,13 @@
           ]
         }
       ],
-      "rules": [
-        "Juggernaut",
-        "Overwatch"
-      ],
       "status": "A gun servitor on a little forklift chassis with better augmetics, which is what the whole line is and what the sheet says: the same ballistic skill and the same save as the two servitors beside it, because the armour is no better than theirs. What the chassis buys is the carrying — three wounds, Toughness five and a grav cannon, where a gun servitor gets two, four and a bolter. It is the hardest thing in the clade to put down and no harder to hit. The sight is on the cannon, not the flamer.",
       "wargear": [
         "Infra-sight (Grav cannon)"
+      ],
+      "skills": [
+        "Juggernaut",
+        "Overwatch"
       ]
     },
     {
