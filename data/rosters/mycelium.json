@@ -1,6 +1,6 @@
 {
   "gang": "mycelium",
-  "updated": "2026-12-19",
+  "updated": "2026-12-21",
   "note": "Hand-kept, off the player’s own sheet. The generator does not touch this file. The xp values are the N26 starting baselines — the sheet never carried them, so they were filled in from the archetype.",
   "fighters": [
     {
@@ -260,7 +260,7 @@
         "Specialist",
         "Gunslinger"
       ],
-      "rating": 275,
+      "rating": 125,
       "stats": [
         "5\"",
         "4+",
@@ -296,10 +296,7 @@
         "Overwatch"
       ],
       "rules": [],
-      "wargear": [
-        "The Voidshell Harness"
-      ],
-      "status": "Came out of the Long Odds with a hand that no longer closes the way it did, and off the slab with cycle two. Wears the Voidshell Harness the Destroying Angel carried before her: once a battle, a 2+ save against a single attack, and it takes priority over everything. The Ghost who came out of that room worst off now wears what came out of it.",
+      "status": "Came out of the Long Odds with a hand that no longer closes the way it did, and off the slab with cycle two. Carried the Voidshell Harness for a cycle and has handed it on, the way the Destroying Angel handed it to her.",
       "xp": 13
     },
     {
@@ -453,7 +450,7 @@
       "keywords": [
         "Prospect"
       ],
-      "rating": 150,
+      "rating": 300,
       "stats": [
         "6\"",
         "5+",
@@ -503,9 +500,10 @@
       ],
       "rules": [],
       "wargear": [
-        "Infra-sight (Heavy flamer)"
+        "Infra-sight (Heavy flamer)",
+        "The Voidshell Harness"
       ],
-      "status": "Bought a web gauntlet and gave it to Fly Agaric the same post-cycle, keeping a five-credit fighting knife in the hand the heavy flamer leaves free. Backstab is on the knife already, which is the second weapon running that has made her advance redundant.",
+      "status": "Bought a web gauntlet and gave it to Fly Agaric the same post-cycle, keeping a five-credit fighting knife in the hand the heavy flamer leaves free. Backstab is on the knife already, which is the second weapon running that has made her advance redundant. Wears the Voidshell Harness now, third of the Section to carry it: once a battle, a 2+ save against a single attack, and it takes priority over everything. It is a hundred and fifty credits of it on a Prospect with one experience, which makes her the second most valuable model on the sheet and the only one there who has not earned it.",
       "xp": 1
     },
     {

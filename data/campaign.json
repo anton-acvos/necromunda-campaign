@@ -2502,7 +2502,7 @@
       "name": "The Voidshell Harness",
       "kind": "Wargear",
       "holder": "mycelium",
-      "bearer": "Puffball",
+      "bearer": "Galerina",
       "value": 150,
       "effect": "Once per battle, take a 2+ save against a single attack. This save takes priority over the core rules for saves."
     },

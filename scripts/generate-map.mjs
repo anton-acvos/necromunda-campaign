@@ -1052,7 +1052,7 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
      if everyone wants one. */
   archeotech: [
     { id: 'voidshell-harness', name: 'The Voidshell Harness', kind: 'Wargear', holder: 'mycelium',
-      bearer: 'Puffball', value: 150,
+      bearer: 'Galerina', value: 150,
       effect: 'Once per battle, take a 2+ save against a single attack. This save takes priority over the core rules for saves.' },
 
     { id: 'time-sink', roll: 1, name: 'The Time Sink', kind: 'Wargear', holder: null, value: 90,
