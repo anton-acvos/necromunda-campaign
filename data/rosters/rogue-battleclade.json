@@ -1,7 +1,7 @@
 {
   "adversary": "rogue-battleclade",
   "updated": "2026-12-21",
-  "note": "Arbitrator's own, not a gang roster. The arbitrator supplied Movement, Strength, Toughness, Wounds, Attacks, Initiative and Willpower for every model, along with each one's rules; Weapon Skill, Ballistic Skill, Save, Leadership, Cool and Intelligence were filled in to match. Servitors are mindless, so Leadership and Intelligence sit at the bottom of anything on a gang sheet and nothing frightens them, so Cool sits near the top — the auto-proxy is the exception on both counts, because it is the thing doing the thinking. The heavy arc rifle has no profile anywhere in the campaign's records and the one below is a proposal.",
+  "note": "Arbitrator's own, not a gang roster. The arbitrator supplied Movement, Strength, Toughness, Wounds, Attacks, Initiative and Willpower for every model, along with each one's rules; Weapon Skill, Ballistic Skill, Save, Leadership, Cool and Intelligence were filled in to match. Servitors are mindless, so Leadership and Intelligence sit at the bottom of anything on a gang sheet and nothing frightens them, so Cool sits near the top — the auto-proxy is the exception on both counts, because it is the thing doing the thinking. The heavy arc rifle has no profile anywhere in the campaign's records and the one below is a proposal. Every servitor that shoots carries an infra-sight, named on the weapon it is bolted to; the clade walks in the dark and the sight is what lets it see, which matters more down there than it does on the surface.",
   "fighters": [
     {
       "id": 1,
@@ -59,7 +59,10 @@
         "Juggernaut",
         "Overwatch"
       ],
-      "status": "A gun servitor on a little forklift chassis with better augmetics, which is what the whole line is and what the sheet says: the same ballistic skill and the same save as the two servitors beside it, because the armour is no better than theirs. What the chassis buys is the carrying — three wounds, Toughness five and a grav cannon, where a gun servitor gets two, four and a bolter. It is the hardest thing in the clade to put down and no harder to hit."
+      "status": "A gun servitor on a little forklift chassis with better augmetics, which is what the whole line is and what the sheet says: the same ballistic skill and the same save as the two servitors beside it, because the armour is no better than theirs. What the chassis buys is the carrying — three wounds, Toughness five and a grav cannon, where a gun servitor gets two, four and a bolter. It is the hardest thing in the clade to put down and no harder to hit. The sight is on the cannon, not the flamer.",
+      "wargear": [
+        "Infra-sight (Grav cannon)"
+      ]
     },
     {
       "id": 2,
@@ -101,7 +104,10 @@
       "skills": [
         "Bulging Biceps"
       ],
-      "status": "Built around the gun. Bulging Biceps is what lets it brace and what lets it keep the thing in hand when something closes."
+      "status": "Built around the gun. Bulging Biceps is what lets it brace and what lets it keep the thing in hand when something closes.",
+      "wargear": [
+        "Infra-sight (Heavy bolter)"
+      ]
     },
     {
       "id": 3,
@@ -143,7 +149,10 @@
       "skills": [
         "Bulging Biceps"
       ],
-      "status": "The arc rifle has no profile in the campaign's records. The one above is a proposal: the same reach and weight as the heavy bolter cut down, trading Rapid Fire for the arc, which is Shock on a four."
+      "status": "The arc rifle has no profile in the campaign's records. The one above is a proposal: the same reach and weight as the heavy bolter cut down, trading Rapid Fire for the arc, which is Shock on a four.",
+      "wargear": [
+        "Infra-sight (Heavy arc rifle)"
+      ]
     },
     {
       "id": 4,
@@ -185,7 +194,10 @@
       "skills": [
         "Hip Shooting"
       ],
-      "status": "One wound and a 6+, which makes it the cheapest thing in the clade to put down — but Hip Shooting lets it move and burn in the same action, so it has to be put down early."
+      "status": "One wound and a 6+, which makes it the cheapest thing in the clade to put down — but Hip Shooting lets it move and burn in the same action, so it has to be put down early.",
+      "wargear": [
+        "Infra-sight (Flamer)"
+      ]
     },
     {
       "id": 5,
@@ -232,7 +244,7 @@
       "rules": [
         "Network Override (Single) — take control of another Battleclade servitor within 6\" that is not engaged or seriously injured. That servitor immediately performs a single action. If it has a ready marker, the marker is not lost."
       ],
-      "status": "The one that thinks. Intelligence nine and Willpower nine, which is leader-grade and the only thing on the sheet that is, because Network Override is the clade acting twice in a turn and this is where it comes from. One wound, a 6+ and two attacks with a goad that parries. Kill it and the rest are four mindless machines."
+      "status": "The one that thinks. Intelligence nine and Willpower nine, which is leader-grade and the only thing on the sheet that is, because Network Override is the clade acting twice in a turn and this is where it comes from. One wound, a 6+ and two attacks with a goad that parries. Kill it and the rest are four mindless machines. It is the only one of the five with no sight, because it is the only one with nothing to point."
     }
   ]
 }
