@@ -1086,7 +1086,14 @@
       var adv = c.adversary ? adversaryOf(c.adversary) : null;
       if (adv) {
         if (adv.blurb) body.appendChild(h('p', 'slate-note', adv.blurb));
-        if (adv.roster) body.appendChild(rosterFold(adv, null, 'What is down there'));
+        if (adv.roster) {
+          var p = h('p', 'slate-note');
+          var link = h('a', 'slate-link', 'The sheet is on the Archeotech page');
+          link.href = '#archeotech';
+          p.appendChild(link);
+          p.appendChild(document.createTextNode(', with what comes off it.'));
+          body.appendChild(p);
+        }
       }
 
       row.appendChild(body);
@@ -1135,6 +1142,17 @@
     if (p.ap) bits.push('AP' + p.ap);
     if (p.lethality != null) bits.push('L' + p.lethality);
     return bits.join('  \u00b7  ');
+  }
+
+  /* A piece held back is not held back for no reason once something
+     down there is known to be carrying it. This is how the card stops
+     saying the arbitrator will decide and starts saying what it takes. */
+  function dropsFrom(relicId) {
+    var all = state.data.adversaries || [];
+    for (var i = 0; i < all.length; i++) {
+      if ((all[i].prize || []).indexOf(relicId) >= 0) return all[i];
+    }
+    return null;
   }
 
   function drawRelics() {
@@ -1213,10 +1231,14 @@
       head.appendChild(pip);
       head.appendChild(h('h4', 'relic-name', r.name));
       if (r.kind) head.appendChild(h('span', 'tag relic-kind', r.kind));
+      var drop = shelved ? dropsFrom(r.id) : null;
       if (shelved) {
-        var flag = h('span', 'tag relic-aside', 'Unavailable');
-        flag.title = 'Off the table. This one is not coming up out of the ' +
-                     'deep: the arbitrator has it, and will say what it takes to win it.';
+        var flag = h('span', 'tag relic-aside', drop ? 'Taken off it' : 'Unavailable');
+        flag.title = drop
+          ? 'Not on the table. This one comes off ' + drop.name + ', and the only ' +
+            'way to it is through them.'
+          : 'Off the table. This one is not coming up out of the ' +
+            'deep: the arbitrator has it, and will say what it takes to win it.';
         head.appendChild(flag);
       }
       card.appendChild(head);
@@ -1240,7 +1262,8 @@
         if (r.bearer) who.appendChild(h('span', 'relic-bearer', r.bearer));
       } else if (shelved) {
         who.classList.add('is-aside');
-        who.appendChild(document.createTextNode('Set aside \u2014 not on the table'));
+        who.appendChild(document.createTextNode(
+          drop ? 'Comes off ' + drop.name : 'Set aside \u2014 not on the table'));
       } else {
         who.classList.add('is-lost');
         who.appendChild(document.createTextNode('Still down there'));
@@ -1259,6 +1282,50 @@
     });
     wrap.appendChild(grid);
     host.appendChild(wrap);
+
+    /* What is actually holding the pieces that are not on the table.
+       It is on this page rather than the slate because this is the page
+       somebody reads when they want to know what is in the deep, and a
+       thing that cannot be rolled for is only half an answer without
+       the sheet of whatever is standing on it. */
+    var advs = (state.data.adversaries || []).filter(function (a) {
+      return a.roster || a.blurb || (a.prize || []).length;
+    });
+    if (advs.length) {
+      var aw = h('section', 'relics adversaries');
+      aw.appendChild(h('h3', 'relics-head', advs.length === 1
+        ? 'What is down there holding it'
+        : 'What is down there holding them'));
+      advs.forEach(function (a) {
+        var box = h('article', 'adversary');
+        var ah = h('div', 'relic-head');
+        ah.appendChild(h('h4', 'relic-name', a.name));
+        var where = (state.data.challenges || []).filter(function (c) {
+          return c.adversary === a.id;
+        });
+        where.forEach(function (c) {
+          var t = state.byId[c.kind === 'expedition' ? c.target : c.territory];
+          if (!t) return;
+          var tag = h('span', 'tag relic-kind', 'Sighted in ' + displayName(t));
+          tag.title = (gangOf(c.challenger) || {}).name + ' walk into it in cycle ' + c.cycle + '.';
+          ah.appendChild(tag);
+        });
+        box.appendChild(ah);
+        if (a.blurb) box.appendChild(h('p', 'relic-effect', a.blurb));
+        var pieces = (a.prize || []).map(function (id) {
+          var p = (state.data.archeotech || []).filter(function (x) { return x.id === id; })[0];
+          return p ? p.name + (p.value != null ? ' (' + p.value + ' cr)' : '') : id;
+        });
+        if (pieces.length) {
+          box.appendChild(h('p', 'relic-stats',
+            'Carries ' + pieces.join(' and ') +
+            '. Neither is on the archeotech die.'));
+        }
+        if (a.roster) box.appendChild(rosterFold(a, null, 'The sheet'));
+        aw.appendChild(box);
+      });
+      host.appendChild(aw);
+    }
 
     host.appendChild(h('p', 'hint plan-hint',
       'A piece moves to a gang by setting "holder" on it in data/campaign.json. ' +
@@ -2750,7 +2817,11 @@
       var rank = rankOf(f);
       if (rank) byRank[rank] = (byRank[rank] || 0) + 1;
     });
-    var parts = [fs_.length + (fs_.length === 1 ? ' fighter' : ' fighters')];
+    /* Nothing on an adversary sheet is a fighter: they were not hired,
+       they do not advance and they do not come off a roster when they
+       die. They are models on a sheet. */
+    var noun = r.adversary ? ' model' : ' fighter';
+    var parts = [fs_.length + noun + (fs_.length === 1 ? '' : 's')];
     RANK_ORDER
       .forEach(function (rank) {
         var n = byRank[rank];
