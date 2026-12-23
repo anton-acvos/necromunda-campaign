@@ -1735,14 +1735,14 @@
       "section": "inner",
       "surveyed": true,
       "type": "Corpse Farm",
-      "owner": null,
+      "owner": "bjorn-prospectors",
       "hidden": false,
       "income": 25,
       "boon": null,
       "standing": null,
       "rep": null,
       "effect": "Paid in Kind: gangs earn 10 credits for each enemy model they take out of action.",
-      "contested": true,
+      "contested": false,
       "labelX": 549.54,
       "labelY": 469.7,
       "polygon": [
@@ -1780,7 +1780,7 @@
         "i-16",
         "reclaimers-breach"
       ],
-      "notes": "A corpse farm two walls in from the Blind Magazine, still running on whatever the Deadfall feeds it: racks, vats, and a nutrient line going somewhere nobody has followed yet. Sumptown Industries filed on ground they do not touch and the Chymist Cult went down to meet them. The Escher held the floor. Nobody holds the ground."
+      "notes": "A corpse farm two walls in from the Blind Magazine, still running on whatever the Deadfall feeds it: racks, vats, and a nutrient line going somewhere nobody has followed yet. Sumptown Industries filed on it twice and lost it twice. In cycle one the Chymist Cult came down to meet them and the Escher held the floor and then walked out without claiming it. In cycle three the Goliaths called for it again and Bjorn “H.C.L.F”, who hold two of its six walls, came down and held it — and this time somebody wrote their name on it. The Prospectors own it: twenty-five a cycle, and their second cell of the deep after the Blind Magazine."
     },
     {
       "id": "i-06",
@@ -2945,7 +2945,8 @@
       "challenger": "sumptown",
       "territory": "i-05",
       "defender": "bjorn-prospectors",
-      "status": "open",
+      "status": "settled",
+      "battle": "b26-rendering",
       "notes": "Sumptown go back for the corpse farm they filed on and did not take. They called it in cycle one off the Cog Market, the Chymist Cult came down to meet them, and the Escher held the floor and then walked out of it — Grub Knuckle put four of them on the ground doing it, which is still the heaviest sheet any Sumptown ganger has turned in. It has sat unheld ever since: twenty-five a cycle, the richest unclaimed thing in the deep after the Writ Room, and Paid in Kind on the floor, which pays ten credits for every model put out of action in it. The gang they are calling for it is the one with the better approach. Bjorn H.C.L.F hold two of its six walls — the Cinder Yard above it and the Blind Magazine beside it, which is deep ground of their own sharing a wall, and nobody else in the Reach has that. Sumptown hold one wall, the Cog Market, and the older claim. So the two companies are filed against each other in both directions in the same cycle, the way Team 3 and Precinct 22 were over Relumen and the Writ Room: the Prospectors walking into the cellar under Sumptown’s own settlement while the Goliaths reach across the sector for ground the Prospectors can see from two sides. Neither of them holds a square of it yet."
     },
     {
@@ -8264,6 +8265,18 @@
         }
       ],
       "summary": "Sumptown Industries filed the last call of cycle two and Archeo-Acquisitions Team 3 closed the board on them. What is down at I-14 is a corpse farm — racks, vats and a nutrient line, the same trade the Goliaths run on the surface — and the route to it is the joke of the night: I-12 opens off the Harvest Yard and I-14 opens off I-12, so Sumptown walked down two flights from their own corpse farm into a second one and came back up holding neither. It is the second time they have done exactly this. In cycle one they filed on the Rendering, which is also a corpse farm and also in the deep, and the Chymist Cult held the floor; this time it was the Van Saar. Team 3 took the room without losing a fighter. Three Goliaths went down and not one Van Saar did, which is the second clean sweep Team 3 have turned in after Relumen in cycle one, and the sheet is twenty experience across five — the third-heaviest anybody has turned in, behind Resource Extraction on the condensers and Precinct 22 at Rustfall Row. All five stood on an objective. Krell \"Crackles\" Rache took Chain-tooth Dax in single combat and put the Forge Boss down; Spydr 17 put a foot through Grub Knuckle; Yurgen \"Clamps\" Holstien, a Tek ganger with a gun, stamped Drak into the floor. Sixty-five credits came back up with them — twenty for the win, twenty for the side job and twenty-five for the find — and a point of reputation. They searched and found no archeotech: whatever else is in the Lower Yard is still in it. The Goliaths took twenty credits, eight experience and three injuries. Drak is the strange one: stamped flat by a ganger and up again with Impressive Scars, the only result on that table that leaves a fighter worth more than it found him, so the Forge Tyrant leads on nine Leadership from here. Chain-tooth Dax is Hobbled and in recovery, down to three inches on a fighter who had four. Grub Knuckle is in a critical condition and will not see cycle three unless a doctor reaches him in the post-cycle. Nobody holds the ground: the expedition charted the Lower Yard, it did not claim it, and it goes on the map unheld at twenty-five a cycle to whoever eventually writes their name on it."
+    },
+    {
+      "id": "b26-rendering",
+      "cycle": 3,
+      "territory": "i-05",
+      "participants": [
+        "bjorn-prospectors",
+        "sumptown"
+      ],
+      "winner": "bjorn-prospectors",
+      "played": true,
+      "summary": "Sumptown Industries called for the corpse farm a second time and lost it a second time. They filed on the Rendering in cycle one off the Cog Market, the Chymist Cult came down and held the floor, and it has sat unheld ever since at twenty-five a cycle — the richest unclaimed thing in the deep after the Writ Room. This cycle the Goliaths called for it again and the gang filed against them was the one with the better approach: Bjorn “H.C.L.F” hold two of its six walls, the Cinder Yard above it and the Blind Magazine beside it, and nobody else in the Reach has deep ground sharing a wall with it. The Prospectors came down and held the floor. This time somebody claimed it: the Rendering goes on the map in Squat colours, which makes it the second cell of the deep Bjorn own and the third anybody has written a name on. Sumptown have now filed on two corpse farms in the deep and come back up holding neither. The sheets for this game are not in yet — credits, experience and whatever Paid in Kind owes for the bodies on that floor are still to be filed, and this entry gets them when the arbitrator has them."
     }
   ]
 }
