@@ -3526,7 +3526,42 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
       participants: ['bjorn-prospectors', 'sumptown'],
       winner: 'bjorn-prospectors',
       played: true,
-      summary: 'Sumptown Industries called for the corpse farm a second time and lost it a second time. They filed on the Rendering in cycle one off the Cog Market, the Chymist Cult came down and held the floor, and it has sat unheld ever since at twenty-five a cycle — the richest unclaimed thing in the deep after the Writ Room. This cycle the Goliaths called for it again and the gang filed against them was the one with the better approach: Bjorn “H.C.L.F” hold two of its six walls, the Cinder Yard above it and the Blind Magazine beside it, and nobody else in the Reach has deep ground sharing a wall with it. The Prospectors came down and held the floor. This time somebody claimed it: the Rendering goes on the map in Squat colours, which makes it the second cell of the deep Bjorn own and the third anybody has written a name on. Sumptown have now filed on two corpse farms in the deep and come back up holding neither. The sheets for this game are not in yet — credits, experience and whatever Paid in Kind owes for the bodies on that floor are still to be filed, and this entry gets them when the arbitrator has them.' }
+      rewards: [
+        /* Sumptown filed first and filed in full. Paid in Kind pays ten a
+           body for enemy models put out of action, and the Goliaths put two
+           Squats on the floor, so the twenty checks out to the credit. The
+           bodies the Prospectors lost are counted here and not named: the
+           Goliath sheet does not say which two, and the Bjorn report is not
+           in yet to say it for them. */
+        { gang: 'sumptown', primary: 30, sidejob: 20, credits: 20, xp: 20,
+          takedowns: 2, outOfAction: 2,
+          notes: 'Seventy credits out of a game they lost, which is the best a losing sheet has read all campaign: thirty for the loss, twenty for the side job and twenty off Paid in Kind, which is the floor itself paying ten a body for the two Squats they put down. Nine Goliaths went down the tunnel, which is every name on the roster and the largest crew anybody in the Reach has fielded. Twenty experience across the nine, seven serious injuries handed out and two Prospectors carried off, and they still came back up without the farm.',
+          fighters: [
+            { fighter: 'Drak', xp: 1, xpFor: 'Turning up',
+              note: 'A Forge Tyrant on nine Leadership who did nothing anybody wrote down. One experience is the quietest game of Drak’s campaign.' },
+            { fighter: 'Chain-tooth Dax', xp: 3,
+              xpFor: 'Turning up, and one apiece for two Squats seriously injured' },
+            { fighter: 'Dunny Smokestack', xp: 1, xpFor: 'Turning up' },
+            { fighter: 'Grub Knuckle', xp: 2,
+              xpFor: 'Turning up, and one for seriously injuring a Squat',
+              outOfAction: true, injury: 'Out Cold',
+              note: 'Went down cold and came up with nothing on him, which for Grub Knuckle is the result of the campaign: he left the Lower Yard in a critical condition and needed a doctor to see cycle three at all.' },
+            { fighter: 'Runt-biter', xp: 4, takedowns: 1,
+              xpFor: 'Turning up, one for a serious injury, and two for putting a Squat out of action',
+              note: 'The heaviest Goliath sheet of the night, and the second time Runt-biter has turned in the best game on a losing side.' },
+            { fighter: 'Stubs Johnson', xp: 1, xpFor: 'Turning up' },
+            { fighter: 'Wally Sump-Sucker', xp: 3, takedowns: 1,
+              xpFor: 'Turning up, and two for putting a Squat out of action',
+              note: 'A hundred-and-five-credit Bruiser with thirteen experience to his name put a Prospector on the floor.' },
+            { fighter: 'Krang the Iron Dome', xp: 3,
+              xpFor: 'Turning up, and one apiece for two Squats seriously injured',
+              outOfAction: true, injury: 'Bitter Enmity — Hatred (Alaric Drenger)',
+              note: 'Hurt two Squats, was carried off by them, and came up with nothing broken and somebody to blame. Hatred (Alaric Drenger) is on the card for good, which makes a Goliath on a dirt bike the permanent enemy of a Digger with one experience to his name. The fourth Bitter Enmity in the Reach and the third pointed at a single fighter.' },
+            { fighter: 'Mungo Meat-Fist', xp: 2,
+              xpFor: 'Turning up, and one for seriously injuring a Squat' }
+          ] }
+      ],
+      summary: 'Sumptown Industries called for the corpse farm a second time and lost it a second time. They filed on the Rendering in cycle one off the Cog Market, the Chymist Cult came down and held the floor, and it has sat unheld ever since at twenty-five a cycle — the richest unclaimed thing in the deep after the Writ Room. This cycle the Goliaths called for it again and the gang filed against them was the one with the better approach: Bjorn “H.C.L.F” hold two of its six walls, the Cinder Yard above it and the Blind Magazine beside it, and nobody else in the Reach has deep ground sharing a wall with it. The Prospectors came down and held the floor. This time somebody claimed it: the Rendering goes on the map in Squat colours, which makes it the second cell of the deep Bjorn own and the third anybody has written a name on. Sumptown have now filed on two corpse farms in the deep and come back up holding neither. The Goliath sheet is in and it is the strangest losing report of the campaign: nine bodies down the tunnel, which is every name on the roster and the biggest crew anybody has fielded, seven Squats seriously injured, two of them carried off, and seventy credits back up the shaft — thirty for the loss, twenty for the side job and twenty off Paid in Kind, which pays ten a body on that floor. Runt-biter turned in four experience and Wally Sump-Sucker, a hundred-and-five-credit Bruiser, put a Prospector down. Two Goliaths went out: Grub Knuckle cold, with nothing on him, which is a mercy for a fighter who needed a doctor to see this cycle at all; and Krang the Iron Dome with Bitter Enmity, so a Goliath on a dirt bike now hates Alaric Drenger, a Squat Digger with one experience to his name, permanently. Drak did nothing anybody wrote down. What is still missing is the Bjorn half — their credits, their experience, their injuries, and what the winners owe themselves off Paid in Kind for the two Goliaths they put on the floor.' }
   ]
 };
 
