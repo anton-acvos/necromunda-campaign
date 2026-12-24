@@ -3216,8 +3216,8 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
               note: 'Went at Drak on the floor of the Powder Room and lost the exchange: the Goliath turned aside most of what she swung and knocked her out cold. The scars left the Nacht-Ghul Fearsome, which is on the sheet now, and anybody who has to look at her gives her a wider berth for it.' },
             { fighter: 'Ergot', xp: 1, xpFor: 'Turning up',
               outOfAction: true,
-              injury: 'Bitter Enmity — Hatred (Drak)',
-              note: 'Went down, came up with nothing lasting on it, and will not forget who put it there: Bitter Enmity on the table and Hatred (Drak) on the sheet. The beast has now been carried off two floors running.' }
+              injury: 'Personal Enmity — Hatred (Drak)',
+              note: 'Went down, came up with nothing lasting on it, and will not forget who put it there: Personal Enmity on the table and Hatred (Drak) on the sheet. The beast has now been carried off two floors running.' }
           ] },
         /* And Sumptown Industries', four days later. The loss roll, the
            side job Runt-biter did, and the fighter they did not bring
@@ -3238,8 +3238,8 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
               xpFor: 'Turning up, and an objective' },
             { fighter: 'Grub Knuckle', xp: 2, objective: true,
               xpFor: 'Turning up, and an objective',
-              injury: 'Bitter Enmity — Hatred (Fly Agaric)',
-              note: 'Seriously injured and off the floor under his own power, and Bitter Enmity on the table put Hatred (Fly Agaric) on his card for it. The Phantom killed the man next to him in the same room.' },
+              injury: 'Personal Enmity — Hatred (Fly Agaric)',
+              note: 'Seriously injured and off the floor under his own power, and Personal Enmity on the table put Hatred (Fly Agaric) on his card for it. The Phantom killed the man next to him in the same room.' },
             { fighter: 'Runt-biter', xp: 2, objective: true,
               xpFor: 'Turning up, and an objective',
               note: 'The side job, and thirty credits of it: Precinct 22 planted the evidence in the deep in cycle one and Runt-biter is the one who found it again and handed it straight to the gang the Enforcers wanted it used on.' },
@@ -3432,9 +3432,9 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
             { fighter: 'Fly Agaric', xp: 2, objective: true,
               xpFor: 'Turning up, and an objective' },
             { fighter: 'Amanita', xp: 1, outOfAction: true,
-              injury: 'Bitter Enmity — Hatred (Ironhead Squats)',
+              injury: 'Eternal Enmity — Hatred (Ironhead Squats)',
               xpFor: 'Turning up',
-              note: 'The Prospect who bottled out and ran at Relumen in cycle one, with nothing on her, is the only Mycelium body on this floor and she has come off it hating the whole house. Bitter Enmity on the table, and the Hatred it leaves is not of one Squat in particular: Hatred (Ironhead Squats) is both companies, and the Section have ground against both of them now.' },
+              note: 'The Prospect who bottled out and ran at Relumen in cycle one, with nothing on her, is the only Mycelium body on this floor and she has come off it hating the whole house. Eternal Enmity on the table, which is the one roll on it that hates a kind of gang rather than a gang, and the Hatred it leaves is not of one Squat in particular: Hatred (Ironhead Squats) is both companies, and the Section have ground against both of them now.' },
             { fighter: 'Galerina', xp: 1, xpFor: 'Turning up' },
             { fighter: 'Ergot', xp: 1, xpFor: 'Turning up',
               note: 'The wyrm has Hatred (Drak) on its card and spent the night in a room with no Goliaths in it.' }
@@ -3555,13 +3555,13 @@ const xs = drawn.map((p) => p[0]), ys = drawn.map((p) => p[1]);
               note: 'A hundred-and-five-credit Bruiser with thirteen experience to his name put a Prospector on the floor.' },
             { fighter: 'Krang the Iron Dome', xp: 3,
               xpFor: 'Turning up, and one apiece for two Squats seriously injured',
-              outOfAction: true, injury: 'Bitter Enmity — Hatred (Alaric Drenger)',
-              note: 'Hurt two Squats, was carried off by them, and came up with nothing broken and somebody to blame. Hatred (Alaric Drenger) is on the card for good, which makes a Goliath on a dirt bike the permanent enemy of a Digger with one experience to his name. The fourth Bitter Enmity in the Reach and the third pointed at a single fighter.' },
+              outOfAction: true, injury: 'Personal Enmity — Hatred (Alaric Drenger)',
+              note: 'Hurt two Squats, was carried off by them, and came up with nothing broken and somebody to blame. Hatred (Alaric Drenger) is on the card for good, which makes a Goliath on a dirt bike the permanent enemy of a Digger with one experience to his name. Roll 14, Personal Enmity, which names the model that did it — the third of those in the Reach, after Ergot on Drak and Grub Knuckle on Fly Agaric.' },
             { fighter: 'Mungo Meat-Fist', xp: 2,
               xpFor: 'Turning up, and one for seriously injuring a Squat' }
           ] }
       ],
-      summary: 'Sumptown Industries called for the corpse farm a second time and lost it a second time. They filed on the Rendering in cycle one off the Cog Market, the Chymist Cult came down and held the floor, and it has sat unheld ever since at twenty-five a cycle — the richest unclaimed thing in the deep after the Writ Room. This cycle the Goliaths called for it again and the gang filed against them was the one with the better approach: Bjorn “H.C.L.F” hold two of its six walls, the Cinder Yard above it and the Blind Magazine beside it, and nobody else in the Reach has deep ground sharing a wall with it. The Prospectors came down and held the floor. This time somebody claimed it: the Rendering goes on the map in Squat colours, which makes it the second cell of the deep Bjorn own and the third anybody has written a name on. Sumptown have now filed on two corpse farms in the deep and come back up holding neither. The Goliath sheet is in and it is the strangest losing report of the campaign: nine bodies down the tunnel, which is every name on the roster and the biggest crew anybody has fielded, seven Squats seriously injured, two of them carried off, and seventy credits back up the shaft — thirty for the loss, twenty for the side job and twenty off Paid in Kind, which pays ten a body on that floor. Runt-biter turned in four experience and Wally Sump-Sucker, a hundred-and-five-credit Bruiser, put a Prospector down. Two Goliaths went out: Grub Knuckle cold, with nothing on him, which is a mercy for a fighter who needed a doctor to see this cycle at all; and Krang the Iron Dome with Bitter Enmity, so a Goliath on a dirt bike now hates Alaric Drenger, a Squat Digger with one experience to his name, permanently. Drak did nothing anybody wrote down. What is still missing is the Bjorn half — their credits, their experience, their injuries, and what the winners owe themselves off Paid in Kind for the two Goliaths they put on the floor.' }
+      summary: 'Sumptown Industries called for the corpse farm a second time and lost it a second time. They filed on the Rendering in cycle one off the Cog Market, the Chymist Cult came down and held the floor, and it has sat unheld ever since at twenty-five a cycle — the richest unclaimed thing in the deep after the Writ Room. This cycle the Goliaths called for it again and the gang filed against them was the one with the better approach: Bjorn “H.C.L.F” hold two of its six walls, the Cinder Yard above it and the Blind Magazine beside it, and nobody else in the Reach has deep ground sharing a wall with it. The Prospectors came down and held the floor. This time somebody claimed it: the Rendering goes on the map in Squat colours, which makes it the second cell of the deep Bjorn own and the third anybody has written a name on. Sumptown have now filed on two corpse farms in the deep and come back up holding neither. The Goliath sheet is in and it is the strangest losing report of the campaign: nine bodies down the tunnel, which is every name on the roster and the biggest crew anybody has fielded, seven Squats seriously injured, two of them carried off, and seventy credits back up the shaft — thirty for the loss, twenty for the side job and twenty off Paid in Kind, which pays ten a body on that floor. Runt-biter turned in four experience and Wally Sump-Sucker, a hundred-and-five-credit Bruiser, put a Prospector down. Two Goliaths went out: Grub Knuckle cold, with nothing on him, which is a mercy for a fighter who needed a doctor to see this cycle at all; and Krang the Iron Dome with Personal Enmity, so a Goliath on a dirt bike now hates Alaric Drenger, a Squat Digger with one experience to his name, permanently. Drak did nothing anybody wrote down. What is still missing is the Bjorn half — their credits, their experience, their injuries, and what the winners owe themselves off Paid in Kind for the two Goliaths they put on the floor.' }
   ]
 };
 
